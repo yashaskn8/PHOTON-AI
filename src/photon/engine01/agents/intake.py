@@ -1,0 +1,351 @@
+"""Production agents A01 (Business Discovery), A02 (Website Intelligence), A03 (Content Extraction)."""
+
+from __future__ import annotations
+
+import re
+from urllib.parse import urlparse
+
+from photon.engine01.acquisition.fetcher import classify_page_origin, page_priority
+from photon.engine01.contracts import (
+    AgentActionType,
+    AssertionOrigin,
+    EvidenceClaim,
+    FollowupRequest,
+    SourceOrigin,
+)
+from photon.engine01.evidence.registry import build_claim
+from photon.engine01.runtime.base_agent import (
+    AgentAssessment,
+    AgentContext,
+    AgentDecision,
+    AgentEmission,
+    AgentObservation,
+    ProductionAgent,
+)
+from photon.engine01.security.url_guard import is_authorized_domain, normalize_domain
+
+_LEGAL_ENTITY_RE = re.compile(
+    r"\b([A-Z][A-Za-z0-9&.\- ]{1,48}\s+(?:Inc\.|LLC|Ltd\.|Corp\.|Corporation|GmbH|PLC|Limited))\b"
+)
+
+
+class A01BusinessDiscoveryAgent(ProductionAgent):
+    """A01: Resolve business identity, official domains, authorized sources, and identity ambiguity."""
+
+    agent_id = "A01"
+    agent_name = "Business Discovery Agent"
+    default_priority = 10
+
+    def observe(self, ctx: AgentContext) -> AgentObservation:
+        relevant = tuple(r.section.section_id for r in ctx.registered_evidence)
+        domains: set[str] = set()
+        if ctx.business_input.official_website:
+            d = normalize_domain(ctx.business_input.official_website)
+            if d:
+                domains.add(d)
+        for d in ctx.business_input.authorized_domains:
+            nd = normalize_domain(d)
+            if nd:
+                domains.add(nd)
+        for rec in ctx.registered_evidence:
+            parsed = urlparse(rec.source_url)
+            if parsed.hostname and parsed.scheme in ("http", "https"):
+                domains.add(normalize_domain(parsed.hostname))
+
+        return AgentObservation(
+            relevant_evidence_ids=relevant,
+            signals={
+                "domains": sorted(domains),
+                "github_repos": list(ctx.business_input.github_repos),
+                "doc_count": len(ctx.registered_evidence),
+            },
+        )
+
+    def assess(self, ctx: AgentContext, obs: AgentObservation) -> AgentAssessment:
+        missing: list[str] = []
+        origins = {r.section.origin for r in ctx.registered_evidence}
+        if not ctx.business_input.official_website and not obs.signals["domains"]:
+            missing.append("official_website")
+        if SourceOrigin.OFFICIAL_PRICING not in origins:
+            missing.append("official_pricing")
+        if SourceOrigin.OFFICIAL_DOCS not in origins:
+            missing.append("official_docs")
+        if SourceOrigin.PUBLIC_REGISTRY not in origins:
+            missing.append("public_registry")
+        return AgentAssessment(
+            has_sufficient_evidence=bool(ctx.registered_evidence),
+            missing_evidence_kinds=tuple(missing),
+            notes=f"discovered {len(obs.signals['domains'])} domains across {len(ctx.registered_evidence)} sections",
+        )
+
+    def decide(
+        self, ctx: AgentContext, obs: AgentObservation, assessment: AgentAssessment
+    ) -> AgentDecision:
+        if not ctx.registered_evidence:
+            return AgentDecision(
+                AgentActionType.ABSTAIN,
+                "no registered evidence available to verify business identity",
+            )
+        return AgentDecision(
+            AgentActionType.EMIT_CLAIMS,
+            "resolve business identity, official domains, and detect legal-entity ambiguities",
+        )
+
+    def execute(
+        self, ctx: AgentContext, obs: AgentObservation, decision: AgentDecision
+    ) -> AgentEmission:
+        if decision.action_type == AgentActionType.ABSTAIN:
+            return AgentEmission(
+                agent_id=self.agent_id,
+                abstentions=("business_identity",),
+                metadata={
+                    "coverage_limitations": ["no_registered_evidence"],
+                    "ambiguous_identity": True,
+                },
+            )
+
+        claims: list[EvidenceClaim] = []
+        legal_names: set[str] = set()
+        expected_lower = ctx.business_input.business_name.lower().strip()
+        identity_anchored = False
+
+        for rec in ctx.registered_evidence:
+            text = rec.section.text
+            idx = text.lower().find(expected_lower)
+            if idx != -1 and not identity_anchored:
+                claims.append(
+                    build_claim(
+                        rec,
+                        subject_entity=ctx.business_input.business_name,
+                        predicate="business_identity",
+                        object_value=ctx.business_input.business_name,
+                        start=idx,
+                        end=idx + len(ctx.business_input.business_name),
+                        agent_id=self.agent_id,
+                        extractor_version=ctx.config.extractor_version,
+                        assertion_origin=AssertionOrigin.DOCUMENTED
+                        if rec.section.origin != SourceOrigin.VENDOR_MARKETING
+                        else AssertionOrigin.ADVERTISED,
+                        calibrated_confidence=0.96,
+                        inference_rule_id="a01-identity-exact-v1",
+                    )
+                )
+                identity_anchored = True
+
+            for m in _LEGAL_ENTITY_RE.finditer(text):
+                cand = m.group(1).strip()
+                legal_names.add(cand)
+                if not identity_anchored and expected_lower.split()[0] in cand.lower():
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="business_identity",
+                            object_value=cand,
+                            start=m.start(1),
+                            end=m.end(1),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED,
+                            calibrated_confidence=0.92,
+                            inference_rule_id="a01-legal-entity-v1",
+                        )
+                    )
+                    identity_anchored = True
+
+        # Detect ambiguous identity if distinct legal entities appear with no name overlap
+        base_token = expected_lower.split()[0] if expected_lower else ""
+        unrelated_legal = sorted(n for n in legal_names if base_token and base_token not in n.lower())
+        ambiguous = bool(unrelated_legal and not identity_anchored)
+
+        # Anchor official domain if present in a registered source URL
+        if ctx.business_input.official_website:
+            official_dom = normalize_domain(ctx.business_input.official_website)
+            for rec in ctx.registered_evidence:
+                if normalize_domain(rec.source_url) == official_dom:
+                    end_pos = min(len(rec.section.text), 120)
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="official_domain",
+                            object_value=official_dom,
+                            start=0,
+                            end=end_pos,
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.OBSERVED,
+                            calibrated_confidence=0.98,
+                            inference_rule_id="a01-domain-match-v1",
+                        )
+                    )
+                    break
+
+        abstentions = ("business_identity",) if not identity_anchored else ()
+        return AgentEmission(
+            agent_id=self.agent_id,
+            claims=tuple(claims),
+            abstentions=abstentions,
+            metadata={
+                "official_domains": obs.signals["domains"],
+                "legal_entities_observed": sorted(legal_names),
+                "ambiguous_identity": ambiguous,
+                "unrelated_legal_mentions": unrelated_legal,
+                "coverage_limitations": [
+                    k
+                    for k in ("official_pricing", "official_docs", "public_registry")
+                    if k not in {r.section.origin.value for r in ctx.registered_evidence}
+                ],
+            },
+        )
+
+
+class A02WebsiteIntelligenceAgent(ProductionAgent):
+    """A02: Prioritize permitted pages and emit bounded follow-up acquisition tasks."""
+
+    agent_id = "A02"
+    agent_name = "Website Intelligence Agent"
+    default_priority = 15
+
+    def observe(self, ctx: AgentContext) -> AgentObservation:
+        discovered_links: list[str] = list(ctx.prior_metadata.get("discovered_links", ()))
+        fetched_urls = {r.source_url for r in ctx.registered_evidence}
+        return AgentObservation(
+            relevant_evidence_ids=tuple(r.section.section_id for r in ctx.registered_evidence),
+            signals={"discovered_links": discovered_links, "fetched_urls": sorted(fetched_urls)},
+        )
+
+    def assess(self, ctx: AgentContext, obs: AgentObservation) -> AgentAssessment:
+        authorized = list(ctx.business_input.authorized_domains)
+        if ctx.business_input.official_website:
+            authorized.append(normalize_domain(ctx.business_input.official_website))
+        fetched = set(obs.signals["fetched_urls"])
+        permitted_unfetched = [
+            u
+            for u in obs.signals["discovered_links"]
+            if u not in fetched and is_authorized_domain(u, authorized)
+        ]
+        return AgentAssessment(
+            has_sufficient_evidence=len(fetched) > 0,
+            missing_evidence_kinds=tuple(
+                sorted({classify_page_origin(u).value for u in permitted_unfetched})
+            ),
+            notes=f"{len(permitted_unfetched)} permitted unfetched links discovered",
+        )
+
+    def decide(
+        self, ctx: AgentContext, obs: AgentObservation, assessment: AgentAssessment
+    ) -> AgentDecision:
+        if assessment.missing_evidence_kinds and ctx.remaining_followup_budget > 0:
+            return AgentDecision(
+                AgentActionType.REQUEST_EVIDENCE,
+                "prioritize high-value unfetched business pages within budget",
+            )
+        return AgentDecision(
+            AgentActionType.COMPLETE,
+            "classify existing pages and record crawl prioritization metadata",
+        )
+
+    def execute(
+        self, ctx: AgentContext, obs: AgentObservation, decision: AgentDecision
+    ) -> AgentEmission:
+        authorized = list(ctx.business_input.authorized_domains)
+        if ctx.business_input.official_website:
+            authorized.append(normalize_domain(ctx.business_input.official_website))
+        fetched = set(obs.signals["fetched_urls"])
+
+        ranked_urls = sorted(
+            (
+                (page_priority(u), classify_page_origin(u).value, u)
+                for u in obs.signals["discovered_links"]
+                if u not in fetched and is_authorized_domain(u, authorized)
+            ),
+            key=lambda item: (item[0], item[2]),
+        )
+
+        followups: list[FollowupRequest] = []
+        if decision.action_type == AgentActionType.REQUEST_EVIDENCE:
+            for prio, origin_name, url in ranked_urls[: ctx.remaining_followup_budget]:
+                if ("A02", origin_name) not in ctx.already_requested:
+                    followups.append(
+                        FollowupRequest(
+                            requesting_agent=self.agent_id,
+                            target_agent="A02",
+                            evidence_kind=origin_name,
+                            reason=f"high-relevance permitted page: {url}",
+                            priority=prio,
+                            target_url=url,
+                        )
+                    )
+
+        page_classification = {
+            u: classify_page_origin(u).value for u in sorted(fetched)
+        }
+        return AgentEmission(
+            agent_id=self.agent_id,
+            followup_requests=tuple(followups),
+            metadata={
+                "page_classification": page_classification,
+                "prioritized_unfetched_count": len(ranked_urls),
+            },
+        )
+
+
+class A03ContentExtractionAgent(ProductionAgent):
+    """A03: Audit extracted structure preservation, section types, and duplicate/incomplete content."""
+
+    agent_id = "A03"
+    agent_name = "Content Extraction Agent"
+    default_priority = 20
+
+    def observe(self, ctx: AgentContext) -> AgentObservation:
+        type_counts: dict[str, int] = {}
+        doc_ids: set[str] = set()
+        short_sections = 0
+        for rec in ctx.registered_evidence:
+            st = rec.section.section_type
+            type_counts[st] = type_counts.get(st, 0) + 1
+            doc_ids.add(rec.section.document_id)
+            if len(rec.section.text.strip()) < 15:
+                short_sections += 1
+        return AgentObservation(
+            relevant_evidence_ids=tuple(r.section.section_id for r in ctx.registered_evidence),
+            signals={
+                "section_types": type_counts,
+                "document_count": len(doc_ids),
+                "short_sections": short_sections,
+            },
+        )
+
+    def assess(self, ctx: AgentContext, obs: AgentObservation) -> AgentAssessment:
+        has_docs = obs.signals["document_count"] > 0
+        return AgentAssessment(
+            has_sufficient_evidence=has_docs,
+            missing_evidence_kinds=() if has_docs else ("extracted_sections",),
+            notes=f"{len(ctx.registered_evidence)} sections across {obs.signals['document_count']} documents",
+        )
+
+    def decide(
+        self, ctx: AgentContext, obs: AgentObservation, assessment: AgentAssessment
+    ) -> AgentDecision:
+        if not assessment.has_sufficient_evidence:
+            return AgentDecision(AgentActionType.ABSTAIN, "no extracted document sections present")
+        return AgentDecision(AgentActionType.COMPLETE, "validate structural preservation and hashes")
+
+    def execute(
+        self, ctx: AgentContext, obs: AgentObservation, decision: AgentDecision
+    ) -> AgentEmission:
+        verified_hashes = 0
+        for rec in ctx.registered_evidence:
+            rec.section.check()
+            verified_hashes += 1
+        return AgentEmission(
+            agent_id=self.agent_id,
+            abstentions=("content_extraction",) if verified_hashes == 0 else (),
+            metadata={
+                "verified_section_hashes": verified_hashes,
+                "section_types": obs.signals["section_types"],
+                "document_count": obs.signals["document_count"],
+                "incomplete_short_sections": obs.signals["short_sections"],
+            },
+        )

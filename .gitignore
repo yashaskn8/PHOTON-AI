@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local indexes, editor config, and scratch
+.agents/
+.codegraph/
+graphify-out/
+.pgdata/
+.tmp/
+*.log
+
+# Keep tracked qualification logs under docs/qualification/logs/
+!docs/qualification/logs/*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

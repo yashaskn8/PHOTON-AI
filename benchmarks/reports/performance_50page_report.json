@@ -1,0 +1,22 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "python_version": "3.12.13"
+  },
+  "iterations": 5,
+  "latency_seconds": {
+    "max": 0.4203,
+    "median": 0.3552,
+    "min": 0.347,
+    "p95": 0.4203,
+    "passes_target": true,
+    "target_p95_max": 120.0
+  },
+  "memory_mb": {
+    "passes_target": true,
+    "target_peak_max_mb": 1024.0,
+    "tracemalloc_peak_mb": 1.923
+  },
+  "workload": "50-page non-browser HTML business analysis"
+}

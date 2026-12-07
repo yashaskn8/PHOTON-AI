@@ -1,0 +1,48 @@
+id: photon-no-llm-imports
+language: Python
+severity: error
+message: "Prohibited runtime LLM/generative/Docker import detected in Photon Engine 01"
+rule:
+  any:
+    - pattern: import openai
+    - pattern: import anthropic
+    - pattern: import transformers
+    - pattern: import torch
+    - pattern: import langchain
+    - pattern: import ollama
+    - pattern: import litellm
+    - pattern: import vllm
+    - pattern: import docker
+    - pattern: from openai import $$$
+    - pattern: from anthropic import $$$
+    - pattern: from transformers import $$$
+    - pattern: from torch import $$$
+    - pattern: from langchain import $$$
+    - pattern: from google import genai
+---
+id: photon-no-unsafe-deserialization
+language: Python
+severity: error
+message: "Unsafe executable model deserialization (pickle/joblib) is prohibited in Engine 01"
+rule:
+  any:
+    - pattern: pickle.load($$$)
+    - pattern: pickle.loads($$$)
+    - pattern: joblib.load($$$)
+    - pattern: cloudpickle.loads($$$)
+---
+id: photon-no-dynamic-exec
+language: Python
+severity: error
+message: "Dynamic code execution (eval/exec) is prohibited in Engine 01 production code"
+rule:
+  any:
+    - pattern: eval($$$)
+    - pattern: exec($$$)
+---
+id: photon-no-shell-true
+language: Python
+severity: error
+message: "subprocess with shell=True is prohibited"
+rule:
+  pattern: subprocess.$FUNC($$$, shell=True, $$$)

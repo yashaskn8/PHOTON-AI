@@ -1,0 +1,122 @@
+{
+  "taxonomy_version": "naics-2022-photon-0.1",
+  "source": "US Census Bureau NAICS 2022 supplemented with Photon digital business subindustries",
+  "industries": {
+    "b2b_saas": {
+      "naics_code": "513210",
+      "label": "B2B SaaS & Enterprise Software",
+      "subindustries": {
+        "developer_tools": "Developer Tools & Infrastructure",
+        "workflow_automation": "Workflow & Operations Software",
+        "crm_sales": "CRM & Revenue Operations",
+        "analytics_bi": "Data Analytics & Business Intelligence",
+        "cybersecurity": "Cybersecurity & Identity Software",
+        "hr_payroll": "HR, Recruiting & Payroll Software"
+      }
+    },
+    "fintech": {
+      "naics_code": "522320",
+      "label": "Financial Technology & Payments",
+      "subindustries": {
+        "payments_processing": "Payment Processing & Billing",
+        "banking_treasury": "Digital Banking & Treasury",
+        "lending_credit": "Lending, Underwriting & Credit",
+        "wealth_insurtech": "Wealth Management & Insurtech"
+      }
+    },
+    "ecommerce": {
+      "naics_code": "454110",
+      "label": "E-Commerce & Direct-to-Consumer Retail",
+      "subindustries": {
+        "dtc_retail": "Direct-to-Consumer Online Storefront",
+        "b2b_wholesale": "B2B Digital Commerce & Procurement",
+        "commerce_enabler": "E-Commerce Platform & Fulfillment"
+      }
+    },
+    "healthcare": {
+      "naics_code": "621111",
+      "label": "Healthcare & Clinical Technology",
+      "subindustries": {
+        "telehealth": "Telehealth & Virtual Care",
+        "clinical_ehr": "Clinical Software, EHR & Diagnostics",
+        "biotech_pharma": "Biotech, Life Sciences & Pharmacy"
+      }
+    },
+    "education": {
+      "naics_code": "611710",
+      "label": "Education & EdTech",
+      "subindustries": {
+        "lms_courses": "Learning Management & Online Courses",
+        "k12_higher_ed": "K-12 & Higher Education Institutions",
+        "workforce_training": "Corporate & Workforce Upskilling"
+      }
+    },
+    "manufacturing": {
+      "naics_code": "332710",
+      "label": "Manufacturing & Industrial Systems",
+      "subindustries": {
+        "industrial_equipment": "Industrial Equipment & Machinery",
+        "electronics_hardware": "Electronics, Semiconductors & IoT Hardware",
+        "custom_fabrication": "Contract Manufacturing & Fabrication"
+      }
+    },
+    "logistics": {
+      "naics_code": "488510",
+      "label": "Logistics, Freight & Supply Chain",
+      "subindustries": {
+        "freight_shipping": "Freight Brokerage, Fleet & Carrier Operations",
+        "warehousing_3pl": "Warehousing, 3PL & Last-Mile Delivery",
+        "supply_chain_visibility": "Supply Chain Tracking & Customs"
+      }
+    },
+    "professional_services": {
+      "naics_code": "541611",
+      "label": "Professional, Consulting & Managed Services",
+      "subindustries": {
+        "management_consulting": "Strategy & Management Consulting",
+        "legal_accounting": "Legal, Tax & Accounting Services",
+        "agency_engineering": "Creative Agency & Custom Engineering Services"
+      }
+    },
+    "marketplace": {
+      "naics_code": "459999",
+      "label": "Two-Sided & Multi-Sided Marketplaces",
+      "subindustries": {
+        "talent_services_marketplace": "Talent, Freelance & Local Services Marketplace",
+        "goods_rental_marketplace": "Peer-to-Peer Goods, Travel & Rental Marketplace"
+      }
+    },
+    "consumer_apps": {
+      "naics_code": "518210",
+      "label": "Consumer Applications & Digital Media",
+      "subindustries": {
+        "social_media_content": "Social, Messaging & Streaming Media",
+        "personal_productivity": "Personal Finance, Fitness & Productivity Apps",
+        "gaming_entertainment": "Interactive Gaming & Entertainment"
+      }
+    }
+  },
+  "business_models": [
+    "b2b_subscription_saas",
+    "b2c_subscription",
+    "transaction_fee",
+    "marketplace_commission",
+    "usage_based_api",
+    "enterprise_licensing",
+    "direct_ecommerce_sales",
+    "professional_services_retainer",
+    "advertising_supported",
+    "freemium"
+  ],
+  "revenue_models": [
+    "recurring_subscription",
+    "usage_metered",
+    "per_seat_subscription",
+    "transaction_take_rate",
+    "one_time_product_sale",
+    "enterprise_annual_license",
+    "project_or_hourly_fee",
+    "commission_split",
+    "advertising"
+  ]
+}

@@ -1,0 +1,11 @@
+# Known Gaps, Limitations, and Unresolved Risks
+
+| ID | Category | Severity | Description | Status | Required Remediation |
+| --- | --- | --- | --- | --- | --- |
+| GAP-01 | Independent Qualification | CRITICAL | No third-party independently annotated real-business benchmark (600-business target) exists; current 20-business set is developer-authored synthetic data. | `BLOCKED` | Commission independent domain annotators to freeze snapshots, claims, spans, and held-out labels with SHA-256 seals. |
+| GAP-02 | Independent Verification | CRITICAL | Single-agent execution override prevented dispatching fresh-context EGM/red-team/qualification subagents. | `BLOCKED` | Run fresh-context independent reviewer and adversarial red-team audit in an unrestricted multi-agent or human review cycle. |
+| GAP-03 | Repository Visibility | HIGH | Authorized GitHub remote `https://github.com/yashaskn8/PHOTON-AI` reports `isPrivate: false` (public). | `OPEN` | Repository owner should toggle repository visibility to Private for proprietary source protection before adding real business datasets. |
+| GAP-04 | PostgreSQL Minor Patch | LOW | Local native PostgreSQL is `17.11`; latest PG 17 minor release is `17.12` (and PG 18 latest is `18.7`). | `OPEN` | Upgrade local PostgreSQL to 17.12 or 18.7; CI runs native Ubuntu 24.04 PostgreSQL. |
+| GAP-05 | Live Acquisition & JS-Heavy Sites | MEDIUM | Engine 01 intentionally excludes Playwright browser rendering from the minimal 9-package runtime; JS-only SPAs cannot be extracted via plain HTTPX without isolated browser qualification. | `OPEN` | Qualify a separately isolated, sandboxed browser worker if JS-rendered crawling is required in a future milestone. |
+| GAP-06 | Multilingual & Subindustry Breadth | MEDIUM | Classical TF-IDF training corpus currently covers English text across 10 NAICS-aligned sectors and 32 subindustries. | `OPEN` | Expand licensed training corpora with multilingual tokenization and broader NAICS 4-digit coverage before real-business qualification. |
+| GAP-07 | Business Identity Synthetic Edge Case | LOW | Synthetic benchmark achieved 95% (19/20) on identity matching where one short legal entity name differed from raw input formatting. | `OPEN` | Refine A01 alias/stem matching and verify on independent real-business corpus. |

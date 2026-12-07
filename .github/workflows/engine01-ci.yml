@@ -1,0 +1,97 @@
+name: Photon Engine 01 — Native Qualification CI
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static-and-supply-chain:
+    name: Static Quality, Security & Supply-Chain Audit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+
+      - name: Set up Python 3.12 (native runner)
+        run: |
+          set -euo pipefail
+          python3 --version
+          python3 -m venv .venv
+          .venv/bin/pip install --upgrade pip
+          .venv/bin/pip install --require-hashes -r requirements-dev.lock.txt
+          .venv/bin/pip install --no-deps -e .
+
+      - name: Verify Iteration 06 frozen contract hashes & regression suite
+        run: |
+          set -euo pipefail
+          cd tests/regression/iter6
+          sha256sum -c evidence/frozen_contract.sha256
+          sha256sum -c evidence/iteration6_contract.sha256
+          PYTHONPATH=. ../../../.venv/bin/python -m unittest discover -s tests -v
+
+      - name: Verify runtime compliance (zero LLMs, verified pure-JSON model weights)
+        run: |
+          set -euo pipefail
+          .venv/bin/photon-bue verify-compliance
+
+      - name: Dependency vulnerability & license audit
+        run: |
+          set -euo pipefail
+          .venv/bin/pip-audit --strict -r requirements.lock.txt --desc
+          .venv/bin/pip-audit --strict -r requirements-dev.lock.txt --desc
+          .venv/bin/python qualification/generate_sbom.py
+          .venv/bin/pip-licenses --format=markdown --with-urls
+
+      - name: Run offline unit, property-based & security test suites
+        run: |
+          set -euo pipefail
+          .venv/bin/pytest tests/unit tests/security -v --cov=photon.engine01 --cov-report=term-missing
+
+  native-postgresql-and-benchmarks:
+    name: Native PostgreSQL Persistence, Concurrency & Benchmarks (Zero Docker)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    needs: [static-and-supply-chain]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+
+      - name: Install hash-locked environment
+        run: |
+          set -euo pipefail
+          python3 -m venv .venv
+          .venv/bin/pip install --upgrade pip
+          .venv/bin/pip install --require-hashes -r requirements-dev.lock.txt
+          .venv/bin/pip install --no-deps -e .
+
+      - name: Start native PostgreSQL service (no Docker) and provision migrator/app roles
+        run: |
+          set -euo pipefail
+          sudo systemctl start postgresql.service
+          sudo -u postgres psql -X -v ON_ERROR_STOP=1 -c "SELECT version();"
+          sudo -u postgres psql -X -v ON_ERROR_STOP=1 -c "CREATE ROLE photon_migrator LOGIN SUPERUSER PASSWORD 'migrator_ci_pw';"
+          sudo -u postgres psql -X -v ON_ERROR_STOP=1 -c "CREATE ROLE photon_app LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT NOBYPASSRLS PASSWORD 'app_ci_pw';"
+          sudo -u postgres createdb -O photon_migrator photon_bue_ci
+
+      - name: Run native PostgreSQL integration & end-to-end tests
+        env:
+          PHOTON_PG_MIGRATOR_DSN: postgresql://photon_migrator:migrator_ci_pw@127.0.0.1:5432/photon_bue_ci
+          PHOTON_PG_APP_DSN: postgresql://photon_app:app_ci_pw@127.0.0.1:5432/photon_bue_ci
+          PHOTON_PG_HOST: "127.0.0.1"
+          PHOTON_PG_PORT: "5432"
+          PHOTON_PG_DB: photon_bue_ci
+        run: |
+          set -euo pipefail
+          .venv/bin/pytest tests/integration tests/end_to_end -v
+
+      - name: Run synthetic accuracy and 50-page performance benchmarks
+        run: |
+          set -euo pipefail
+          .venv/bin/python benchmarks/evaluation/run_benchmarks.py

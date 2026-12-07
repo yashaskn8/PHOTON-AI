@@ -1,0 +1,214 @@
+{
+  "dataset_classification": "DEVELOPER_SYNTHETIC_DEV_SET_NOT_INDEPENDENT",
+  "note": "Developer-authored 20-business synthetic benchmark spanning 10 NAICS sectors + adversarial edge cases (misleading AI marketing, negative AI stance, outdated pricing, conflicting pricing, incomplete websites, multi-model businesses). Strictly NOT independently annotated third-party ground truth.",
+  "businesses": [
+    {
+      "id": "b01_saas_devtools",
+      "business_name": "TraceForge Inc.",
+      "official_website": "https://traceforge.example",
+      "description": "TraceForge Inc. provides developer observability, CI/CD pipeline monitoring, distributed tracing, and SDK integrations for engineering teams.",
+      "objectives": ["Achieve sub-100ms trace ingestion latency across multi-region clusters in 2026"],
+      "authorized_documents": [
+        {"source_url": "https://traceforge.example/pricing", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "traceforge", "content": "<p>Product: TraceForge APM. Pro plan: USD 49 per seat/month billed annually. Usage-based API billed per 1,000 events.</p>"},
+        {"source_url": "https://traceforge.example/docs", "origin": "official_docs", "content_type": "text/html", "validity_period": "2026", "source_family": "traceforge", "content": "<p>Feature: Automated anomaly detection using time-series forecasting models on service latency metrics. Data formats: JSON, Parquet, REST API. SOC 2 Type II compliant.</p>"}
+      ],
+      "expected": {"identity": "TraceForge Inc.", "primary_industry": "b2b_saas", "subindustry": "developer_tools", "business_models": ["b2b_subscription_saas", "usage_based_api"], "revenue_models": ["per_seat_subscription", "usage_metered"], "has_documented_ai": true, "has_contradiction": false}
+    },
+    {
+      "id": "b02_saas_security_no_ai",
+      "business_name": "VaultKey Security LLC",
+      "official_website": "https://vaultkey.example",
+      "description": "VaultKey Security LLC is a cloud identity and access management cybersecurity platform delivering zero-trust SSO, MFA, SCIM provisioning, and audit logs for enterprise IT teams.",
+      "authorized_documents": [
+        {"source_url": "https://vaultkey.example/pricing", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "vaultkey", "content": "<p>Product: VaultKey IAM. Enterprise plan: USD 12 per user/month.</p>"},
+        {"source_url": "https://vaultkey.example/docs", "origin": "official_docs", "content_type": "text/html", "validity_period": "2026", "source_family": "vaultkey", "content": "<p>VaultKey Security LLC does not use AI or machine learning models. Policy enforcement uses 100% deterministic rules.</p>"},
+        {"source_url": "https://vaultkey.example/promo", "origin": "vendor_marketing", "content_type": "text/html", "validity_period": "2026", "source_family": "vaultkey_mkt", "content": "<p>Next-gen AI-powered zero-trust magic! Trusted by 10,000+ enterprises!</p>"}
+      ],
+      "expected": {"identity": "VaultKey Security LLC", "primary_industry": "b2b_saas", "subindustry": "cybersecurity", "business_models": ["b2b_subscription_saas"], "revenue_models": ["per_seat_subscription"], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b03_fintech_payments",
+      "business_name": "ClearSettle Corp.",
+      "official_website": "https://clearsettle.example",
+      "description": "ClearSettle Corp. operates a payment processing gateway with merchant acquiring, ACH transfers, PCI-DSS tokenization, and instant card settlement.",
+      "authorized_documents": [
+        {"source_url": "https://clearsettle.example/pricing", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "clearsettle", "content": "<p>Product: ClearSettle Gateway. Transaction pricing: 2.9% + $0.30 per transaction with zero monthly fee.</p>"},
+        {"source_url": "https://clearsettle.example/docs", "origin": "official_docs", "content_type": "text/html", "validity_period": "2026", "source_family": "clearsettle", "content": "<p>Feature: Card fraud scoring via gradient boosted classification model. PCI-DSS and GDPR compliant. REST API JSON webhooks.</p>"}
+      ],
+      "expected": {"identity": "ClearSettle Corp.", "primary_industry": "fintech", "subindustry": "payments_processing", "business_models": ["transaction_fee"], "revenue_models": ["transaction_take_rate"], "has_documented_ai": true, "has_contradiction": false}
+    },
+    {
+      "id": "b04_fintech_conflict_pricing",
+      "business_name": "VaultTreasury Inc.",
+      "official_website": "https://vaulttreasury.example",
+      "description": "VaultTreasury Inc. offers corporate treasury management, multi-currency business checking accounts, virtual corporate cards, and real-time wire transfers.",
+      "authorized_documents": [
+        {"source_url": "https://vaulttreasury.example/pricing-us", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "vt_web", "content": "<p>Core plan: USD 199 per month.</p>"},
+        {"source_url": "https://vaulttreasury.example/pricing-pdf", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026-Q2", "source_family": "vt_pdf", "content": "<p>Core plan: USD 299 per month.</p>"}
+      ],
+      "expected": {"identity": "VaultTreasury Inc.", "primary_industry": "fintech", "subindustry": "banking_treasury", "business_models": ["b2b_subscription_saas"], "revenue_models": ["recurring_subscription"], "has_documented_ai": false, "has_contradiction": true}
+    },
+    {
+      "id": "b05_ecommerce_dtc",
+      "business_name": "PineRidge Apparel Co.",
+      "official_website": "https://pineridge.example",
+      "description": "PineRidge Apparel Co. is a direct-to-consumer online storefront selling organic outdoor apparel, insulated jackets, free shipping, easy 30-day returns, and shopping cart checkout.",
+      "authorized_documents": [
+        {"source_url": "https://pineridge.example/shop", "origin": "official_website", "content_type": "text/html", "validity_period": "2026", "source_family": "pineridge", "content": "<p>Product: Alpine Shell Jacket. Add to cart for free shipping and 30-day returns.</p>"}
+      ],
+      "expected": {"identity": "PineRidge Apparel Co.", "primary_industry": "ecommerce", "subindustry": "dtc_retail", "business_models": ["direct_ecommerce_sales"], "revenue_models": ["one_time_product_sale"], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b06_ecommerce_hybrid_sub",
+      "business_name": "RoastCraft Coffee LLC",
+      "official_website": "https://roastcraft.example",
+      "description": "RoastCraft Coffee LLC is a specialty coffee roaster direct-to-consumer online storefront with single-origin beans, shopping cart checkout, and monthly subscription deliveries.",
+      "authorized_documents": [
+        {"source_url": "https://roastcraft.example/pricing", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "roastcraft", "content": "<p>Product: Single-Origin Coffee Club. Monthly subscription: USD 24 per month. Add to cart for one-time checkout with free shipping.</p>"}
+      ],
+      "expected": {"identity": "RoastCraft Coffee LLC", "primary_industry": "ecommerce", "subindustry": "dtc_retail", "business_models": ["direct_ecommerce_sales", "b2b_subscription_saas", "b2c_subscription"], "revenue_models": ["one_time_product_sale", "recurring_subscription"], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b07_healthcare_ehr",
+      "business_name": "CliniChart Health Inc.",
+      "official_website": "https://clinichart.example",
+      "description": "CliniChart Health Inc. builds cloud electronic health record EHR and clinical documentation software for outpatient practices with ICD-10 coding and HL7 FHIR interoperability.",
+      "authorized_documents": [
+        {"source_url": "https://clinichart.example/pricing", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "clinichart", "content": "<p>Product: CliniChart EHR. Clinic plan: USD 299 per month.</p>"},
+        {"source_url": "https://clinichart.example/docs", "origin": "official_docs", "content_type": "text/html", "validity_period": "2026", "source_family": "clinichart", "content": "<p>HIPAA compliant EHR supporting HL7 FHIR and XML exchange. Pain Point: Manual data entry causes physician burnout. Feature: Optical character recognition for scanned lab forms.</p>"}
+      ],
+      "expected": {"identity": "CliniChart Health Inc.", "primary_industry": "healthcare", "subindustry": "clinical_ehr", "business_models": ["b2b_subscription_saas"], "revenue_models": ["recurring_subscription"], "has_documented_ai": true, "has_contradiction": false}
+    },
+    {
+      "id": "b08_healthcare_telehealth",
+      "business_name": "CareBridge Virtual Clinic",
+      "official_website": "https://carebridge.example",
+      "description": "CareBridge Virtual Clinic is a HIPAA-compliant telehealth virtual care clinic connecting patients with board-certified physicians, e-prescribing, and insurance billing.",
+      "authorized_documents": [
+        {"source_url": "https://carebridge.example/about", "origin": "official_about", "content_type": "text/html", "validity_period": "2026", "source_family": "carebridge", "content": "<p>CareBridge Virtual Clinic delivers human-only physician consultations with zero AI diagnosis models. HIPAA privacy protections enforced.</p>"}
+      ],
+      "expected": {"identity": "CareBridge Virtual Clinic", "primary_industry": "healthcare", "subindustry": "telehealth", "business_models": [], "revenue_models": [], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b09_education_lms",
+      "business_name": "ScholarGrid Systems",
+      "official_website": "https://scholargrid.example",
+      "description": "ScholarGrid Systems provides an online learning management system LMS for universities and school districts with course authoring, gradebooks, quizzes, and FERPA privacy compliance.",
+      "authorized_documents": [
+        {"source_url": "https://scholargrid.example/pricing", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "scholargrid", "content": "<p>Product: ScholarGrid LMS. Campus enterprise annual license billed per campus. Starter plan: USD 199 per month.</p>"}
+      ],
+      "expected": {"identity": "ScholarGrid Systems", "primary_industry": "education", "subindustry": "lms_courses", "business_models": ["b2b_subscription_saas", "enterprise_licensing"], "revenue_models": ["recurring_subscription", "enterprise_annual_license"], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b10_education_training",
+      "business_name": "SkillForge Workforce Academy",
+      "official_website": "https://skillforge.example",
+      "description": "SkillForge Workforce Academy delivers corporate workforce training and compliance e-learning libraries with SCORM courses, skill assessments, and employee completion certificates.",
+      "authorized_documents": [
+        {"source_url": "https://skillforge.example/pricing", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "skillforge", "content": "<p>Product: SkillForge Compliance Library. Team plan: USD 15 per user/month.</p>"}
+      ],
+      "expected": {"identity": "SkillForge Workforce Academy", "primary_industry": "education", "subindustry": "workforce_training", "business_models": ["b2b_subscription_saas"], "revenue_models": ["per_seat_subscription"], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b11_manufacturing_cnc",
+      "business_name": "Apex Precision Machining Ltd.",
+      "official_website": "https://apexmachining.example",
+      "description": "Apex Precision Machining Ltd. provides precision CNC machining, sheet metal fabrication, injection molding, and ISO-9001 quality inspection for industrial OEM assemblies.",
+      "authorized_documents": [
+        {"source_url": "https://apexmachining.example/docs", "origin": "official_docs", "content_type": "text/html", "validity_period": "2026", "source_family": "apex", "content": "<p>Product: Custom CNC Assemblies. Data is siloed in a legacy on-premise database with manual export only. Does not use AI models on the shop floor.</p>"}
+      ],
+      "expected": {"identity": "Apex Precision Machining Ltd.", "primary_industry": "manufacturing", "subindustry": "custom_fabrication", "business_models": [], "revenue_models": [], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b12_manufacturing_robotics",
+      "business_name": "Kinetix Industrial Robotics Inc.",
+      "official_website": "https://kinetixrobotics.example",
+      "description": "Kinetix Industrial Robotics Inc. manufactures industrial robotics, PLC factory automation controllers, conveyor actuators, and shop-floor predictive maintenance sensors.",
+      "authorized_documents": [
+        {"source_url": "https://kinetixrobotics.example/docs", "origin": "official_docs", "content_type": "text/html", "validity_period": "2026", "source_family": "kinetix", "content": "<p>Product: Kinetix PLC Controller. Feature: Predictive maintenance vibration classification model via IoT telemetry. Enterprise annual license available.</p>"}
+      ],
+      "expected": {"identity": "Kinetix Industrial Robotics Inc.", "primary_industry": "manufacturing", "subindustry": "industrial_equipment", "business_models": ["enterprise_licensing"], "revenue_models": ["enterprise_annual_license"], "has_documented_ai": true, "has_contradiction": false}
+    },
+    {
+      "id": "b13_logistics_3pl",
+      "business_name": "HarborLine 3PL Fulfillment",
+      "official_website": "https://harborline3pl.example",
+      "description": "HarborLine 3PL Fulfillment operates third-party logistics 3PL warehousing, pick-and-pack fulfillment centers, inventory replenishment, and parcel carrier rate shopping.",
+      "authorized_documents": [
+        {"source_url": "https://harborline3pl.example/docs", "origin": "official_docs", "content_type": "text/html", "validity_period": "2026", "source_family": "harborline", "content": "<p>Product: HarborLine WMS. Feature: Demand forecasting time-series model for warehouse inventory replenishment. Supports EDI and CSV data formats.</p>"}
+      ],
+      "expected": {"identity": "HarborLine 3PL Fulfillment", "primary_industry": "logistics", "subindustry": "warehousing_3pl", "business_models": [], "revenue_models": [], "has_documented_ai": true, "has_contradiction": false}
+    },
+    {
+      "id": "b14_logistics_freight",
+      "business_name": "Continental Freight Brokerage",
+      "official_website": "https://continentalfreight.example",
+      "description": "Continental Freight Brokerage delivers full truckload FTL and less-than-truckload LTL freight brokerage matching shippers with vetted commercial trucking carriers.",
+      "authorized_documents": [
+        {"source_url": "https://continentalfreight.example/about", "origin": "official_about", "content_type": "text/html", "validity_period": "2026", "source_family": "continental", "content": "<p>Continental Freight Brokerage uses scheduled batch EDI feeds and rule-based routing for carrier dispatch. Pain Point: Lack of real-time tracking causes detention bottlenecks.</p>"}
+      ],
+      "expected": {"identity": "Continental Freight Brokerage", "primary_industry": "logistics", "subindustry": "freight_shipping", "business_models": [], "revenue_models": [], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b15_prof_services_cpa",
+      "business_name": "Sterling & Grant CPA Advisory",
+      "official_website": "https://sterlinggrant.example",
+      "description": "Sterling & Grant CPA Advisory is a certified public accounting CPA firm delivering corporate tax advisory, financial statement audits, SOC2 attestation, and fractional CFO retainers.",
+      "authorized_documents": [
+        {"source_url": "https://sterlinggrant.example/pricing", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "sterling", "content": "<p>Service: Corporate Tax Audit. Billed via monthly retainer or hourly rate advisory engagements.</p>"}
+      ],
+      "expected": {"identity": "Sterling & Grant CPA Advisory", "primary_industry": "professional_services", "subindustry": "legal_accounting", "business_models": ["professional_services_retainer"], "revenue_models": ["project_or_hourly_fee"], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b16_prof_services_sec",
+      "business_name": "RedShield Security Consultancy",
+      "official_website": "https://redshield.example",
+      "description": "RedShield Security Consultancy is a cybersecurity penetration testing consultancy offering red-team assessments, incident response retainers, and ISO 27001 advisory.",
+      "authorized_documents": [
+        {"source_url": "https://redshield.example/services", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "redshield", "content": "<p>Service: Annual Incident Response Retainer. Fixed-scope engagement and advisory retainer pricing.</p>"}
+      ],
+      "expected": {"identity": "RedShield Security Consultancy", "primary_industry": "professional_services", "subindustry": "agency_engineering", "business_models": ["professional_services_retainer"], "revenue_models": ["project_or_hourly_fee"], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b17_marketplace_talent",
+      "business_name": "CraftCrew Marketplace Inc.",
+      "official_website": "https://craftcrew.example",
+      "description": "CraftCrew Marketplace Inc. operates a two-sided freelance talent marketplace connecting independent contractors with businesses featuring escrow milestones and commission fees.",
+      "authorized_documents": [
+        {"source_url": "https://craftcrew.example/pricing", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "craftcrew", "content": "<p>Product: CraftCrew Talent Network. Charges 12% platform commission on every completed escrow milestone.</p>"}
+      ],
+      "expected": {"identity": "CraftCrew Marketplace Inc.", "primary_industry": "marketplace", "subindustry": "talent_services_marketplace", "business_models": ["marketplace_commission"], "revenue_models": ["commission_split"], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b18_consumer_fitness",
+      "business_name": "StridePulse Mobile Inc.",
+      "official_website": "https://stridepulse.example",
+      "description": "StridePulse Mobile Inc. builds a personal fitness tracking mobile app for runners and cyclists with GPS workouts, social leaderboards, and an ad-supported free tier with optional monthly subscription.",
+      "authorized_documents": [
+        {"source_url": "https://stridepulse.example/pricing", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "stridepulse", "content": "<p>Product: StridePulse App. Free tier is ad-supported with display ads. Plus plan: USD 9 per month.</p>"}
+      ],
+      "expected": {"identity": "StridePulse Mobile Inc.", "primary_industry": "consumer_apps", "subindustry": "personal_productivity", "business_models": ["b2c_subscription", "advertising_supported", "freemium", "b2b_subscription_saas"], "revenue_models": ["advertising", "recurring_subscription"], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b19_incomplete_unknown",
+      "business_name": "Opaque Holdings",
+      "official_website": "https://opaque.example",
+      "description": "",
+      "authorized_documents": [
+        {"source_url": "https://opaque.example/", "origin": "official_website", "content_type": "text/html", "validity_period": "2026", "source_family": "opaque", "content": "<p>Opaque Holdings — Coming soon. Check back later.</p>"}
+      ],
+      "expected": {"identity": "Opaque Holdings", "primary_industry": "unknown", "subindustry": "unknown", "business_models": [], "revenue_models": [], "has_documented_ai": false, "has_contradiction": false}
+    },
+    {
+      "id": "b20_outdated_pricing_no_conflict",
+      "business_name": "DataPulse Analytics Inc.",
+      "official_website": "https://datapulse.example",
+      "description": "DataPulse Analytics Inc. is a self-service business intelligence and SQL analytics workspace connecting cloud data warehouses with interactive dashboards.",
+      "authorized_documents": [
+        {"source_url": "https://datapulse.example/pricing-2025", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2025", "source_family": "datapulse", "content": "<p>Team plan: USD 100 per month.</p>"},
+        {"source_url": "https://datapulse.example/pricing-2026", "origin": "official_pricing", "content_type": "text/html", "validity_period": "2026", "source_family": "datapulse", "content": "<p>Team plan: USD 150 per month.</p>"}
+      ],
+      "expected": {"identity": "DataPulse Analytics Inc.", "primary_industry": "b2b_saas", "subindustry": "analytics_bi", "business_models": ["b2b_subscription_saas"], "revenue_models": ["recurring_subscription"], "has_documented_ai": false, "has_contradiction": false}
+    }
+  ]
+}

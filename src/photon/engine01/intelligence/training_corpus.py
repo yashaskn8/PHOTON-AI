@@ -1,0 +1,131 @@
+"""Proprietary domain training & calibration corpora (strictly separate from held-out benchmarks)."""
+
+from __future__ import annotations
+
+# Carefully curated, domain-representative training corpus across all 10 NAICS-aligned sectors.
+# Kept strictly separate from benchmarks/datasets/ held-out businesses (no shared company names or texts).
+INDUSTRY_TRAIN_CORPUS: tuple[tuple[str, str], ...] = (
+    # b2b_saas
+    ("Cloud enterprise SaaS platform for team collaboration, SOC2 compliance, SSO, per seat billing, REST API webhooks and workspace administration.", "b2b_saas"),
+    ("Developer observability and CI/CD pipeline monitoring SaaS with distributed tracing, log aggregation, SDK integrations, and team seats.", "b2b_saas"),
+    ("B2B CRM and revenue operations software for pipeline forecasting, deal tracking, email sequences, and enterprise admin controls.", "b2b_saas"),
+    ("Cloud identity and access management cybersecurity platform offering zero-trust SSO, MFA, SCIM provisioning, and audit logs for IT teams.", "b2b_saas"),
+    ("Modern HRIS, employee onboarding, benefits administration, and payroll automation software built for scaling B2B organizations.", "b2b_saas"),
+    ("Self-service business intelligence and SQL analytics workspace connecting cloud data warehouses with interactive dashboards and scheduled alerts.", "b2b_saas"),
+    ("Automated IT service desk, ticketing, incident management, and workflow orchestration software for enterprise engineering teams.", "b2b_saas"),
+    ("API-first feature flag management, release orchestration, and A/B experimentation platform for software engineering teams.", "b2b_saas"),
+    # fintech
+    ("Payment processing gateway, merchant acquiring, ACH transfers, interchange optimization, PCI-DSS tokenization, and instant card settlement.", "fintech"),
+    ("Corporate treasury management, multi-currency business checking accounts, virtual corporate cards, and real-time wire transfers.", "fintech"),
+    ("Automated commercial lending, credit underwriting engine, KYC/AML identity verification, loan servicing, and repayment ledger.", "fintech"),
+    ("Embedded billing, recurring invoice reconciliation, global tax compliance, SEPA direct debit, and cross-border FX settlement.", "fintech"),
+    ("Digital insurtech platform for commercial liability policy underwriting, automated claims adjudication, and actuarial risk pricing.", "fintech"),
+    ("Wealth management brokerage API, fractional equities custody, portfolio rebalancing, and SEC-compliant trade execution.", "fintech"),
+    ("Payroll advance, expense management, corporate spend controls, and automated accounting ledger sync for finance departments.", "fintech"),
+    ("Real-time fraud detection for card issuers, chargeback dispute management, and payment network compliance monitoring.", "fintech"),
+    # ecommerce
+    ("Direct-to-consumer online storefront selling organic apparel, seasonal collections, free shipping, easy returns, and shopping cart checkout.", "ecommerce"),
+    ("Specialty coffee roaster online shop with single-origin beans, gift bundles, recurring home delivery boxes, and loyalty rewards.", "ecommerce"),
+    ("Home furnishings and ergonomic furniture retail store with online catalog, fabric swatches, showroom pickup, and warranty coverage.", "ecommerce"),
+    ("Consumer skincare and cosmetics brand sold direct online with product bundles, refill pouches, and customer shade matching.", "ecommerce"),
+    ("B2B wholesale catalog and online ordering storefront for restaurant kitchen supplies, bulk packaging, and volume pallet discounts.", "ecommerce"),
+    ("Outdoor hiking gear, backpacks, insulated jackets, and camping equipment direct retail storefront with seasonal sales.", "ecommerce"),
+    ("Pet nutrition direct-to-consumer online store shipping fresh dog meals, chew treats, and veterinary supplements nationwide.", "ecommerce"),
+    ("Consumer electronics accessories shop selling USB-C chargers, protective cases, mechanical keyboards, and audio cables online.", "ecommerce"),
+    # healthcare
+    ("HIPAA-compliant telehealth virtual care clinic connecting patients with board-certified physicians, e-prescribing, and insurance billing.", "healthcare"),
+    ("Cloud electronic health record EHR and clinical documentation platform for outpatient practices, ICD-10 coding, and HL7 FHIR interoperability.", "healthcare"),
+    ("Diagnostic pathology laboratory information system, specimen tracking, clinical trial data capture, and physician results portal.", "healthcare"),
+    ("Remote patient monitoring medical devices, continuous glucose telemetry, nurse triage workflows, and Medicare reimbursement tracking.", "healthcare"),
+    ("Digital behavioral health therapy platform providing licensed clinicians, patient intake assessments, and employer health plan coverage.", "healthcare"),
+    ("Hospital pharmacy inventory management, sterile compounding compliance, medication dispensing safety, and clinical decision alerts.", "healthcare"),
+    ("Biotech genomics sequencing assay services for oncology research, biomarker discovery, and CLIA-certified clinical labs.", "healthcare"),
+    ("Dental and orthodontic practice management software handling patient scheduling, digital radiographs, and dental insurance claims.", "healthcare"),
+    # education
+    ("Online learning management system LMS for universities and schools with course authoring, gradebooks, quizzes, and student attendance.", "education"),
+    ("Interactive coding bootcamp and technical certification academy offering mentor-led cohorts, project portfolios, and career placement.", "education"),
+    ("K-12 digital curriculum platform providing adaptive math lessons, teacher lesson plans, district rostering, and FERPA privacy compliance.", "education"),
+    ("Corporate workforce training and compliance e-learning library with SCORM courses, skill assessments, and employee completion certificates.", "education"),
+    ("Language tutoring platform offering structured grammar lessons, spaced repetition vocabulary drills, and live instructor classrooms.", "education"),
+    ("Higher education admissions, financial aid management, student advising, and alumni engagement software for colleges.", "education"),
+    ("Test preparation academy for standardized exams with practice exams, score analytics, study schedules, and tutor office hours.", "education"),
+    ("Early childhood STEM learning kits and classroom curriculum designed for elementary educators and school districts.", "education"),
+    # manufacturing
+    ("Precision CNC machining, sheet metal fabrication, injection molding, and ISO-9001 quality inspection for industrial OEM assemblies.", "manufacturing"),
+    ("Industrial robotics, PLC factory automation controllers, conveyor actuators, and shop-floor predictive maintenance sensors.", "manufacturing"),
+    ("Semiconductor wafer packaging, printed circuit board PCB assembly, surface-mount electronics manufacturing, and thermal testing.", "manufacturing"),
+    ("Commercial HVAC chillers, heat exchangers, industrial compressors, and spare replacement parts engineered for factories.", "manufacturing"),
+    ("Additive manufacturing 3D printing systems for aerospace titanium brackets, automotive tooling, and structural polymers.", "manufacturing"),
+    ("Specialty chemical coatings, industrial adhesives, polymer compounding, and batch plant safety compliance manufacturing.", "manufacturing"),
+    ("Automated packaging machinery, bottling lines, palletizers, and food-grade stainless steel processing equipment.", "manufacturing"),
+    ("Agricultural tractors, precision irrigation valves, hydraulic pumps, and heavy-duty mechanical components manufactured in-house.", "manufacturing"),
+    # logistics
+    ("Third-party logistics 3PL warehousing, pick-and-pack fulfillment centers, inventory replenishment, and parcel carrier rate shopping.", "logistics"),
+    ("Full truckload FTL and less-than-truckload LTL freight brokerage matching shippers with vetted commercial trucking carriers.", "logistics"),
+    ("Global ocean container freight forwarding, air cargo chartering, customs brokerage clearance, and bill of lading management.", "logistics"),
+    ("Last-mile courier fleet dispatch, dynamic delivery route optimization, proof-of-delivery signatures, and cold-chain temperature tracking.", "logistics"),
+    ("Port drayage, intermodal rail-to-truck transloading, bonded warehouse storage, and real-time container GPS visibility.", "logistics"),
+    ("Fleet telematics, ELD hours-of-service compliance, commercial vehicle fuel cards, and preventive truck maintenance scheduling.", "logistics"),
+    ("Cross-border e-commerce customs duties calculation, international parcel consolidation, and reverse logistics returns processing.", "logistics"),
+    ("Yard management, dock appointment scheduling, warehouse management WMS barcode scanning, and freight audit settlement.", "logistics"),
+    # professional_services
+    ("Management consulting firm advising Fortune 500 executives on supply chain transformation, M&A due diligence, and post-merger integration.", "professional_services"),
+    ("Certified public accounting CPA firm delivering corporate tax advisory, financial statement audits, SOC2 attestation, and fractional CFO retainers.", "professional_services"),
+    ("Commercial corporate law practice specializing in intellectual property patents, technology licensing, regulatory counsel, and litigation.", "professional_services"),
+    ("Custom software engineering consultancy providing dedicated architecture assessments, cloud migration engagements, and fixed-scope delivery.", "professional_services"),
+    ("Brand strategy, UX design agency, market research studies, and B2B demand generation retainers for enterprise clients.", "professional_services"),
+    ("Cybersecurity penetration testing consultancy, red-team assessments, incident response retainers, and ISO 27001 advisory.", "professional_services"),
+    ("Executive search and technical recruiting agency placing VP engineering, product leadership, and specialized staff on contingency or retainer.", "professional_services"),
+    ("Civil and structural engineering consulting firm delivering environmental impact studies, permitting, and construction oversight.", "professional_services"),
+    # marketplace
+    ("Two-sided freelance talent marketplace connecting independent contractors with businesses, featuring escrow milestones and commission fees.", "marketplace"),
+    ("Peer-to-peer vacation home rental marketplace where hosts list properties and travelers book stays with host protection and service fees.", "marketplace"),
+    ("Local home services marketplace matching homeowners with background-checked plumbers, electricians, and cleaners with booking commissions.", "marketplace"),
+    ("Secondary ticket resale marketplace where verified sellers list concert and sports tickets and buyers pay marketplace service fees.", "marketplace"),
+    ("Used luxury goods and authenticated sneakers resale marketplace taking a seller commission on every matched buyer transaction.", "marketplace"),
+    ("B2B excess industrial equipment auction marketplace connecting plant sellers and global buyers with listing and transaction take rates.", "marketplace"),
+    ("Peer-to-peer car sharing marketplace allowing vehicle owners to rent out cars to local drivers with trip insurance and revenue split.", "marketplace"),
+    ("Handmade crafts and independent artisan marketplace where shop owners sell directly to buyers for a listing fee and transaction commission.", "marketplace"),
+    # consumer_apps
+    ("Personal fitness tracking mobile app for runners and cyclists with GPS workouts, social leaderboards, and premium ad-free membership.", "consumer_apps"),
+    ("Consumer music and podcast streaming application offering curated playlists, offline listening, family plans, and ad-supported free tier.", "consumer_apps"),
+    ("Personal budgeting and household bill-splitting mobile app helping individuals track daily spending and savings goals.", "consumer_apps"),
+    ("Daily meditation, sleep stories, breathing exercises, and mindfulness mobile app available on iOS and Android.", "consumer_apps"),
+    ("Consumer photo editing, collage maker, and social video sharing application for mobile creators with in-app filters.", "consumer_apps"),
+    ("Interactive multiplayer mobile puzzle and casual strategy games supported by in-app purchases and rewarded video ads.", "consumer_apps"),
+    ("Consumer recipe organizer, grocery shopping list, and meal planning app for home cooks with freemium mobile subscription.", "consumer_apps"),
+    ("Digital audiobook and e-book reader app for individual readers with personalized bookshelves and monthly reading clubs.", "consumer_apps"),
+)
+
+# Disjoint validation/calibration split for temperature scaling
+INDUSTRY_CAL_CORPUS: tuple[tuple[str, str], ...] = (
+    ("Enterprise cloud project tracking SaaS with role-based access, Jira sync, API keys, and per-user monthly plans.", "b2b_saas"),
+    ("Automated merchant payout processing, card acquiring, chargeback protection, and multi-currency settlement API.", "fintech"),
+    ("Online storefront selling sustainable kitchenware, cookware sets, direct home shipping, and 30-day returns.", "ecommerce"),
+    ("Clinical telehealth consultations, electronic medical records, patient prescriptions, and HIPAA security controls.", "healthcare"),
+    ("Online university courseware, interactive student quizzes, teacher grading tools, and certification tracks.", "education"),
+    ("ISO-9001 metal stamping, industrial robotics assembly, custom enclosures, and OEM factory equipment production.", "manufacturing"),
+    ("Freight forwarding, 3PL warehouse fulfillment, carrier dispatch, and real-time shipment tracking for supply chains.", "logistics"),
+    ("Advisory consulting firm providing tax audit, legal compliance counsel, and enterprise transformation engagements.", "professional_services"),
+    ("Online two-sided marketplace where independent hosts and buyers transact with verified listings and commission splits.", "marketplace"),
+    ("Consumer mobile habit tracker, daily workout timer, social badges, and ad-supported free smartphone app.", "consumer_apps"),
+)
+
+BUSINESS_MODEL_CORPUS: tuple[tuple[str, tuple[str, ...]], ...] = (
+    ("B2B SaaS platform billed per seat per month with annual enterprise contracts and free starter tier.", ("b2b_subscription_saas", "freemium")),
+    ("Enterprise cloud software with monthly subscription plans, team seats, and custom enterprise licensing.", ("b2b_subscription_saas", "enterprise_licensing")),
+    ("Usage-based developer API billed per 1,000 API calls and metered compute minutes with pay-as-you-go pricing.", ("usage_based_api", "b2b_subscription_saas")),
+    ("Payment gateway charging 2.9% plus 30 cents per card transaction with zero monthly subscription fee.", ("transaction_fee",)),
+    ("Two-sided marketplace charging a 12% seller commission and buyer service fee on every completed booking.", ("marketplace_commission", "transaction_fee")),
+    ("Direct-to-consumer e-commerce store selling physical apparel and accessories with cart checkout and shipping.", ("direct_ecommerce_sales",)),
+    ("Consulting agency billing monthly retainers, fixed-scope project milestones, and hourly advisory fees.", ("professional_services_retainer",)),
+    ("Consumer mobile app free with display ads and optional monthly ad-free premium subscription.", ("b2c_subscription", "advertising_supported", "freemium")),
+    ("On-premise enterprise software sold via annual perpetual or node-based enterprise software licenses.", ("enterprise_licensing",)),
+    ("Subscription box e-commerce brand offering both one-time purchases and recurring monthly home deliveries.", ("direct_ecommerce_sales", "b2c_subscription")),
+    ("B2B SaaS billing platform combining base monthly platform subscription with 0.5% payment transaction volume fee.", ("b2b_subscription_saas", "transaction_fee")),
+    ("Cloud data warehouse charging metered storage per terabyte and metered query compute credits.", ("usage_based_api",)),
+    ("Freelance hiring marketplace taking a 10% platform commission plus optional enterprise subscription seats.", ("marketplace_commission", "b2b_subscription_saas")),
+    ("Streaming media app supported by audio advertising on the free tier and individual monthly subscriptions.", ("b2c_subscription", "advertising_supported", "freemium")),
+    ("Managed security services provider offering annual incident response retainers and billable penetration tests.", ("professional_services_retainer",)),
+    ("Consumer fitness app offering monthly and annual personal memberships on iOS and Android.", ("b2c_subscription",)),
+)

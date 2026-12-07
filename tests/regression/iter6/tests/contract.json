@@ -1,0 +1,7 @@
+{
+  "scope": "Synthetic component tests only; not independent qualification",
+  "required": ["snapshot digest", "exact quote and offsets", "tenant and run boundary", "unknown on unmatched text", "negated capability not treated as positive", "no verified claims from a single vendor statement", "deterministic evidence ordering", "duplicate identity conflict rejected", "explicit bounded autonomous follow-up", "no network in component", "replay equality"],
+  "fixture": {"tenant":"tenant-a","run":"run-a","sections":[["pricing","official_pricing","Basic plan: USD 20 per month."],["docs","official_docs","Offline access is not supported."],["marketing","vendor_marketing","AI-powered automation."]]},
+  "expected": {"pricing":"supported","ai_capability":"unknown","offline_access":"supported_negative","replay":"equivalent"},
+  "prior_production_thresholds_unchanged": true
+}

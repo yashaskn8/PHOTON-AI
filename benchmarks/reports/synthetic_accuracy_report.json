@@ -1,0 +1,299 @@
+{
+  "benchmark_classification": "DEVELOPER_SYNTHETIC_DEV_SET_NOT_INDEPENDENT",
+  "business_count": 20,
+  "dataset_path": "benchmarks\\datasets\\synthetic_dev_benchmark.json",
+  "dataset_sha256": "bae31bba86a10cd4716da69dcb7bdf3d034493cf2849de851ceb69fc28ae76cb",
+  "metrics": {
+    "ai_capability_f1": 1.0,
+    "ai_capability_precision": 1.0,
+    "ai_capability_recall": 1.0,
+    "business_identity_accuracy": 0.95,
+    "business_model_f1": 0.9767,
+    "business_model_precision": 1.0,
+    "business_model_recall": 0.9545,
+    "contradiction_f1": 1.0,
+    "expected_calibration_error": 0.031569,
+    "knowledge_graph_integrity_failures": 0,
+    "primary_industry_accuracy": 1.0,
+    "revenue_model_precision": 0.95,
+    "subindustry_f1": 1.0,
+    "total_claims_evaluated": 206,
+    "unknown_handling_accuracy": 1.0,
+    "unsupported_verified_claims": 0
+  },
+  "per_business": [
+    {
+      "business_name": "TraceForge Inc.",
+      "claims": 19,
+      "contradictions": 0,
+      "expected_bm": [
+        "b2b_subscription_saas",
+        "usage_based_api"
+      ],
+      "expected_industry": "b2b_saas",
+      "id": "b01_saas_devtools",
+      "predicted_bm": [
+        "b2b_subscription_saas",
+        "usage_based_api"
+      ],
+      "predicted_industry": "b2b_saas"
+    },
+    {
+      "business_name": "VaultKey Security LLC",
+      "claims": 10,
+      "contradictions": 0,
+      "expected_bm": [
+        "b2b_subscription_saas"
+      ],
+      "expected_industry": "b2b_saas",
+      "id": "b02_saas_security_no_ai",
+      "predicted_bm": [
+        "b2b_subscription_saas"
+      ],
+      "predicted_industry": "b2b_saas"
+    },
+    {
+      "business_name": "ClearSettle Corp.",
+      "claims": 15,
+      "contradictions": 0,
+      "expected_bm": [
+        "transaction_fee"
+      ],
+      "expected_industry": "fintech",
+      "id": "b03_fintech_payments",
+      "predicted_bm": [
+        "transaction_fee"
+      ],
+      "predicted_industry": "fintech"
+    },
+    {
+      "business_name": "VaultTreasury Inc.",
+      "claims": 8,
+      "contradictions": 1,
+      "expected_bm": [
+        "b2b_subscription_saas"
+      ],
+      "expected_industry": "fintech",
+      "id": "b04_fintech_conflict_pricing",
+      "predicted_bm": [
+        "b2b_subscription_saas"
+      ],
+      "predicted_industry": "fintech"
+    },
+    {
+      "business_name": "PineRidge Apparel Co.",
+      "claims": 7,
+      "contradictions": 0,
+      "expected_bm": [
+        "direct_ecommerce_sales"
+      ],
+      "expected_industry": "ecommerce",
+      "id": "b05_ecommerce_dtc",
+      "predicted_bm": [
+        "direct_ecommerce_sales"
+      ],
+      "predicted_industry": "ecommerce"
+    },
+    {
+      "business_name": "RoastCraft Coffee LLC",
+      "claims": 10,
+      "contradictions": 0,
+      "expected_bm": [
+        "b2b_subscription_saas",
+        "b2c_subscription",
+        "direct_ecommerce_sales"
+      ],
+      "expected_industry": "ecommerce",
+      "id": "b06_ecommerce_hybrid_sub",
+      "predicted_bm": [
+        "b2b_subscription_saas",
+        "direct_ecommerce_sales"
+      ],
+      "predicted_industry": "ecommerce"
+    },
+    {
+      "business_name": "CliniChart Health Inc.",
+      "claims": 17,
+      "contradictions": 0,
+      "expected_bm": [
+        "b2b_subscription_saas"
+      ],
+      "expected_industry": "healthcare",
+      "id": "b07_healthcare_ehr",
+      "predicted_bm": [
+        "b2b_subscription_saas"
+      ],
+      "predicted_industry": "healthcare"
+    },
+    {
+      "business_name": "CareBridge Virtual Clinic",
+      "claims": 7,
+      "contradictions": 0,
+      "expected_bm": [],
+      "expected_industry": "healthcare",
+      "id": "b08_healthcare_telehealth",
+      "predicted_bm": [],
+      "predicted_industry": "healthcare"
+    },
+    {
+      "business_name": "ScholarGrid Systems",
+      "claims": 13,
+      "contradictions": 0,
+      "expected_bm": [
+        "b2b_subscription_saas",
+        "enterprise_licensing"
+      ],
+      "expected_industry": "education",
+      "id": "b09_education_lms",
+      "predicted_bm": [
+        "b2b_subscription_saas",
+        "enterprise_licensing"
+      ],
+      "predicted_industry": "education"
+    },
+    {
+      "business_name": "SkillForge Workforce Academy",
+      "claims": 9,
+      "contradictions": 0,
+      "expected_bm": [
+        "b2b_subscription_saas"
+      ],
+      "expected_industry": "education",
+      "id": "b10_education_training",
+      "predicted_bm": [
+        "b2b_subscription_saas"
+      ],
+      "predicted_industry": "education"
+    },
+    {
+      "business_name": "Apex Precision Machining Ltd.",
+      "claims": 10,
+      "contradictions": 0,
+      "expected_bm": [],
+      "expected_industry": "manufacturing",
+      "id": "b11_manufacturing_cnc",
+      "predicted_bm": [],
+      "predicted_industry": "manufacturing"
+    },
+    {
+      "business_name": "Kinetix Industrial Robotics Inc.",
+      "claims": 12,
+      "contradictions": 0,
+      "expected_bm": [
+        "enterprise_licensing"
+      ],
+      "expected_industry": "manufacturing",
+      "id": "b12_manufacturing_robotics",
+      "predicted_bm": [
+        "enterprise_licensing"
+      ],
+      "predicted_industry": "manufacturing"
+    },
+    {
+      "business_name": "HarborLine 3PL Fulfillment",
+      "claims": 10,
+      "contradictions": 0,
+      "expected_bm": [],
+      "expected_industry": "logistics",
+      "id": "b13_logistics_3pl",
+      "predicted_bm": [],
+      "predicted_industry": "logistics"
+    },
+    {
+      "business_name": "Continental Freight Brokerage",
+      "claims": 11,
+      "contradictions": 0,
+      "expected_bm": [],
+      "expected_industry": "logistics",
+      "id": "b14_logistics_freight",
+      "predicted_bm": [],
+      "predicted_industry": "logistics"
+    },
+    {
+      "business_name": "Sterling & Grant CPA Advisory",
+      "claims": 9,
+      "contradictions": 0,
+      "expected_bm": [
+        "professional_services_retainer"
+      ],
+      "expected_industry": "professional_services",
+      "id": "b15_prof_services_cpa",
+      "predicted_bm": [
+        "professional_services_retainer"
+      ],
+      "predicted_industry": "professional_services"
+    },
+    {
+      "business_name": "RedShield Security Consultancy",
+      "claims": 8,
+      "contradictions": 0,
+      "expected_bm": [
+        "professional_services_retainer"
+      ],
+      "expected_industry": "professional_services",
+      "id": "b16_prof_services_sec",
+      "predicted_bm": [
+        "professional_services_retainer"
+      ],
+      "predicted_industry": "professional_services"
+    },
+    {
+      "business_name": "CraftCrew Marketplace Inc.",
+      "claims": 7,
+      "contradictions": 0,
+      "expected_bm": [
+        "marketplace_commission"
+      ],
+      "expected_industry": "marketplace",
+      "id": "b17_marketplace_talent",
+      "predicted_bm": [
+        "marketplace_commission"
+      ],
+      "predicted_industry": "marketplace"
+    },
+    {
+      "business_name": "StridePulse Mobile Inc.",
+      "claims": 13,
+      "contradictions": 0,
+      "expected_bm": [
+        "advertising_supported",
+        "b2b_subscription_saas",
+        "b2c_subscription",
+        "freemium"
+      ],
+      "expected_industry": "consumer_apps",
+      "id": "b18_consumer_fitness",
+      "predicted_bm": [
+        "advertising_supported",
+        "b2b_subscription_saas",
+        "b2c_subscription",
+        "freemium"
+      ],
+      "predicted_industry": "consumer_apps"
+    },
+    {
+      "business_name": "Opaque Holdings",
+      "claims": 2,
+      "contradictions": 0,
+      "expected_bm": [],
+      "expected_industry": "unknown",
+      "id": "b19_incomplete_unknown",
+      "predicted_bm": [],
+      "predicted_industry": "unknown"
+    },
+    {
+      "business_name": "DataPulse Analytics Inc.",
+      "claims": 9,
+      "contradictions": 0,
+      "expected_bm": [
+        "b2b_subscription_saas"
+      ],
+      "expected_industry": "b2b_saas",
+      "id": "b20_outdated_pricing_no_conflict",
+      "predicted_bm": [
+        "b2b_subscription_saas"
+      ],
+      "predicted_industry": "b2b_saas"
+    }
+  ]
+}

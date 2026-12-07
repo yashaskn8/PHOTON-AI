@@ -1,0 +1,29 @@
+[importlinter]
+root_package = photon
+include_external_packages = True
+
+[importlinter:contract:engine01-layered-architecture]
+name = Engine 01 strict layered architecture
+type = layers
+layers =
+    photon.engine01.cli
+    photon.engine01.engine
+    photon.engine01.agents
+    photon.engine01.knowledge_graph | photon.engine01.verification | photon.engine01.intelligence | photon.engine01.extraction | photon.engine01.acquisition
+    photon.engine01.runtime
+    photon.engine01.persistence | photon.engine01.evidence
+    photon.engine01.security
+    photon.engine01.config
+    photon.engine01.contracts
+
+[importlinter:contract:no-bi-agents-direct-network]
+name = Business intelligence agents cannot directly import httpx
+type = forbidden
+source_modules =
+    photon.engine01.agents.classification
+    photon.engine01.agents.commercial
+    photon.engine01.agents.capability
+    photon.engine01.agents.assurance
+forbidden_modules =
+    httpx
+    urllib
