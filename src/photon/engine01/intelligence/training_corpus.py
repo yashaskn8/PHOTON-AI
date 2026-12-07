@@ -77,6 +77,11 @@ INDUSTRY_TRAIN_CORPUS: tuple[tuple[str, str], ...] = (
     ("Cybersecurity penetration testing consultancy, red-team assessments, incident response retainers, and ISO 27001 advisory.", "professional_services"),
     ("Executive search and technical recruiting agency placing VP engineering, product leadership, and specialized staff on contingency or retainer.", "professional_services"),
     ("Civil and structural engineering consulting firm delivering environmental impact studies, permitting, and construction oversight.", "professional_services"),
+    ("Independent testing, inspection, and certification TIC organization performing ISO 9001 audits, statutory compliance surveys, and safety assurance.", "professional_services"),
+    ("Classification society and technical advisory organization verifying vessel hull safety, IMO SOLAS MARPOL compliance, and decarbonisation pathways.", "professional_services"),
+    ("Industrial risk management and engineering assurance consultancy certifying energy assets, offshore platforms, and safety-critical infrastructure.", "professional_services"),
+    ("Enterprise industrial engineering software platform delivering digital twin simulation, SCADA telemetry, process optimization, and asset lifecycle management.", "b2b_saas"),
+    ("Cloud fleet management and maritime operations SaaS platform for voyage optimization, regulatory compliance databases, and crew competency training.", "b2b_saas"),
     # marketplace
     ("Two-sided freelance talent marketplace connecting independent contractors with businesses, featuring escrow milestones and commission fees.", "marketplace"),
     ("Peer-to-peer vacation home rental marketplace where hosts list properties and travelers book stays with host protection and service fees.", "marketplace"),

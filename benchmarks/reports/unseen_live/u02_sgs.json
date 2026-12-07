@@ -1,0 +1,936 @@
+{
+  "business_name": "SGS",
+  "elapsed_seconds": 5.091,
+  "error": null,
+  "executed_order": [
+    "t_a01",
+    "t_a02",
+    "t_a03",
+    "t_a04",
+    "t_a05",
+    "t_a06",
+    "t_a07",
+    "t_a08",
+    "t_a09",
+    "t_a10",
+    "t_a11",
+    "t_a12",
+    "t_a13",
+    "t_a14"
+  ],
+  "failed_tasks": [],
+  "manifest_sha256": "adcd1845802b542e0b43901bcf2e82b7e2314f812cccd080f2b580114da0da7a",
+  "official_website": "https://www.sgs.com/",
+  "peak_traced_memory_mb": 5.043,
+  "postgresql_evidence": {
+    "agent_events": 98,
+    "claims_persisted": 11,
+    "kg_edges_persisted": 9,
+    "kg_entities_persisted": 10,
+    "pg_version": "PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+    "profiles_persisted": 1,
+    "run_state": "completed",
+    "sections_persisted": 143,
+    "sources_persisted": 10,
+    "tasks_succeeded": 14
+  },
+  "profile": {
+    "agent_execution_summary": {
+      "agents_executed": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ],
+      "audit_event_count": 98
+    },
+    "business_identity": {
+      "ambiguous": false,
+      "corporate_structure": {
+        "divested_entities": [],
+        "parent_organizations": [],
+        "subsidiaries_and_acquisitions": []
+      },
+      "coverage_limitations": [
+        "official_pricing",
+        "official_docs",
+        "public_registry"
+      ],
+      "founded_year": null,
+      "official_domains": [
+        "sgs.com"
+      ],
+      "requested_name": "SGS",
+      "resolved_identities": [
+        "SGS"
+      ]
+    },
+    "business_models": [
+      "professional_services_retainer"
+    ],
+    "business_objectives": [
+      {
+        "assertion_origin": "documented",
+        "declared_by_organization": false,
+        "objective": "We are committed to fostering a culture where all SGS employees have a clear understanding of how important data privacy is and how to ensure it is protected",
+        "validity_period": "2026"
+      },
+      {
+        "assertion_origin": "documented",
+        "declared_by_organization": false,
+        "objective": "We are committed to optimizing our sustainability impacts and ensuring carbon neutrality, running eco-efficiency campaigns with our employees",
+        "validity_period": "2026"
+      }
+    ],
+    "calibrated_confidence": {
+      "mean_claim_confidence": 0.8544,
+      "scored_claim_count": 11
+    },
+    "claims": [
+      {
+        "agent_id": "A01",
+        "anchor": {
+          "document_id": "doc_25afbea18aacd764",
+          "end_offset": 26,
+          "quote": "SGS",
+          "run_id": "unseen_u02_sgs",
+          "section_id": "doc_25afbea18aacd764_s0005",
+          "section_sha256": "0f3cde7dd98e8b2cd501b5c507d58f43ad1d31b82279d910996864f84180ea99",
+          "start_offset": 23,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.96,
+        "claim_id": "clm_056838c47f0ae7e2",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:15.925829+00:00",
+        "document_hash": "0f3cde7dd98e8b2cd501b5c507d58f43ad1d31b82279d910996864f84180ea99",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a01-identity-exact-v1",
+        "object_value": "SGS",
+        "predicate": "business_identity",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_f77ddd26d8bf22a2",
+        "source_family": "sgs.com",
+        "source_lineage": [
+          "doc_25afbea18aacd764_s0005"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.sgs.com/en",
+        "subject_entity": "SGS",
+        "supporting_evidence_ids": [
+          "doc_25afbea18aacd764_s0005"
+        ],
+        "supporting_quote": "SGS",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A01",
+        "anchor": {
+          "document_id": "doc_25afbea18aacd764",
+          "end_offset": 91,
+          "quote": "Meta description: We are the world's leading Testing, Inspection and Certification company.",
+          "run_id": "unseen_u02_sgs",
+          "section_id": "doc_25afbea18aacd764_s0001",
+          "section_sha256": "ee1cc52203c446af968aa8e7a916ec2859b55f7ce93195dfd244ddd97120c087",
+          "start_offset": 0,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "observed",
+        "calibrated_confidence": 0.98,
+        "claim_id": "clm_4b76c54c616835ac",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:15.925829+00:00",
+        "document_hash": "ee1cc52203c446af968aa8e7a916ec2859b55f7ce93195dfd244ddd97120c087",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a01-domain-match-v1",
+        "object_value": "sgs.com",
+        "predicate": "official_domain",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_f3c9bdd7fc3be441",
+        "source_family": "sgs.com",
+        "source_lineage": [
+          "doc_25afbea18aacd764_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.sgs.com/en",
+        "subject_entity": "SGS",
+        "supporting_evidence_ids": [
+          "doc_25afbea18aacd764_s0001"
+        ],
+        "supporting_quote": "Meta description: We are the world's leading Testing, Inspection and Certification company.",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A04",
+        "anchor": {
+          "document_id": "doc_7ae3fbb904131c38",
+          "end_offset": 159,
+          "quote": "inspection, verification, testing and certification market, our success depends on the ongoing growth of our employees. ",
+          "run_id": "unseen_u02_sgs",
+          "section_id": "doc_7ae3fbb904131c38_s0006",
+          "section_sha256": "0b70cca5817c147ff93da7317065f7418079248bab9239e3539b1c735ea6efb9",
+          "start_offset": 39,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.6062,
+        "claim_id": "clm_c304b91c81fee13c",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:16.985068+00:00",
+        "document_hash": "0b70cca5817c147ff93da7317065f7418079248bab9239e3539b1c735ea6efb9",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a04-subindustry-hierarchy-v1",
+        "object_value": {
+          "code": "testing_inspection_certification",
+          "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+          "parent_industry": "professional_services"
+        },
+        "predicate": "subindustry",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_9e3f6275f5e2b41e",
+        "source_family": "sgs.com",
+        "source_lineage": [
+          "doc_7ae3fbb904131c38_s0006"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.sgs.com/en/our-company/careers-at-sgs/developing-our-people",
+        "subject_entity": "SGS",
+        "supporting_evidence_ids": [
+          "doc_7ae3fbb904131c38_s0006"
+        ],
+        "supporting_quote": "inspection, verification, testing and certification market, our success depends on the ongoing growth of our employees. ",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A04",
+        "anchor": {
+          "document_id": "doc_86cd00297eb2234b",
+          "end_offset": 167,
+          "quote": "and Certification company. We operate a network of over 2,500 laboratories and business facilities across 115 countries,",
+          "run_id": "unseen_u02_sgs",
+          "section_id": "doc_86cd00297eb2234b_s0005",
+          "section_sha256": "f510aa4d8402bae0232793f2b08253e846e6e03a397d194f61c921e45d5f642d",
+          "start_offset": 47,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.612329,
+        "claim_id": "clm_8729a399a2a629cf",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:16.457674+00:00",
+        "document_hash": "f510aa4d8402bae0232793f2b08253e846e6e03a397d194f61c921e45d5f642d",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "industry_primary_v1@6ee0a544",
+        "object_value": {
+          "code": "professional_services",
+          "label": "Professional, Consulting & Technical Assurance Services",
+          "naics_code": "541611"
+        },
+        "predicate": "primary_industry",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_8f43d91eff15b0b1",
+        "source_family": "sgs.com",
+        "source_lineage": [
+          "doc_86cd00297eb2234b_s0005"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.sgs.com/en/our-company/about-sgs",
+        "subject_entity": "SGS",
+        "supporting_evidence_ids": [
+          "doc_86cd00297eb2234b_s0005"
+        ],
+        "supporting_quote": "and Certification company. We operate a network of over 2,500 laboratories and business facilities across 115 countries,",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A05",
+        "anchor": {
+          "document_id": "doc_25afbea18aacd764",
+          "end_offset": 82,
+          "quote": "Inspection and Certification",
+          "run_id": "unseen_u02_sgs",
+          "section_id": "doc_25afbea18aacd764_s0001",
+          "section_sha256": "ee1cc52203c446af968aa8e7a916ec2859b55f7ce93195dfd244ddd97120c087",
+          "start_offset": 54,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.9,
+        "claim_id": "clm_c1ddbb9413a0f413",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:15.925829+00:00",
+        "document_hash": "ee1cc52203c446af968aa8e7a916ec2859b55f7ce93195dfd244ddd97120c087",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a05-bm-from-revenue-v1",
+        "object_value": "professional_services_retainer",
+        "predicate": "business_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_f3c9bdd7fc3be441",
+        "source_family": "sgs.com",
+        "source_lineage": [
+          "doc_25afbea18aacd764_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.sgs.com/en",
+        "subject_entity": "SGS",
+        "supporting_evidence_ids": [
+          "doc_25afbea18aacd764_s0001"
+        ],
+        "supporting_quote": "Inspection and Certification",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A05",
+        "anchor": {
+          "document_id": "doc_25afbea18aacd764",
+          "end_offset": 82,
+          "quote": "Inspection and Certification",
+          "run_id": "unseen_u02_sgs",
+          "section_id": "doc_25afbea18aacd764_s0001",
+          "section_sha256": "ee1cc52203c446af968aa8e7a916ec2859b55f7ce93195dfd244ddd97120c087",
+          "start_offset": 54,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.94,
+        "claim_id": "clm_cb4ecb203c1484c6",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:15.925829+00:00",
+        "document_hash": "ee1cc52203c446af968aa8e7a916ec2859b55f7ce93195dfd244ddd97120c087",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a05-revenue-pattern-v1",
+        "object_value": "project_or_hourly_fee",
+        "predicate": "revenue_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "billing_period": "project_or_hourly_fee"
+        },
+        "snapshot_id": "snap_f3c9bdd7fc3be441",
+        "source_family": "sgs.com",
+        "source_lineage": [
+          "doc_25afbea18aacd764_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.sgs.com/en",
+        "subject_entity": "SGS",
+        "supporting_evidence_ids": [
+          "doc_25afbea18aacd764_s0001"
+        ],
+        "supporting_quote": "Inspection and Certification",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_4be132dbd0faade8",
+          "end_offset": 10,
+          "quote": "Contact Us",
+          "run_id": "unseen_u02_sgs",
+          "section_id": "doc_4be132dbd0faade8_s0005",
+          "section_sha256": "98b67063cf8e584d75e53b88472ee85473e01e0ea16f29ece9cc98f4a2710494",
+          "start_offset": 0,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "observed",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_a9f927b5aac2b2dc",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:18.146707+00:00",
+        "document_hash": "98b67063cf8e584d75e53b88472ee85473e01e0ea16f29ece9cc98f4a2710494",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-custom-enterprise-pricing-v1",
+        "object_value": "undisclosed_custom_enterprise",
+        "predicate": "pricing_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_6d86aeb9a577817e",
+        "source_family": "sgs.com",
+        "source_lineage": [
+          "doc_4be132dbd0faade8_s0005"
+        ],
+        "source_reliability": "high",
+        "source_type": "text/html",
+        "source_url": "https://www.sgs.com/en/online-privacy-statement/privacy-request-form",
+        "subject_entity": "SGS",
+        "supporting_evidence_ids": [
+          "doc_4be132dbd0faade8_s0005"
+        ],
+        "supporting_quote": "Contact Us",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_72589b5cb80a7e66",
+          "end_offset": 219,
+          "quote": "supply chain audits",
+          "run_id": "unseen_u02_sgs",
+          "section_id": "doc_72589b5cb80a7e66_s0020",
+          "section_sha256": "2479c70b4ed083ef6eac88885a4ced4795de48fcc18e50ae802cdcb56d6cb472",
+          "start_offset": 200,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_6584158cca2abda1",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:17.387576+00:00",
+        "document_hash": "2479c70b4ed083ef6eac88885a4ced4795de48fcc18e50ae802cdcb56d6cb472",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-enterprise-workflow-v1",
+        "object_value": "supply chain audits",
+        "predicate": "customer_workflow",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_ba99a0503752afd6",
+        "source_family": "sgs.com",
+        "source_lineage": [
+          "doc_72589b5cb80a7e66_s0020"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.sgs.com/en/our-company/careers-at-sgs/experience-our-culture",
+        "subject_entity": "SGS",
+        "supporting_evidence_ids": [
+          "doc_72589b5cb80a7e66_s0020"
+        ],
+        "supporting_quote": "supply chain audits",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A10",
+        "anchor": {
+          "document_id": "doc_4269b4907583c20b",
+          "end_offset": 157,
+          "quote": "We are committed to fostering a culture where all SGS employees have a clear understanding of how important data privacy is and how to ensure it is protected",
+          "run_id": "unseen_u02_sgs",
+          "section_id": "doc_4269b4907583c20b_s0009",
+          "section_sha256": "b0af774bb76511f6ef3166a405ff103d1c3da425e3ef0efdb2274640608c942d",
+          "start_offset": 0,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_6463a54e5edfc15f",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:16.427147+00:00",
+        "document_hash": "b0af774bb76511f6ef3166a405ff103d1c3da425e3ef0efdb2274640608c942d",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a10-goal-phrase-v1",
+        "object_value": {
+          "declared_by_organization": false,
+          "objective": "We are committed to fostering a culture where all SGS employees have a clear understanding of how important data privacy is and how to ensure it is protected"
+        },
+        "predicate": "business_objective",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_1e4a060b355fe59c",
+        "source_family": "sgs.com",
+        "source_lineage": [
+          "doc_4269b4907583c20b_s0009"
+        ],
+        "source_reliability": "high",
+        "source_type": "text/html",
+        "source_url": "https://www.sgs.com/en/privacy-at-sgs",
+        "subject_entity": "SGS",
+        "supporting_evidence_ids": [
+          "doc_4269b4907583c20b_s0009"
+        ],
+        "supporting_quote": "We are committed to fostering a culture where all SGS employees have a clear understanding of how important data privacy is and how to ensure it is protected",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A10",
+        "anchor": {
+          "document_id": "doc_72589b5cb80a7e66",
+          "end_offset": 400,
+          "quote": "We are committed to optimizing our sustainability impacts and ensuring carbon neutrality, running eco-efficiency campaigns with our employees",
+          "run_id": "unseen_u02_sgs",
+          "section_id": "doc_72589b5cb80a7e66_s0020",
+          "section_sha256": "2479c70b4ed083ef6eac88885a4ced4795de48fcc18e50ae802cdcb56d6cb472",
+          "start_offset": 259,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_5f44184406a0d2a6",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:17.387576+00:00",
+        "document_hash": "2479c70b4ed083ef6eac88885a4ced4795de48fcc18e50ae802cdcb56d6cb472",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a10-goal-phrase-v1",
+        "object_value": {
+          "declared_by_organization": false,
+          "objective": "We are committed to optimizing our sustainability impacts and ensuring carbon neutrality, running eco-efficiency campaigns with our employees"
+        },
+        "predicate": "business_objective",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_ba99a0503752afd6",
+        "source_family": "sgs.com",
+        "source_lineage": [
+          "doc_72589b5cb80a7e66_s0020"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.sgs.com/en/our-company/careers-at-sgs/experience-our-culture",
+        "subject_entity": "SGS",
+        "supporting_evidence_ids": [
+          "doc_72589b5cb80a7e66_s0020"
+        ],
+        "supporting_quote": "We are committed to optimizing our sustainability impacts and ensuring carbon neutrality, running eco-efficiency campaigns with our employees",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A11",
+        "anchor": {
+          "document_id": "doc_4269b4907583c20b",
+          "end_offset": 38,
+          "quote": "GDPR",
+          "run_id": "unseen_u02_sgs",
+          "section_id": "doc_4269b4907583c20b_s0011",
+          "section_sha256": "25e2a7c3137f4b8d61e68317472a998f455ca60a64392e75154eda19737e35b5",
+          "start_offset": 34,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.96,
+        "claim_id": "clm_95a93d601f1c86bd",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:16.427147+00:00",
+        "document_hash": "25e2a7c3137f4b8d61e68317472a998f455ca60a64392e75154eda19737e35b5",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a11-privacy-rule-v1",
+        "object_value": "GDPR",
+        "predicate": "privacy_restriction",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_1603e40a9c913239",
+        "source_family": "sgs.com",
+        "source_lineage": [
+          "doc_4269b4907583c20b_s0011"
+        ],
+        "source_reliability": "high",
+        "source_type": "text/html",
+        "source_url": "https://www.sgs.com/en/privacy-at-sgs",
+        "subject_entity": "SGS",
+        "supporting_evidence_ids": [
+          "doc_4269b4907583c20b_s0011"
+        ],
+        "supporting_quote": "GDPR",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      }
+    ],
+    "contradictions": [],
+    "customer_pain_points": [],
+    "customer_workflows": [
+      "supply chain audits"
+    ],
+    "data_readiness": {
+      "constraints": [],
+      "formats": [],
+      "privacy_restrictions": [
+        "GDPR"
+      ],
+      "regulatory_constraints": [],
+      "sources": [],
+      "unknown_dimensions": [
+        "data_formats",
+        "data_quality_constraints",
+        "data_sources",
+        "data_volume",
+        "labeling_availability"
+      ]
+    },
+    "documented_customers": [],
+    "evidence_coverage": {
+      "crawl_summary": {
+        "discovered_links_count": 89,
+        "fetched_urls": [
+          "https://www.sgs.com/en",
+          "https://www.sgs.com/en/our-company/about-sgs",
+          "https://www.sgs.com/en/our-company/careers-at-sgs",
+          "https://www.sgs.com/en/privacy-at-sgs",
+          "https://www.sgs.com/en/our-company/about-sgs/executive-committee",
+          "https://www.sgs.com/en/our-company/careers-at-sgs/developing-our-people",
+          "https://www.sgs.com/en/our-company/careers-at-sgs/experience-our-culture",
+          "https://www.sgs.com/en/our-company/careers-at-sgs/job-opportunities",
+          "https://www.sgs.com/en/online-privacy-statement/privacy-request-form",
+          "https://www.sgs.com/en/news-and-resources"
+        ],
+        "pages_fetched": 10,
+        "robots_loaded": true,
+        "sitemap_urls_discovered": 0,
+        "skipped_or_failed_count": 0
+      },
+      "dimension_coverage_ratio": 0.7273,
+      "independent_source_counts": {
+        "business_identity": 1,
+        "business_model": 1,
+        "business_objective": 2,
+        "customer_workflow": 1,
+        "official_domain": 1,
+        "pricing_model": 1,
+        "primary_industry": 1,
+        "privacy_restriction": 1,
+        "revenue_model": 1,
+        "subindustry": 1
+      },
+      "marketing_logo_sections_ignored_as_stats": 0,
+      "provenance_audit": {
+        "independent_source_families": 8,
+        "manifest_sha256": "adcd1845802b542e0b43901bcf2e82b7e2314f812cccd080f2b580114da0da7a",
+        "registered_sections": 143,
+        "rejected_unanchored_claims": 0,
+        "validated_claims": 11
+      },
+      "registered_sections": 143
+    },
+    "existing_ai_capabilities": {
+      "capabilities": [],
+      "deterministic_automation": [],
+      "marketing_hype_rejected": 0,
+      "stance": [],
+      "third_party_ai_assurance_services": []
+    },
+    "followup_requests": [
+      {
+        "evidence_kind": "official_docs",
+        "priority": 20,
+        "reason": "missing evidence for required dimension: products_and_services",
+        "requesting_agent": "A13",
+        "target_agent": "A06",
+        "target_url": null
+      },
+      {
+        "evidence_kind": "official_docs",
+        "priority": 25,
+        "reason": "missing evidence for required dimension: existing_ai_capabilities",
+        "requesting_agent": "A13",
+        "target_agent": "A09",
+        "target_url": null
+      }
+    ],
+    "industry": {
+      "abstained": false,
+      "calibrated_confidence": 0.612329,
+      "model_metadata": {
+        "margin": 0.542686,
+        "matched_terms": [
+          "500",
+          "access",
+          "agricultural",
+          "and",
+          "and career",
+          "and certification",
+          "and compliance",
+          "and social",
+          "assurance",
+          "audit",
+          "audits",
+          "available",
+          "benefits",
+          "brand",
+          "business"
+        ],
+        "model_name": "industry_primary_v1",
+        "probabilities": {
+          "b2b_saas": 0.069642,
+          "consumer_apps": 0.052696,
+          "ecommerce": 0.026239,
+          "education": 0.060125,
+          "fintech": 0.028037,
+          "healthcare": 0.025761,
+          "logistics": 0.041209,
+          "manufacturing": 0.025668,
+          "marketplace": 0.058294,
+          "professional_services": 0.612329
+        }
+      },
+      "primary": {
+        "code": "professional_services",
+        "label": "Professional, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "secondary": [],
+      "subindustry": {
+        "code": "testing_inspection_certification",
+        "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "parent_industry": "professional_services"
+      }
+    },
+    "knowledge_graph": {
+      "entities": [
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "GDPR",
+          "entity_id": "ent_1fde51b2b0b45f17",
+          "entity_type": "privacy_restriction"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Professional, Consulting & Technical Assurance Services",
+          "entity_id": "ent_2f6efa87ffb64fa5",
+          "entity_type": "industry"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "SGS",
+          "entity_id": "ent_31bfe9c8ce0c59aa",
+          "entity_type": "organization"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "project_or_hourly_fee",
+          "entity_id": "ent_677a7615ffa065b2",
+          "entity_type": "revenue_model"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "undisclosed_custom_enterprise",
+          "entity_id": "ent_788c0f2bdbf04cdc",
+          "entity_type": "pricing_model"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "supply chain audits",
+          "entity_id": "ent_80572702ad91b022",
+          "entity_type": "workflow"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "declared_by_organization=False, objective=We are committed to fostering a culture where all SGS employees have a clear understanding of how important data privacy is and how to ensure it is protected",
+          "entity_id": "ent_8acb62da5d132a07",
+          "entity_type": "objective"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "professional_services_retainer",
+          "entity_id": "ent_d087001f82c82053",
+          "entity_type": "business_model"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+          "entity_id": "ent_df95ab0119f07b5c",
+          "entity_type": "subindustry"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "declared_by_organization=False, objective=We are committed to optimizing our sustainability impacts and ensuring carbon neutrality, running eco-efficiency campaigns with our employees",
+          "entity_id": "ent_faeba2900ac52fe2",
+          "entity_type": "objective"
+        }
+      ],
+      "entity_count": 10,
+      "graph_version": "kg-v1",
+      "integrity_errors": [],
+      "integrity_valid": true,
+      "relationship_count": 9,
+      "relationships": [
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_a9f927b5aac2b2dc"
+          ],
+          "relation_type": "HAS_PRICING_MODEL",
+          "relationship_id": "rel_ff2c96db75937a74",
+          "source_entity_id": "ent_31bfe9c8ce0c59aa",
+          "target_entity_id": "ent_788c0f2bdbf04cdc",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_8729a399a2a629cf"
+          ],
+          "relation_type": "OPERATES_IN_INDUSTRY",
+          "relationship_id": "rel_57808155add471ff",
+          "source_entity_id": "ent_31bfe9c8ce0c59aa",
+          "target_entity_id": "ent_2f6efa87ffb64fa5",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_c304b91c81fee13c"
+          ],
+          "relation_type": "OPERATES_IN_SUBINDUSTRY",
+          "relationship_id": "rel_0ff315c54e38bcf8",
+          "source_entity_id": "ent_31bfe9c8ce0c59aa",
+          "target_entity_id": "ent_df95ab0119f07b5c",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_6463a54e5edfc15f"
+          ],
+          "relation_type": "PURSUES_OBJECTIVE",
+          "relationship_id": "rel_cdb498fe5628b3a6",
+          "source_entity_id": "ent_31bfe9c8ce0c59aa",
+          "target_entity_id": "ent_8acb62da5d132a07",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_5f44184406a0d2a6"
+          ],
+          "relation_type": "PURSUES_OBJECTIVE",
+          "relationship_id": "rel_3b8ea4baacf70703",
+          "source_entity_id": "ent_31bfe9c8ce0c59aa",
+          "target_entity_id": "ent_faeba2900ac52fe2",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_95a93d601f1c86bd"
+          ],
+          "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+          "relationship_id": "rel_40f6941eacc59d9d",
+          "source_entity_id": "ent_31bfe9c8ce0c59aa",
+          "target_entity_id": "ent_1fde51b2b0b45f17",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_6584158cca2abda1"
+          ],
+          "relation_type": "SUPPORTS_WORKFLOW",
+          "relationship_id": "rel_a732f77e8ae6188a",
+          "source_entity_id": "ent_31bfe9c8ce0c59aa",
+          "target_entity_id": "ent_80572702ad91b022",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_c1ddbb9413a0f413"
+          ],
+          "relation_type": "USES_BUSINESS_MODEL",
+          "relationship_id": "rel_480d23a7af0069f0",
+          "source_entity_id": "ent_31bfe9c8ce0c59aa",
+          "target_entity_id": "ent_d087001f82c82053",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_cb4ecb203c1484c6"
+          ],
+          "relation_type": "USES_REVENUE_MODEL",
+          "relationship_id": "rel_f1afd790c031fb2b",
+          "source_entity_id": "ent_31bfe9c8ce0c59aa",
+          "target_entity_id": "ent_677a7615ffa065b2",
+          "validity_period": "2026"
+        }
+      ]
+    },
+    "manifest_sha256": "adcd1845802b542e0b43901bcf2e82b7e2314f812cccd080f2b580114da0da7a",
+    "missing_information": [
+      "products_and_services",
+      "customer_pain_points",
+      "existing_ai_capabilities"
+    ],
+    "pricing_model": "undisclosed_custom_enterprise",
+    "pricing_structures": [],
+    "product_features": [],
+    "product_limitations": [],
+    "products_and_services": [
+      "unknown"
+    ],
+    "revenue_models": [
+      "project_or_hourly_fee"
+    ],
+    "run_id": "unseen_u02_sgs",
+    "schema_version": "photon.engine01.profile.v1",
+    "strategic_priorities": [],
+    "target_customer_segments": [
+      "unknown"
+    ],
+    "tenant_id": "live_bench",
+    "value_propositions": [],
+    "verification_status": "not_independently_verified"
+  },
+  "profile_sha256": "f96fea3ca934bfd73b1465ef623a9d95503f1c11550591a4d7304ce0e0873784",
+  "run_id": "unseen_u02_sgs"
+}

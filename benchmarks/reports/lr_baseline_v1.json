@@ -1,0 +1,652 @@
+{
+  "business_name": "Lloyd's Register",
+  "elapsed_seconds": 3.731,
+  "error": null,
+  "executed_order": [
+    "t_a01",
+    "t_a02",
+    "t_a03",
+    "t_a04",
+    "t_a05",
+    "t_a06",
+    "t_a07",
+    "t_a08",
+    "t_a09",
+    "t_a10",
+    "t_a11",
+    "t_a12",
+    "t_a13",
+    "t_a14"
+  ],
+  "failed_tasks": [],
+  "manifest_sha256": "0d142b5cee27c5afe9b8180ababbe45ed8b55f473e743bc1aa50344ad80758eb",
+  "official_website": "https://www.lr.org/",
+  "peak_traced_memory_mb": 9.255,
+  "postgresql_evidence": {
+    "agent_events": 98,
+    "claims_persisted": 7,
+    "kg_edges_persisted": 5,
+    "kg_entities_persisted": 6,
+    "pg_version": "PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+    "profiles_persisted": 1,
+    "run_state": "completed",
+    "sections_persisted": 59,
+    "sources_persisted": 1,
+    "tasks_succeeded": 14
+  },
+  "profile": {
+    "agent_execution_summary": {
+      "agents_executed": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ],
+      "audit_event_count": 98
+    },
+    "business_identity": {
+      "ambiguous": false,
+      "coverage_limitations": [
+        "official_pricing",
+        "official_docs",
+        "public_registry"
+      ],
+      "official_domains": [
+        "lr.org"
+      ],
+      "requested_name": "Lloyd's Register",
+      "resolved_identities": [
+        "Lloyd's Register"
+      ]
+    },
+    "business_models": [
+      "unknown"
+    ],
+    "business_objectives": [],
+    "calibrated_confidence": {
+      "mean_claim_confidence": 0.7459,
+      "scored_claim_count": 7
+    },
+    "claims": [
+      {
+        "agent_id": "A01",
+        "anchor": {
+          "document_id": "doc_51eb6f2772d5df3b",
+          "end_offset": 120,
+          "quote": "@type: Organization | description: Lloyd's Register, an international marine shipping classification, ship design, energ",
+          "run_id": "lr_baseline_v1",
+          "section_id": "doc_51eb6f2772d5df3b_s0001",
+          "section_sha256": "b755843e448acce2c1b85c4b6f77036b5c1bdb69b6d79299d4af42eabc7cd511",
+          "start_offset": 0,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "observed",
+        "calibrated_confidence": 0.98,
+        "claim_id": "clm_aed9a3586da7d4f3",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:35:35.671677+00:00",
+        "document_hash": "b755843e448acce2c1b85c4b6f77036b5c1bdb69b6d79299d4af42eabc7cd511",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a01-domain-match-v1",
+        "object_value": "lr.org",
+        "predicate": "official_domain",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_e45c2ebb81aaac4d",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_51eb6f2772d5df3b_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_51eb6f2772d5df3b_s0001"
+        ],
+        "supporting_quote": "@type: Organization | description: Lloyd's Register, an international marine shipping classification, ship design, energ",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A01",
+        "anchor": {
+          "document_id": "doc_51eb6f2772d5df3b",
+          "end_offset": 51,
+          "quote": "Lloyd's Register",
+          "run_id": "lr_baseline_v1",
+          "section_id": "doc_51eb6f2772d5df3b_s0001",
+          "section_sha256": "b755843e448acce2c1b85c4b6f77036b5c1bdb69b6d79299d4af42eabc7cd511",
+          "start_offset": 35,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.96,
+        "claim_id": "clm_50da244b1bf25719",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:35:35.671677+00:00",
+        "document_hash": "b755843e448acce2c1b85c4b6f77036b5c1bdb69b6d79299d4af42eabc7cd511",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a01-identity-exact-v1",
+        "object_value": "Lloyd's Register",
+        "predicate": "business_identity",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_e45c2ebb81aaac4d",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_51eb6f2772d5df3b_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_51eb6f2772d5df3b_s0001"
+        ],
+        "supporting_quote": "Lloyd's Register",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A04",
+        "anchor": {
+          "document_id": "doc_51eb6f2772d5df3b",
+          "end_offset": 129,
+          "quote": "Advisory Classification and certification Digital solutions Statutory compliance Maritime Management Systems Maritime tr",
+          "run_id": "lr_baseline_v1",
+          "section_id": "doc_51eb6f2772d5df3b_s0005",
+          "section_sha256": "dfda741fb55ff584dca9853bcd60aa699453f2f88b71b817de432b41e4d8e5f6",
+          "start_offset": 9,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.281966,
+        "claim_id": "clm_8e37e9a653771ff2",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:35:35.671677+00:00",
+        "document_hash": "dfda741fb55ff584dca9853bcd60aa699453f2f88b71b817de432b41e4d8e5f6",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "industry_primary_v1@d05f8ddb",
+        "object_value": {
+          "code": "professional_services",
+          "label": "Professional, Consulting & Managed Services",
+          "naics_code": "541611"
+        },
+        "predicate": "primary_industry",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_59b964551b6814e2",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_51eb6f2772d5df3b_s0005"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_51eb6f2772d5df3b_s0005"
+        ],
+        "supporting_quote": "Advisory Classification and certification Digital solutions Statutory compliance Maritime Management Systems Maritime tr",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A04",
+        "anchor": {
+          "document_id": "doc_51eb6f2772d5df3b",
+          "end_offset": 185,
+          "quote": "advisory and digital expertise to help you improve vessel performance, reduce operational risk and navigate fleet renewa",
+          "run_id": "lr_baseline_v1",
+          "section_id": "doc_51eb6f2772d5df3b_s0025",
+          "section_sha256": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+          "start_offset": 65,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.2791,
+        "claim_id": "clm_663c2aeaeef1522c",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:35:35.671677+00:00",
+        "document_hash": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a04-subindustry-hierarchy-v1",
+        "object_value": {
+          "code": "management_consulting",
+          "label": "Strategy & Management Consulting",
+          "parent_industry": "professional_services"
+        },
+        "predicate": "subindustry",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_e67c46f90538d0e4",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_51eb6f2772d5df3b_s0025"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_51eb6f2772d5df3b_s0025"
+        ],
+        "supporting_quote": "advisory and digital expertise to help you improve vessel performance, reduce operational risk and navigate fleet renewa",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_51eb6f2772d5df3b",
+          "end_offset": 202,
+          "quote": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+          "run_id": "lr_baseline_v1",
+          "section_id": "doc_51eb6f2772d5df3b_s0025",
+          "section_sha256": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+          "start_offset": 99,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_8d2437956bfb66b1",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:35:35.671677+00:00",
+        "document_hash": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-value-prop-v1",
+        "object_value": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+        "predicate": "value_proposition",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_e67c46f90538d0e4",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_51eb6f2772d5df3b_s0025"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_51eb6f2772d5df3b_s0025"
+        ],
+        "supporting_quote": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_51eb6f2772d5df3b",
+          "end_offset": 22,
+          "quote": "carriers",
+          "run_id": "lr_baseline_v1",
+          "section_id": "doc_51eb6f2772d5df3b_s0004",
+          "section_sha256": "18f94ae48ee1753bf3276291108e0cf51a7b4af1fe24700d8da89f5d37ea63b1",
+          "start_offset": 14,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.91,
+        "claim_id": "clm_15f8231cbd615f6a",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:35:35.671677+00:00",
+        "document_hash": "18f94ae48ee1753bf3276291108e0cf51a7b4af1fe24700d8da89f5d37ea63b1",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-segment-v1",
+        "object_value": "logistics_shippers",
+        "predicate": "target_customer_segment",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "segment": "logistics_shippers"
+        },
+        "snapshot_id": "snap_d59a31eda9fa7ebf",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_51eb6f2772d5df3b_s0004"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_51eb6f2772d5df3b_s0004"
+        ],
+        "supporting_quote": "carriers",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A11",
+        "anchor": {
+          "document_id": "doc_51eb6f2772d5df3b",
+          "end_offset": 255,
+          "quote": "PDF",
+          "run_id": "lr_baseline_v1",
+          "section_id": "doc_51eb6f2772d5df3b_s0024",
+          "section_sha256": "e67c5c456b5e4c8c5da2303c92ea191f84d0be5a6b35f221b2db2fc4ddcba68a",
+          "start_offset": 252,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.95,
+        "claim_id": "clm_1a9df71161152c80",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:35:35.671677+00:00",
+        "document_hash": "e67c5c456b5e4c8c5da2303c92ea191f84d0be5a6b35f221b2db2fc4ddcba68a",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a11-data-format-v1",
+        "object_value": "PDF",
+        "predicate": "data_format",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_aa9a7996962fcb97",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_51eb6f2772d5df3b_s0024"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_51eb6f2772d5df3b_s0024"
+        ],
+        "supporting_quote": "PDF",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      }
+    ],
+    "contradictions": [],
+    "customer_pain_points": [],
+    "customer_workflows": [],
+    "data_readiness": {
+      "constraints": [],
+      "formats": [
+        "PDF"
+      ],
+      "privacy_restrictions": [],
+      "sources": [],
+      "unknown_dimensions": [
+        "data_quality_constraints",
+        "data_sources",
+        "data_volume",
+        "labeling_availability",
+        "privacy_governance"
+      ]
+    },
+    "documented_customers": [],
+    "evidence_coverage": {
+      "dimension_coverage_ratio": 0.4545,
+      "independent_source_counts": {
+        "business_identity": 1,
+        "data_format": 1,
+        "official_domain": 1,
+        "primary_industry": 1,
+        "subindustry": 1,
+        "target_customer_segment": 1,
+        "value_proposition": 1
+      },
+      "marketing_logo_sections_ignored_as_stats": 0,
+      "provenance_audit": {
+        "independent_source_families": 5,
+        "manifest_sha256": "0d142b5cee27c5afe9b8180ababbe45ed8b55f473e743bc1aa50344ad80758eb",
+        "registered_sections": 59,
+        "rejected_unanchored_claims": 0,
+        "validated_claims": 7
+      },
+      "registered_sections": 59
+    },
+    "existing_ai_capabilities": {
+      "capabilities": [],
+      "deterministic_automation": [],
+      "marketing_hype_rejected": 0,
+      "stance": []
+    },
+    "followup_requests": [
+      {
+        "evidence_kind": "official_pricing",
+        "priority": 15,
+        "reason": "missing evidence for required dimension: pricing_structure",
+        "requesting_agent": "A13",
+        "target_agent": "A06",
+        "target_url": null
+      },
+      {
+        "evidence_kind": "official_docs",
+        "priority": 25,
+        "reason": "missing evidence for required dimension: existing_ai_capabilities",
+        "requesting_agent": "A13",
+        "target_agent": "A09",
+        "target_url": null
+      },
+      {
+        "evidence_kind": "official_about",
+        "priority": 40,
+        "reason": "missing evidence for required dimension: business_objectives",
+        "requesting_agent": "A13",
+        "target_agent": "A10",
+        "target_url": null
+      }
+    ],
+    "industry": {
+      "abstained": false,
+      "calibrated_confidence": 0.281966,
+      "model_metadata": {
+        "margin": 0.107097,
+        "matched_terms": [
+          "advisory",
+          "alerts",
+          "and",
+          "and compliance",
+          "benefits",
+          "bulk",
+          "by",
+          "capture",
+          "capture and",
+          "car",
+          "cargo",
+          "carriers",
+          "certification",
+          "clients",
+          "compliance"
+        ],
+        "model_name": "industry_primary_v1",
+        "probabilities": {
+          "b2b_saas": 0.069445,
+          "consumer_apps": 0.046748,
+          "ecommerce": 0.043791,
+          "education": 0.103411,
+          "fintech": 0.054055,
+          "healthcare": 0.126453,
+          "logistics": 0.174869,
+          "manufacturing": 0.03558,
+          "marketplace": 0.063681,
+          "professional_services": 0.281966
+        }
+      },
+      "primary": {
+        "code": "professional_services",
+        "label": "Professional, Consulting & Managed Services",
+        "naics_code": "541611"
+      },
+      "subindustry": {
+        "code": "management_consulting",
+        "label": "Strategy & Management Consulting",
+        "parent_industry": "professional_services"
+      }
+    },
+    "knowledge_graph": {
+      "entities": [
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "PDF",
+          "entity_id": "ent_37ee2b7be4e749d4",
+          "entity_type": "data_format"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Professional, Consulting & Managed Services",
+          "entity_id": "ent_683480575406c882",
+          "entity_type": "industry"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Strategy & Management Consulting",
+          "entity_id": "ent_76e647dc5baf0b43",
+          "entity_type": "subindustry"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "logistics_shippers",
+          "entity_id": "ent_7c037cfb720729b1",
+          "entity_type": "customer_segment"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Lloyd's Register",
+          "entity_id": "ent_b4c00984c65e194b",
+          "entity_type": "organization"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+          "entity_id": "ent_dc5793cd858069fd",
+          "entity_type": "value_proposition"
+        }
+      ],
+      "entity_count": 6,
+      "graph_version": "kg-v1",
+      "integrity_errors": [],
+      "integrity_valid": true,
+      "relationship_count": 5,
+      "relationships": [
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_8d2437956bfb66b1"
+          ],
+          "relation_type": "CLAIMS_VALUE_PROPOSITION",
+          "relationship_id": "rel_9ba0fcd677b7471f",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_dc5793cd858069fd",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_8e37e9a653771ff2"
+          ],
+          "relation_type": "OPERATES_IN_INDUSTRY",
+          "relationship_id": "rel_9632bb1d22a2ab12",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_683480575406c882",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_663c2aeaeef1522c"
+          ],
+          "relation_type": "OPERATES_IN_SUBINDUSTRY",
+          "relationship_id": "rel_3e6ee384bfbd1632",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_76e647dc5baf0b43",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_1a9df71161152c80"
+          ],
+          "relation_type": "SUPPORTS_DATA_FORMAT",
+          "relationship_id": "rel_b8ee494a259de56a",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_37ee2b7be4e749d4",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_15f8231cbd615f6a"
+          ],
+          "relation_type": "TARGETS_SEGMENT",
+          "relationship_id": "rel_6660bc517582b981",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_7c037cfb720729b1",
+          "validity_period": "2026"
+        }
+      ]
+    },
+    "manifest_sha256": "0d142b5cee27c5afe9b8180ababbe45ed8b55f473e743bc1aa50344ad80758eb",
+    "missing_information": [
+      "business_model",
+      "revenue_model",
+      "pricing_structure",
+      "customer_pain_points",
+      "existing_ai_capabilities",
+      "business_objectives"
+    ],
+    "pricing_structures": [],
+    "product_features": [],
+    "product_limitations": [],
+    "products_and_services": [
+      "unknown"
+    ],
+    "revenue_models": [
+      "unknown"
+    ],
+    "run_id": "lr_baseline_v1",
+    "schema_version": "photon.engine01.profile.v1",
+    "strategic_priorities": [],
+    "target_customer_segments": [
+      "logistics_shippers"
+    ],
+    "tenant_id": "live_bench",
+    "value_propositions": [
+      "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence"
+    ],
+    "verification_status": "not_independently_verified"
+  },
+  "profile_sha256": "26f1d90506f86eeba1ca857302796adfcb7e85d84ebb9173bb74711a3a82423f",
+  "run_id": "lr_baseline_v1"
+}

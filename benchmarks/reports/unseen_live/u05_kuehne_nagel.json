@@ -1,0 +1,14 @@
+{
+  "business_name": "Kuehne+Nagel",
+  "elapsed_seconds": 31.822,
+  "error": "CheckViolationError: new row for relation \"verification_results\" violates check constraint \"verification_results_overall_status_check\"",
+  "executed_order": [],
+  "failed_tasks": [],
+  "manifest_sha256": "",
+  "official_website": "https://home.kuehne-nagel.com/",
+  "peak_traced_memory_mb": 0.827,
+  "postgresql_evidence": {},
+  "profile": {},
+  "profile_sha256": "",
+  "run_id": "unseen_u05_kuehne_nagel"
+}

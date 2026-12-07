@@ -71,11 +71,13 @@
     },
     "professional_services": {
       "naics_code": "541611",
-      "label": "Professional, Consulting & Managed Services",
+      "label": "Professional, Consulting & Technical Assurance Services",
       "subindustries": {
         "management_consulting": "Strategy & Management Consulting",
         "legal_accounting": "Legal, Tax & Accounting Services",
-        "agency_engineering": "Creative Agency & Custom Engineering Services"
+        "agency_engineering": "Creative Agency & Custom Engineering Services",
+        "testing_inspection_certification": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "maritime_engineering_assurance": "Maritime, Energy & Safety-Critical Technical Assurance"
       }
     },
     "marketplace": {

@@ -1,0 +1,1269 @@
+{
+  "business_name": "DNV",
+  "elapsed_seconds": 10.381,
+  "error": null,
+  "executed_order": [
+    "t_a01",
+    "t_a02",
+    "t_a03",
+    "t_a04",
+    "t_a05",
+    "t_a06",
+    "t_a07",
+    "t_a08",
+    "t_a09",
+    "t_a10",
+    "t_a11",
+    "t_a12",
+    "t_a13",
+    "t_a14"
+  ],
+  "failed_tasks": [],
+  "manifest_sha256": "ca6cfcb4e637283455e9b55389606da151952c1ab5af8bfe221ef06ca4d594fa",
+  "official_website": "https://www.dnv.com/",
+  "peak_traced_memory_mb": 7.662,
+  "postgresql_evidence": {
+    "agent_events": 98,
+    "claims_persisted": 16,
+    "kg_edges_persisted": 14,
+    "kg_entities_persisted": 15,
+    "pg_version": "PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+    "profiles_persisted": 1,
+    "run_state": "completed",
+    "sections_persisted": 305,
+    "sources_persisted": 10,
+    "tasks_succeeded": 14
+  },
+  "profile": {
+    "agent_execution_summary": {
+      "agents_executed": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ],
+      "audit_event_count": 98
+    },
+    "business_identity": {
+      "ambiguous": false,
+      "corporate_structure": {
+        "divested_entities": [],
+        "parent_organizations": [],
+        "subsidiaries_and_acquisitions": []
+      },
+      "coverage_limitations": [
+        "official_pricing",
+        "official_docs",
+        "public_registry"
+      ],
+      "founded_year": null,
+      "official_domains": [
+        "africa.dnv.com",
+        "dnv.com",
+        "jobs.dnv.com"
+      ],
+      "requested_name": "DNV",
+      "resolved_identities": [
+        "DNV"
+      ]
+    },
+    "business_models": [
+      "professional_services_retainer"
+    ],
+    "business_objectives": [
+      {
+        "assertion_origin": "documented",
+        "declared_by_organization": false,
+        "objective": "Our Vision is to be a trusted voice to tackle global transformations",
+        "validity_period": "2026"
+      },
+      {
+        "assertion_origin": "documented",
+        "declared_by_organization": false,
+        "objective": "our purpose to safeguard life, property, and the environment, we empower our customers and their stakeholders with facts and reliable insights so that",
+        "validity_period": "2026"
+      },
+      {
+        "assertion_origin": "documented",
+        "declared_by_organization": false,
+        "objective": "our purpose to safeguard life, property, and the environment",
+        "validity_period": "2026"
+      },
+      {
+        "assertion_origin": "documented",
+        "declared_by_organization": false,
+        "objective": "Our strategy is to incorporate “Sustainability in everything we do",
+        "validity_period": "2026"
+      }
+    ],
+    "calibrated_confidence": {
+      "mean_claim_confidence": 0.8621,
+      "scored_claim_count": 16
+    },
+    "claims": [
+      {
+        "agent_id": "A01",
+        "anchor": {
+          "document_id": "doc_03334c028948a1b7",
+          "end_offset": 38,
+          "quote": "DNV",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_03334c028948a1b7_s0001",
+          "section_sha256": "8afd2e938ad95a936425f9d435d0a0bf53812e4fef39a3aaf68a10020fdb480b",
+          "start_offset": 35,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.96,
+        "claim_id": "clm_551993614b190904",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:01.336871+00:00",
+        "document_hash": "8afd2e938ad95a936425f9d435d0a0bf53812e4fef39a3aaf68a10020fdb480b",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a01-identity-exact-v1",
+        "object_value": "DNV",
+        "predicate": "business_identity",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_c5191f6769fa2cf5",
+        "source_family": "africa.dnv.com",
+        "source_lineage": [
+          "doc_03334c028948a1b7_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://africa.dnv.com/about/gss-group/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_03334c028948a1b7_s0001"
+        ],
+        "supporting_quote": "DNV",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A01",
+        "anchor": {
+          "document_id": "doc_18908ac9749950a4",
+          "end_offset": 120,
+          "quote": "@type: Organization | description: DNV is a global independent assurance and risk management company. We pride ourselves",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_18908ac9749950a4_s0001",
+          "section_sha256": "8afd2e938ad95a936425f9d435d0a0bf53812e4fef39a3aaf68a10020fdb480b",
+          "start_offset": 0,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "observed",
+        "calibrated_confidence": 0.98,
+        "claim_id": "clm_634127727a7308f2",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:56.392785+00:00",
+        "document_hash": "8afd2e938ad95a936425f9d435d0a0bf53812e4fef39a3aaf68a10020fdb480b",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a01-domain-match-v1",
+        "object_value": "dnv.com",
+        "predicate": "official_domain",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_9eea1d0e05df3c47",
+        "source_family": "dnv.com",
+        "source_lineage": [
+          "doc_18908ac9749950a4_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.dnv.com/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_18908ac9749950a4_s0001"
+        ],
+        "supporting_quote": "@type: Organization | description: DNV is a global independent assurance and risk management company. We pride ourselves",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A04",
+        "anchor": {
+          "document_id": "doc_12f5373228d25357",
+          "end_offset": 147,
+          "quote": "classification society and a recognized advisor for the maritime industry. We deliver world-renowned testing, certificat",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_12f5373228d25357_s0009",
+          "section_sha256": "bc9362f8a42178d4ce708e66059307e90b51e23f1f6242927d2c467034cbae06",
+          "start_offset": 27,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.6439,
+        "claim_id": "clm_df81e459800dbaac",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:58.635870+00:00",
+        "document_hash": "bc9362f8a42178d4ce708e66059307e90b51e23f1f6242927d2c467034cbae06",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a04-subindustry-hierarchy-v1",
+        "object_value": {
+          "code": "maritime_engineering_assurance",
+          "label": "Maritime, Energy & Safety-Critical Technical Assurance",
+          "parent_industry": "professional_services"
+        },
+        "predicate": "subindustry",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_492e21fbb3f88329",
+        "source_family": "africa.dnv.com",
+        "source_lineage": [
+          "doc_12f5373228d25357_s0009"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://africa.dnv.com/about/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_12f5373228d25357_s0009"
+        ],
+        "supporting_quote": "classification society and a recognized advisor for the maritime industry. We deliver world-renowned testing, certificat",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A04",
+        "anchor": {
+          "document_id": "doc_12f5373228d25357",
+          "end_offset": 173,
+          "quote": "and the environment, DNV enables organizations to advance the safety and sustainability of their business. We provide cl",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_12f5373228d25357_s0019",
+          "section_sha256": "9393b507a96afc2bdc8180fcc0674eb73b950784aa382247b5405c02d4ff047d",
+          "start_offset": 53,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.650395,
+        "claim_id": "clm_6b7db388dcccdec4",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:58.635870+00:00",
+        "document_hash": "9393b507a96afc2bdc8180fcc0674eb73b950784aa382247b5405c02d4ff047d",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "industry_primary_v1@6ee0a544",
+        "object_value": {
+          "code": "professional_services",
+          "label": "Professional, Consulting & Technical Assurance Services",
+          "naics_code": "541611"
+        },
+        "predicate": "primary_industry",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_553bcc622004719c",
+        "source_family": "africa.dnv.com",
+        "source_lineage": [
+          "doc_12f5373228d25357_s0019"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://africa.dnv.com/about/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_12f5373228d25357_s0019"
+        ],
+        "supporting_quote": "and the environment, DNV enables organizations to advance the safety and sustainability of their business. We provide cl",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A05",
+        "anchor": {
+          "document_id": "doc_12f5373228d25357",
+          "end_offset": 173,
+          "quote": "technical advisory",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_12f5373228d25357_s0009",
+          "section_sha256": "bc9362f8a42178d4ce708e66059307e90b51e23f1f6242927d2c467034cbae06",
+          "start_offset": 155,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.9,
+        "claim_id": "clm_0b758eb07c962fe6",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:58.635870+00:00",
+        "document_hash": "bc9362f8a42178d4ce708e66059307e90b51e23f1f6242927d2c467034cbae06",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a05-bm-from-revenue-v1",
+        "object_value": "professional_services_retainer",
+        "predicate": "business_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_492e21fbb3f88329",
+        "source_family": "africa.dnv.com",
+        "source_lineage": [
+          "doc_12f5373228d25357_s0009"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://africa.dnv.com/about/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_12f5373228d25357_s0009"
+        ],
+        "supporting_quote": "technical advisory",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A05",
+        "anchor": {
+          "document_id": "doc_12f5373228d25357",
+          "end_offset": 173,
+          "quote": "technical advisory",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_12f5373228d25357_s0009",
+          "section_sha256": "bc9362f8a42178d4ce708e66059307e90b51e23f1f6242927d2c467034cbae06",
+          "start_offset": 155,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.94,
+        "claim_id": "clm_3be539b97a8eb325",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:58.635870+00:00",
+        "document_hash": "bc9362f8a42178d4ce708e66059307e90b51e23f1f6242927d2c467034cbae06",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a05-revenue-pattern-v1",
+        "object_value": "project_or_hourly_fee",
+        "predicate": "revenue_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "billing_period": "project_or_hourly_fee"
+        },
+        "snapshot_id": "snap_492e21fbb3f88329",
+        "source_family": "africa.dnv.com",
+        "source_lineage": [
+          "doc_12f5373228d25357_s0009"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://africa.dnv.com/about/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_12f5373228d25357_s0009"
+        ],
+        "supporting_quote": "technical advisory",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_12f5373228d25357",
+          "end_offset": 205,
+          "quote": "contact us",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_12f5373228d25357_s0012",
+          "section_sha256": "61eb1fdc4bfa2d92034b3983d44bbe41ec9b94e3ac6ba2cb2d54f5495c517628",
+          "start_offset": 195,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "observed",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_de2e7e3897bddae0",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:58.635870+00:00",
+        "document_hash": "61eb1fdc4bfa2d92034b3983d44bbe41ec9b94e3ac6ba2cb2d54f5495c517628",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-custom-enterprise-pricing-v1",
+        "object_value": "undisclosed_custom_enterprise",
+        "predicate": "pricing_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_573dd6acd3746b22",
+        "source_family": "africa.dnv.com",
+        "source_lineage": [
+          "doc_12f5373228d25357_s0012"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://africa.dnv.com/about/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_12f5373228d25357_s0012"
+        ],
+        "supporting_quote": "contact us",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_4492482625de5605",
+          "end_offset": 165,
+          "quote": "help customers, industries and governments navigate the energy transition through independent expertise and assurance across the entire energy value chain, suppor",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_4492482625de5605_s0032",
+          "section_sha256": "0656aa9801c79e95f8c86f7eb5299b519d0fbd78db3921aadbe5b1a39acafec2",
+          "start_offset": 3,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_9752f65c570b194a",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:58.481554+00:00",
+        "document_hash": "0656aa9801c79e95f8c86f7eb5299b519d0fbd78db3921aadbe5b1a39acafec2",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-value-prop-v1",
+        "object_value": "help customers, industries and governments navigate the energy transition through independent expertise and assurance across the entire energy value chain, suppor",
+        "predicate": "value_proposition",
+        "published_at": "2019-02-18T17:58:00+00:00",
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_ad3dc9e17fc6a011",
+        "source_family": "jobs.dnv.com",
+        "source_lineage": [
+          "doc_4492482625de5605_s0032"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://jobs.dnv.com/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_4492482625de5605_s0032"
+        ],
+        "supporting_quote": "help customers, industries and governments navigate the energy transition through independent expertise and assurance across the entire energy value chain, suppor",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_4492482625de5605",
+          "end_offset": 84,
+          "quote": "supply chain assurance",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_4492482625de5605_s0035",
+          "section_sha256": "467b12988f62066b961ca1ea5f51166f0d6437034d1fec8ed5dabc7bc9180749",
+          "start_offset": 62,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.88,
+        "claim_id": "clm_5ff1a56d485e7054",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:58.481554+00:00",
+        "document_hash": "467b12988f62066b961ca1ea5f51166f0d6437034d1fec8ed5dabc7bc9180749",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-enterprise-offering-v1",
+        "object_value": "supply chain assurance",
+        "predicate": "product_offering",
+        "published_at": "2019-02-18T17:58:00+00:00",
+        "refuting_evidence_ids": [],
+        "scope": {
+          "product": "supply chain assurance"
+        },
+        "snapshot_id": "snap_1fa8f0f6e63241be",
+        "source_family": "jobs.dnv.com",
+        "source_lineage": [
+          "doc_4492482625de5605_s0035"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://jobs.dnv.com/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_4492482625de5605_s0035"
+        ],
+        "supporting_quote": "supply chain assurance",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_7acb2439b4ddf6a0",
+          "end_offset": 235,
+          "quote": "help industries and governments to navigate the many complex, interrelated transitions taking place globally and regionally in the energy industry",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_7acb2439b4ddf6a0_s0016",
+          "section_sha256": "27cbe108e22c9145c30b4fb9384ea32b673264cdc52137bfbf58a9f2a79d8d58",
+          "start_offset": 89,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_9ec4767a0e66fb40",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:58.541716+00:00",
+        "document_hash": "27cbe108e22c9145c30b4fb9384ea32b673264cdc52137bfbf58a9f2a79d8d58",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-value-prop-v1",
+        "object_value": "help industries and governments to navigate the many complex, interrelated transitions taking place globally and regionally in the energy industry",
+        "predicate": "value_proposition",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_709edb624ce6a473",
+        "source_family": "africa.dnv.com",
+        "source_lineage": [
+          "doc_7acb2439b4ddf6a0_s0016"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://africa.dnv.com/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_7acb2439b4ddf6a0_s0016"
+        ],
+        "supporting_quote": "help industries and governments to navigate the many complex, interrelated transitions taking place globally and regionally in the energy industry",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_4492482625de5605",
+          "end_offset": 73,
+          "quote": "developers",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_4492482625de5605_s0046",
+          "section_sha256": "c0a87b20a1269cd66ac4444722a432b2f91b79e3bd440b1657eaadce7362ebb4",
+          "start_offset": 63,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.91,
+        "claim_id": "clm_70ee180d4379a99c",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:58.481554+00:00",
+        "document_hash": "c0a87b20a1269cd66ac4444722a432b2f91b79e3bd440b1657eaadce7362ebb4",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-segment-v1",
+        "object_value": "developers_engineering",
+        "predicate": "target_customer_segment",
+        "published_at": "2019-02-18T17:58:00+00:00",
+        "refuting_evidence_ids": [],
+        "scope": {
+          "segment": "developers_engineering"
+        },
+        "snapshot_id": "snap_6c59f7fa029e62ca",
+        "source_family": "jobs.dnv.com",
+        "source_lineage": [
+          "doc_4492482625de5605_s0046"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://jobs.dnv.com/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_4492482625de5605_s0046"
+        ],
+        "supporting_quote": "developers",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_da274cde5096b774",
+          "end_offset": 222,
+          "quote": "Fortune 500",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_da274cde5096b774_s0005",
+          "section_sha256": "20f21a4c03a9957c0fa8cb59554a0d37e2685f140ec5cd94a4e29d21446fe7ff",
+          "start_offset": 211,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.91,
+        "claim_id": "clm_7024f38501b556d2",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:56.508128+00:00",
+        "document_hash": "20f21a4c03a9957c0fa8cb59554a0d37e2685f140ec5cd94a4e29d21446fe7ff",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-segment-v1",
+        "object_value": "enterprise",
+        "predicate": "target_customer_segment",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "segment": "enterprise"
+        },
+        "snapshot_id": "snap_37de99f217912658",
+        "source_family": "africa.dnv.com",
+        "source_lineage": [
+          "doc_da274cde5096b774_s0005"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://africa.dnv.com/assurance/general/about-business-assurance/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_da274cde5096b774_s0005"
+        ],
+        "supporting_quote": "Fortune 500",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A10",
+        "anchor": {
+          "document_id": "doc_12f5373228d25357",
+          "end_offset": 151,
+          "quote": "Our Vision is to be a trusted voice to tackle global transformations",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_12f5373228d25357_s0014",
+          "section_sha256": "278a41221cab825a90a640a0a00887ee39cfdc66cb971f99d2b69a92777dc0c3",
+          "start_offset": 83,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_d4eecba257d18bb5",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:58.635870+00:00",
+        "document_hash": "278a41221cab825a90a640a0a00887ee39cfdc66cb971f99d2b69a92777dc0c3",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a10-goal-phrase-v1",
+        "object_value": {
+          "declared_by_organization": false,
+          "objective": "Our Vision is to be a trusted voice to tackle global transformations"
+        },
+        "predicate": "business_objective",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_e34dac8a73bdc85d",
+        "source_family": "africa.dnv.com",
+        "source_lineage": [
+          "doc_12f5373228d25357_s0014"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://africa.dnv.com/about/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_12f5373228d25357_s0014"
+        ],
+        "supporting_quote": "Our Vision is to be a trusted voice to tackle global transformations",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A10",
+        "anchor": {
+          "document_id": "doc_4492482625de5605",
+          "end_offset": 262,
+          "quote": "our purpose to safeguard life, property, and the environment, we empower our customers and their stakeholders with facts and reliable insights so that ",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_4492482625de5605_s0013",
+          "section_sha256": "e1339b62b2accd66510655605db37fa8109b03c3d14f7796a34405d08cc4329d",
+          "start_offset": 111,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_5a2d0adc36d8dd1b",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:58.481554+00:00",
+        "document_hash": "e1339b62b2accd66510655605db37fa8109b03c3d14f7796a34405d08cc4329d",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a10-goal-phrase-v1",
+        "object_value": {
+          "declared_by_organization": false,
+          "objective": "our purpose to safeguard life, property, and the environment, we empower our customers and their stakeholders with facts and reliable insights so that"
+        },
+        "predicate": "business_objective",
+        "published_at": "2019-02-18T17:58:00+00:00",
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_56bdf9ccd422f26b",
+        "source_family": "jobs.dnv.com",
+        "source_lineage": [
+          "doc_4492482625de5605_s0013"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://jobs.dnv.com/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_4492482625de5605_s0013"
+        ],
+        "supporting_quote": "our purpose to safeguard life, property, and the environment, we empower our customers and their stakeholders with facts and reliable insights so that ",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A10",
+        "anchor": {
+          "document_id": "doc_4492482625de5605",
+          "end_offset": 93,
+          "quote": "our purpose to safeguard life, property, and the environment",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_4492482625de5605_s0018",
+          "section_sha256": "dce37eb467fcd0cf9b444c176ccd6e90ffa5143a1dbbc2fa009a0e83752490b4",
+          "start_offset": 33,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_ff3ea3a483536992",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:58.481554+00:00",
+        "document_hash": "dce37eb467fcd0cf9b444c176ccd6e90ffa5143a1dbbc2fa009a0e83752490b4",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a10-goal-phrase-v1",
+        "object_value": {
+          "declared_by_organization": false,
+          "objective": "our purpose to safeguard life, property, and the environment"
+        },
+        "predicate": "business_objective",
+        "published_at": "2019-02-18T17:58:00+00:00",
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_065dfba7ba08e4ed",
+        "source_family": "jobs.dnv.com",
+        "source_lineage": [
+          "doc_4492482625de5605_s0018"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://jobs.dnv.com/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_4492482625de5605_s0018"
+        ],
+        "supporting_quote": "our purpose to safeguard life, property, and the environment",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A10",
+        "anchor": {
+          "document_id": "doc_da274cde5096b774",
+          "end_offset": 351,
+          "quote": "Our strategy is to incorporate “Sustainability in everything we do",
+          "run_id": "unseen_u01_dnv",
+          "section_id": "doc_da274cde5096b774_s0016",
+          "section_sha256": "3c7563f83b229ead55f951240431879df297af435206c9e3b89b1bc7e1e8474f",
+          "start_offset": 285,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_fccd7ca8e37beaf7",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:44:56.508128+00:00",
+        "document_hash": "3c7563f83b229ead55f951240431879df297af435206c9e3b89b1bc7e1e8474f",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a10-goal-phrase-v1",
+        "object_value": {
+          "declared_by_organization": false,
+          "objective": "Our strategy is to incorporate “Sustainability in everything we do"
+        },
+        "predicate": "business_objective",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_5895d2e3d03d232a",
+        "source_family": "africa.dnv.com",
+        "source_lineage": [
+          "doc_da274cde5096b774_s0016"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://africa.dnv.com/assurance/general/about-business-assurance/",
+        "subject_entity": "DNV",
+        "supporting_evidence_ids": [
+          "doc_da274cde5096b774_s0016"
+        ],
+        "supporting_quote": "Our strategy is to incorporate “Sustainability in everything we do",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      }
+    ],
+    "contradictions": [],
+    "customer_pain_points": [],
+    "customer_workflows": [],
+    "data_readiness": {
+      "constraints": [],
+      "formats": [],
+      "privacy_restrictions": [],
+      "regulatory_constraints": [],
+      "sources": [],
+      "unknown_dimensions": [
+        "data_formats",
+        "data_quality_constraints",
+        "data_sources",
+        "data_volume",
+        "labeling_availability",
+        "privacy_governance"
+      ]
+    },
+    "documented_customers": [],
+    "evidence_coverage": {
+      "crawl_summary": {
+        "discovered_links_count": 540,
+        "fetched_urls": [
+          "https://www.dnv.com/",
+          "https://africa.dnv.com/about/in-brief/our-organization/",
+          "https://africa.dnv.com/assurance/general/about-business-assurance/",
+          "https://africa.dnv.com/",
+          "https://jobs.dnv.com/",
+          "https://africa.dnv.com/about/",
+          "https://africa.dnv.com/about/about-dnv---business-assurance/",
+          "https://africa.dnv.com/about/digital-solutions/",
+          "https://africa.dnv.com/about/gss-group/",
+          "https://africa.dnv.com/about/name-change-faq/"
+        ],
+        "pages_fetched": 10,
+        "robots_loaded": true,
+        "sitemap_urls_discovered": 200,
+        "skipped_or_failed_count": 1
+      },
+      "dimension_coverage_ratio": 0.7273,
+      "independent_source_counts": {
+        "business_identity": 1,
+        "business_model": 1,
+        "business_objective": 4,
+        "official_domain": 1,
+        "pricing_model": 1,
+        "primary_industry": 1,
+        "product_offering": 1,
+        "revenue_model": 1,
+        "subindustry": 1,
+        "target_customer_segment": 2,
+        "value_proposition": 2
+      },
+      "marketing_logo_sections_ignored_as_stats": 0,
+      "provenance_audit": {
+        "independent_source_families": 14,
+        "manifest_sha256": "ca6cfcb4e637283455e9b55389606da151952c1ab5af8bfe221ef06ca4d594fa",
+        "registered_sections": 305,
+        "rejected_unanchored_claims": 0,
+        "validated_claims": 16
+      },
+      "registered_sections": 305
+    },
+    "existing_ai_capabilities": {
+      "capabilities": [],
+      "deterministic_automation": [],
+      "marketing_hype_rejected": 0,
+      "stance": [],
+      "third_party_ai_assurance_services": []
+    },
+    "followup_requests": [
+      {
+        "evidence_kind": "official_docs",
+        "priority": 25,
+        "reason": "missing evidence for required dimension: existing_ai_capabilities",
+        "requesting_agent": "A13",
+        "target_agent": "A09",
+        "target_url": null
+      },
+      {
+        "evidence_kind": "official_security",
+        "priority": 35,
+        "reason": "missing evidence for required dimension: data_readiness",
+        "requesting_agent": "A13",
+        "target_agent": "A11",
+        "target_url": null
+      }
+    ],
+    "industry": {
+      "abstained": false,
+      "calibrated_confidence": 0.650395,
+      "model_metadata": {
+        "margin": 0.515197,
+        "matched_terms": [
+          "12",
+          "500",
+          "access",
+          "advance",
+          "advisory",
+          "aerospace",
+          "analytics",
+          "and",
+          "and asset",
+          "and compliance",
+          "and engineering",
+          "and global",
+          "and independent",
+          "and real",
+          "and technical"
+        ],
+        "model_name": "industry_primary_v1",
+        "probabilities": {
+          "b2b_saas": 0.135198,
+          "consumer_apps": 0.014464,
+          "ecommerce": 0.008957,
+          "education": 0.040055,
+          "fintech": 0.031297,
+          "healthcare": 0.033889,
+          "logistics": 0.022024,
+          "manufacturing": 0.015595,
+          "marketplace": 0.048126,
+          "professional_services": 0.650395
+        }
+      },
+      "primary": {
+        "code": "professional_services",
+        "label": "Professional, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "secondary": [],
+      "subindustry": {
+        "code": "maritime_engineering_assurance",
+        "label": "Maritime, Energy & Safety-Critical Technical Assurance",
+        "parent_industry": "professional_services"
+      }
+    },
+    "knowledge_graph": {
+      "entities": [
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Maritime, Energy & Safety-Critical Technical Assurance",
+          "entity_id": "ent_1a7cf51c4a6124a7",
+          "entity_type": "subindustry"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Professional, Consulting & Technical Assurance Services",
+          "entity_id": "ent_2f6efa87ffb64fa5",
+          "entity_type": "industry"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "help industries and governments to navigate the many complex, interrelated transitions taking place globally and regionally in the energy industry",
+          "entity_id": "ent_4284ca56218b1d8f",
+          "entity_type": "value_proposition"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "declared_by_organization=False, objective=our purpose to safeguard life, property, and the environment, we empower our customers and their stakeholders with facts and reliable insights so that",
+          "entity_id": "ent_4b0037a5a1176b4a",
+          "entity_type": "objective"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "declared_by_organization=False, objective=Our strategy is to incorporate “Sustainability in everything we do",
+          "entity_id": "ent_63ee98990292d9eb",
+          "entity_type": "objective"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "project_or_hourly_fee",
+          "entity_id": "ent_677a7615ffa065b2",
+          "entity_type": "revenue_model"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "undisclosed_custom_enterprise",
+          "entity_id": "ent_788c0f2bdbf04cdc",
+          "entity_type": "pricing_model"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "DNV",
+          "entity_id": "ent_99641959d6b6588e",
+          "entity_type": "organization"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "declared_by_organization=False, objective=our purpose to safeguard life, property, and the environment",
+          "entity_id": "ent_b25b5cc5f8a78440",
+          "entity_type": "objective"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "developers_engineering",
+          "entity_id": "ent_bd12ad64cbea7c77",
+          "entity_type": "customer_segment"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "supply chain assurance",
+          "entity_id": "ent_c77f4cd5292b8403",
+          "entity_type": "product"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "professional_services_retainer",
+          "entity_id": "ent_d087001f82c82053",
+          "entity_type": "business_model"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "help customers, industries and governments navigate the energy transition through independent expertise and assurance across the entire energy value chain, suppor",
+          "entity_id": "ent_d4137a5b33b20c65",
+          "entity_type": "value_proposition"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "enterprise",
+          "entity_id": "ent_dae0e8c5f1026f8a",
+          "entity_type": "customer_segment"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "declared_by_organization=False, objective=Our Vision is to be a trusted voice to tackle global transformations",
+          "entity_id": "ent_dd639c64a71adc0b",
+          "entity_type": "objective"
+        }
+      ],
+      "entity_count": 15,
+      "graph_version": "kg-v1",
+      "integrity_errors": [],
+      "integrity_valid": true,
+      "relationship_count": 14,
+      "relationships": [
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_9ec4767a0e66fb40"
+          ],
+          "relation_type": "CLAIMS_VALUE_PROPOSITION",
+          "relationship_id": "rel_297f466f430a0b8b",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_4284ca56218b1d8f",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_9752f65c570b194a"
+          ],
+          "relation_type": "CLAIMS_VALUE_PROPOSITION",
+          "relationship_id": "rel_c75e752f81973bd2",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_d4137a5b33b20c65",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_de2e7e3897bddae0"
+          ],
+          "relation_type": "HAS_PRICING_MODEL",
+          "relationship_id": "rel_aac2ae9d1a215c50",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_788c0f2bdbf04cdc",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_5ff1a56d485e7054"
+          ],
+          "relation_type": "OFFERS_PRODUCT",
+          "relationship_id": "rel_bdabe48d6de0f5b3",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_c77f4cd5292b8403",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_6b7db388dcccdec4"
+          ],
+          "relation_type": "OPERATES_IN_INDUSTRY",
+          "relationship_id": "rel_9c05e8b3342bb791",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_2f6efa87ffb64fa5",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_df81e459800dbaac"
+          ],
+          "relation_type": "OPERATES_IN_SUBINDUSTRY",
+          "relationship_id": "rel_3e646d657549c61f",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_1a7cf51c4a6124a7",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_5a2d0adc36d8dd1b"
+          ],
+          "relation_type": "PURSUES_OBJECTIVE",
+          "relationship_id": "rel_3d8189a0563e7681",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_4b0037a5a1176b4a",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_fccd7ca8e37beaf7"
+          ],
+          "relation_type": "PURSUES_OBJECTIVE",
+          "relationship_id": "rel_c26627e30c469fb8",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_63ee98990292d9eb",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_ff3ea3a483536992"
+          ],
+          "relation_type": "PURSUES_OBJECTIVE",
+          "relationship_id": "rel_438b7706f2761e95",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_b25b5cc5f8a78440",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_d4eecba257d18bb5"
+          ],
+          "relation_type": "PURSUES_OBJECTIVE",
+          "relationship_id": "rel_f8025ed5e89f79d9",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_dd639c64a71adc0b",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_70ee180d4379a99c"
+          ],
+          "relation_type": "TARGETS_SEGMENT",
+          "relationship_id": "rel_3476b09bf2e8d1c1",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_bd12ad64cbea7c77",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_7024f38501b556d2"
+          ],
+          "relation_type": "TARGETS_SEGMENT",
+          "relationship_id": "rel_8a57c00d12b728a3",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_dae0e8c5f1026f8a",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_0b758eb07c962fe6"
+          ],
+          "relation_type": "USES_BUSINESS_MODEL",
+          "relationship_id": "rel_db89afc9f428053f",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_d087001f82c82053",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_3be539b97a8eb325"
+          ],
+          "relation_type": "USES_REVENUE_MODEL",
+          "relationship_id": "rel_b912a86a48457fbe",
+          "source_entity_id": "ent_99641959d6b6588e",
+          "target_entity_id": "ent_677a7615ffa065b2",
+          "validity_period": "2026"
+        }
+      ]
+    },
+    "manifest_sha256": "ca6cfcb4e637283455e9b55389606da151952c1ab5af8bfe221ef06ca4d594fa",
+    "missing_information": [
+      "customer_pain_points",
+      "existing_ai_capabilities",
+      "data_readiness"
+    ],
+    "pricing_model": "undisclosed_custom_enterprise",
+    "pricing_structures": [],
+    "product_features": [],
+    "product_limitations": [],
+    "products_and_services": [
+      "supply chain assurance"
+    ],
+    "revenue_models": [
+      "project_or_hourly_fee"
+    ],
+    "run_id": "unseen_u01_dnv",
+    "schema_version": "photon.engine01.profile.v1",
+    "strategic_priorities": [],
+    "target_customer_segments": [
+      "developers_engineering",
+      "enterprise"
+    ],
+    "tenant_id": "live_bench",
+    "value_propositions": [
+      "help customers, industries and governments navigate the energy transition through independent expertise and assurance across the entire energy value chain, suppor",
+      "help industries and governments to navigate the many complex, interrelated transitions taking place globally and regionally in the energy industry"
+    ],
+    "verification_status": "not_independently_verified"
+  },
+  "profile_sha256": "014f35cbda578788920eefb75b65330ac48c855b7762457d6081f89901a16c6b",
+  "run_id": "unseen_u01_dnv"
+}

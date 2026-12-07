@@ -1,0 +1,191 @@
+{
+  "business_name": "Kuehne+Nagel",
+  "elapsed_seconds": 19.831,
+  "error": null,
+  "executed_order": [
+    "t_a01",
+    "t_a02",
+    "t_a03",
+    "t_a04",
+    "t_a05",
+    "t_a06",
+    "t_a07",
+    "t_a08",
+    "t_a09",
+    "t_a10",
+    "t_a11",
+    "t_a12",
+    "t_a13",
+    "t_a14"
+  ],
+  "failed_tasks": [],
+  "manifest_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "official_website": "https://home.kuehne-nagel.com/",
+  "peak_traced_memory_mb": 3.848,
+  "postgresql_evidence": {
+    "agent_events": 98,
+    "claims_persisted": 0,
+    "kg_edges_persisted": 0,
+    "kg_entities_persisted": 1,
+    "pg_version": "PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+    "profiles_persisted": 1,
+    "run_state": "completed",
+    "sections_persisted": 0,
+    "sources_persisted": 0,
+    "tasks_succeeded": 14
+  },
+  "profile": {
+    "agent_execution_summary": {
+      "agents_executed": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ],
+      "audit_event_count": 98
+    },
+    "business_identity": {
+      "ambiguous": true,
+      "corporate_structure": {
+        "divested_entities": [],
+        "parent_organizations": [],
+        "subsidiaries_and_acquisitions": []
+      },
+      "coverage_limitations": [
+        "no_registered_evidence"
+      ],
+      "founded_year": null,
+      "official_domains": [],
+      "requested_name": "Kuehne+Nagel",
+      "resolved_identities": [
+        "unknown"
+      ]
+    },
+    "business_models": [
+      "unknown"
+    ],
+    "business_objectives": [],
+    "calibrated_confidence": {
+      "mean_claim_confidence": null,
+      "scored_claim_count": 0
+    },
+    "claims": [],
+    "contradictions": [],
+    "customer_pain_points": [],
+    "customer_workflows": [],
+    "data_readiness": {
+      "constraints": [],
+      "formats": [],
+      "privacy_restrictions": [],
+      "regulatory_constraints": [],
+      "sources": [],
+      "unknown_dimensions": [
+        "data_sources",
+        "data_formats",
+        "data_quality",
+        "data_volume",
+        "access_governance"
+      ]
+    },
+    "documented_customers": [],
+    "evidence_coverage": {
+      "crawl_summary": {
+        "discovered_links_count": 200,
+        "fetched_urls": [],
+        "pages_fetched": 0,
+        "robots_loaded": true,
+        "sitemap_urls_discovered": 200,
+        "skipped_or_failed_count": 201
+      },
+      "dimension_coverage_ratio": 0.0,
+      "independent_source_counts": {},
+      "marketing_logo_sections_ignored_as_stats": 0,
+      "provenance_audit": {},
+      "registered_sections": 0
+    },
+    "existing_ai_capabilities": {
+      "capabilities": [],
+      "deterministic_automation": [],
+      "marketing_hype_rejected": 0,
+      "stance": [],
+      "third_party_ai_assurance_services": []
+    },
+    "followup_requests": [],
+    "industry": {
+      "abstained": true,
+      "calibrated_confidence": null,
+      "model_metadata": {
+        "abstained": true,
+        "margin": 0.0,
+        "model_name": "industry_primary_v1",
+        "probabilities": {
+          "b2b_saas": 0.1,
+          "consumer_apps": 0.1,
+          "ecommerce": 0.1,
+          "education": 0.1,
+          "fintech": 0.1,
+          "healthcare": 0.1,
+          "logistics": 0.1,
+          "manufacturing": 0.1,
+          "marketplace": 0.1,
+          "professional_services": 0.1
+        }
+      },
+      "primary": "unknown",
+      "secondary": [],
+      "subindustry": "unknown"
+    },
+    "knowledge_graph": {
+      "entities": [
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Kuehne+Nagel",
+          "entity_id": "ent_8921832819f6ef2c",
+          "entity_type": "organization"
+        }
+      ],
+      "entity_count": 1,
+      "graph_version": "kg-v1",
+      "integrity_errors": [],
+      "integrity_valid": true,
+      "relationship_count": 0,
+      "relationships": []
+    },
+    "manifest_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "missing_information": [
+      "profile_verification"
+    ],
+    "pricing_model": "unknown",
+    "pricing_structures": [],
+    "product_features": [],
+    "product_limitations": [],
+    "products_and_services": [
+      "unknown"
+    ],
+    "revenue_models": [
+      "unknown"
+    ],
+    "run_id": "unseen_u05_kuehne_nagel_post_fix",
+    "schema_version": "photon.engine01.profile.v1",
+    "strategic_priorities": [],
+    "target_customer_segments": [
+      "unknown"
+    ],
+    "tenant_id": "live_bench",
+    "value_propositions": [],
+    "verification_status": "insufficient_evidence"
+  },
+  "profile_sha256": "e0bbc52d9c3c417470432fdc6b51d4b497b44973186456a5467d54c34318cb06",
+  "run_id": "unseen_u05_kuehne_nagel_post_fix"
+}

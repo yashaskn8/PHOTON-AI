@@ -1,0 +1,3960 @@
+{
+  "business_name": "Lloyd's Register",
+  "elapsed_seconds": 11.312,
+  "error": null,
+  "executed_order": [
+    "t_a01",
+    "t_a02",
+    "t_a03",
+    "t_a04",
+    "t_a05",
+    "t_a06",
+    "t_a07",
+    "t_a08",
+    "t_a09",
+    "t_a10",
+    "t_a11",
+    "t_a12",
+    "t_a13",
+    "t_a14"
+  ],
+  "failed_tasks": [],
+  "manifest_sha256": "129c137f2309acc7afaca831447d4a1e0ee37641fcbd1ad3076cde95d6f7f0f1",
+  "official_website": "https://www.lr.org/",
+  "peak_traced_memory_mb": 7.953,
+  "postgresql_evidence": {
+    "agent_events": 98,
+    "claims_persisted": 57,
+    "kg_edges_persisted": 52,
+    "kg_entities_persisted": 53,
+    "pg_version": "PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+    "profiles_persisted": 1,
+    "run_state": "completed",
+    "sections_persisted": 447,
+    "sources_persisted": 14,
+    "tasks_succeeded": 14
+  },
+  "profile": {
+    "agent_execution_summary": {
+      "agents_executed": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ],
+      "audit_event_count": 98
+    },
+    "business_identity": {
+      "ambiguous": false,
+      "corporate_structure": {
+        "divested_entities": [],
+        "parent_organizations": [],
+        "subsidiaries_and_acquisitions": [
+          "OneOcean"
+        ]
+      },
+      "coverage_limitations": [
+        "official_pricing",
+        "public_registry"
+      ],
+      "founded_year": "2012",
+      "official_domains": [
+        "lr.org"
+      ],
+      "requested_name": "Lloyd's Register",
+      "resolved_identities": [
+        "Lloyd's Register"
+      ]
+    },
+    "business_models": [
+      "professional_services_retainer",
+      "enterprise_licensing"
+    ],
+    "business_objectives": [
+      {
+        "assertion_origin": "documented",
+        "declared_by_organization": false,
+        "objective": "engineer a safer world",
+        "validity_period": "2026"
+      },
+      {
+        "assertion_origin": "documented",
+        "declared_by_organization": false,
+        "objective": "We are committed to working with our industry stakeholders to uncover new digitalisation opportunities to drive digital transformation at LR and across the",
+        "validity_period": "2026"
+      }
+    ],
+    "calibrated_confidence": {
+      "mean_claim_confidence": 0.8245,
+      "scored_claim_count": 57
+    },
+    "claims": [
+      {
+        "agent_id": "A01",
+        "anchor": {
+          "document_id": "doc_18c09043d26eb8b7",
+          "end_offset": 120,
+          "quote": "Meta description: A unified digital solutions brand owned by Lloyd's Register, OneOcean helps the maritime industry see ",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_18c09043d26eb8b7_s0001",
+          "section_sha256": "20b83b6e6552cb4d59d1c957a19aa2222923c86b1eec602294bc9737b07b627a",
+          "start_offset": 0,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "observed",
+        "calibrated_confidence": 0.98,
+        "claim_id": "clm_8f0685ebf51dfa03",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:07.563022+00:00",
+        "document_hash": "20b83b6e6552cb4d59d1c957a19aa2222923c86b1eec602294bc9737b07b627a",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a01-domain-match-v1",
+        "object_value": "lr.org",
+        "predicate": "official_domain",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_a587e7dda0efedfb",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_18c09043d26eb8b7_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/digital-solutions/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_18c09043d26eb8b7_s0001"
+        ],
+        "supporting_quote": "Meta description: A unified digital solutions brand owned by Lloyd's Register, OneOcean helps the maritime industry see ",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A01",
+        "anchor": {
+          "document_id": "doc_18c09043d26eb8b7",
+          "end_offset": 77,
+          "quote": "Lloyd's Register",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_18c09043d26eb8b7_s0001",
+          "section_sha256": "20b83b6e6552cb4d59d1c957a19aa2222923c86b1eec602294bc9737b07b627a",
+          "start_offset": 61,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.96,
+        "claim_id": "clm_6714de6feef6e038",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:07.563022+00:00",
+        "document_hash": "20b83b6e6552cb4d59d1c957a19aa2222923c86b1eec602294bc9737b07b627a",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a01-identity-exact-v1",
+        "object_value": "Lloyd's Register",
+        "predicate": "business_identity",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_a587e7dda0efedfb",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_18c09043d26eb8b7_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/digital-solutions/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_18c09043d26eb8b7_s0001"
+        ],
+        "supporting_quote": "Lloyd's Register",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A01",
+        "anchor": {
+          "document_id": "doc_330d24f86a6ed990",
+          "end_offset": 420,
+          "quote": "acquisition of OneOcean in 2022",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_330d24f86a6ed990_s0024",
+          "section_sha256": "f4d9eb16a39ac02ef15e4d4f0255eeca44293ee36dd8f321b11d4ba8cb415fbf",
+          "start_offset": 389,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.88,
+        "claim_id": "clm_503233cd481218c8",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:02.243009+00:00",
+        "document_hash": "f4d9eb16a39ac02ef15e4d4f0255eeca44293ee36dd8f321b11d4ba8cb415fbf",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a01-subsidiary-v1",
+        "object_value": "OneOcean",
+        "predicate": "subsidiary_or_acquisition",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_c85d0ee127a1fe06",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_330d24f86a6ed990_s0024"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/about-us/who-we-are/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_330d24f86a6ed990_s0024"
+        ],
+        "supporting_quote": "acquisition of OneOcean in 2022",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A01",
+        "anchor": {
+          "document_id": "doc_330d24f86a6ed990",
+          "end_offset": 51,
+          "quote": "established in 2012",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_330d24f86a6ed990_s0017",
+          "section_sha256": "976ca67e55da32e781135bb67f3533ba18d95c805c27df25ddba66ce36bba8c3",
+          "start_offset": 32,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.95,
+        "claim_id": "clm_4f8642c553b8c0d9",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:02.243009+00:00",
+        "document_hash": "976ca67e55da32e781135bb67f3533ba18d95c805c27df25ddba66ce36bba8c3",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a01-founded-year-v1",
+        "object_value": "2012",
+        "predicate": "founded_year",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_067509109b6e38a9",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_330d24f86a6ed990_s0017"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/about-us/who-we-are/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_330d24f86a6ed990_s0017"
+        ],
+        "supporting_quote": "established in 2012",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A04",
+        "anchor": {
+          "document_id": "doc_3493e6fe78727822",
+          "end_offset": 135,
+          "quote": "and certification Trusted insight for smarter newbuild decisions Plan future-ready newbuild projects with Lloyd’s Regist",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_3493e6fe78727822_s0012",
+          "section_sha256": "45084d7caa3544b0082c63f993166dd4a310823a5d93b52b87121f65e07b03f8",
+          "start_offset": 15,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.751568,
+        "claim_id": "clm_bb5776e2c8b13849",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:07.552531+00:00",
+        "document_hash": "45084d7caa3544b0082c63f993166dd4a310823a5d93b52b87121f65e07b03f8",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "industry_primary_v1@6ee0a544",
+        "object_value": {
+          "code": "professional_services",
+          "label": "Professional, Consulting & Technical Assurance Services",
+          "naics_code": "541611"
+        },
+        "predicate": "primary_industry",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_7dadcc4627f4b57a",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_3493e6fe78727822_s0012"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/classification-certification/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_3493e6fe78727822_s0012"
+        ],
+        "supporting_quote": "and certification Trusted insight for smarter newbuild decisions Plan future-ready newbuild projects with Lloyd’s Regist",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A04",
+        "anchor": {
+          "document_id": "doc_3493e6fe78727822",
+          "end_offset": 148,
+          "quote": "assurance partner to the oil, gas and renewables industry, we can help your business to adapt and thrive in today’s chan",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_3493e6fe78727822_s0036",
+          "section_sha256": "4d256b58217df8f704cf256cd0fb65f24b5e87c4a20af0e5b69cd784601371e6",
+          "start_offset": 28,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.7441,
+        "claim_id": "clm_278822316d3eb3ac",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:07.552531+00:00",
+        "document_hash": "4d256b58217df8f704cf256cd0fb65f24b5e87c4a20af0e5b69cd784601371e6",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a04-subindustry-hierarchy-v1",
+        "object_value": {
+          "code": "testing_inspection_certification",
+          "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+          "parent_industry": "professional_services"
+        },
+        "predicate": "subindustry",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_5f7f978853227d94",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_3493e6fe78727822_s0036"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/classification-certification/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_3493e6fe78727822_s0036"
+        ],
+        "supporting_quote": "assurance partner to the oil, gas and renewables industry, we can help your business to adapt and thrive in today’s chan",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A05",
+        "anchor": {
+          "document_id": "doc_1dac2d43997e9c33",
+          "end_offset": 35,
+          "quote": "Advisory services",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1dac2d43997e9c33_s0001",
+          "section_sha256": "647f67de0aaeb99cbfc612753d6e99651e686a28b76dbc74b5bc6996bd77f04a",
+          "start_offset": 18,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.9,
+        "claim_id": "clm_e817aa00b38b8a62",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:05.228764+00:00",
+        "document_hash": "647f67de0aaeb99cbfc612753d6e99651e686a28b76dbc74b5bc6996bd77f04a",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a05-bm-from-revenue-v1",
+        "object_value": "professional_services_retainer",
+        "predicate": "business_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_c1183553bfb9df88",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1dac2d43997e9c33_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/advisory/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1dac2d43997e9c33_s0001"
+        ],
+        "supporting_quote": "Advisory services",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A05",
+        "anchor": {
+          "document_id": "doc_1dac2d43997e9c33",
+          "end_offset": 35,
+          "quote": "Advisory services",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1dac2d43997e9c33_s0001",
+          "section_sha256": "647f67de0aaeb99cbfc612753d6e99651e686a28b76dbc74b5bc6996bd77f04a",
+          "start_offset": 18,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.94,
+        "claim_id": "clm_63dbe8bb0b48be0c",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:05.228764+00:00",
+        "document_hash": "647f67de0aaeb99cbfc612753d6e99651e686a28b76dbc74b5bc6996bd77f04a",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a05-revenue-pattern-v1",
+        "object_value": "project_or_hourly_fee",
+        "predicate": "revenue_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "billing_period": "project_or_hourly_fee"
+        },
+        "snapshot_id": "snap_c1183553bfb9df88",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1dac2d43997e9c33_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/advisory/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1dac2d43997e9c33_s0001"
+        ],
+        "supporting_quote": "Advisory services",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A05",
+        "anchor": {
+          "document_id": "doc_5abd2171622284c7",
+          "end_offset": 318,
+          "quote": "digital solutions platform",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_5abd2171622284c7_s0016",
+          "section_sha256": "a7e9cd7ef91c9332114be9e4407190435c15622ae2edadae2c34b59a07e4ad47",
+          "start_offset": 292,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.9,
+        "claim_id": "clm_cf576cf1ef9c39a3",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:03.653131+00:00",
+        "document_hash": "a7e9cd7ef91c9332114be9e4407190435c15622ae2edadae2c34b59a07e4ad47",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a05-bm-from-revenue-v1",
+        "object_value": "enterprise_licensing",
+        "predicate": "business_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_27eaea7c0d0ca503",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_5abd2171622284c7_s0016"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/expertise/digital-transformation/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_5abd2171622284c7_s0016"
+        ],
+        "supporting_quote": "digital solutions platform",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A05",
+        "anchor": {
+          "document_id": "doc_5abd2171622284c7",
+          "end_offset": 318,
+          "quote": "digital solutions platform",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_5abd2171622284c7_s0016",
+          "section_sha256": "a7e9cd7ef91c9332114be9e4407190435c15622ae2edadae2c34b59a07e4ad47",
+          "start_offset": 292,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.94,
+        "claim_id": "clm_957b9e7bbd3e8a08",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:03.653131+00:00",
+        "document_hash": "a7e9cd7ef91c9332114be9e4407190435c15622ae2edadae2c34b59a07e4ad47",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a05-revenue-pattern-v1",
+        "object_value": "enterprise_annual_license",
+        "predicate": "revenue_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "billing_period": "enterprise_annual_license"
+        },
+        "snapshot_id": "snap_27eaea7c0d0ca503",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_5abd2171622284c7_s0016"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/expertise/digital-transformation/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_5abd2171622284c7_s0016"
+        ],
+        "supporting_quote": "digital solutions platform",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_1d73495154df91ec",
+          "end_offset": 141,
+          "quote": "energy transition advisory",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1d73495154df91ec_s0001",
+          "section_sha256": "b755843e448acce2c1b85c4b6f77036b5c1bdb69b6d79299d4af42eabc7cd511",
+          "start_offset": 115,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.88,
+        "claim_id": "clm_af32c9f8029cea04",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:01.738733+00:00",
+        "document_hash": "b755843e448acce2c1b85c4b6f77036b5c1bdb69b6d79299d4af42eabc7cd511",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-enterprise-offering-v1",
+        "object_value": "energy transition advisory",
+        "predicate": "product_offering",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "product": "energy transition advisory"
+        },
+        "snapshot_id": "snap_0ed426c87da506a6",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1d73495154df91ec_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1d73495154df91ec_s0001"
+        ],
+        "supporting_quote": "energy transition advisory",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_1d73495154df91ec",
+          "end_offset": 202,
+          "quote": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1d73495154df91ec_s0015",
+          "section_sha256": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+          "start_offset": 99,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_9fd81ebc4b2c9d8c",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:01.738733+00:00",
+        "document_hash": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-value-prop-v1",
+        "object_value": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+        "predicate": "value_proposition",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_5ff5f3e7f1fc314d",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1d73495154df91ec_s0015"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1d73495154df91ec_s0015"
+        ],
+        "supporting_quote": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_1d73495154df91ec",
+          "end_offset": 96,
+          "quote": "help shipowners navigate the growing complexity of retrofit projects",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1d73495154df91ec_s0023",
+          "section_sha256": "82833b46e8484822cb8c4001b0b8dbc9420ed1698e8326d937cff434fd533e5b",
+          "start_offset": 28,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_67ee2ec843e662ec",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:01.738733+00:00",
+        "document_hash": "82833b46e8484822cb8c4001b0b8dbc9420ed1698e8326d937cff434fd533e5b",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-value-prop-v1",
+        "object_value": "help shipowners navigate the growing complexity of retrofit projects",
+        "predicate": "value_proposition",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_da45a7a19dc5e834",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1d73495154df91ec_s0023"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1d73495154df91ec_s0023"
+        ],
+        "supporting_quote": "help shipowners navigate the growing complexity of retrofit projects",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_1dac2d43997e9c33",
+          "end_offset": 175,
+          "quote": "help you achieve your goals",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1dac2d43997e9c33_s0023",
+          "section_sha256": "f4cd98b8f0923bd21986ad743d64dbae1318080b0469cc975deb41187397f4dd",
+          "start_offset": 148,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_d86ba1efd679f2fd",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:05.228764+00:00",
+        "document_hash": "f4cd98b8f0923bd21986ad743d64dbae1318080b0469cc975deb41187397f4dd",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-value-prop-v1",
+        "object_value": "help you achieve your goals",
+        "predicate": "value_proposition",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_34bddb1d90b225f9",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1dac2d43997e9c33_s0023"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/advisory/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1dac2d43997e9c33_s0023"
+        ],
+        "supporting_quote": "help you achieve your goals",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_3493e6fe78727822",
+          "end_offset": 193,
+          "quote": "help you streamline the design and construction process, increasing your confidence in your ship's performance",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_3493e6fe78727822_s0009",
+          "section_sha256": "220717a9bbabfe2f325eda533b3c07fa8025297d77e7866405b6a8ce519b6c10",
+          "start_offset": 83,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_63b69740d2f7ff5f",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:07.552531+00:00",
+        "document_hash": "220717a9bbabfe2f325eda533b3c07fa8025297d77e7866405b6a8ce519b6c10",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-value-prop-v1",
+        "object_value": "help you streamline the design and construction process, increasing your confidence in your ship's performance",
+        "predicate": "value_proposition",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_8a2879c76f919c33",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_3493e6fe78727822_s0009"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/classification-certification/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_3493e6fe78727822_s0009"
+        ],
+        "supporting_quote": "help you streamline the design and construction process, increasing your confidence in your ship's performance",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_3493e6fe78727822",
+          "end_offset": 225,
+          "quote": "marine classification",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_3493e6fe78727822_s0020",
+          "section_sha256": "7a21bdcf07988a2fccc653fe474e57a9147854dfd7a1bbed310e3e0c8777e115",
+          "start_offset": 204,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.88,
+        "claim_id": "clm_9b984432b9f3cf92",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:07.552531+00:00",
+        "document_hash": "7a21bdcf07988a2fccc653fe474e57a9147854dfd7a1bbed310e3e0c8777e115",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-enterprise-offering-v1",
+        "object_value": "marine classification",
+        "predicate": "product_offering",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "product": "marine classification"
+        },
+        "snapshot_id": "snap_96c85c654c4b52bf",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_3493e6fe78727822_s0020"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/classification-certification/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_3493e6fe78727822_s0020"
+        ],
+        "supporting_quote": "marine classification",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_3493e6fe78727822",
+          "end_offset": 229,
+          "quote": "help you achieve compliance, but we go further than that",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_3493e6fe78727822_s0004",
+          "section_sha256": "0c0dc7d08dca4a7bc965ff38d20f07cb33441b958e1e6451f0fc92c4ff1cd247",
+          "start_offset": 173,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_530e8e422e508019",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:07.552531+00:00",
+        "document_hash": "0c0dc7d08dca4a7bc965ff38d20f07cb33441b958e1e6451f0fc92c4ff1cd247",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-value-prop-v1",
+        "object_value": "help you achieve compliance, but we go further than that",
+        "predicate": "value_proposition",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_2935de54dbb9071e",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_3493e6fe78727822_s0004"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/classification-certification/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_3493e6fe78727822_s0004"
+        ],
+        "supporting_quote": "help you achieve compliance, but we go further than that",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_3493e6fe78727822",
+          "end_offset": 79,
+          "quote": "Classification and certification",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_3493e6fe78727822_s0002",
+          "section_sha256": "47d7da5c312f700be3a16024ad35b0de21eaa94504541e38f30f8300c3b566c4",
+          "start_offset": 47,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.88,
+        "claim_id": "clm_61d70afce1af9f8c",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:07.552531+00:00",
+        "document_hash": "47d7da5c312f700be3a16024ad35b0de21eaa94504541e38f30f8300c3b566c4",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-enterprise-offering-v1",
+        "object_value": "Classification and certification",
+        "predicate": "product_offering",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "product": "Classification and certification"
+        },
+        "snapshot_id": "snap_14323b5359bf31e2",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_3493e6fe78727822_s0002"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/classification-certification/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_3493e6fe78727822_s0002"
+        ],
+        "supporting_quote": "Classification and certification",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_455f704c786efa29",
+          "end_offset": 61,
+          "quote": "Digital Twin",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_455f704c786efa29_s0001",
+          "section_sha256": "9144847699becbf4e09f9d7beef487c1059ccaa1b24c9cfcf09e05f59378808e",
+          "start_offset": 49,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.88,
+        "claim_id": "clm_9d66969cdb5f0fa1",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.833745+00:00",
+        "document_hash": "9144847699becbf4e09f9d7beef487c1059ccaa1b24c9cfcf09e05f59378808e",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-enterprise-offering-v1",
+        "object_value": "Digital Twin",
+        "predicate": "product_offering",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "product": "Digital Twin"
+        },
+        "snapshot_id": "snap_17a5d7d9d8ee276d",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_455f704c786efa29_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_455f704c786efa29_s0001"
+        ],
+        "supporting_quote": "Digital Twin",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_51eb6f2772d5df3b",
+          "end_offset": 202,
+          "quote": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_51eb6f2772d5df3b_s0015",
+          "section_sha256": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+          "start_offset": 99,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_541a105eaa30c8da",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.552259+00:00",
+        "document_hash": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-value-prop-v1",
+        "object_value": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+        "predicate": "value_proposition",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_e67c46f90538d0e4",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_51eb6f2772d5df3b_s0015"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_51eb6f2772d5df3b_s0015"
+        ],
+        "supporting_quote": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_51eb6f2772d5df3b",
+          "end_offset": 96,
+          "quote": "help shipowners navigate the growing complexity of retrofit projects",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_51eb6f2772d5df3b_s0023",
+          "section_sha256": "82833b46e8484822cb8c4001b0b8dbc9420ed1698e8326d937cff434fd533e5b",
+          "start_offset": 28,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_823dedfacfb54f26",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.552259+00:00",
+        "document_hash": "82833b46e8484822cb8c4001b0b8dbc9420ed1698e8326d937cff434fd533e5b",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-value-prop-v1",
+        "object_value": "help shipowners navigate the growing complexity of retrofit projects",
+        "predicate": "value_proposition",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_5458015e5d19b5fb",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_51eb6f2772d5df3b_s0023"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_51eb6f2772d5df3b_s0023"
+        ],
+        "supporting_quote": "help shipowners navigate the growing complexity of retrofit projects",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_5abd2171622284c7",
+          "end_offset": 355,
+          "quote": "technical advisory",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_5abd2171622284c7_s0021",
+          "section_sha256": "fb4198c3f31a98ccdfcbe807604738356b343bcb56e47fb21338a5e6988ab074",
+          "start_offset": 337,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.88,
+        "claim_id": "clm_c632e29dd0508468",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:03.653131+00:00",
+        "document_hash": "fb4198c3f31a98ccdfcbe807604738356b343bcb56e47fb21338a5e6988ab074",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-enterprise-offering-v1",
+        "object_value": "technical advisory",
+        "predicate": "product_offering",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "product": "technical advisory"
+        },
+        "snapshot_id": "snap_509cecaf50571de1",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_5abd2171622284c7_s0021"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/expertise/digital-transformation/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_5abd2171622284c7_s0021"
+        ],
+        "supporting_quote": "technical advisory",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_b5e62fc56070b9cd",
+          "end_offset": 314,
+          "quote": "Statutory compliance",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_b5e62fc56070b9cd_s0003",
+          "section_sha256": "8b47b1db8490f8d74c1a62a4959579714bbc71a2fbf328beb2fa68de887fd054",
+          "start_offset": 294,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.88,
+        "claim_id": "clm_da6ea28e53a90048",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:01.806981+00:00",
+        "document_hash": "8b47b1db8490f8d74c1a62a4959579714bbc71a2fbf328beb2fa68de887fd054",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-enterprise-offering-v1",
+        "object_value": "Statutory compliance",
+        "predicate": "product_offering",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "product": "Statutory compliance"
+        },
+        "snapshot_id": "snap_b35fc0bc565093e0",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_b5e62fc56070b9cd_s0003"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_b5e62fc56070b9cd_s0003"
+        ],
+        "supporting_quote": "Statutory compliance",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_1d73495154df91ec",
+          "end_offset": 105,
+          "quote": "carriers",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1d73495154df91ec_s0008",
+          "section_sha256": "b05761a0e669be0c50645f36976f8015496e442f13a9ec251ecb9f22d0dc2167",
+          "start_offset": 97,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.91,
+        "claim_id": "clm_be21b28bcbf606d4",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:01.738733+00:00",
+        "document_hash": "b05761a0e669be0c50645f36976f8015496e442f13a9ec251ecb9f22d0dc2167",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-segment-v1",
+        "object_value": "logistics_shippers",
+        "predicate": "target_customer_segment",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "segment": "logistics_shippers"
+        },
+        "snapshot_id": "snap_5d5a4fbe64d07869",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1d73495154df91ec_s0008"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1d73495154df91ec_s0008"
+        ],
+        "supporting_quote": "carriers",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_1d73495154df91ec",
+          "end_offset": 186,
+          "quote": "fleet renewal",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1d73495154df91ec_s0015",
+          "section_sha256": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+          "start_offset": 173,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_75061663faa06f00",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:01.738733+00:00",
+        "document_hash": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-enterprise-workflow-v1",
+        "object_value": "fleet renewal",
+        "predicate": "customer_workflow",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_5ff5f3e7f1fc314d",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1d73495154df91ec_s0015"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1d73495154df91ec_s0015"
+        ],
+        "supporting_quote": "fleet renewal",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_1d73495154df91ec",
+          "end_offset": 43,
+          "quote": "shipowners",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1d73495154df91ec_s0023",
+          "section_sha256": "82833b46e8484822cb8c4001b0b8dbc9420ed1698e8326d937cff434fd533e5b",
+          "start_offset": 33,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.91,
+        "claim_id": "clm_2aa1f177f223e3f0",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:01.738733+00:00",
+        "document_hash": "82833b46e8484822cb8c4001b0b8dbc9420ed1698e8326d937cff434fd533e5b",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-segment-v1",
+        "object_value": "maritime_shipowners_operators",
+        "predicate": "target_customer_segment",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "segment": "maritime_shipowners_operators"
+        },
+        "snapshot_id": "snap_da45a7a19dc5e834",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1d73495154df91ec_s0023"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1d73495154df91ec_s0023"
+        ],
+        "supporting_quote": "shipowners",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_3493e6fe78727822",
+          "end_offset": 155,
+          "quote": "emissions monitoring",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_3493e6fe78727822_s0010",
+          "section_sha256": "fbaf589833550fdcb37abf0565599f90cd8d63c677e3beb89aef55fd3554c350",
+          "start_offset": 135,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_5aa2fe388cccc21f",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:07.552531+00:00",
+        "document_hash": "fbaf589833550fdcb37abf0565599f90cd8d63c677e3beb89aef55fd3554c350",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-enterprise-workflow-v1",
+        "object_value": "emissions monitoring",
+        "predicate": "customer_workflow",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_76735881305da79c",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_3493e6fe78727822_s0010"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/classification-certification/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_3493e6fe78727822_s0010"
+        ],
+        "supporting_quote": "emissions monitoring",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_3493e6fe78727822",
+          "end_offset": 54,
+          "quote": "Manufacturer",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_3493e6fe78727822_s0027",
+          "section_sha256": "e1ac260be6cd941d3ee21480f72821232b53e5dac8c752a61a2adcd595eb2e12",
+          "start_offset": 42,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.91,
+        "claim_id": "clm_5ed2eed147de3138",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:07.552531+00:00",
+        "document_hash": "e1ac260be6cd941d3ee21480f72821232b53e5dac8c752a61a2adcd595eb2e12",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-segment-v1",
+        "object_value": "industrial_manufacturers",
+        "predicate": "target_customer_segment",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "segment": "industrial_manufacturers"
+        },
+        "snapshot_id": "snap_6702fa61709628d0",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_3493e6fe78727822_s0027"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/classification-certification/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_3493e6fe78727822_s0027"
+        ],
+        "supporting_quote": "Manufacturer",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_3493e6fe78727822",
+          "end_offset": 99,
+          "quote": "developers",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_3493e6fe78727822_s0021",
+          "section_sha256": "2f4882c9f8fd6d10f01e69f4cf8096394653c759f1a7c1296f91264f6fe82cf0",
+          "start_offset": 89,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.91,
+        "claim_id": "clm_83cc1a949a346951",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:07.552531+00:00",
+        "document_hash": "2f4882c9f8fd6d10f01e69f4cf8096394653c759f1a7c1296f91264f6fe82cf0",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-segment-v1",
+        "object_value": "developers_engineering",
+        "predicate": "target_customer_segment",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "segment": "developers_engineering"
+        },
+        "snapshot_id": "snap_ca092714a5fc19d0",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_3493e6fe78727822_s0021"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/classification-certification/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_3493e6fe78727822_s0021"
+        ],
+        "supporting_quote": "developers",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_80d3ac96381803da",
+          "end_offset": 87,
+          "quote": "port authorities",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_80d3ac96381803da_s0007",
+          "section_sha256": "0031fab3cd44aef0c9c08b57bc809c9cb10243f47de17cd77ba97e0fe49cf497",
+          "start_offset": 71,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.91,
+        "claim_id": "clm_91890a502b53df44",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:07.532248+00:00",
+        "document_hash": "0031fab3cd44aef0c9c08b57bc809c9cb10243f47de17cd77ba97e0fe49cf497",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-segment-v1",
+        "object_value": "government_regulators",
+        "predicate": "target_customer_segment",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "segment": "government_regulators"
+        },
+        "snapshot_id": "snap_723ec02b38a4b1b7",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_80d3ac96381803da_s0007"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/about-us/global-suggested-iws-locations/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_80d3ac96381803da_s0007"
+        ],
+        "supporting_quote": "port authorities",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A08",
+        "anchor": {
+          "document_id": "doc_1d73495154df91ec",
+          "end_offset": 159,
+          "quote": "operational risk",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1d73495154df91ec_s0015",
+          "section_sha256": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+          "start_offset": 143,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.75,
+        "claim_id": "clm_01cfa8ca63f6a8c6",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:01.738733+00:00",
+        "document_hash": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a08-pain-category-v1",
+        "object_value": {
+          "category": "operational_safety_risk",
+          "summary": "operational risk"
+        },
+        "predicate": "customer_pain_point",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_5ff5f3e7f1fc314d",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1d73495154df91ec_s0015"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1d73495154df91ec_s0015"
+        ],
+        "supporting_quote": "operational risk",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A08",
+        "anchor": {
+          "document_id": "doc_1dac2d43997e9c33",
+          "end_offset": 206,
+          "quote": "regulatory challenges",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1dac2d43997e9c33_s0015",
+          "section_sha256": "0cdfa88d7194ab703c4ca9d9e7e64fe2c7cd4787d94949414546218030270e8b",
+          "start_offset": 185,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.75,
+        "claim_id": "clm_98113a2f233fa1d8",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:05.228764+00:00",
+        "document_hash": "0cdfa88d7194ab703c4ca9d9e7e64fe2c7cd4787d94949414546218030270e8b",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a08-pain-category-v1",
+        "object_value": {
+          "category": "compliance_risk",
+          "summary": "regulatory challenges"
+        },
+        "predicate": "customer_pain_point",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_46c508d90fef0dae",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1dac2d43997e9c33_s0015"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/services/advisory/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1dac2d43997e9c33_s0015"
+        ],
+        "supporting_quote": "regulatory challenges",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A08",
+        "anchor": {
+          "document_id": "doc_5abd2171622284c7",
+          "end_offset": 203,
+          "quote": "supply chain volatility",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_5abd2171622284c7_s0003",
+          "section_sha256": "61cca87dbf4379109a73c0713d004ca200bad24ebc4e1339c897894085c3bc56",
+          "start_offset": 180,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.75,
+        "claim_id": "clm_a61d3acddd84e048",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:03.653131+00:00",
+        "document_hash": "61cca87dbf4379109a73c0713d004ca200bad24ebc4e1339c897894085c3bc56",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a08-pain-category-v1",
+        "object_value": {
+          "category": "supply_chain_disruption",
+          "summary": "supply chain volatility"
+        },
+        "predicate": "customer_pain_point",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_56b79a58fa9aaec3",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_5abd2171622284c7_s0003"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/expertise/digital-transformation/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_5abd2171622284c7_s0003"
+        ],
+        "supporting_quote": "supply chain volatility",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_455f704c786efa29",
+          "end_offset": 122,
+          "quote": "Digital Twin Ready certification has been granted for a Digital Health Management (DHM) deve",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_455f704c786efa29_s0006",
+          "section_sha256": "0d5ec71b57fb5a2f1bf81fe3a0b494b1dd505af3e2e255d0bd44f42f10ff60f5",
+          "start_offset": 30,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_2674b93ab0e9aac9",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.833745+00:00",
+        "document_hash": "0d5ec71b57fb5a2f1bf81fe3a0b494b1dd505af3e2e255d0bd44f42f10ff60f5",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "Digital Twin Ready certification has been granted for a Digital Health Management (DHM) deve",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_a0fb14ba6421ad08",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_455f704c786efa29_s0006"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_455f704c786efa29_s0006"
+        ],
+        "supporting_quote": "Digital Twin Ready certification has been granted for a Digital Health Management (DHM) deve",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_455f704c786efa29",
+          "end_offset": 123,
+          "quote": "Digital Twin Ready certification from LR for HermAce, a smart onboard system that collects a",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_455f704c786efa29_s0003",
+          "section_sha256": "2ed829ee2f18a9e1ce9bedb89738adf31100158c30849c62542c146a916f75df",
+          "start_offset": 31,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_e379652652e33bd4",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.833745+00:00",
+        "document_hash": "2ed829ee2f18a9e1ce9bedb89738adf31100158c30849c62542c146a916f75df",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "Digital Twin Ready certification from LR for HermAce, a smart onboard system that collects a",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_1339ac1a88a0f829",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_455f704c786efa29_s0003"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_455f704c786efa29_s0003"
+        ],
+        "supporting_quote": "Digital Twin Ready certification from LR for HermAce, a smart onboard system that collects a",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_455f704c786efa29",
+          "end_offset": 134,
+          "quote": "Digital Twin Ready by LR",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_455f704c786efa29_s0009",
+          "section_sha256": "69acaebabaf39a0f4fd481c8106f04b1bf4340bd5f6187037c9ee87b397589b4",
+          "start_offset": 110,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_11d59d6c63485f0e",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.833745+00:00",
+        "document_hash": "69acaebabaf39a0f4fd481c8106f04b1bf4340bd5f6187037c9ee87b397589b4",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "Digital Twin Ready by LR",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_1cc8473cf96ad6cd",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_455f704c786efa29_s0009"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_455f704c786efa29_s0009"
+        ],
+        "supporting_quote": "Digital Twin Ready by LR",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_455f704c786efa29",
+          "end_offset": 141,
+          "quote": "Digital Twin Ready certification from Lloyd's Register for HermAce, a smart onboard system t",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_455f704c786efa29_s0001",
+          "section_sha256": "9144847699becbf4e09f9d7beef487c1059ccaa1b24c9cfcf09e05f59378808e",
+          "start_offset": 49,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_e7752326a54c4c7d",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.833745+00:00",
+        "document_hash": "9144847699becbf4e09f9d7beef487c1059ccaa1b24c9cfcf09e05f59378808e",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "Digital Twin Ready certification from Lloyd's Register for HermAce, a smart onboard system t",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_17a5d7d9d8ee276d",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_455f704c786efa29_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_455f704c786efa29_s0001"
+        ],
+        "supporting_quote": "Digital Twin Ready certification from Lloyd's Register for HermAce, a smart onboard system t",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_455f704c786efa29",
+          "end_offset": 195,
+          "quote": "digital twin as a virtual replica of bridge equipment based on data streamed directly from t",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_455f704c786efa29_s0004",
+          "section_sha256": "078165a29c2f54569a65817e79bd83b39bf2738aee8f05be75cd786689c9b9a7",
+          "start_offset": 103,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_ca724841776189df",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.833745+00:00",
+        "document_hash": "078165a29c2f54569a65817e79bd83b39bf2738aee8f05be75cd786689c9b9a7",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "digital twin as a virtual replica of bridge equipment based on data streamed directly from t",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_c3feef6ad5d0924b",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_455f704c786efa29_s0004"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_455f704c786efa29_s0004"
+        ],
+        "supporting_quote": "digital twin as a virtual replica of bridge equipment based on data streamed directly from t",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_455f704c786efa29",
+          "end_offset": 283,
+          "quote": "Digital Twin Ready Approval in Principles to GE, HHI and SERI for completing the life-cycle ",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_455f704c786efa29_s0006",
+          "section_sha256": "0d5ec71b57fb5a2f1bf81fe3a0b494b1dd505af3e2e255d0bd44f42f10ff60f5",
+          "start_offset": 191,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_b595d3dd8dc08ccc",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.833745+00:00",
+        "document_hash": "0d5ec71b57fb5a2f1bf81fe3a0b494b1dd505af3e2e255d0bd44f42f10ff60f5",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "Digital Twin Ready Approval in Principles to GE, HHI and SERI for completing the life-cycle",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_a0fb14ba6421ad08",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_455f704c786efa29_s0006"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_455f704c786efa29_s0006"
+        ],
+        "supporting_quote": "Digital Twin Ready Approval in Principles to GE, HHI and SERI for completing the life-cycle ",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_455f704c786efa29",
+          "end_offset": 283,
+          "quote": "Digital Twin Ready requirements",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_455f704c786efa29_s0007",
+          "section_sha256": "dc0bc55c33f26f6b7890c38e9ee695a4054c9c48acd46dc2a0eee0fa838a8d2f",
+          "start_offset": 252,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_6c3b798b6f3fdb34",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.833745+00:00",
+        "document_hash": "dc0bc55c33f26f6b7890c38e9ee695a4054c9c48acd46dc2a0eee0fa838a8d2f",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "Digital Twin Ready requirements",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_e4b4f5fe6dfe74e2",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_455f704c786efa29_s0007"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_455f704c786efa29_s0007"
+        ],
+        "supporting_quote": "Digital Twin Ready requirements",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_455f704c786efa29",
+          "end_offset": 365,
+          "quote": "digital twins",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_455f704c786efa29_s0006",
+          "section_sha256": "0d5ec71b57fb5a2f1bf81fe3a0b494b1dd505af3e2e255d0bd44f42f10ff60f5",
+          "start_offset": 352,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_1285a070a86f87b4",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.833745+00:00",
+        "document_hash": "0d5ec71b57fb5a2f1bf81fe3a0b494b1dd505af3e2e255d0bd44f42f10ff60f5",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "digital twins",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_a0fb14ba6421ad08",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_455f704c786efa29_s0006"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_455f704c786efa29_s0006"
+        ],
+        "supporting_quote": "digital twins",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_455f704c786efa29",
+          "end_offset": 50,
+          "quote": "Digital Twin Ready certification awarded to Furuno",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_455f704c786efa29_s0002",
+          "section_sha256": "11cbef0646095b94d5d089c41349e9abce3c93877a6f48886993aa293e08ca0a",
+          "start_offset": 0,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_00ea65118d3dbc06",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.833745+00:00",
+        "document_hash": "11cbef0646095b94d5d089c41349e9abce3c93877a6f48886993aa293e08ca0a",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "Digital Twin Ready certification awarded to Furuno",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_9b7a2b8afd0c7573",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_455f704c786efa29_s0002"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_455f704c786efa29_s0002"
+        ],
+        "supporting_quote": "Digital Twin Ready certification awarded to Furuno",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_455f704c786efa29",
+          "end_offset": 93,
+          "quote": "Digital twins, which meet all four stages of LR’s Assurance of Digital requirements are depen",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_455f704c786efa29_s0008",
+          "section_sha256": "58b83d0495f4935dbbe1009958b9166339e0d3d42a288f409ac030379555c51c",
+          "start_offset": 0,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_cb7c86fc2014578d",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.833745+00:00",
+        "document_hash": "58b83d0495f4935dbbe1009958b9166339e0d3d42a288f409ac030379555c51c",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "Digital twins, which meet all four stages of LR’s Assurance of Digital requirements are depen",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_498a12897eb3951a",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_455f704c786efa29_s0008"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_455f704c786efa29_s0008"
+        ],
+        "supporting_quote": "Digital twins, which meet all four stages of LR’s Assurance of Digital requirements are depen",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_c69b1f53f35c4474",
+          "end_offset": 121,
+          "quote": "Digital Twin Ready AiP to GE at SMM 2018, the first ever approval of a digital twin health m",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_c69b1f53f35c4474_s0015",
+          "section_sha256": "2545e1a65f9dc27cc5a5773938b7ab2ae6ffec787e0a5f3ed31af4b112e937ef",
+          "start_offset": 29,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_7cb28635461b74ed",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:06.710868+00:00",
+        "document_hash": "2545e1a65f9dc27cc5a5773938b7ab2ae6ffec787e0a5f3ed31af4b112e937ef",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "Digital Twin Ready AiP to GE at SMM 2018, the first ever approval of a digital twin health m",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_157e672d20e0edc0",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_c69b1f53f35c4474_s0015"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-aip-hhi-gas-containment-tank/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_c69b1f53f35c4474_s0015"
+        ],
+        "supporting_quote": "Digital Twin Ready AiP to GE at SMM 2018, the first ever approval of a digital twin health m",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_c69b1f53f35c4474",
+          "end_offset": 145,
+          "quote": "Digital Twin Ready AiP from Lloyd’s Register",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_c69b1f53f35c4474_s0011",
+          "section_sha256": "715bdb0fc01b1f5acdcd64700de43970a2d7b4a845db4d6e8485e09e6f862cc7",
+          "start_offset": 101,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_1ce25e26008d4e2e",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:06.710868+00:00",
+        "document_hash": "715bdb0fc01b1f5acdcd64700de43970a2d7b4a845db4d6e8485e09e6f862cc7",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "Digital Twin Ready AiP from Lloyd’s Register",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_a5880ca8d0a5ddab",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_c69b1f53f35c4474_s0011"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-aip-hhi-gas-containment-tank/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_c69b1f53f35c4474_s0011"
+        ],
+        "supporting_quote": "Digital Twin Ready AiP from Lloyd’s Register",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_c69b1f53f35c4474",
+          "end_offset": 164,
+          "quote": "digital twin technology",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_c69b1f53f35c4474_s0001",
+          "section_sha256": "7e853c4739a115809b1e0ef32e0301915aac2200fde238b70daf51aca9fdbd30",
+          "start_offset": 141,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_2d468b419490b37d",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:06.710868+00:00",
+        "document_hash": "7e853c4739a115809b1e0ef32e0301915aac2200fde238b70daf51aca9fdbd30",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "digital twin technology",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_3868cc38d79c623c",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_c69b1f53f35c4474_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-aip-hhi-gas-containment-tank/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_c69b1f53f35c4474_s0001"
+        ],
+        "supporting_quote": "digital twin technology",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_c69b1f53f35c4474",
+          "end_offset": 228,
+          "quote": "Digital Twin Ready AiP",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_c69b1f53f35c4474_s0007",
+          "section_sha256": "cc6b1db6bf9eaad2b6eb31f61a82ff8f152337a63778ded49a10bce64760181f",
+          "start_offset": 206,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_d64f253f13243c83",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:06.710868+00:00",
+        "document_hash": "cc6b1db6bf9eaad2b6eb31f61a82ff8f152337a63778ded49a10bce64760181f",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "Digital Twin Ready AiP",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_abef1e2c533e1af3",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_c69b1f53f35c4474_s0007"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-aip-hhi-gas-containment-tank/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_c69b1f53f35c4474_s0007"
+        ],
+        "supporting_quote": "Digital Twin Ready AiP",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_c69b1f53f35c4474",
+          "end_offset": 314,
+          "quote": "digital twins that are safe, dependable and effective to generate business outcomes",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_c69b1f53f35c4474_s0013",
+          "section_sha256": "99eac631f836fcd6362aac1f8a6d36303635255a26bd6519d936c23a7f9f55e9",
+          "start_offset": 231,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_59f79d7a07a905d5",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:06.710868+00:00",
+        "document_hash": "99eac631f836fcd6362aac1f8a6d36303635255a26bd6519d936c23a7f9f55e9",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "digital twins that are safe, dependable and effective to generate business outcomes",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_eb316104e215dcd7",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_c69b1f53f35c4474_s0013"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-aip-hhi-gas-containment-tank/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_c69b1f53f35c4474_s0013"
+        ],
+        "supporting_quote": "digital twins that are safe, dependable and effective to generate business outcomes",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_c69b1f53f35c4474",
+          "end_offset": 319,
+          "quote": "digital twin technology and data as an alternative to a physical survey",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_c69b1f53f35c4474_s0010",
+          "section_sha256": "d0aa4dabf2bc3d31cd1cfed0116e2e1706e5360015bd642c071829dfc7f9dec5",
+          "start_offset": 248,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_4be29cd4df8a0754",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:06.710868+00:00",
+        "document_hash": "d0aa4dabf2bc3d31cd1cfed0116e2e1706e5360015bd642c071829dfc7f9dec5",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "digital twin technology and data as an alternative to a physical survey",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_ffa41cbfa8dbdcfe",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_c69b1f53f35c4474_s0010"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-aip-hhi-gas-containment-tank/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_c69b1f53f35c4474_s0010"
+        ],
+        "supporting_quote": "digital twin technology and data as an alternative to a physical survey",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_c69b1f53f35c4474",
+          "end_offset": 512,
+          "quote": "digital twin for a gas supply system by working together with LR’s Marine & Offshore Innovat",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_c69b1f53f35c4474_s0011",
+          "section_sha256": "715bdb0fc01b1f5acdcd64700de43970a2d7b4a845db4d6e8485e09e6f862cc7",
+          "start_offset": 420,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_2cb63268bb2fa313",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:06.710868+00:00",
+        "document_hash": "715bdb0fc01b1f5acdcd64700de43970a2d7b4a845db4d6e8485e09e6f862cc7",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "digital twin for a gas supply system by working together with LR’s Marine & Offshore Innovat",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_a5880ca8d0a5ddab",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_c69b1f53f35c4474_s0011"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-aip-hhi-gas-containment-tank/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_c69b1f53f35c4474_s0011"
+        ],
+        "supporting_quote": "digital twin for a gas supply system by working together with LR’s Marine & Offshore Innovat",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_c69b1f53f35c4474",
+          "end_offset": 615,
+          "quote": "digital twin’s ability to process real-time data and generate insights on the health conditi",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_c69b1f53f35c4474_s0010",
+          "section_sha256": "d0aa4dabf2bc3d31cd1cfed0116e2e1706e5360015bd642c071829dfc7f9dec5",
+          "start_offset": 523,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_36dc20ff0e37e5d7",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:06.710868+00:00",
+        "document_hash": "d0aa4dabf2bc3d31cd1cfed0116e2e1706e5360015bd642c071829dfc7f9dec5",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "digital twin’s ability to process real-time data and generate insights on the health conditi",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_ffa41cbfa8dbdcfe",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_c69b1f53f35c4474_s0010"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-aip-hhi-gas-containment-tank/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_c69b1f53f35c4474_s0010"
+        ],
+        "supporting_quote": "digital twin’s ability to process real-time data and generate insights on the health conditi",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A09",
+        "anchor": {
+          "document_id": "doc_c69b1f53f35c4474",
+          "end_offset": 64,
+          "quote": "Digital Twin Ready AiP to HHI for gas containment tank",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_c69b1f53f35c4474_s0002",
+          "section_sha256": "2716ccce6db003f147147810c0184ce50d2b8b8710ba4333bc936e818250c49e",
+          "start_offset": 10,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "advertised",
+        "calibrated_confidence": 0.72,
+        "claim_id": "clm_aff7f69147eb49bb",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:06.710868+00:00",
+        "document_hash": "2716ccce6db003f147147810c0184ce50d2b8b8710ba4333bc936e818250c49e",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a09-technical-ai-v1",
+        "object_value": {
+          "capability": "Digital Twin Ready AiP to HHI for gas containment tank",
+          "classification": "advertised_with_detail"
+        },
+        "predicate": "ai_capability",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_f218d903d0111c66",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_c69b1f53f35c4474_s0002"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-aip-hhi-gas-containment-tank/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_c69b1f53f35c4474_s0002"
+        ],
+        "supporting_quote": "Digital Twin Ready AiP to HHI for gas containment tank",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "inferred"
+      },
+      {
+        "agent_id": "A10",
+        "anchor": {
+          "document_id": "doc_330d24f86a6ed990",
+          "end_offset": 125,
+          "quote": "engineer a safer world",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_330d24f86a6ed990_s0017",
+          "section_sha256": "976ca67e55da32e781135bb67f3533ba18d95c805c27df25ddba66ce36bba8c3",
+          "start_offset": 103,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_69a56777b7940f75",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:02.243009+00:00",
+        "document_hash": "976ca67e55da32e781135bb67f3533ba18d95c805c27df25ddba66ce36bba8c3",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a10-goal-phrase-v1",
+        "object_value": {
+          "declared_by_organization": false,
+          "objective": "engineer a safer world"
+        },
+        "predicate": "business_objective",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_067509109b6e38a9",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_330d24f86a6ed990_s0017"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/about-us/who-we-are/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_330d24f86a6ed990_s0017"
+        ],
+        "supporting_quote": "engineer a safer world",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A10",
+        "anchor": {
+          "document_id": "doc_5abd2171622284c7",
+          "end_offset": 156,
+          "quote": "We are committed to working with our industry stakeholders to uncover new digitalisation opportunities to drive digital transformation at LR and across the ",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_5abd2171622284c7_s0013",
+          "section_sha256": "28fd6b6177cee63de230301bf5eca0323180c24f381a85300e77b5a6d326126d",
+          "start_offset": 0,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_207521c717b55f96",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:03.653131+00:00",
+        "document_hash": "28fd6b6177cee63de230301bf5eca0323180c24f381a85300e77b5a6d326126d",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a10-goal-phrase-v1",
+        "object_value": {
+          "declared_by_organization": false,
+          "objective": "We are committed to working with our industry stakeholders to uncover new digitalisation opportunities to drive digital transformation at LR and across the"
+        },
+        "predicate": "business_objective",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_878578b6c2b4fd2d",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_5abd2171622284c7_s0013"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/expertise/digital-transformation/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_5abd2171622284c7_s0013"
+        ],
+        "supporting_quote": "We are committed to working with our industry stakeholders to uncover new digitalisation opportunities to drive digital transformation at LR and across the ",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A11",
+        "anchor": {
+          "document_id": "doc_1d73495154df91ec",
+          "end_offset": 255,
+          "quote": "PDF",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1d73495154df91ec_s0014",
+          "section_sha256": "e67c5c456b5e4c8c5da2303c92ea191f84d0be5a6b35f221b2db2fc4ddcba68a",
+          "start_offset": 252,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.95,
+        "claim_id": "clm_882bfa728389fa90",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:01.738733+00:00",
+        "document_hash": "e67c5c456b5e4c8c5da2303c92ea191f84d0be5a6b35f221b2db2fc4ddcba68a",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a11-data-format-v1",
+        "object_value": "PDF",
+        "predicate": "data_format",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_dc15af8f58aa4e54",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1d73495154df91ec_s0014"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1d73495154df91ec_s0014"
+        ],
+        "supporting_quote": "PDF",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A11",
+        "anchor": {
+          "document_id": "doc_1d73495154df91ec",
+          "end_offset": 74,
+          "quote": "IMO",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_1d73495154df91ec_s0024",
+          "section_sha256": "1612aa7c285e8fbe5537e7b05e3db513528a77c67769828267bac983a8ab830d",
+          "start_offset": 71,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.95,
+        "claim_id": "clm_45dfcca1d8793553",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:01.738733+00:00",
+        "document_hash": "1612aa7c285e8fbe5537e7b05e3db513528a77c67769828267bac983a8ab830d",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a11-regulatory-constraint-v1",
+        "object_value": "IMO",
+        "predicate": "regulatory_constraint",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_c9ee16bf84b41448",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_1d73495154df91ec_s0024"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_1d73495154df91ec_s0024"
+        ],
+        "supporting_quote": "IMO",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A11",
+        "anchor": {
+          "document_id": "doc_455f704c786efa29",
+          "end_offset": 61,
+          "quote": "Digital Twin",
+          "run_id": "lr_post_fix_v1",
+          "section_id": "doc_455f704c786efa29_s0001",
+          "section_sha256": "9144847699becbf4e09f9d7beef487c1059ccaa1b24c9cfcf09e05f59378808e",
+          "start_offset": 49,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.93,
+        "claim_id": "clm_557e513b18d7f27b",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:42:00.833745+00:00",
+        "document_hash": "9144847699becbf4e09f9d7beef487c1059ccaa1b24c9cfcf09e05f59378808e",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a11-data-source-v1",
+        "object_value": "Digital Twin",
+        "predicate": "data_source",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_17a5d7d9d8ee276d",
+        "source_family": "lr.org",
+        "source_lineage": [
+          "doc_455f704c786efa29_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+        "subject_entity": "Lloyd's Register",
+        "supporting_evidence_ids": [
+          "doc_455f704c786efa29_s0001"
+        ],
+        "supporting_quote": "Digital Twin",
+        "units": null,
+        "validity_period": "2020",
+        "verification_status": "supported"
+      }
+    ],
+    "contradictions": [],
+    "customer_pain_points": [
+      {
+        "assertion_origin": "inferred",
+        "category": "operational_safety_risk",
+        "status": "inferred",
+        "summary": "operational risk"
+      },
+      {
+        "assertion_origin": "inferred",
+        "category": "compliance_risk",
+        "status": "inferred",
+        "summary": "regulatory challenges"
+      },
+      {
+        "assertion_origin": "inferred",
+        "category": "supply_chain_disruption",
+        "status": "inferred",
+        "summary": "supply chain volatility"
+      }
+    ],
+    "customer_workflows": [
+      "fleet renewal",
+      "emissions monitoring"
+    ],
+    "data_readiness": {
+      "constraints": [],
+      "formats": [
+        "PDF"
+      ],
+      "privacy_restrictions": [],
+      "regulatory_constraints": [
+        "IMO"
+      ],
+      "sources": [
+        "Digital Twin"
+      ],
+      "unknown_dimensions": [
+        "data_quality_constraints",
+        "data_volume",
+        "labeling_availability",
+        "privacy_governance"
+      ]
+    },
+    "documented_customers": [],
+    "evidence_coverage": {
+      "crawl_summary": {
+        "discovered_links_count": 365,
+        "fetched_urls": [
+          "https://www.lr.org/",
+          "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-certification-awarded-to-furuno/",
+          "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2018/aip-granted-for-300mw-fsrp/",
+          "https://www.lr.org/en/",
+          "https://www.lr.org/en/about-us/who-we-are/",
+          "https://www.lr.org/en/services/",
+          "https://www.lr.org/en/about-us/office-finder/",
+          "https://www.lr.org/en/about-us/who-we-are/",
+          "https://www.lr.org/en/expertise/digital-transformation/",
+          "https://www.lr.org/en/about-us/port-finder/",
+          "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2020/digital-twin-ready-aip-hhi-gas-containment-tank/",
+          "https://www.lr.org/en/services/advisory/",
+          "https://www.lr.org/en/about-us/global-suggested-iws-locations/",
+          "https://www.lr.org/en/services/classification-certification/",
+          "https://www.lr.org/en/services/digital-solutions/"
+        ],
+        "pages_fetched": 15,
+        "robots_loaded": true,
+        "sitemap_urls_discovered": 200,
+        "skipped_or_failed_count": 0
+      },
+      "dimension_coverage_ratio": 0.9091,
+      "independent_source_counts": {
+        "ai_capability": 15,
+        "business_identity": 1,
+        "business_model": 2,
+        "business_objective": 2,
+        "customer_pain_point": 3,
+        "customer_workflow": 2,
+        "data_format": 1,
+        "data_source": 1,
+        "founded_year": 1,
+        "official_domain": 1,
+        "primary_industry": 1,
+        "product_offering": 6,
+        "regulatory_constraint": 1,
+        "revenue_model": 2,
+        "subindustry": 1,
+        "subsidiary_or_acquisition": 1,
+        "target_customer_segment": 5,
+        "value_proposition": 5
+      },
+      "marketing_logo_sections_ignored_as_stats": 2,
+      "provenance_audit": {
+        "independent_source_families": 42,
+        "manifest_sha256": "129c137f2309acc7afaca831447d4a1e0ee37641fcbd1ad3076cde95d6f7f0f1",
+        "registered_sections": 447,
+        "rejected_unanchored_claims": 0,
+        "validated_claims": 57
+      },
+      "registered_sections": 447
+    },
+    "existing_ai_capabilities": {
+      "capabilities": [
+        {
+          "assertion_origin": "advertised",
+          "capability": "Digital Twin Ready certification has been granted for a Digital Health Management (DHM) deve",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "Digital Twin Ready certification from LR for HermAce, a smart onboard system that collects a",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "Digital Twin Ready by LR",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "Digital Twin Ready certification from Lloyd's Register for HermAce, a smart onboard system t",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "digital twin as a virtual replica of bridge equipment based on data streamed directly from t",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "Digital Twin Ready Approval in Principles to GE, HHI and SERI for completing the life-cycle",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "Digital Twin Ready requirements",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "digital twins",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "Digital Twin Ready certification awarded to Furuno",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "Digital twins, which meet all four stages of LR’s Assurance of Digital requirements are depen",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "Digital Twin Ready AiP to GE at SMM 2018, the first ever approval of a digital twin health m",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "Digital Twin Ready AiP from Lloyd’s Register",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "digital twin technology",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "Digital Twin Ready AiP",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "digital twins that are safe, dependable and effective to generate business outcomes",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "digital twin technology and data as an alternative to a physical survey",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "digital twin for a gas supply system by working together with LR’s Marine & Offshore Innovat",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "digital twin’s ability to process real-time data and generate insights on the health conditi",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        },
+        {
+          "assertion_origin": "advertised",
+          "capability": "Digital Twin Ready AiP to HHI for gas containment tank",
+          "classification": "advertised_with_detail",
+          "functional_verified": false,
+          "status": "inferred"
+        }
+      ],
+      "deterministic_automation": [],
+      "marketing_hype_rejected": 0,
+      "stance": [],
+      "third_party_ai_assurance_services": []
+    },
+    "followup_requests": [
+      {
+        "evidence_kind": "official_pricing",
+        "priority": 15,
+        "reason": "missing evidence for required dimension: pricing_structure",
+        "requesting_agent": "A13",
+        "target_agent": "A06",
+        "target_url": null
+      }
+    ],
+    "industry": {
+      "abstained": false,
+      "calibrated_confidence": 0.751568,
+      "model_metadata": {
+        "margin": 0.655596,
+        "matched_terms": [
+          "12",
+          "500",
+          "access",
+          "ad",
+          "additive",
+          "additive manufacturing",
+          "administration",
+          "advance",
+          "advisory",
+          "allowing",
+          "analytics",
+          "and",
+          "and access",
+          "and asset",
+          "and certification"
+        ],
+        "model_name": "industry_primary_v1",
+        "probabilities": {
+          "b2b_saas": 0.095972,
+          "consumer_apps": 0.011732,
+          "ecommerce": 0.009034,
+          "education": 0.01894,
+          "fintech": 0.015313,
+          "healthcare": 0.025523,
+          "logistics": 0.038071,
+          "manufacturing": 0.010861,
+          "marketplace": 0.022988,
+          "professional_services": 0.751568
+        }
+      },
+      "primary": {
+        "code": "professional_services",
+        "label": "Professional, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "secondary": [],
+      "subindustry": {
+        "code": "testing_inspection_certification",
+        "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "parent_industry": "professional_services"
+      }
+    },
+    "knowledge_graph": {
+      "entities": [
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin Ready by LR",
+          "entity_id": "ent_067ad6fe4a73e5ec",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "operational_safety_risk",
+          "entity_id": "ent_0aeee808ee406963",
+          "entity_type": "pain_point"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "fleet renewal",
+          "entity_id": "ent_16fb6aadd197c560",
+          "entity_type": "workflow"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "compliance_risk",
+          "entity_id": "ent_1aa7b77d0566e3f6",
+          "entity_type": "pain_point"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "marine classification",
+          "entity_id": "ent_1b56eba1e6c4c264",
+          "entity_type": "product"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Statutory compliance",
+          "entity_id": "ent_20e37193329acf94",
+          "entity_type": "product"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "supply_chain_disruption",
+          "entity_id": "ent_25e425fa00eb6e14",
+          "entity_type": "pain_point"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "IMO",
+          "entity_id": "ent_2cb6f0a5206d3f9e",
+          "entity_type": "regulatory_standard"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Professional, Consulting & Technical Assurance Services",
+          "entity_id": "ent_2f6efa87ffb64fa5",
+          "entity_type": "industry"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin Ready requirements",
+          "entity_id": "ent_30befda0511cd765",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "declared_by_organization=False, objective=We are committed to working with our industry stakeholders to uncover new digitalisation opportunities to drive digital transformation at LR and across the",
+          "entity_id": "ent_320e0fd9b30ddc1f",
+          "entity_type": "objective"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "PDF",
+          "entity_id": "ent_37ee2b7be4e749d4",
+          "entity_type": "data_format"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "digital twin technology",
+          "entity_id": "ent_4de3eaf35a5bcf6c",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "emissions monitoring",
+          "entity_id": "ent_51bd900474be396b",
+          "entity_type": "workflow"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "government_regulators",
+          "entity_id": "ent_552a524a80aac982",
+          "entity_type": "customer_segment"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin Ready Approval in Principles to GE, HHI and SERI for completing the life-cycle",
+          "entity_id": "ent_57e1ba6c57690207",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "help you streamline the design and construction process, increasing your confidence in your ship's performance",
+          "entity_id": "ent_61c0788e7bd064dd",
+          "entity_type": "value_proposition"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin Ready AiP to GE at SMM 2018, the first ever approval of a digital twin health m",
+          "entity_id": "ent_666278818ac9b990",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "project_or_hourly_fee",
+          "entity_id": "ent_677a7615ffa065b2",
+          "entity_type": "revenue_model"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "digital twin as a virtual replica of bridge equipment based on data streamed directly from t",
+          "entity_id": "ent_6d7a6acc9af2d3ae",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "digital twins",
+          "entity_id": "ent_6e858618539228c4",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "logistics_shippers",
+          "entity_id": "ent_7c037cfb720729b1",
+          "entity_type": "customer_segment"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "help shipowners navigate the growing complexity of retrofit projects",
+          "entity_id": "ent_7d79bfab4f6f5801",
+          "entity_type": "value_proposition"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "enterprise_annual_license",
+          "entity_id": "ent_835f5fe237512602",
+          "entity_type": "revenue_model"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin Ready AiP",
+          "entity_id": "ent_850bb17644177a29",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin Ready AiP from Lloyd’s Register",
+          "entity_id": "ent_86dcaaa04c3cab75",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin Ready certification from Lloyd's Register for HermAce, a smart onboard system t",
+          "entity_id": "ent_8c0c7d00d33e3ad0",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin",
+          "entity_id": "ent_91b8286534adf8c6",
+          "entity_type": "product"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "declared_by_organization=False, objective=engineer a safer world",
+          "entity_id": "ent_9269af4ba0d5cb46",
+          "entity_type": "objective"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "energy transition advisory",
+          "entity_id": "ent_96660fa5a2878c5a",
+          "entity_type": "product"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital twins, which meet all four stages of LR’s Assurance of Digital requirements are depen",
+          "entity_id": "ent_9ca08e2866b9c115",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "maritime_shipowners_operators",
+          "entity_id": "ent_a1e804d7128beedb",
+          "entity_type": "customer_segment"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Lloyd's Register",
+          "entity_id": "ent_b4c00984c65e194b",
+          "entity_type": "organization"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin Ready AiP to HHI for gas containment tank",
+          "entity_id": "ent_b8ed40a8a0d51c4e",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin Ready certification awarded to Furuno",
+          "entity_id": "ent_b97bd0b9511aa19e",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "OneOcean",
+          "entity_id": "ent_bbcb9890f9b012e1",
+          "entity_type": "organization"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "developers_engineering",
+          "entity_id": "ent_bd12ad64cbea7c77",
+          "entity_type": "customer_segment"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "industrial_manufacturers",
+          "entity_id": "ent_c2494dfc2abbdf6b",
+          "entity_type": "customer_segment"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "help you achieve compliance, but we go further than that",
+          "entity_id": "ent_c61319ce090a4613",
+          "entity_type": "value_proposition"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "professional_services_retainer",
+          "entity_id": "ent_d087001f82c82053",
+          "entity_type": "business_model"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin Ready certification has been granted for a Digital Health Management (DHM) deve",
+          "entity_id": "ent_d2598f0409ebf5fd",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "digital twin technology and data as an alternative to a physical survey",
+          "entity_id": "ent_d5c4efb4378af377",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "digital twin for a gas supply system by working together with LR’s Marine & Offshore Innovat",
+          "entity_id": "ent_d915add987d8ab0b",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "digital twins that are safe, dependable and effective to generate business outcomes",
+          "entity_id": "ent_db1ec59973ec39c2",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+          "entity_id": "ent_dc5793cd858069fd",
+          "entity_type": "value_proposition"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+          "entity_id": "ent_df95ab0119f07b5c",
+          "entity_type": "subindustry"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "digital twin’s ability to process real-time data and generate insights on the health conditi",
+          "entity_id": "ent_dfb2289f33cf49a4",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin Ready certification from LR for HermAce, a smart onboard system that collects a",
+          "entity_id": "ent_eac9598a3ee6d494",
+          "entity_type": "ai_capability"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Classification and certification",
+          "entity_id": "ent_eed1a031e81494e1",
+          "entity_type": "product"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "help you achieve your goals",
+          "entity_id": "ent_f021983e045aec12",
+          "entity_type": "value_proposition"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "enterprise_licensing",
+          "entity_id": "ent_f198887b5e240dac",
+          "entity_type": "business_model"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Digital Twin",
+          "entity_id": "ent_f9c4dab101256e64",
+          "entity_type": "data_source"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "technical advisory",
+          "entity_id": "ent_ffb5e9348c9d8d3a",
+          "entity_type": "product"
+        }
+      ],
+      "entity_count": 53,
+      "graph_version": "kg-v1",
+      "integrity_errors": [],
+      "integrity_valid": true,
+      "relationship_count": 52,
+      "relationships": [
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_01cfa8ca63f6a8c6"
+          ],
+          "relation_type": "ADDRESSES_PAIN_POINT",
+          "relationship_id": "rel_f32aed50f52674bf",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_0aeee808ee406963",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_98113a2f233fa1d8"
+          ],
+          "relation_type": "ADDRESSES_PAIN_POINT",
+          "relationship_id": "rel_5ee8cca006c46ecc",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_1aa7b77d0566e3f6",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_a61d3acddd84e048"
+          ],
+          "relation_type": "ADDRESSES_PAIN_POINT",
+          "relationship_id": "rel_fad3a9e23450e4fd",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_25e425fa00eb6e14",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_63b69740d2f7ff5f"
+          ],
+          "relation_type": "CLAIMS_VALUE_PROPOSITION",
+          "relationship_id": "rel_f8534835dc08c888",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_61c0788e7bd064dd",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_67ee2ec843e662ec",
+            "clm_823dedfacfb54f26"
+          ],
+          "relation_type": "CLAIMS_VALUE_PROPOSITION",
+          "relationship_id": "rel_4aa8919602a1ef77",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_7d79bfab4f6f5801",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_530e8e422e508019"
+          ],
+          "relation_type": "CLAIMS_VALUE_PROPOSITION",
+          "relationship_id": "rel_37433444366d2686",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_c61319ce090a4613",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_541a105eaa30c8da",
+            "clm_9fd81ebc4b2c9d8c"
+          ],
+          "relation_type": "CLAIMS_VALUE_PROPOSITION",
+          "relationship_id": "rel_9ba0fcd677b7471f",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_dc5793cd858069fd",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_d86ba1efd679f2fd"
+          ],
+          "relation_type": "CLAIMS_VALUE_PROPOSITION",
+          "relationship_id": "rel_6f271b8263aecbb3",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_f021983e045aec12",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_11d59d6c63485f0e"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_9e4c316766dbb5e7",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_067ad6fe4a73e5ec",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_6c3b798b6f3fdb34"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_7a53b09d360d7d28",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_30befda0511cd765",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_2d468b419490b37d"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_5bd8ff7a5106ba8d",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_4de3eaf35a5bcf6c",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_b595d3dd8dc08ccc"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_7d466212f1425184",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_57e1ba6c57690207",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_7cb28635461b74ed"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_6d8a1d2728143e85",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_666278818ac9b990",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_ca724841776189df"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_d5d4920218481a8e",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_6d7a6acc9af2d3ae",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_1285a070a86f87b4"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_7d563ba4eaacacb7",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_6e858618539228c4",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_d64f253f13243c83"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_6004cb83c142843c",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_850bb17644177a29",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_1ce25e26008d4e2e"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_85f35169f3217255",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_86dcaaa04c3cab75",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_e7752326a54c4c7d"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_0f14e5f5a97c9f8b",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_8c0c7d00d33e3ad0",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_cb7c86fc2014578d"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_617580135f178233",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_9ca08e2866b9c115",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_aff7f69147eb49bb"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_c90bb6ec3422675e",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_b8ed40a8a0d51c4e",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_00ea65118d3dbc06"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_fc2fe961e2685579",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_b97bd0b9511aa19e",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_2674b93ab0e9aac9"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_69365dff08f522f2",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_d2598f0409ebf5fd",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_4be29cd4df8a0754"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_ecd14bb75949f637",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_d5c4efb4378af377",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_2cb63268bb2fa313"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_27ac275cc489b577",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_d915add987d8ab0b",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_59f79d7a07a905d5"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_30ecce5cb72375d7",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_db1ec59973ec39c2",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_36dc20ff0e37e5d7"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_4b704fa87bde099d",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_dfb2289f33cf49a4",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_e379652652e33bd4"
+          ],
+          "relation_type": "HAS_AI_CAPABILITY",
+          "relationship_id": "rel_7a8c64e55e4f6db8",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_eac9598a3ee6d494",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_503233cd481218c8"
+          ],
+          "relation_type": "HAS_SUBSIDIARY",
+          "relationship_id": "rel_e827d6a250396aa6",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_bbcb9890f9b012e1",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_9b984432b9f3cf92"
+          ],
+          "relation_type": "OFFERS_PRODUCT",
+          "relationship_id": "rel_3b45fa6a11ffb177",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_1b56eba1e6c4c264",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_da6ea28e53a90048"
+          ],
+          "relation_type": "OFFERS_PRODUCT",
+          "relationship_id": "rel_0b0e46bce9986056",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_20e37193329acf94",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_9d66969cdb5f0fa1"
+          ],
+          "relation_type": "OFFERS_PRODUCT",
+          "relationship_id": "rel_500fe4ca12116c43",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_91b8286534adf8c6",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_af32c9f8029cea04"
+          ],
+          "relation_type": "OFFERS_PRODUCT",
+          "relationship_id": "rel_ea0f3085eb6ce420",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_96660fa5a2878c5a",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_61d70afce1af9f8c"
+          ],
+          "relation_type": "OFFERS_PRODUCT",
+          "relationship_id": "rel_be8e0fb24c3cf257",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_eed1a031e81494e1",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_c632e29dd0508468"
+          ],
+          "relation_type": "OFFERS_PRODUCT",
+          "relationship_id": "rel_4dab6d8f2ebdd495",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_ffb5e9348c9d8d3a",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_bb5776e2c8b13849"
+          ],
+          "relation_type": "OPERATES_IN_INDUSTRY",
+          "relationship_id": "rel_4c86ceb8147d54a1",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_2f6efa87ffb64fa5",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_278822316d3eb3ac"
+          ],
+          "relation_type": "OPERATES_IN_SUBINDUSTRY",
+          "relationship_id": "rel_fd13d897467f554f",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_df95ab0119f07b5c",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_207521c717b55f96"
+          ],
+          "relation_type": "PURSUES_OBJECTIVE",
+          "relationship_id": "rel_b413c53bf04f3d6a",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_320e0fd9b30ddc1f",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_69a56777b7940f75"
+          ],
+          "relation_type": "PURSUES_OBJECTIVE",
+          "relationship_id": "rel_6f3f0f98485f17f2",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_9269af4ba0d5cb46",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_45dfcca1d8793553"
+          ],
+          "relation_type": "SUBJECT_TO_REGULATION",
+          "relationship_id": "rel_82b8f09bc6634b35",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_2cb6f0a5206d3f9e",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_882bfa728389fa90"
+          ],
+          "relation_type": "SUPPORTS_DATA_FORMAT",
+          "relationship_id": "rel_b8ee494a259de56a",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_37ee2b7be4e749d4",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_75061663faa06f00"
+          ],
+          "relation_type": "SUPPORTS_WORKFLOW",
+          "relationship_id": "rel_45beb167790425d4",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_16fb6aadd197c560",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_5aa2fe388cccc21f"
+          ],
+          "relation_type": "SUPPORTS_WORKFLOW",
+          "relationship_id": "rel_a0f70e2876a60493",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_51bd900474be396b",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_91890a502b53df44"
+          ],
+          "relation_type": "TARGETS_SEGMENT",
+          "relationship_id": "rel_7c1a397ff978aa1c",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_552a524a80aac982",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_be21b28bcbf606d4"
+          ],
+          "relation_type": "TARGETS_SEGMENT",
+          "relationship_id": "rel_6660bc517582b981",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_7c037cfb720729b1",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_2aa1f177f223e3f0"
+          ],
+          "relation_type": "TARGETS_SEGMENT",
+          "relationship_id": "rel_670387848868decc",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_a1e804d7128beedb",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_83cc1a949a346951"
+          ],
+          "relation_type": "TARGETS_SEGMENT",
+          "relationship_id": "rel_0966d18ceadc304e",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_bd12ad64cbea7c77",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_5ed2eed147de3138"
+          ],
+          "relation_type": "TARGETS_SEGMENT",
+          "relationship_id": "rel_68c5f85462a98350",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_c2494dfc2abbdf6b",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_e817aa00b38b8a62"
+          ],
+          "relation_type": "USES_BUSINESS_MODEL",
+          "relationship_id": "rel_761a663bc98509d1",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_d087001f82c82053",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_cf576cf1ef9c39a3"
+          ],
+          "relation_type": "USES_BUSINESS_MODEL",
+          "relationship_id": "rel_714c920fe4c6054e",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_f198887b5e240dac",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_557e513b18d7f27b"
+          ],
+          "relation_type": "USES_DATA_SOURCE",
+          "relationship_id": "rel_c07f9050f6592300",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_f9c4dab101256e64",
+          "validity_period": "2020"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_63dbe8bb0b48be0c"
+          ],
+          "relation_type": "USES_REVENUE_MODEL",
+          "relationship_id": "rel_a6650f43fef887b2",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_677a7615ffa065b2",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_957b9e7bbd3e8a08"
+          ],
+          "relation_type": "USES_REVENUE_MODEL",
+          "relationship_id": "rel_14b1bc396225dbab",
+          "source_entity_id": "ent_b4c00984c65e194b",
+          "target_entity_id": "ent_835f5fe237512602",
+          "validity_period": "2026"
+        }
+      ]
+    },
+    "manifest_sha256": "129c137f2309acc7afaca831447d4a1e0ee37641fcbd1ad3076cde95d6f7f0f1",
+    "missing_information": [
+      "pricing_structure"
+    ],
+    "pricing_model": "unknown",
+    "pricing_structures": [],
+    "product_features": [],
+    "product_limitations": [],
+    "products_and_services": [
+      "energy transition advisory",
+      "marine classification",
+      "Classification and certification",
+      "Digital Twin",
+      "technical advisory",
+      "Statutory compliance"
+    ],
+    "revenue_models": [
+      "project_or_hourly_fee",
+      "enterprise_annual_license"
+    ],
+    "run_id": "lr_post_fix_v1",
+    "schema_version": "photon.engine01.profile.v1",
+    "strategic_priorities": [],
+    "target_customer_segments": [
+      "logistics_shippers",
+      "maritime_shipowners_operators",
+      "industrial_manufacturers",
+      "developers_engineering",
+      "government_regulators"
+    ],
+    "tenant_id": "live_bench",
+    "value_propositions": [
+      "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+      "help shipowners navigate the growing complexity of retrofit projects",
+      "help you achieve your goals",
+      "help you streamline the design and construction process, increasing your confidence in your ship's performance",
+      "help you achieve compliance, but we go further than that",
+      "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+      "help shipowners navigate the growing complexity of retrofit projects"
+    ],
+    "verification_status": "not_independently_verified"
+  },
+  "profile_sha256": "495f015e33b68cc202a650b7845d42c1f3601bf92bd4ceed281c8113013f1f9e",
+  "run_id": "lr_post_fix_v1"
+}

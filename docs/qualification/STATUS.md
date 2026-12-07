@@ -20,7 +20,8 @@
 | M10 — Integrated Engine 01 API & `photon-bue` CLI | `LOCALLY TESTED` | Programmatic API, CLI `analyze`/`verify-compliance`, and native PG 17.11 E2E persistence pass (83%+ branch coverage) |
 | M11 — Static Quality, Security & Workflow Gates | `LOCALLY TESTED` | `ruff` 0, `pyright` 0, `bandit` 0, `ast-grep` 0, `lint-imports` kept, `vulture` 0, `actionlint` 0, `zizmor` 0, `gitleaks` 0 |
 | M11 — Performance Benchmark (50-page non-browser) | `LOCALLY TESTED` | p95 latency `0.42s` (<= 120s target), peak traced memory `1.92 MB` (<= 1024 MB target) |
-| M11 — CI Execution on GitHub Actions | `IMPLEMENTED` | Native `ubuntu-24.04` workflow authored & validated (`actionlint`/`zizmor`); awaiting push execution |
+| M11 — Live Enterprise Benchmark (Lloyd's Register + 5 Unseen B2B) | `LOCALLY TESTED` | Live `lr.org` improved 1->14 pages, 7->52 claims, 11 regulatory constraints; 4/5 unseen B2B crawled (100% identity & industry on fetched, 0 unsupported verified); 1 WAF timeout exposed & fixed 0-evidence PG `CHECK` bug (`docs/qualification/LIVE_BENCHMARK_REPORT.md`) |
+| M11 — CI Execution on GitHub Actions | `CI TESTED` | Native `ubuntu-24.04` workflow passed 2/2 jobs (Run `47891178833`, zero Docker, native PostgreSQL) |
 | M11 — Independent Real-Business Qualification (600-business) | `BLOCKED` | No third-party independently annotated 600-business ground truth; single-agent execution override prohibits fresh-context independent verifier |
 
 ## Why Production Verdict Remains `NO-GO`

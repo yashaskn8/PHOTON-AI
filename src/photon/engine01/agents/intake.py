@@ -25,8 +25,22 @@ from photon.engine01.runtime.base_agent import (
 from photon.engine01.security.url_guard import is_authorized_domain, normalize_domain
 
 _LEGAL_ENTITY_RE = re.compile(
-    r"\b([A-Z][A-Za-z0-9&.\- ]{1,48}\s+(?:Inc\.|LLC|Ltd\.|Corp\.|Corporation|GmbH|PLC|Limited))\b"
+    r"\b([A-Z][A-Za-z0-9&'.\- ]{1,48}\s+(?:Inc\.|LLC|Ltd\.|Limited|Corp\.|Corporation|GmbH|PLC|S\.A\.|AG|B\.V\.|Group\s+Limited))\b"
 )
+_PARENT_ORG_RE = re.compile(
+    r"\b(?:(?:wholly\s+)?owned\s+by|(?:is\s+)?a\s+subsidiary\s+of|sole\s+shareholder\s+(?:is\s+)?|"
+    r"parent\s+(?:company|organization|organisation|charity|group),?\s+|parentOrganization:\s*)"
+    r"(?:the\s+)?([A-Z][A-Za-z0-9&'.\- ]{2,55}?)(?:,|\.|;|\s+a\s+|\s+an\s+|\s+which\b|\s+that\b|\s+and\s+|$)"
+)
+_SUBSIDIARY_RE = re.compile(
+    r"\b(?:acquired|acquisition\s+of|subOrganization:\s*|subsidiaries?\s+include)\s+"
+    r"(?:the\s+)?([A-Z][A-Za-z0-9&'.\- ]{2,45}?)(?:,|\.|;|\s+in\s+20\d{2}|\s+to\s+|\s+which\b|\s+a\s+|$)"
+)
+_DIVESTMENT_RE = re.compile(
+    r"\b(?:divested|divestment\s+of|sale\s+of|sold\s+(?:its\s+)?(?:100%\s+of\s+)?|spun\s+off)\s+"
+    r"([A-Z][A-Za-z0-9&'.\- ]{2,55}?)\s+(?:to|as|into|division)\b"
+)
+_FOUNDED_RE = re.compile(r"\b(?:founded|established)\s+in\s+(1[6-9]\d{2}|20[0-2]\d)\b", re.IGNORECASE)
 
 
 class A01BusinessDiscoveryAgent(ProductionAgent):
@@ -106,6 +120,9 @@ class A01BusinessDiscoveryAgent(ProductionAgent):
 
         claims: list[EvidenceClaim] = []
         legal_names: set[str] = set()
+        seen_parents: set[str] = set()
+        seen_subs: set[str] = set()
+        seen_divested: set[str] = set()
         expected_lower = ctx.business_input.business_name.lower().strip()
         identity_anchored = False
 
@@ -152,6 +169,101 @@ class A01BusinessDiscoveryAgent(ProductionAgent):
                         )
                     )
                     identity_anchored = True
+
+            # Corporate ownership / parent organization
+            for m in _PARENT_ORG_RE.finditer(text):
+                parent = m.group(1).strip(" ,.;:")
+                if (
+                    len(parent) >= 3
+                    and parent.lower() != expected_lower
+                    and parent.lower() not in seen_parents
+                ):
+                    seen_parents.add(parent.lower())
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="parent_organization",
+                            object_value=parent,
+                            start=m.start(),
+                            end=m.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED,
+                            calibrated_confidence=0.90,
+                            inference_rule_id="a01-parent-org-v1",
+                        )
+                    )
+
+            # Subsidiaries and acquisitions
+            for m in _SUBSIDIARY_RE.finditer(text):
+                sub = m.group(1).strip(" ,.;:")
+                if (
+                    len(sub) >= 3
+                    and sub.lower() != expected_lower
+                    and sub.lower() not in seen_subs
+                    and sub.lower() not in seen_divested
+                ):
+                    seen_subs.add(sub.lower())
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="subsidiary_or_acquisition",
+                            object_value=sub,
+                            start=m.start(),
+                            end=m.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED,
+                            calibrated_confidence=0.88,
+                            inference_rule_id="a01-subsidiary-v1",
+                        )
+                    )
+
+            # Historical divestments (explicitly separated from active subsidiaries)
+            for m in _DIVESTMENT_RE.finditer(text):
+                div = m.group(1).strip(" ,.;:")
+                if len(div) >= 3 and div.lower() not in seen_divested:
+                    seen_divested.add(div.lower())
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="divested_entity",
+                            object_value=div,
+                            start=m.start(),
+                            end=m.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED,
+                            calibrated_confidence=0.90,
+                            inference_rule_id="a01-divestment-v1",
+                        )
+                    )
+
+            # Founding year — only attribute to target business if not referring to a separate parent/foundation/subsidiary
+            if (fm := _FOUNDED_RE.search(text)) and not any(c.predicate == "founded_year" for c in claims):
+                prefix_window = text[max(0, fm.start() - 60) : fm.start()].lower()
+                other_entity_hint = any(
+                    tok in prefix_window for tok in ("foundation", "subsidiary", "charity", "acquired")
+                )
+                if not other_entity_hint:
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="founded_year",
+                            object_value=fm.group(1),
+                            start=fm.start(),
+                            end=fm.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED,
+                            calibrated_confidence=0.95,
+                            inference_rule_id="a01-founded-year-v1",
+                        )
+                    )
 
         # Detect ambiguous identity if distinct legal entities appear with no name overlap
         base_token = expected_lower.split()[0] if expected_lower else ""

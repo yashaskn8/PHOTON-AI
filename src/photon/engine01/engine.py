@@ -241,13 +241,14 @@ class BusinessUnderstandingEngine:
         business_input.validate()
 
         discovered_links: list[str] = []
+        crawl_summary: dict[str, Any] = {}
         if pre_registered_evidence is not None:
             records = list(pre_registered_evidence)
         else:
             records, discovered_links = self._collect_input_evidence(
                 business_input, validity_period=validity_period, retrieved_at=retrieved_at
             )
-            # Optional live acquisition ONLY when explicitly authorized and configured
+            # Autonomous multi-page acquisition ONLY when explicitly authorized and configured
             if (
                 not self._config.offline_only
                 and self._config.allow_live_acquisition
@@ -266,28 +267,46 @@ class BusinessUnderstandingEngine:
                     )
                 )
                 active_fetcher = fetcher or RestrictedFetcher(self._config, auth_domains)
-                page = await active_fetcher.fetch_url(business_input.official_website)
-                extracted = extract_html_document(
-                    business_input.tenant_id,
-                    business_input.run_id,
-                    page.final_url,
-                    page.origin,
-                    page.body,
+                crawl = await active_fetcher.crawl_authorized_site(
+                    business_input.official_website,
+                    max_pages=self._config.budget.max_pages,
                 )
-                discovered_links = sorted(set(discovered_links) | set(extracted.discovered_links))
-                for sec in extracted.sections:
-                    records.append(
-                        RegisteredEvidence(
-                            section=sec,
-                            subject=business_input.business_name,
-                            validity_period=validity_period,
-                            source_family=normalize_domain(page.final_url) or "official_website",
-                            source_url=page.final_url,
-                            source_type=page.content_type,
-                            retrieved_at=page.retrieved_at,
-                            published_at=extracted.published_at,
-                        )
+                crawl_summary = {
+                    "pages_fetched": len(crawl.pages),
+                    "robots_loaded": crawl.robots_loaded,
+                    "sitemap_urls_discovered": crawl.sitemap_urls_discovered,
+                    "discovered_links_count": len(crawl.discovered_links),
+                    "skipped_or_failed_count": len(crawl.skipped_or_failed),
+                    "fetched_urls": [p.final_url for p in crawl.pages],
+                }
+                discovered_links = sorted(set(discovered_links) | set(crawl.discovered_links))
+                seen_section_ids: set[str] = {r.section.section_id for r in records}
+                for page in crawl.pages:
+                    extracted = extract_html_document(
+                        business_input.tenant_id,
+                        business_input.run_id,
+                        page.final_url,
+                        page.origin,
+                        page.body,
                     )
+                    discovered_links = sorted(set(discovered_links) | set(extracted.discovered_links))
+                    page_period = extracted.inferred_validity_period or validity_period
+                    for sec in extracted.sections:
+                        if sec.section_id in seen_section_ids:
+                            continue
+                        seen_section_ids.add(sec.section_id)
+                        records.append(
+                            RegisteredEvidence(
+                                section=sec,
+                                subject=business_input.business_name,
+                                validity_period=page_period,
+                                source_family=normalize_domain(page.final_url) or "official_website",
+                                source_url=page.final_url,
+                                source_type=page.content_type,
+                                retrieved_at=page.retrieved_at,
+                                published_at=extracted.published_at,
+                            )
+                        )
 
         # Register immutable manifest (fails closed on digest/tenant/identity mismatch)
         manifest = EvidenceManifest.register(
@@ -372,6 +391,7 @@ class BusinessUnderstandingEngine:
             manifest=manifest,
             emissions=coord_result.emissions,
             audit_events=coord_result.audit_events,
+            crawl_summary=crawl_summary,
         )
         profile_sha = sha256_text(canonical_json(profile))
 
@@ -388,7 +408,7 @@ class BusinessUnderstandingEngine:
                 list(a14.entities if a14 else ()),
                 list(a14.relationships if a14 else ()),
                 profile,
-                str(a13.metadata.get("overall_status") if a13 else "insufficient_evidence"),
+                str((a13.metadata.get("overall_status") if a13 else None) or "insufficient_evidence"),
                 list(a13.abstentions if a13 else ()),
                 int(a13.metadata.get("downgraded_count", 0) if a13 else 0),
             )
@@ -408,6 +428,7 @@ class BusinessUnderstandingEngine:
         manifest: EvidenceManifest,
         emissions: dict[str, AgentEmission],
         audit_events: tuple[dict[str, Any], ...],
+        crawl_summary: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         a01 = emissions.get("t_a01")
         a04 = emissions.get("t_a04")
@@ -424,11 +445,13 @@ class BusinessUnderstandingEngine:
         def _claims_for(pred: str) -> list[EvidenceClaim]:
             return [c for c in claims if c.predicate == pred]
 
-        # Primary & subindustry
+        # Primary, secondary & subindustry
         ind_claims = _claims_for("primary_industry")
+        sec_ind_claims = _claims_for("secondary_industry")
         sub_claims = _claims_for("subindustry")
         industry_block: dict[str, Any] = {
             "primary": ind_claims[0].object_value if ind_claims else "unknown",
+            "secondary": [c.object_value for c in sec_ind_claims],
             "subindustry": sub_claims[0].object_value if sub_claims else "unknown",
             "calibrated_confidence": ind_claims[0].calibrated_confidence if ind_claims else None,
             "abstained": not bool(ind_claims),
@@ -454,6 +477,16 @@ class BusinessUnderstandingEngine:
                 "resolved_identities": [c.object_value for c in _claims_for("business_identity")]
                 or ["unknown"],
                 "official_domains": (a01.metadata.get("official_domains", []) if a01 else []),
+                "founded_year": (
+                    _claims_for("founded_year")[0].object_value if _claims_for("founded_year") else None
+                ),
+                "corporate_structure": {
+                    "parent_organizations": [c.object_value for c in _claims_for("parent_organization")],
+                    "subsidiaries_and_acquisitions": [
+                        c.object_value for c in _claims_for("subsidiary_or_acquisition")
+                    ],
+                    "divested_entities": [c.object_value for c in _claims_for("divested_entity")],
+                },
                 "ambiguous": bool(a01.metadata.get("ambiguous_identity", False) if a01 else True),
                 "coverage_limitations": (a01.metadata.get("coverage_limitations", []) if a01 else []),
             },
@@ -475,6 +508,11 @@ class BusinessUnderstandingEngine:
                 }
                 for c in _claims_for("advertised_price")
             ],
+            "pricing_model": (
+                _claims_for("pricing_model")[0].object_value
+                if _claims_for("pricing_model")
+                else ("published_unit_pricing" if _claims_for("advertised_price") else "unknown")
+            ),
             "product_limitations": [c.object_value for c in _claims_for("product_limitation")]
             + [
                 f"offline_access={c.object_value}"
@@ -506,6 +544,9 @@ class BusinessUnderstandingEngine:
                     }
                     for c in _claims_for("ai_capability")
                 ],
+                "third_party_ai_assurance_services": [
+                    c.object_value for c in _claims_for("third_party_ai_assurance")
+                ],
                 "deterministic_automation": [
                     c.object_value for c in _claims_for("deterministic_automation")
                 ],
@@ -534,6 +575,7 @@ class BusinessUnderstandingEngine:
                 "formats": [c.object_value for c in _claims_for("data_format")],
                 "constraints": [c.object_value for c in _claims_for("data_constraint")],
                 "privacy_restrictions": [c.object_value for c in _claims_for("privacy_restriction")],
+                "regulatory_constraints": [c.object_value for c in _claims_for("regulatory_constraint")],
                 "unknown_dimensions": (
                     a11.metadata.get("unknown_readiness_dimensions", []) if a11 else []
                 ),
@@ -547,6 +589,7 @@ class BusinessUnderstandingEngine:
                     a13.metadata.get("independent_source_counts", {}) if a13 else {}
                 ),
                 "provenance_audit": a12.metadata if a12 else {},
+                "crawl_summary": crawl_summary or {},
                 "marketing_logo_sections_ignored_as_stats": int(
                     a07.metadata.get("marketing_logo_sections_ignored_as_stats", 0) if a07 else 0
                 ),

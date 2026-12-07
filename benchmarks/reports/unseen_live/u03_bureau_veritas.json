@@ -1,0 +1,1058 @@
+{
+  "business_name": "Bureau Veritas",
+  "elapsed_seconds": 4.596,
+  "error": null,
+  "executed_order": [
+    "t_a01",
+    "t_a02",
+    "t_a03",
+    "t_a04",
+    "t_a05",
+    "t_a06",
+    "t_a07",
+    "t_a08",
+    "t_a09",
+    "t_a10",
+    "t_a11",
+    "t_a12",
+    "t_a13",
+    "t_a14"
+  ],
+  "failed_tasks": [],
+  "manifest_sha256": "bf0671c83c20e31c1541214935e69b9184394751baec004d0eaac1ab444ed407",
+  "official_website": "https://group.bureauveritas.com/",
+  "peak_traced_memory_mb": 3.031,
+  "postgresql_evidence": {
+    "agent_events": 98,
+    "claims_persisted": 13,
+    "kg_edges_persisted": 11,
+    "kg_entities_persisted": 12,
+    "pg_version": "PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+    "profiles_persisted": 1,
+    "run_state": "completed",
+    "sections_persisted": 143,
+    "sources_persisted": 10,
+    "tasks_succeeded": 14
+  },
+  "profile": {
+    "agent_execution_summary": {
+      "agents_executed": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ],
+      "audit_event_count": 98
+    },
+    "business_identity": {
+      "ambiguous": false,
+      "corporate_structure": {
+        "divested_entities": [],
+        "parent_organizations": [],
+        "subsidiaries_and_acquisitions": []
+      },
+      "coverage_limitations": [
+        "official_pricing",
+        "official_docs",
+        "public_registry"
+      ],
+      "founded_year": null,
+      "official_domains": [
+        "group.bureauveritas.com"
+      ],
+      "requested_name": "Bureau Veritas",
+      "resolved_identities": [
+        "Bureau Veritas"
+      ]
+    },
+    "business_models": [
+      "professional_services_retainer"
+    ],
+    "business_objectives": [
+      {
+        "assertion_origin": "documented",
+        "declared_by_organization": false,
+        "objective": "we are committed to tackling the world’s most pressing challenges from all sectors of the economy",
+        "validity_period": "2026"
+      }
+    ],
+    "calibrated_confidence": {
+      "mean_claim_confidence": 0.9035,
+      "scored_claim_count": 13
+    },
+    "claims": [
+      {
+        "agent_id": "A01",
+        "anchor": {
+          "document_id": "doc_2a64135fd23a8000",
+          "end_offset": 120,
+          "quote": "Meta description: Strong leadership underlies of our governance and our success. Bureau Veritas SA is incorporated under",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_2a64135fd23a8000_s0001",
+          "section_sha256": "7689081304175879340c339be028375e962c62b050a7fc7d0452d31952fd8c3c",
+          "start_offset": 0,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "observed",
+        "calibrated_confidence": 0.98,
+        "claim_id": "clm_99c2e1dbb934849a",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:33.588554+00:00",
+        "document_hash": "7689081304175879340c339be028375e962c62b050a7fc7d0452d31952fd8c3c",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a01-domain-match-v1",
+        "object_value": "group.bureauveritas.com",
+        "predicate": "official_domain",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_41d6db955eb3b90b",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_2a64135fd23a8000_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/about-us/our-governance",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_2a64135fd23a8000_s0001"
+        ],
+        "supporting_quote": "Meta description: Strong leadership underlies of our governance and our success. Bureau Veritas SA is incorporated under",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A01",
+        "anchor": {
+          "document_id": "doc_2a64135fd23a8000",
+          "end_offset": 95,
+          "quote": "Bureau Veritas",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_2a64135fd23a8000_s0001",
+          "section_sha256": "7689081304175879340c339be028375e962c62b050a7fc7d0452d31952fd8c3c",
+          "start_offset": 81,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.96,
+        "claim_id": "clm_a107f0c088350418",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:33.588554+00:00",
+        "document_hash": "7689081304175879340c339be028375e962c62b050a7fc7d0452d31952fd8c3c",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a01-identity-exact-v1",
+        "object_value": "Bureau Veritas",
+        "predicate": "business_identity",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_41d6db955eb3b90b",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_2a64135fd23a8000_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/about-us/our-governance",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_2a64135fd23a8000_s0001"
+        ],
+        "supporting_quote": "Bureau Veritas",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A04",
+        "anchor": {
+          "document_id": "doc_31b17ed5814db6f9",
+          "end_offset": 169,
+          "quote": "assets. With more than 1,600 offices and laboratories around the globe, we offer technical expertise within reach.",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_31b17ed5814db6f9_s0001",
+          "section_sha256": "88961de626b1d431058413ba9cefb3e7006e97f1f71075b87011c12385dfd46e",
+          "start_offset": 55,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.831975,
+        "claim_id": "clm_a01d2a5eaf932712",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:33.137962+00:00",
+        "document_hash": "88961de626b1d431058413ba9cefb3e7006e97f1f71075b87011c12385dfd46e",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "industry_primary_v1@6ee0a544",
+        "object_value": {
+          "code": "professional_services",
+          "label": "Professional, Consulting & Technical Assurance Services",
+          "naics_code": "541611"
+        },
+        "predicate": "primary_industry",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_21a1625d564b9b82",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_31b17ed5814db6f9_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/about-us/global-presence",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_31b17ed5814db6f9_s0001"
+        ],
+        "supporting_quote": "assets. With more than 1,600 offices and laboratories around the globe, we offer technical expertise within reach.",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A04",
+        "anchor": {
+          "document_id": "doc_a9a6ad036b85c892",
+          "end_offset": 191,
+          "quote": "Strategy Committee Julie Avrane was appointed as Director of the Company on June 25, 2021. Julie Avrane is a former Seni",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_a9a6ad036b85c892_s0007",
+          "section_sha256": "1ca667c62b69bf403ce278d720be5de01616351aecc1115179b34caafd1e226d",
+          "start_offset": 71,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "inferred",
+        "calibrated_confidence": 0.8237,
+        "claim_id": "clm_10d486d569f45693",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:33.596556+00:00",
+        "document_hash": "1ca667c62b69bf403ce278d720be5de01616351aecc1115179b34caafd1e226d",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a04-subindustry-hierarchy-v1",
+        "object_value": {
+          "code": "management_consulting",
+          "label": "Strategy & Management Consulting",
+          "parent_industry": "professional_services"
+        },
+        "predicate": "subindustry",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_69784cb797a98eeb",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_a9a6ad036b85c892_s0007"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/about-us/governance",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_a9a6ad036b85c892_s0007"
+        ],
+        "supporting_quote": "Strategy Committee Julie Avrane was appointed as Director of the Company on June 25, 2021. Julie Avrane is a former Seni",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A05",
+        "anchor": {
+          "document_id": "doc_cd7f93ef3acf9244",
+          "end_offset": 76,
+          "quote": "inspection and certification",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_cd7f93ef3acf9244_s0001",
+          "section_sha256": "78eb3d961c3488ff655a7e4d4fa99bfd7cfb094d6ff418721b4f584b96f58bac",
+          "start_offset": 48,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.9,
+        "claim_id": "clm_d165fb4603c612b3",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:33.129454+00:00",
+        "document_hash": "78eb3d961c3488ff655a7e4d4fa99bfd7cfb094d6ff418721b4f584b96f58bac",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a05-bm-from-revenue-v1",
+        "object_value": "professional_services_retainer",
+        "predicate": "business_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_71c41144a2079545",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_cd7f93ef3acf9244_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/about-us/expertise",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_cd7f93ef3acf9244_s0001"
+        ],
+        "supporting_quote": "inspection and certification",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A05",
+        "anchor": {
+          "document_id": "doc_cd7f93ef3acf9244",
+          "end_offset": 76,
+          "quote": "inspection and certification",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_cd7f93ef3acf9244_s0001",
+          "section_sha256": "78eb3d961c3488ff655a7e4d4fa99bfd7cfb094d6ff418721b4f584b96f58bac",
+          "start_offset": 48,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.94,
+        "claim_id": "clm_e9c91eea849a9e0c",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:33.129454+00:00",
+        "document_hash": "78eb3d961c3488ff655a7e4d4fa99bfd7cfb094d6ff418721b4f584b96f58bac",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a05-revenue-pattern-v1",
+        "object_value": "project_or_hourly_fee",
+        "predicate": "revenue_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "billing_period": "project_or_hourly_fee"
+        },
+        "snapshot_id": "snap_71c41144a2079545",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_cd7f93ef3acf9244_s0001"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/about-us/expertise",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_cd7f93ef3acf9244_s0001"
+        ],
+        "supporting_quote": "inspection and certification",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A06",
+        "anchor": {
+          "document_id": "doc_f918b5c374d0f3a3",
+          "end_offset": 39,
+          "quote": "contact us",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_f918b5c374d0f3a3_s0014",
+          "section_sha256": "cfd5c21d730059953a21cc97e90944805c5f926e2c7b3d874ef4c65197240143",
+          "start_offset": 29,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "observed",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_63a5bce85d83e3a1",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:31.618822+00:00",
+        "document_hash": "cfd5c21d730059953a21cc97e90944805c5f926e2c7b3d874ef4c65197240143",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a06-custom-enterprise-pricing-v1",
+        "object_value": "undisclosed_custom_enterprise",
+        "predicate": "pricing_model",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_7d8ad7d610766bdb",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_f918b5c374d0f3a3_s0014"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/news-mipim-2017",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_f918b5c374d0f3a3_s0014"
+        ],
+        "supporting_quote": "contact us",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_a9a6ad036b85c892",
+          "end_offset": 387,
+          "quote": "public sector",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_a9a6ad036b85c892_s0013",
+          "section_sha256": "d11b38d756585373ad6a12e6096cce50bd5ec22971ec6b4fa4d83cabb6fb6220",
+          "start_offset": 374,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.91,
+        "claim_id": "clm_d35be226df1940fc",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:33.596556+00:00",
+        "document_hash": "d11b38d756585373ad6a12e6096cce50bd5ec22971ec6b4fa4d83cabb6fb6220",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-segment-v1",
+        "object_value": "government_regulators",
+        "predicate": "target_customer_segment",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "segment": "government_regulators"
+        },
+        "snapshot_id": "snap_81c27d5efa0137ac",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_a9a6ad036b85c892_s0013"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/about-us/governance",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_a9a6ad036b85c892_s0013"
+        ],
+        "supporting_quote": "public sector",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_a9a6ad036b85c892",
+          "end_offset": 890,
+          "quote": "bank",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_a9a6ad036b85c892_s0005",
+          "section_sha256": "9cb29f9ec521889a11fffa7b921e0579fb65aec88b89c49e53138322d1547c95",
+          "start_offset": 886,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.91,
+        "claim_id": "clm_d92980e2f244e639",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:33.596556+00:00",
+        "document_hash": "9cb29f9ec521889a11fffa7b921e0579fb65aec88b89c49e53138322d1547c95",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-segment-v1",
+        "object_value": "financial_institutions",
+        "predicate": "target_customer_segment",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "segment": "financial_institutions"
+        },
+        "snapshot_id": "snap_414cf4c8aabcd14d",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_a9a6ad036b85c892_s0005"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/about-us/governance",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_a9a6ad036b85c892_s0005"
+        ],
+        "supporting_quote": "bank",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_cd7f93ef3acf9244",
+          "end_offset": 309,
+          "quote": "manufacturer",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_cd7f93ef3acf9244_s0013",
+          "section_sha256": "2698bc323c7edbdb8e48f559cce26ad3f9370a090c14d775daf7900bd9528185",
+          "start_offset": 297,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.91,
+        "claim_id": "clm_747d81a7e7375791",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:33.129454+00:00",
+        "document_hash": "2698bc323c7edbdb8e48f559cce26ad3f9370a090c14d775daf7900bd9528185",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-segment-v1",
+        "object_value": "industrial_manufacturers",
+        "predicate": "target_customer_segment",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "segment": "industrial_manufacturers"
+        },
+        "snapshot_id": "snap_2cad255fa7970aaa",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_cd7f93ef3acf9244_s0013"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/about-us/expertise",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_cd7f93ef3acf9244_s0013"
+        ],
+        "supporting_quote": "manufacturer",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A07",
+        "anchor": {
+          "document_id": "doc_cf8fa00d4206304e",
+          "end_offset": 23,
+          "quote": "Utilities",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_cf8fa00d4206304e_s0008",
+          "section_sha256": "605669cc9903f6406cefc8011bf2e815b51360280e9b8d0d19636e9881216ec2",
+          "start_offset": 14,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.91,
+        "claim_id": "clm_96d62ed4a4613457",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:31.610820+00:00",
+        "document_hash": "605669cc9903f6406cefc8011bf2e815b51360280e9b8d0d19636e9881216ec2",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a07-segment-v1",
+        "object_value": "energy_utilities",
+        "predicate": "target_customer_segment",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {
+          "segment": "energy_utilities"
+        },
+        "snapshot_id": "snap_af9caf07a95ea0f7",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_cf8fa00d4206304e_s0008"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_cf8fa00d4206304e_s0008"
+        ],
+        "supporting_quote": "Utilities",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A10",
+        "anchor": {
+          "document_id": "doc_cac8ecb2cf015ef6",
+          "end_offset": 143,
+          "quote": "we are committed to tackling the world’s most pressing challenges from all sectors of the economy",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_cac8ecb2cf015ef6_s0008",
+          "section_sha256": "866b1d69d50f5c382eb5a82e36356f0a7d1bf414ff777cf844b7c2ac5f76a5b0",
+          "start_offset": 46,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.86,
+        "claim_id": "clm_22b515fcafbddbde",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:33.584554+00:00",
+        "document_hash": "866b1d69d50f5c382eb5a82e36356f0a7d1bf414ff777cf844b7c2ac5f76a5b0",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a10-goal-phrase-v1",
+        "object_value": {
+          "declared_by_organization": false,
+          "objective": "we are committed to tackling the world’s most pressing challenges from all sectors of the economy"
+        },
+        "predicate": "business_objective",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_2774b23efb8eb702",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_cac8ecb2cf015ef6_s0008"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/about-us/shaping-better-world",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_cac8ecb2cf015ef6_s0008"
+        ],
+        "supporting_quote": "we are committed to tackling the world’s most pressing challenges from all sectors of the economy",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      },
+      {
+        "agent_id": "A11",
+        "anchor": {
+          "document_id": "doc_cac8ecb2cf015ef6",
+          "end_offset": 55,
+          "quote": "PDF",
+          "run_id": "unseen_u03_bureau_veritas",
+          "section_id": "doc_cac8ecb2cf015ef6_s0009",
+          "section_sha256": "1a8240ba4fc8df6b31109bf3aadd17e2ccde5adb0b7c26d1fe4e5af5536d5cea",
+          "start_offset": 52,
+          "tenant_id": "live_bench"
+        },
+        "assertion_origin": "documented",
+        "calibrated_confidence": 0.95,
+        "claim_id": "clm_b1af4ce5e541a95c",
+        "currency": null,
+        "discovered_at": "2026-12-07T18:45:33.584554+00:00",
+        "document_hash": "1a8240ba4fc8df6b31109bf3aadd17e2ccde5adb0b7c26d1fe4e5af5536d5cea",
+        "extractor_version": "photon-bue-0.1.0",
+        "functional_verified": false,
+        "inference_rule_id": "a11-data-format-v1",
+        "object_value": "PDF",
+        "predicate": "data_format",
+        "published_at": null,
+        "refuting_evidence_ids": [],
+        "scope": {},
+        "snapshot_id": "snap_8d79d1e210e7d116",
+        "source_family": "group.bureauveritas.com",
+        "source_lineage": [
+          "doc_cac8ecb2cf015ef6_s0009"
+        ],
+        "source_reliability": "medium",
+        "source_type": "text/html",
+        "source_url": "https://group.bureauveritas.com/about-us/shaping-better-world",
+        "subject_entity": "Bureau Veritas",
+        "supporting_evidence_ids": [
+          "doc_cac8ecb2cf015ef6_s0009"
+        ],
+        "supporting_quote": "PDF",
+        "units": null,
+        "validity_period": "2026",
+        "verification_status": "supported"
+      }
+    ],
+    "contradictions": [],
+    "customer_pain_points": [],
+    "customer_workflows": [],
+    "data_readiness": {
+      "constraints": [],
+      "formats": [
+        "PDF"
+      ],
+      "privacy_restrictions": [],
+      "regulatory_constraints": [],
+      "sources": [],
+      "unknown_dimensions": [
+        "data_quality_constraints",
+        "data_sources",
+        "data_volume",
+        "labeling_availability",
+        "privacy_governance"
+      ]
+    },
+    "documented_customers": [],
+    "evidence_coverage": {
+      "crawl_summary": {
+        "discovered_links_count": 436,
+        "fetched_urls": [
+          "https://group.bureauveritas.com/",
+          "https://group.bureauveritas.com/marine-offshore-business-review-2016-published-bureau-veritas",
+          "https://group.bureauveritas.com/news-mipim-2017",
+          "https://group.bureauveritas.com/about-us/cert",
+          "https://group.bureauveritas.com/about-us/expertise",
+          "https://group.bureauveritas.com/about-us/global-presence",
+          "https://group.bureauveritas.com/about-us/governance",
+          "https://group.bureauveritas.com/about-us/our-governance",
+          "https://group.bureauveritas.com/about-us/shaping-better-world",
+          "https://group.bureauveritas.com/about-us/shaping-better-world-0"
+        ],
+        "pages_fetched": 10,
+        "robots_loaded": true,
+        "sitemap_urls_discovered": 200,
+        "skipped_or_failed_count": 0
+      },
+      "dimension_coverage_ratio": 0.7273,
+      "independent_source_counts": {
+        "business_identity": 1,
+        "business_model": 1,
+        "business_objective": 1,
+        "data_format": 1,
+        "official_domain": 1,
+        "pricing_model": 1,
+        "primary_industry": 1,
+        "revenue_model": 1,
+        "subindustry": 1,
+        "target_customer_segment": 4
+      },
+      "marketing_logo_sections_ignored_as_stats": 0,
+      "provenance_audit": {
+        "independent_source_families": 11,
+        "manifest_sha256": "bf0671c83c20e31c1541214935e69b9184394751baec004d0eaac1ab444ed407",
+        "registered_sections": 143,
+        "rejected_unanchored_claims": 0,
+        "validated_claims": 13
+      },
+      "registered_sections": 143
+    },
+    "existing_ai_capabilities": {
+      "capabilities": [],
+      "deterministic_automation": [],
+      "marketing_hype_rejected": 3,
+      "stance": [],
+      "third_party_ai_assurance_services": []
+    },
+    "followup_requests": [
+      {
+        "evidence_kind": "official_docs",
+        "priority": 20,
+        "reason": "missing evidence for required dimension: products_and_services",
+        "requesting_agent": "A13",
+        "target_agent": "A06",
+        "target_url": null
+      },
+      {
+        "evidence_kind": "official_docs",
+        "priority": 25,
+        "reason": "missing evidence for required dimension: existing_ai_capabilities",
+        "requesting_agent": "A13",
+        "target_agent": "A09",
+        "target_url": null
+      }
+    ],
+    "industry": {
+      "abstained": false,
+      "calibrated_confidence": 0.831975,
+      "model_metadata": {
+        "margin": 0.795938,
+        "matched_terms": [
+          "10",
+          "12",
+          "500",
+          "access",
+          "advisory",
+          "aerospace",
+          "allowing",
+          "and",
+          "and certification",
+          "and safety",
+          "and social",
+          "asset",
+          "assets",
+          "audit",
+          "automotive"
+        ],
+        "model_name": "industry_primary_v1",
+        "probabilities": {
+          "b2b_saas": 0.036037,
+          "consumer_apps": 0.011155,
+          "ecommerce": 0.007054,
+          "education": 0.016025,
+          "fintech": 0.015466,
+          "healthcare": 0.019335,
+          "logistics": 0.021518,
+          "manufacturing": 0.019185,
+          "marketplace": 0.02225,
+          "professional_services": 0.831975
+        }
+      },
+      "primary": {
+        "code": "professional_services",
+        "label": "Professional, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "secondary": [],
+      "subindustry": {
+        "code": "management_consulting",
+        "label": "Strategy & Management Consulting",
+        "parent_industry": "professional_services"
+      }
+    },
+    "knowledge_graph": {
+      "entities": [
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Professional, Consulting & Technical Assurance Services",
+          "entity_id": "ent_2f6efa87ffb64fa5",
+          "entity_type": "industry"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "PDF",
+          "entity_id": "ent_37ee2b7be4e749d4",
+          "entity_type": "data_format"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "government_regulators",
+          "entity_id": "ent_552a524a80aac982",
+          "entity_type": "customer_segment"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "project_or_hourly_fee",
+          "entity_id": "ent_677a7615ffa065b2",
+          "entity_type": "revenue_model"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Strategy & Management Consulting",
+          "entity_id": "ent_76e647dc5baf0b43",
+          "entity_type": "subindustry"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "undisclosed_custom_enterprise",
+          "entity_id": "ent_788c0f2bdbf04cdc",
+          "entity_type": "pricing_model"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "energy_utilities",
+          "entity_id": "ent_a917bf9621b59c20",
+          "entity_type": "customer_segment"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "financial_institutions",
+          "entity_id": "ent_a9ee8e45939b1cbc",
+          "entity_type": "customer_segment"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "Bureau Veritas",
+          "entity_id": "ent_b1e55156024ea9c5",
+          "entity_type": "organization"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "declared_by_organization=False, objective=we are committed to tackling the world’s most pressing challenges from all sectors of the economy",
+          "entity_id": "ent_b56ca1d0ac5b8c53",
+          "entity_type": "objective"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "industrial_manufacturers",
+          "entity_id": "ent_c2494dfc2abbdf6b",
+          "entity_type": "customer_segment"
+        },
+        {
+          "aliases": [],
+          "attributes": {},
+          "canonical_name": "professional_services_retainer",
+          "entity_id": "ent_d087001f82c82053",
+          "entity_type": "business_model"
+        }
+      ],
+      "entity_count": 12,
+      "graph_version": "kg-v1",
+      "integrity_errors": [],
+      "integrity_valid": true,
+      "relationship_count": 11,
+      "relationships": [
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_63a5bce85d83e3a1"
+          ],
+          "relation_type": "HAS_PRICING_MODEL",
+          "relationship_id": "rel_0af6e3a376b9fad5",
+          "source_entity_id": "ent_b1e55156024ea9c5",
+          "target_entity_id": "ent_788c0f2bdbf04cdc",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_a01d2a5eaf932712"
+          ],
+          "relation_type": "OPERATES_IN_INDUSTRY",
+          "relationship_id": "rel_c55591eb4e6b361d",
+          "source_entity_id": "ent_b1e55156024ea9c5",
+          "target_entity_id": "ent_2f6efa87ffb64fa5",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_10d486d569f45693"
+          ],
+          "relation_type": "OPERATES_IN_SUBINDUSTRY",
+          "relationship_id": "rel_594eef2380fbc694",
+          "source_entity_id": "ent_b1e55156024ea9c5",
+          "target_entity_id": "ent_76e647dc5baf0b43",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_22b515fcafbddbde"
+          ],
+          "relation_type": "PURSUES_OBJECTIVE",
+          "relationship_id": "rel_2bc0bda5ddffee1f",
+          "source_entity_id": "ent_b1e55156024ea9c5",
+          "target_entity_id": "ent_b56ca1d0ac5b8c53",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_b1af4ce5e541a95c"
+          ],
+          "relation_type": "SUPPORTS_DATA_FORMAT",
+          "relationship_id": "rel_1a3c2e17c6f6b6f1",
+          "source_entity_id": "ent_b1e55156024ea9c5",
+          "target_entity_id": "ent_37ee2b7be4e749d4",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_d35be226df1940fc"
+          ],
+          "relation_type": "TARGETS_SEGMENT",
+          "relationship_id": "rel_de6b832a23497ab6",
+          "source_entity_id": "ent_b1e55156024ea9c5",
+          "target_entity_id": "ent_552a524a80aac982",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_96d62ed4a4613457"
+          ],
+          "relation_type": "TARGETS_SEGMENT",
+          "relationship_id": "rel_e31d79ee306e8b05",
+          "source_entity_id": "ent_b1e55156024ea9c5",
+          "target_entity_id": "ent_a917bf9621b59c20",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_d92980e2f244e639"
+          ],
+          "relation_type": "TARGETS_SEGMENT",
+          "relationship_id": "rel_fffa90370f9856bf",
+          "source_entity_id": "ent_b1e55156024ea9c5",
+          "target_entity_id": "ent_a9ee8e45939b1cbc",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_747d81a7e7375791"
+          ],
+          "relation_type": "TARGETS_SEGMENT",
+          "relationship_id": "rel_9cfb49bbdbdc18f1",
+          "source_entity_id": "ent_b1e55156024ea9c5",
+          "target_entity_id": "ent_c2494dfc2abbdf6b",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_d165fb4603c612b3"
+          ],
+          "relation_type": "USES_BUSINESS_MODEL",
+          "relationship_id": "rel_d65e442ebaea14f6",
+          "source_entity_id": "ent_b1e55156024ea9c5",
+          "target_entity_id": "ent_d087001f82c82053",
+          "validity_period": "2026"
+        },
+        {
+          "conflicting": false,
+          "evidence_claim_ids": [
+            "clm_e9c91eea849a9e0c"
+          ],
+          "relation_type": "USES_REVENUE_MODEL",
+          "relationship_id": "rel_472063d8a5c7fc7d",
+          "source_entity_id": "ent_b1e55156024ea9c5",
+          "target_entity_id": "ent_677a7615ffa065b2",
+          "validity_period": "2026"
+        }
+      ]
+    },
+    "manifest_sha256": "bf0671c83c20e31c1541214935e69b9184394751baec004d0eaac1ab444ed407",
+    "missing_information": [
+      "products_and_services",
+      "customer_pain_points",
+      "existing_ai_capabilities"
+    ],
+    "pricing_model": "undisclosed_custom_enterprise",
+    "pricing_structures": [],
+    "product_features": [],
+    "product_limitations": [],
+    "products_and_services": [
+      "unknown"
+    ],
+    "revenue_models": [
+      "project_or_hourly_fee"
+    ],
+    "run_id": "unseen_u03_bureau_veritas",
+    "schema_version": "photon.engine01.profile.v1",
+    "strategic_priorities": [],
+    "target_customer_segments": [
+      "government_regulators",
+      "financial_institutions",
+      "industrial_manufacturers",
+      "energy_utilities"
+    ],
+    "tenant_id": "live_bench",
+    "value_propositions": [],
+    "verification_status": "not_independently_verified"
+  },
+  "profile_sha256": "7be3739aeb832e1c85b37ecda5865eb1e7bb9850adc9a1d1bc70e92dfadc209a",
+  "run_id": "unseen_u03_bureau_veritas"
+}

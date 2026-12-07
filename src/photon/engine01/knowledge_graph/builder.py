@@ -21,19 +21,25 @@ _LEGAL_SUFFIX_RE = re.compile(
 )
 
 _PREDICATE_EDGE_SPEC: dict[str, tuple[str, str]] = {
+    "parent_organization": ("OWNED_BY", "organization"),
+    "subsidiary_or_acquisition": ("HAS_SUBSIDIARY", "organization"),
+    "divested_entity": ("DIVESTED_ENTITY", "divested_organization"),
     "primary_industry": ("OPERATES_IN_INDUSTRY", "industry"),
+    "secondary_industry": ("OPERATES_IN_SECONDARY_INDUSTRY", "industry"),
     "subindustry": ("OPERATES_IN_SUBINDUSTRY", "subindustry"),
     "business_model": ("USES_BUSINESS_MODEL", "business_model"),
     "revenue_model": ("USES_REVENUE_MODEL", "revenue_model"),
     "product_offering": ("OFFERS_PRODUCT", "product"),
     "product_feature": ("PROVIDES_FEATURE", "feature"),
     "advertised_price": ("HAS_PRICING_PLAN", "pricing_plan"),
+    "pricing_model": ("HAS_PRICING_MODEL", "pricing_model"),
     "value_proposition": ("CLAIMS_VALUE_PROPOSITION", "value_proposition"),
     "target_customer_segment": ("TARGETS_SEGMENT", "customer_segment"),
     "documented_customer": ("SERVES_CUSTOMER", "customer"),
     "customer_workflow": ("SUPPORTS_WORKFLOW", "workflow"),
     "customer_pain_point": ("ADDRESSES_PAIN_POINT", "pain_point"),
     "ai_capability": ("HAS_AI_CAPABILITY", "ai_capability"),
+    "third_party_ai_assurance": ("OFFERS_AI_ASSURANCE_SERVICE", "ai_assurance_service"),
     "deterministic_automation": ("USES_AUTOMATION", "automation"),
     "business_objective": ("PURSUES_OBJECTIVE", "objective"),
     "strategic_priority": ("PRIORITIZES", "strategic_priority"),
@@ -41,6 +47,7 @@ _PREDICATE_EDGE_SPEC: dict[str, tuple[str, str]] = {
     "data_format": ("SUPPORTS_DATA_FORMAT", "data_format"),
     "data_constraint": ("HAS_DATA_CONSTRAINT", "data_constraint"),
     "privacy_restriction": ("SUBJECT_TO_PRIVACY_RULE", "privacy_restriction"),
+    "regulatory_constraint": ("SUBJECT_TO_REGULATION", "regulatory_standard"),
 }
 
 

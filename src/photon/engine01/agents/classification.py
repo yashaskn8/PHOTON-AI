@@ -68,6 +68,8 @@ _SUBINDUSTRY_TERMS: dict[str, dict[str, tuple[str, ...]]] = {
         "management_consulting": ("management consulting", "strategy", "due diligence", "transformation", "advisory"),
         "legal_accounting": ("law practice", "cpa", "tax advisory", "audit", "litigation", "patents", "regulatory counsel", "accounting"),
         "agency_engineering": ("consultancy", "design agency", "brand strategy", "penetration testing", "custom software", "recruiting agency"),
+        "testing_inspection_certification": ("testing", "inspection", "certification", "classification", "statutory", "iso 9001", "assurance", "conformity", "verification"),
+        "maritime_engineering_assurance": ("maritime", "marine", "classification society", "vessels", "shipbuilding", "offshore", "imo", "iacs", "solas", "marpol", "fleet"),
     },
     "marketplace": {
         "talent_services_marketplace": ("freelance", "contractors", "home services", "plumbers", "booking commission", "escrow"),
@@ -88,7 +90,8 @@ _REVENUE_RULES: tuple[tuple[str, str, re.Pattern[str]], ...] = (
     ("commission_split", "marketplace_commission", re.compile(r"\b(?:\d+(?:\.\d+)?%\s*(?:seller|host|platform|booking|marketplace)\s*(?:commission|fee)|marketplace\s+(?:commission|service\s+fee)|escrow\s+milestone)\b", re.I)),
     ("enterprise_annual_license", "enterprise_licensing", re.compile(r"\b(?:enterprise\s+(?:annual\s+)?licens(?:e|ing)|perpetual\s+license|on[- ]premise\s+license|node[- ]based\s+license)\b", re.I)),
     ("one_time_product_sale", "direct_ecommerce_sales", re.compile(r"\b(?:add\s+to\s+cart|free\s+shipping|direct[- ]to[- ]consumer|online\s+storefront|checkout|30[- ]day\s+returns|wholesale\s+pallet)\b", re.I)),
-    ("project_or_hourly_fee", "professional_services_retainer", re.compile(r"\b(?:monthly\s+retainer|hourly\s+(?:rate|fee)|fixed[- ]scope\s+(?:engagement|delivery)|advisory\s+retainer|billable\s+hours)\b", re.I)),
+    ("project_or_hourly_fee", "professional_services_retainer", re.compile(r"\b(?:monthly\s+retainer|hourly\s+(?:rate|fee)|fixed[- ]scope\s+(?:engagement|delivery)|advisory\s+retainer|billable\s+hours|technical\s+advisory|advisory\s+services|classification\s+and\s+certification|inspection\s+and\s+certification|statutory\s+compliance|certification\s+services|assurance\s+services)\b", re.I)),
+    ("enterprise_annual_license", "enterprise_licensing", re.compile(r"\b(?:enterprise\s+(?:annual\s+)?licens(?:e|ing)|perpetual\s+license|on[- ]premise\s+license|node[- ]based\s+license|fleet\s+management\s+software|enterprise\s+software\s+platform|digital\s+solutions?\s+platform|cloud\s+fleet\s+manager|industrial\s+software)\b", re.I)),
     ("advertising", "advertising_supported", re.compile(r"\b(?:ad[- ]supported|display\s+ads|rewarded\s+video\s+ads|audio\s+advertising)\b", re.I)),
 )
 
@@ -240,6 +243,36 @@ class A04IndustryClassificationAgent(ProductionAgent):
             )
         else:
             abstentions.append("subindustry")
+
+        # Overlapping secondary industries (for multi-sector B2B enterprises)
+        ranked_ind = sorted(pred.probabilities.items(), key=lambda kv: (-kv[1], kv[0]))
+        for sec_code, sec_prob in ranked_ind[1:3]:
+            if sec_prob >= 0.14:
+                sec_info = self._taxonomy["industries"].get(sec_code, {})
+                sec_sub_terms = [
+                    t for terms in _SUBINDUSTRY_TERMS.get(sec_code, {}).values() for t in terms
+                ]
+                sec_anchor = _best_anchor_section(ctx.registered_evidence, sec_sub_terms) or anchor_hit
+                sr, ss, se = sec_anchor
+                claims.append(
+                    build_claim(
+                        sr,
+                        subject_entity=ctx.business_input.business_name,
+                        predicate="secondary_industry",
+                        object_value={
+                            "code": sec_code,
+                            "naics_code": sec_info.get("naics_code", "unknown"),
+                            "label": sec_info.get("label", sec_code),
+                        },
+                        start=ss,
+                        end=se,
+                        agent_id=self.agent_id,
+                        extractor_version=ctx.config.extractor_version,
+                        assertion_origin=AssertionOrigin.INFERRED,
+                        calibrated_confidence=round(sec_prob, 4),
+                        inference_rule_id=f"{self._classifier.model_name}-secondary",
+                    )
+                )
 
         return AgentEmission(
             agent_id=self.agent_id,

@@ -12,12 +12,12 @@
     "business_model_precision": 1.0,
     "business_model_recall": 0.9545,
     "contradiction_f1": 1.0,
-    "expected_calibration_error": 0.031569,
+    "expected_calibration_error": 0.03174,
     "knowledge_graph_integrity_failures": 0,
     "primary_industry_accuracy": 1.0,
     "revenue_model_precision": 0.95,
     "subindustry_f1": 1.0,
-    "total_claims_evaluated": 206,
+    "total_claims_evaluated": 205,
     "unknown_handling_accuracy": 1.0,
     "unsupported_verified_claims": 0
   },
@@ -177,7 +177,7 @@
     },
     {
       "business_name": "Kinetix Industrial Robotics Inc.",
-      "claims": 12,
+      "claims": 11,
       "contradictions": 0,
       "expected_bm": [
         "enterprise_licensing"

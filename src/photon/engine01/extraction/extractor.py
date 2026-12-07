@@ -1,4 +1,4 @@
-"""Structure-preserving HTML, JSON-LD, table, card, and plain-text extractor."""
+"""Structure-preserving HTML, JSON-LD (@graph-aware), table, card, temporal & plain-text extractor."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ import json
 import re
 from dataclasses import dataclass, field
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 from lxml import html as lxml_html
 
@@ -14,8 +14,15 @@ from photon.engine01.contracts import EvidenceSection, SourceOrigin, sha256_text
 from photon.engine01.security.sanitizer import sanitize_external_text
 
 _WS_RE = re.compile(r"\s+")
-_SKIP_TAGS = frozenset({"script", "style", "noscript", "svg", "template", "iframe"})
-_CARD_HINTS = ("pricing", "plan", "tier", "card", "product", "feature", "testimonial", "customer")
+_SKIP_TAGS = frozenset({"script", "style", "noscript", "svg", "template", "iframe", "nav", "footer"})
+_CARD_HINTS = ("pricing", "plan", "tier", "card", "product", "feature", "testimonial", "customer", "service")
+_YEAR_IN_URL_RE = re.compile(r"/(20[0-2]\d)/")
+_ISO_YEAR_RE = re.compile(r"\b(20[0-2]\d)(?:-\d{2}-\d{2})?\b")
+_NAV_NOISE_RE = re.compile(
+    r"^(?:skip to|accept all|cookie|privacy policy|terms of use|sign in|log in|"
+    r"menu|search|close|back to top|read more|learn more|view all)$",
+    re.IGNORECASE,
+)
 
 
 @dataclass(frozen=True)
@@ -26,6 +33,7 @@ class ExtractedDocument:
     raw_sha256: str
     title: str | None
     published_at: str | None
+    inferred_validity_period: str | None
     metadata: dict[str, Any]
     json_ld: tuple[dict[str, Any], ...]
     discovered_links: tuple[str, ...]
@@ -48,6 +56,34 @@ def _safe_parse_html(raw_html: str) -> lxml_html.HtmlElement:
     return lxml_html.fromstring(raw_html, parser=parser)
 
 
+def _flatten_json_ld(obj: Any) -> list[dict[str, Any]]:
+    """Recursively unwrap JSON-LD @graph lists into flat dict objects."""
+    items: list[dict[str, Any]] = []
+    if isinstance(obj, dict):
+        if isinstance(obj.get("@graph"), list):
+            for child in obj["@graph"]:
+                items.extend(_flatten_json_ld(child))
+        else:
+            items.append(obj)
+    elif isinstance(obj, list):
+        for elem in obj:
+            items.extend(_flatten_json_ld(elem))
+    return items
+
+
+def _infer_validity_period(source_url: str, published_at: str | None) -> str | None:
+    """Infer historical validity year for dated news/press/articles without overwriting evergreen pages."""
+    path = urlparse(source_url).path.lower()
+    if m := _YEAR_IN_URL_RE.search(path):
+        return m.group(1)
+    is_dated_article = any(
+        tok in path for tok in ("/news", "/press", "/article", "/blog", "/announcement", "/release", "/insights")
+    )
+    if is_dated_article and published_at and (m := _ISO_YEAR_RE.search(published_at)):
+        return m.group(1)
+    return None
+
+
 def extract_html_document(
     tenant_id: str,
     run_id: str,
@@ -57,7 +93,7 @@ def extract_html_document(
     *,
     document_id: str | None = None,
 ) -> ExtractedDocument:
-    """Parse HTML safely preserving headings, tables, lists, cards, JSON-LD, and source offsets."""
+    """Parse HTML safely preserving headings, tables, cards, JSON-LD @graph, temporal hints, and offsets."""
     cleaned_html = sanitize_external_text(raw_html)
     raw_sha = sha256_text(cleaned_html)
     doc_id = document_id or stable_id("doc", source_url, raw_sha)
@@ -71,6 +107,7 @@ def extract_html_document(
             raw_sha256=raw_sha,
             title=None,
             published_at=None,
+            inferred_validity_period=None,
             metadata={},
             json_ld=(),
             discovered_links=(),
@@ -90,10 +127,18 @@ def extract_html_document(
         content = _norm_text(m.get("content") or "")
         if key and content:
             meta[key] = content
-            if key in ("article:published_time", "datepublished", "publish_date", "date"):
+            if key in ("article:published_time", "datepublished", "publish_date", "date", "og:updated_time"):
                 published_at = published_at or content
 
-    # JSON-LD structured data (stdlib json only)
+    # <time datetime="..."> fallback
+    if not published_at:
+        for t_el in tree.xpath("//time[@datetime]"):
+            dt_val = _norm_text(t_el.get("datetime") or "")
+            if dt_val:
+                published_at = dt_val
+                break
+
+    # JSON-LD structured data (stdlib json only, @graph-aware)
     json_ld_items: list[dict[str, Any]] = []
     for script in tree.xpath("//script[@type='application/ld+json']"):
         payload = (script.text or "").strip()
@@ -101,16 +146,15 @@ def extract_html_document(
             continue
         try:
             parsed = json.loads(payload)
-            if isinstance(parsed, dict):
-                json_ld_items.append(parsed)
-                if not published_at and isinstance(parsed.get("datePublished"), str):
-                    published_at = parsed["datePublished"]
-            elif isinstance(parsed, list):
-                json_ld_items.extend(x for x in parsed if isinstance(x, dict))
+            flattened = _flatten_json_ld(parsed)
+            json_ld_items.extend(flattened)
+            for item in flattened:
+                if not published_at and isinstance(item.get("datePublished"), str):
+                    published_at = item["datePublished"]
         except json.JSONDecodeError:
             warnings.append("malformed_json_ld")
 
-    # Discover internal/external links before stripping chrome
+    # Discover links across full document (including nav/footer for A02 prioritization)
     links: list[str] = []
     seen_links: set[str] = set()
     for a in tree.xpath("//a[@href]"):
@@ -131,7 +175,7 @@ def extract_html_document(
     def _add_section(text: str, sec_type: str, extra_meta: dict[str, Any] | None = None) -> None:
         nonlocal dup_count, sec_index
         normed = _norm_text(text)
-        if len(normed) < 4:
+        if len(normed) < 4 or _NAV_NOISE_RE.match(normed):
             return
         dedup_key = sha256_text(normed.lower())
         if dedup_key in seen_hashes:
@@ -154,23 +198,48 @@ def extract_html_document(
             )
         )
 
-    # Emit JSON-LD summary section if present
+    # Emit JSON-LD summary sections (preserving organization/service/product/parent/subOrganization)
+    _ld_keys = (
+        "@type",
+        "name",
+        "legalName",
+        "alternateName",
+        "description",
+        "url",
+        "industry",
+        "foundingDate",
+        "price",
+        "priceCurrency",
+    )
     for item in json_ld_items:
-        _ld_keys = ("@type", "name", "description", "url", "industry", "price", "priceCurrency")
-        summary_parts = [
+        parts = [
             f"{k}: {v}"
             for k, v in sorted(item.items())
             if isinstance(v, (str, int, float)) and k in _ld_keys
         ]
-        if summary_parts:
-            _add_section(" | ".join(summary_parts), "json_ld", {"json_ld": item})
+        for rel_key in ("parentOrganization", "subOrganization"):
+            rel_val = item.get(rel_key)
+            if isinstance(rel_val, dict) and isinstance(rel_val.get("name"), str):
+                parts.append(f"{rel_key}: {rel_val['name']}")
+            elif isinstance(rel_val, list):
+                names = [x["name"] for x in rel_val if isinstance(x, dict) and isinstance(x.get("name"), str)]
+                if names:
+                    parts.append(f"{rel_key}: {', '.join(names)}")
+        if parts:
+            _add_section(" | ".join(parts), "json_ld", {"json_ld": item})
 
     if meta.get("description"):
         _add_section(f"Meta description: {meta['description']}", "metadata")
 
-    # Walk body preserving headings, tables, cards, lists, paragraphs
-    body = tree.find(".//body")
-    root = body if body is not None else tree
+    # Prefer <main> if substantive; otherwise walk <body> skipping <nav>/<footer> chrome
+    main_el = tree.find(".//main")
+    body_el = tree.find(".//body")
+    if main_el is not None and len(_norm_text(main_el.text_content())) >= 150:
+        root = main_el
+    elif body_el is not None:
+        root = body_el
+    else:
+        root = tree
 
     def _walk(node: lxml_html.HtmlElement) -> None:
         tag = node.tag.lower() if isinstance(node.tag, str) else ""
@@ -180,7 +249,7 @@ def extract_html_document(
         if tag in ("h1", "h2", "h3", "h4"):
             level = int(tag[1])
             heading_text = _norm_text(node.text_content())
-            if heading_text:
+            if heading_text and not _NAV_NOISE_RE.match(heading_text):
                 while heading_stack and heading_stack[-1][0] >= level:
                     heading_stack.pop()
                 heading_stack.append((level, heading_text))
@@ -203,7 +272,6 @@ def extract_html_document(
 
         cls_attr = (node.get("class") or "").lower()
         if tag in ("article", "section", "div") and any(h in cls_attr for h in _CARD_HINTS):
-            # Only treat leaf-ish cards as a single structured card section
             nested_cards = node.xpath(".//article | .//table")
             if not nested_cards:
                 card_text = _norm_text(node.text_content())
@@ -232,6 +300,7 @@ def extract_html_document(
         raw_sha256=raw_sha,
         title=title,
         published_at=published_at,
+        inferred_validity_period=_infer_validity_period(source_url, published_at),
         metadata=meta,
         json_ld=tuple(json_ld_items),
         discovered_links=tuple(links),
@@ -300,6 +369,7 @@ def extract_plain_document(
         raw_sha256=raw_sha,
         title=title,
         published_at=published_at,
+        inferred_validity_period=_infer_validity_period(source_url, published_at),
         metadata={},
         json_ld=(),
         discovered_links=(),

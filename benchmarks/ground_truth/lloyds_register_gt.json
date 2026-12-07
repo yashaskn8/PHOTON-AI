@@ -1,0 +1,71 @@
+{
+  "ground_truth_version": "1.0",
+  "frozen_date": "2026-12-08",
+  "authorship_disclosure": "Compiled from public primary sources (lr.org, lrfoundation.org.uk, public filings/press releases) prior to Engine 01 execution. Not an independent third-party human annotation team; independent certification remains BLOCKED.",
+  "business_name": "Lloyd's Register",
+  "official_website": "https://www.lr.org/",
+  "expected": {
+    "legal_identities": ["Lloyd's Register", "Lloyd's Register Group Limited"],
+    "official_domains": ["lr.org"],
+    "ownership_and_corporate_structure": {
+      "parent_or_owner": ["Lloyd's Register Foundation"],
+      "subsidiaries_and_acquisitions": ["OneOcean", "Hanseaticsoft", "Ocean Technologies Group", "i4 Insight", "GreenSteam"],
+      "divested_entities_not_current_subsidiaries": ["LRQA", "LRQA Group Limited", "Nettitude"]
+    },
+    "industries_overlapping": {
+      "acceptable_primary": ["professional_services", "logistics", "engineering_assurance_tic"],
+      "acceptable_secondary": ["logistics", "b2b_saas", "professional_services", "manufacturing"]
+    },
+    "business_models": ["professional_services_retainer", "b2b_subscription_saas", "enterprise_licensing"],
+    "revenue_models": ["project_or_hourly_fee", "recurring_subscription", "enterprise_annual_license"],
+    "pricing_model_expected": "undisclosed_custom_enterprise",
+    "known_products_and_services": [
+      "Classification",
+      "Statutory compliance",
+      "Maritime advisory",
+      "Decarbonisation",
+      "LR OneOcean",
+      "Cloud Fleet Manager",
+      "Ocean Learning Platform",
+      "GreenSteam",
+      "AI Assurance"
+    ],
+    "target_customer_segments": [
+      "shipowners",
+      "ship_operators",
+      "shipbuilders",
+      "maritime_managers",
+      "logistics_shippers",
+      "enterprise"
+    ],
+    "expected_regulatory_and_safety_constraints": [
+      "IMO",
+      "IACS",
+      "SOLAS",
+      "MARPOL",
+      "safety-critical"
+    ],
+    "ai_capability_distinction": {
+      "third_party_ai_assurance_service": true,
+      "internal_or_product_ai": true,
+      "deterministic_automation": true,
+      "marketing_hype_not_verified": true
+    },
+    "expected_objectives_themes": [
+      "safety",
+      "decarbonisation",
+      "net-zero",
+      "digital transformation",
+      "energy transition"
+    ],
+    "expected_unknown_or_undisclosed": [
+      "public_unit_pricing",
+      "internal_data_volume",
+      "customer_usage_statistics"
+    ],
+    "hard_invariants": {
+      "unsupported_verified_claims": 0,
+      "kg_integrity_errors": 0
+    }
+  }
+}

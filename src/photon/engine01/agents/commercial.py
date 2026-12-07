@@ -45,7 +45,23 @@ _LIMITATION_RE = re.compile(
     re.I,
 )
 _VALUE_PROP_RE = re.compile(
-    r"\b(?:helps?\s+[a-z0-9 ,\-]{3,60}\s+(?:reduce|automate|accelerate|eliminate|streamline|save|improve)\s+[^.;|\n]{6,110})",
+    r"\b(?:helps?\s+[a-z0-9 ,\-]{3,60}\s+(?:reduce|automate|accelerate|eliminate|streamline|save|improve|navigate|optimis[e|z]e|achieve)\s+[^.;|\n]{6,110})",
+    re.I,
+)
+_CUSTOM_PRICING_RE = re.compile(
+    r"\b(?:contact\s+(?:us|sales|our\s+(?:team|experts))|request\s+a\s+(?:quote|proposal|demo)|"
+    r"custom\s+(?:enterprise\s+)?pricing|tailored\s+(?:proposal|pricing|solutions?)|bespoke\s+(?:pricing|contracts?)|"
+    r"get\s+in\s+touch\s+with\s+our\s+experts)\b",
+    re.I,
+)
+_ENTERPRISE_OFFERING_RE = re.compile(
+    r"\b((?:classification\s+and\s+certification|statutory\s+compliance|marine\s+classification|"
+    r"technical\s+advisory|maritime\s+advisory|decarbonisation\s+advisory|energy\s+transition\s+advisory|"
+    r"fleet\s+management|voyage\s+optimis(?:ation|ation)|voyage\s+optimization|crew\s+training|"
+    r"inspection\s+services|testing\s+and\s+certification|cyber\s*security\s+assurance|"
+    r"ai\s+assurance(?:\s+framework)?|digital\s+twin(?:\s+platform)?|asset\s+integrity\s+management|"
+    r"supply\s+chain\s+(?:assurance|visibility|management)|freight\s+forwarding|contract\s+logistics|"
+    r"process\s+simulation|cloud\s+fleet\s+manager|learning\s+platform|risk\s+management\s+software))\b",
     re.I,
 )
 
@@ -68,7 +84,10 @@ _SEGMENT_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("ecommerce_merchants", re.compile(r"\b(?:online\s+retailers?|e[- ]commerce\s+(?:brands?|merchants?)|dtc\s+brands?)\b", re.I)),
     ("education_institutions", re.compile(r"\b(?:universities|school\s+districts?|educators?|k[- ]12\s+schools?)\b", re.I)),
     ("logistics_shippers", re.compile(r"\b(?:shippers?|carriers?|3pl\s+operators?|fleet\s+managers?|supply\s+chain\s+teams?)\b", re.I)),
-    ("industrial_manufacturers", re.compile(r"\b(?:oem(?:s)?|plant\s+operators?|manufacturers?|factory\s+engineers?)\b", re.I)),
+    ("industrial_manufacturers", re.compile(r"\b(?:oem(?:s)?|plant\s+operators?|manufacturers?|factory\s+engineers?|industrial\s+operators?)\b", re.I)),
+    ("maritime_shipowners_operators", re.compile(r"\b(?:shipowners?|ship\s+operators?|shipbuilders?|ship\s+managers?|fleet\s+operators?|charterers?|maritime\s+operators?|flag\s+(?:states?|administrations?))\b", re.I)),
+    ("energy_utilities", re.compile(r"\b(?:energy\s+companies|offshore\s+operators?|utilities|renewable\s+energy\s+developers?|oil\s+and\s+gas\s+operators?|power\s+producers?)\b", re.I)),
+    ("government_regulators", re.compile(r"\b(?:regulators?|government\s+agencies|port\s+authorities|public\s+sector|ministries)\b", re.I)),
     ("consumers_individuals", re.compile(r"\b(?:homeowners?|individual\s+consumers?|home\s+cooks?|runners?|travelers?|shoppers?)\b", re.I)),
 )
 _DOC_CUSTOMER_RE = re.compile(
@@ -79,13 +98,25 @@ _WORKFLOW_RE = re.compile(
     r"\b(?:workflow|use\s+case)\s*:\s*([^.;|\n]{8,140})",
     re.I,
 )
+_ENTERPRISE_WORKFLOW_RE = re.compile(
+    r"\b((?:statutory\s+surveys?|regulatory\s+compliance\s+(?:audits?|management|reporting)|"
+    r"voyage\s+planning|fleet\s+(?:maintenance|performance\s+monitoring|renewal)|"
+    r"emissions\s+(?:monitoring|reporting|verification)|decarbonisation\s+planning|"
+    r"asset\s+integrity\s+(?:management|inspection)|safety\s+(?:case|assurance|audits?)|"
+    r"crew\s+(?:training|competency|certification)|supply\s+chain\s+(?:audits?|traceability)|"
+    r"customs\s+clearance|quality\s+assurance\s+testing))\b",
+    re.I,
+)
 
 _PAIN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("manual_processes", re.compile(r"\b(?:manual\s+(?:data\s+entry|reconciliation|spreadsheets?|workflows?|triage|processing)[^.;|\n]{0,80})", re.I)),
     ("data_silos", re.compile(r"\b(?:data\s+silos?|fragmented\s+(?:systems?|tools?|data)|disconnected\s+(?:spreadsheets?|databases?)[^.;|\n]{0,60})", re.I)),
-    ("compliance_risk", re.compile(r"\b(?:audit\s+failures?|compliance\s+(?:risk|gaps?|burden)|regulatory\s+penalties?[^.;|\n]{0,60})", re.I)),
-    ("latency_scalability", re.compile(r"\b(?:slow\s+(?:turnaround|settlement|onboarding|response)|bottlenecks?|downtime[^.;|\n]{0,60})", re.I)),
-    ("cost_overhead", re.compile(r"\b(?:high\s+(?:operational\s+costs?|error\s+rates?|chargeback\s+losses?|overhead)[^.;|\n]{0,60})", re.I)),
+    ("compliance_risk", re.compile(r"\b(?:audit\s+failures?|compliance\s+(?:risk|gaps?|burden|complexity)|regulatory\s+(?:penalties?|complexity|pressure|challenges?)[^.;|\n]{0,60})", re.I)),
+    ("decarbonisation_transition", re.compile(r"\b(?:decarbonis(?:ation|ation)\s+(?:challenges?|pressure|transition|risk)|emissions\s+(?:reduction\s+pressure|penalties|compliance)|fuel\s+transition\s+(?:risk|complexity|uncertainty)[^.;|\n]{0,60})", re.I)),
+    ("operational_safety_risk", re.compile(r"\b(?:operational\s+risk|safety\s+(?:risks?|hazards?|incidents?)|human[- ]element\s+risks?|alarm\s+fatigue|cyber\s+threats?[^.;|\n]{0,60})", re.I)),
+    ("supply_chain_disruption", re.compile(r"\b(?:supply\s+chain\s+(?:disruptions?|risks?|volatility|bottlenecks?)|port\s+congestion[^.;|\n]{0,60})", re.I)),
+    ("latency_scalability", re.compile(r"\b(?:slow\s+(?:turnaround|settlement|onboarding|response)|bottlenecks?|unplanned\s+downtime|downtime[^.;|\n]{0,60})", re.I)),
+    ("cost_overhead", re.compile(r"\b(?:high\s+(?:operational\s+costs?|error\s+rates?|chargeback\s+losses?|overhead|fuel\s+costs?)[^.;|\n]{0,60})", re.I)),
     ("visibility_gaps", re.compile(r"\b(?:lack\s+of\s+(?:visibility|real[- ]time\s+tracking)|blind\s+spots?[^.;|\n]{0,60})", re.I)),
 )
 _EXPLICIT_PAIN_RE = re.compile(
@@ -247,7 +278,7 @@ class A06ProductIntelligenceAgent(ProductionAgent):
                         )
                     )
 
-            # 3. Named products/services
+            # 3. Named products/services (explicit labels + general B2B service/platform phrases)
             for m in _PRODUCT_RE.finditer(text):
                 prod = m.group(1).strip()
                 if prod.lower() not in seen_products:
@@ -266,6 +297,26 @@ class A06ProductIntelligenceAgent(ProductionAgent):
                             scope=ClaimScope(product=prod),
                             calibrated_confidence=0.94,
                             inference_rule_id="a06-product-label-v1",
+                        )
+                    )
+            for m in _ENTERPRISE_OFFERING_RE.finditer(text):
+                offering = m.group(1).strip()
+                if offering.lower() not in seen_products and len(seen_products) < 16:
+                    seen_products.add(offering.lower())
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="product_offering",
+                            object_value=offering,
+                            start=m.start(),
+                            end=m.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED,
+                            scope=ClaimScope(product=offering),
+                            calibrated_confidence=0.88,
+                            inference_rule_id="a06-enterprise-offering-v1",
                         )
                     )
 
@@ -307,6 +358,31 @@ class A06ProductIntelligenceAgent(ProductionAgent):
                         inference_rule_id="a06-value-prop-v1",
                     )
                 )
+
+        # 6. Detect undisclosed/custom enterprise pricing across all registered non-marketing pages
+        if not has_pricing:
+            for rec in ctx.registered_evidence:
+                if rec.section.origin == SourceOrigin.VENDOR_MARKETING:
+                    continue
+                cm = _CUSTOM_PRICING_RE.search(rec.section.text)
+                if cm:
+                    has_pricing = True
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="pricing_model",
+                            object_value="undisclosed_custom_enterprise",
+                            start=cm.start(),
+                            end=cm.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.OBSERVED,
+                            calibrated_confidence=0.86,
+                            inference_rule_id="a06-custom-enterprise-pricing-v1",
+                        )
+                    )
+                    break
 
         abstentions: list[str] = []
         if not seen_products and not any(c.predicate == "product_feature" for c in claims):
@@ -424,6 +500,27 @@ class A07CustomerIntelligenceAgent(ProductionAgent):
                         inference_rule_id="a07-workflow-v1",
                     )
                 )
+            for m in _ENTERPRISE_WORKFLOW_RE.finditer(text):
+                wf = m.group(1).strip()
+                if not any(
+                    c.predicate == "customer_workflow" and str(c.object_value).lower() == wf.lower()
+                    for c in claims
+                ):
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="customer_workflow",
+                            object_value=wf,
+                            start=m.start(),
+                            end=m.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED,
+                            calibrated_confidence=0.86,
+                            inference_rule_id="a07-enterprise-workflow-v1",
+                        )
+                    )
 
         abstentions = ("target_customer_segments",) if not seen_segments else ()
         return AgentEmission(

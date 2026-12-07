@@ -1,6 +1,7 @@
 """Restricted, robots-compliant, SSRF-defended web acquisition."""
 
 from photon.engine01.acquisition.fetcher import (
+    CrawlResult,
     FetchedPage,
     OfflinePolicyViolationError,
     RestrictedFetcher,
@@ -10,6 +11,7 @@ from photon.engine01.acquisition.fetcher import (
 from photon.engine01.acquisition.robots import RobotsPolicy
 
 __all__ = [
+    "CrawlResult",
     "FetchedPage",
     "OfflinePolicyViolationError",
     "RestrictedFetcher",

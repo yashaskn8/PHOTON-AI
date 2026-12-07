@@ -1,0 +1,82 @@
+{
+  "ground_truth_version": "1.0",
+  "frozen_date": "2026-12-08",
+  "authorship_disclosure": "Compiled from public primary sources prior to Engine 01 live execution against these 5 unseen enterprises. Not a third-party annotation team; independent certification remains BLOCKED.",
+  "enterprises": [
+    {
+      "id": "u01_dnv",
+      "business_name": "DNV",
+      "official_website": "https://www.dnv.com/",
+      "sector_archetype": "Maritime, energy assurance, ISO certification & industrial risk software",
+      "expected": {
+        "official_domain": "dnv.com",
+        "acceptable_primary_industries": ["professional_services", "logistics", "b2b_saas"],
+        "acceptable_business_models": ["professional_services_retainer", "enterprise_licensing", "b2b_subscription_saas"],
+        "expected_pricing_model": "undisclosed_custom_enterprise",
+        "expected_regulatory_keywords": ["ISO", "IMO", "DNV", "classification", "safety", "certification"],
+        "has_third_party_ai_assurance_or_iso42001": true,
+        "parent_org_known": "Det Norske Veritas"
+      }
+    },
+    {
+      "id": "u02_sgs",
+      "business_name": "SGS",
+      "official_website": "https://www.sgs.com/",
+      "sector_archetype": "Global Testing, Inspection & Certification (TIC) across life sciences, industrial & supply chain",
+      "expected": {
+        "official_domain": "sgs.com",
+        "acceptable_primary_industries": ["professional_services", "manufacturing", "healthcare"],
+        "acceptable_business_models": ["professional_services_retainer", "enterprise_licensing"],
+        "expected_pricing_model": "undisclosed_custom_enterprise",
+        "expected_regulatory_keywords": ["ISO", "IEC", "FDA", "GDPR", "testing", "inspection", "certification"],
+        "has_third_party_ai_assurance_or_iso42001": true,
+        "parent_org_known": null
+      }
+    },
+    {
+      "id": "u03_bureau_veritas",
+      "business_name": "Bureau Veritas",
+      "official_website": "https://group.bureauveritas.com/",
+      "sector_archetype": "Global compliance, marine, buildings/infrastructure, cybersecurity & AI certification",
+      "expected": {
+        "official_domain": "bureauveritas.com",
+        "acceptable_primary_industries": ["professional_services", "logistics", "manufacturing"],
+        "acceptable_business_models": ["professional_services_retainer", "enterprise_licensing"],
+        "expected_pricing_model": "undisclosed_custom_enterprise",
+        "expected_regulatory_keywords": ["ISO", "IMO", "compliance", "certification", "inspection"],
+        "has_third_party_ai_assurance_or_iso42001": true,
+        "parent_org_known": null
+      }
+    },
+    {
+      "id": "u04_aveva",
+      "business_name": "AVEVA",
+      "official_website": "https://www.aveva.com/",
+      "sector_archetype": "Industrial engineering software, PI System OT data infrastructure & digital twin",
+      "expected": {
+        "official_domain": "aveva.com",
+        "acceptable_primary_industries": ["b2b_saas", "manufacturing"],
+        "acceptable_business_models": ["b2b_subscription_saas", "enterprise_licensing"],
+        "expected_pricing_model": "undisclosed_custom_enterprise",
+        "expected_regulatory_keywords": ["ISO", "SCADA", "digital twin", "OT", "safety"],
+        "has_third_party_ai_assurance_or_iso42001": false,
+        "parent_org_known": "Schneider Electric"
+      }
+    },
+    {
+      "id": "u05_kuehne_nagel",
+      "business_name": "Kuehne+Nagel",
+      "official_website": "https://home.kuehne-nagel.com/",
+      "sector_archetype": "Global sea, air, road & contract logistics and complex supply chain",
+      "expected": {
+        "official_domain": "kuehne-nagel.com",
+        "acceptable_primary_industries": ["logistics", "professional_services"],
+        "acceptable_business_models": ["professional_services_retainer", "enterprise_licensing", "transaction_fee"],
+        "expected_pricing_model": "undisclosed_custom_enterprise",
+        "expected_regulatory_keywords": ["ISO", "customs", "GDPR", "EU ETS", "safety"],
+        "has_third_party_ai_assurance_or_iso42001": false,
+        "parent_org_known": null
+      }
+    }
+  ]
+}

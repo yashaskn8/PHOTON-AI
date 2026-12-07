@@ -31,16 +31,28 @@ _NEGATIVE_AI_RE = re.compile(
 )
 _DETERMINISTIC_AUTO_RE = re.compile(
     r"\b(?:rule[- ]based\s+(?:workflow|engine|routing|alerts?)|deterministic\s+(?:automation|rules?|pipeline)|"
-    r"scheduled\s+(?:cron|batch|reports?|sync)|automated\s+(?:webhooks?|email\s+reminders?|invoicing|triggers?)|"
-    r"if/then\s+(?:rules?|triggers?))\b",
+    r"scheduled\s+(?:cron|batch|reports?|sync|inspections?)|automated\s+(?:webhooks?|email\s+reminders?|invoicing|triggers?|compliance\s+checks?|reporting)|"
+    r"electronic\s+certificates?|digital\s+register|workflow\s+automation|if/then\s+(?:rules?|triggers?))\b",
+    re.I,
+)
+_THIRD_PARTY_AI_ASSURANCE_RE = re.compile(
+    r"\b(?:ai\s+assurance(?:\s+framework)?|ai\s+(?:certification|auditing|verification\s+and\s+validation|governance\s+audit)|"
+    r"iso(?:/iec)?\s*42001|trustworthy\s+ai\s+(?:assessment|certification)|"
+    r"autonomous\s+(?:ship(?:ping)?|system|vessel)\s+assurance|marine\s+ai\s+register|"
+    r"digital\s+twin\s+ready\s+(?:certification|aip|approval\s+in\s+principle)|"
+    r"assurance\s+of\s+digital\s+(?:twins?|systems?))\b",
+    re.I,
+)
+_THIRD_PARTY_CERT_CONTEXT_RE = re.compile(
+    r"\b(?:certification\s+awarded\s+to|approval\s+in\s+principle|\baip\b|certified\s+for|independent\s+assurance|third[- ]party\s+verification)\b",
     re.I,
 )
 _TECHNICAL_AI_RE = re.compile(
-    r"\b(?:(?:anomaly\s+detection|fraud\s+scoring|demand\s+forecasting|predictive\s+maintenance|"
+    r"\b(?:(?:anomaly\s+detection|fraud\s+scoring|demand\s+forecasting|predictive\s+(?:maintenance|analytics)|"
     r"computer\s+vision|optical\s+character\s+recognition|ocr|natural\s+language\s+processing|"
-    r"recommendation\s+engine|gradient\s+boosted|random\s+forest|logistic\s+regression|"
-    r"time[- ]series\s+forecasting|speech[- ]to[- ]text|named\s+entity\s+recognition|"
-    r"classification\s+model|machine\s+learning\s+model)\b[^.;|\n]{0,80})",
+    r"recommendation\s+engine|gradient\s+boosted|random\s+forest|logistic\s+regression|neural\s+networks?|"
+    r"time[- ]series\s+forecasting|speech[- ]to[- ]text|named\s+entity\s+recognition|digital\s+twins?|"
+    r"classification\s+model|machine\s+learning(?:\s+(?:models?|algorithms?|optimis(?:ation|ation)|optimization))?)\b[^.;|\n]{0,80})",
     re.I,
 )
 _MARKETING_AI_RE = re.compile(
@@ -50,19 +62,23 @@ _MARKETING_AI_RE = re.compile(
 
 # A10: Objectives
 _OBJECTIVE_RE = re.compile(
-    r"\b(?:Objective|Goal|Strategic\s+Priority|Operational\s+Objective|Mission|Target)\s*:\s*([^.;|\n]{8,150})",
+    r"\b(?:Objective|Goal|Strategic\s+Priority|Operational\s+Objective|Mission|Purpose|Vision|Target)\s*:\s*([^.;|\n]{8,150})",
     re.I,
 )
 _GOAL_VERB_RE = re.compile(
-    r"\b(?:our\s+(?:goal|mission|priority|objective)\s+is\s+to\s+[^.;|\n]{8,140}|"
+    r"\b(?:(?:our\s+(?:goal|mission|purpose|vision|priority|objective|strategy)|we\s+are\s+committed)\s+(?:is\s+)?to\s+[^.;|\n]{8,140}|"
+    r"working\s+together\s+for\s+a\s+safer[^.;|\n]{4,100}|"
+    r"engineer\s+a\s+safer\s+world|"
+    r"enabling\s+(?:the\s+)?(?:energy\s+transition|decarbonis(?:ation|ation)|net[- ]zero)[^.;|\n]{0,80}|"
     r"targeting\s+[^.;|\n]{6,100}\s+by\s+(?:Q[1-4]\s+)?20\d{2})\b",
     re.I,
 )
 
-# A11: Data readiness
+# A11: Data readiness & safety-critical/regulatory operational constraints
 _DATA_SOURCE_RE = re.compile(
-    r"\b(PostgreSQL|MySQL|Snowflake|BigQuery|Redshift|MongoDB|ERP|CRM|EHR|EMR|"
-    r"REST\s+API|GraphQL\s+API|webhooks?|S3|data\s+warehouse|IoT\s+telemetry|SCORM)\b",
+    r"\b(PostgreSQL|MySQL|Snowflake|BigQuery|Redshift|MongoDB|ERP|CRM|EHR|EMR|SCADA|"
+    r"REST\s+API|GraphQL\s+API|webhooks?|S3|data\s+warehouse|IoT\s+(?:telemetry|sensors?)|"
+    r"vessel\s+telemetry|AIS\s+data|digital\s+twin|regulatory\s+database|SCORM)\b",
     re.I,
 )
 _DATA_FORMAT_RE = re.compile(
@@ -72,12 +88,19 @@ _DATA_FORMAT_RE = re.compile(
 _DATA_CONSTRAINT_RE = re.compile(
     r"\b(?:manual\s+export\s+only|no\s+public\s+api|batch[- ]only|data\s+is\s+siloed|"
     r"incomplete\s+(?:records?|historical\s+data)|legacy\s+on[- ]premise\s+database|"
-    r"rate[- ]limited\s+api|no\s+data\s+export)\b",
+    r"rate[- ]limited\s+api|no\s+data\s+export|intermittent\s+connectivity|offshore\s+connectivity|"
+    r"ot/it\s+security|safety[- ]critical\s+(?:environment|operations?|systems?)|human[- ]element\s+safety)\b",
     re.I,
 )
 _PRIVACY_RE = re.compile(
-    r"\b(HIPAA|GDPR|CCPA|SOC\s*2(?:\s+Type\s+(?:I|II))?|PCI[- ]DSS|FERPA|ISO\s*27001|"
+    r"\b(HIPAA|GDPR|CCPA|SOC\s*2(?:\s+Type\s+(?:I|II))?|PCI[- ]DSS|FERPA|ISO\s*27001|ISO(?:/IEC)?\s*42001|"
     r"data\s+residency|on[- ]premise\s+only|PII\s+redaction)\b",
+    re.I,
+)
+_REGULATORY_RE = re.compile(
+    r"\b(IMO|IACS|SOLAS|MARPOL|ISM\s+Code|ISPS\s+Code|MASS\s+Code|IGF\s+Code|IGC\s+Code|"
+    r"EU\s+ETS|FuelEU\s+Maritime|CSRD|NIS2|ISO\s*9001|ISO\s*14001|ISO\s*45001|ISO\s*50001|"
+    r"AS9100|IEC\s*62443|ASME|FDA|FAA|flag\s+state\s+requirements?|statutory\s+certification|classification\s+rules?)\b",
     re.I,
 )
 
@@ -164,46 +187,73 @@ class A09ExistingAICapabilityAgent(ProductionAgent):
                         )
                     )
 
-            # 3. Documented technical AI capabilities (technical docs/repos/specs)
-            has_technical = False
-            for m in _TECHNICAL_AI_RE.finditer(text):
-                has_technical = True
+            # 2b. Third-party AI assurance/certification services (distinct from internal AI!)
+            for m in _THIRD_PARTY_AI_ASSURANCE_RE.finditer(text):
                 val = m.group(0).strip()
-                if val.lower() in seen_caps:
-                    continue
-                seen_caps.add(val.lower())
-                is_technical_source = rec.section.origin in (
-                    SourceOrigin.OFFICIAL_DOCS,
-                    SourceOrigin.AUTHORIZED_DOCUMENT,
-                    SourceOrigin.AUTHORIZED_GITHUB,
-                    SourceOrigin.OFFICIAL_SECURITY,
-                )
-                claims.append(
-                    build_claim(
-                        rec,
-                        subject_entity=ctx.business_input.business_name,
-                        predicate="ai_capability",
-                        object_value={
-                            "capability": val,
-                            "classification": "documented_technical"
-                            if is_technical_source
-                            else "advertised_with_detail",
-                        },
-                        start=m.start(),
-                        end=m.end(),
-                        agent_id=self.agent_id,
-                        extractor_version=ctx.config.extractor_version,
-                        assertion_origin=AssertionOrigin.DOCUMENTED
-                        if is_technical_source
-                        else AssertionOrigin.ADVERTISED,
-                        verification_status=ClaimStatus.SUPPORTED
-                        if is_technical_source
-                        else ClaimStatus.INFERRED,
-                        calibrated_confidence=0.93 if is_technical_source else 0.72,
-                        inference_rule_id="a09-technical-ai-v1",
-                        functional_verified=False,
+                if f"assurance:{val.lower()}" not in seen_caps:
+                    seen_caps.add(f"assurance:{val.lower()}")
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="third_party_ai_assurance",
+                            object_value={
+                                "service": val,
+                                "distinction": "third_party_ai_certification_or_assurance_service",
+                            },
+                            start=m.start(),
+                            end=m.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED,
+                            calibrated_confidence=0.92,
+                            inference_rule_id="a09-third-party-ai-assurance-v1",
+                        )
                     )
-                )
+
+            # 3. Documented technical AI capabilities (skip third-party certification/AiP awards; deduplicate by family)
+            has_technical = False
+            if not _THIRD_PARTY_CERT_CONTEXT_RE.search(text):
+                for m in _TECHNICAL_AI_RE.finditer(text):
+                    has_technical = True
+                    val = m.group(0).strip()
+                    # Normalize capability family key (first 2 words) to avoid 15 redundant variants
+                    fam_key = " ".join(val.lower().split()[:2])
+                    if fam_key in seen_caps:
+                        continue
+                    seen_caps.add(fam_key)
+                    is_technical_source = rec.section.origin in (
+                        SourceOrigin.OFFICIAL_DOCS,
+                        SourceOrigin.AUTHORIZED_DOCUMENT,
+                        SourceOrigin.AUTHORIZED_GITHUB,
+                        SourceOrigin.OFFICIAL_SECURITY,
+                    )
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="ai_capability",
+                            object_value={
+                                "capability": val,
+                                "classification": "documented_technical"
+                                if is_technical_source
+                                else "advertised_with_detail",
+                            },
+                            start=m.start(),
+                            end=m.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED
+                            if is_technical_source
+                            else AssertionOrigin.ADVERTISED,
+                            verification_status=ClaimStatus.SUPPORTED
+                            if is_technical_source
+                            else ClaimStatus.INFERRED,
+                            calibrated_confidence=0.93 if is_technical_source else 0.72,
+                            inference_rule_id="a09-technical-ai-v1",
+                            functional_verified=False,
+                        )
+                    )
 
             # 4. Bare marketing hype ("AI-powered") without technical detail is NOT promoted to AI capability
             if not has_technical and _MARKETING_AI_RE.search(text):
@@ -385,6 +435,7 @@ class A11DataReadinessAgent(ProductionAgent):
                 ("data_format", _DATA_FORMAT_RE, 0.95, "a11-data-format-v1"),
                 ("data_constraint", _DATA_CONSTRAINT_RE, 0.92, "a11-data-constraint-v1"),
                 ("privacy_restriction", _PRIVACY_RE, 0.96, "a11-privacy-rule-v1"),
+                ("regulatory_constraint", _REGULATORY_RE, 0.95, "a11-regulatory-constraint-v1"),
             ):
                 for m in pattern.finditer(text):
                     val = m.group(0).strip()
