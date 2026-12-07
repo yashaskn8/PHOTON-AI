@@ -51,7 +51,7 @@ jobs:
       - name: Run offline unit, property-based & security test suites
         run: |
           set -euo pipefail
-          .venv/bin/pytest tests/unit tests/security -v --cov=photon.engine01 --cov-report=term-missing
+          .venv/bin/pytest tests/unit tests/security -v
 
   native-postgresql-and-benchmarks:
     name: Native PostgreSQL Persistence, Concurrency & Benchmarks (Zero Docker)
@@ -80,7 +80,7 @@ jobs:
           sudo -u postgres psql -X -v ON_ERROR_STOP=1 -c "CREATE ROLE photon_app LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT NOBYPASSRLS PASSWORD 'app_ci_pw';"
           sudo -u postgres createdb -O photon_migrator photon_bue_ci
 
-      - name: Run native PostgreSQL integration & end-to-end tests
+      - name: Run full test suite (unit, security, native PostgreSQL integration & E2E) with coverage
         env:
           PHOTON_PG_MIGRATOR_DSN: postgresql://photon_migrator:migrator_ci_pw@127.0.0.1:5432/photon_bue_ci
           PHOTON_PG_APP_DSN: postgresql://photon_app:app_ci_pw@127.0.0.1:5432/photon_bue_ci
@@ -89,7 +89,7 @@ jobs:
           PHOTON_PG_DB: photon_bue_ci
         run: |
           set -euo pipefail
-          .venv/bin/pytest tests/integration tests/end_to_end -v
+          .venv/bin/pytest tests/unit tests/security tests/integration tests/end_to_end -v --cov=photon.engine01 --cov-report=term-missing
 
       - name: Run synthetic accuracy and 50-page performance benchmarks
         run: |
