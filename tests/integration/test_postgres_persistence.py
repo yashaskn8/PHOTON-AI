@@ -183,15 +183,9 @@ async def test_composite_fk_evidence_purge_and_backup_restore(
                 res = subprocess.run(
                     [
                         str(pg_dump),
-                        "-h",
-                        native_postgres.host,
-                        "-p",
-                        str(native_postgres.port),
-                        "-U",
-                        "photon_migrator",
+                        f"--dbname={native_postgres.migrator_dsn}",
                         "-f",
                         str(dump_file),
-                        native_postgres.database,
                     ],
                     check=True,
                     capture_output=True,
