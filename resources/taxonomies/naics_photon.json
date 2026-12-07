@@ -4,14 +4,15 @@
   "industries": {
     "b2b_saas": {
       "naics_code": "513210",
-      "label": "B2B SaaS & Enterprise Software",
+      "label": "Enterprise Software & Digital Engineering Platforms",
       "subindustries": {
         "developer_tools": "Developer Tools & Infrastructure",
         "workflow_automation": "Workflow & Operations Software",
         "crm_sales": "CRM & Revenue Operations",
         "analytics_bi": "Data Analytics & Business Intelligence",
         "cybersecurity": "Cybersecurity & Identity Software",
-        "hr_payroll": "HR, Recruiting & Payroll Software"
+        "hr_payroll": "HR, Recruiting & Payroll Software",
+        "industrial_engineering_software": "Industrial Engineering, CAD/PLM, OT & Digital Twin Software"
       }
     },
     "fintech": {
@@ -35,11 +36,12 @@
     },
     "healthcare": {
       "naics_code": "621111",
-      "label": "Healthcare & Clinical Technology",
+      "label": "Healthcare, Clinical Research & Life Sciences",
       "subindustries": {
         "telehealth": "Telehealth & Virtual Care",
         "clinical_ehr": "Clinical Software, EHR & Diagnostics",
-        "biotech_pharma": "Biotech, Life Sciences & Pharmacy"
+        "biotech_pharma": "Biotech, Life Sciences & Pharmacy",
+        "clinical_research_cro": "Clinical Research Organization (CRO) & Trial Services (NAICS 541714)"
       }
     },
     "education": {
@@ -53,10 +55,13 @@
     },
     "manufacturing": {
       "naics_code": "332710",
-      "label": "Manufacturing & Industrial Systems",
+      "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
       "subindustries": {
         "industrial_equipment": "Industrial Equipment & Machinery",
         "electronics_hardware": "Electronics, Semiconductors & IoT Hardware",
+        "semiconductor_manufacturing": "Semiconductor OSAT, Packaging & Foundry Services (NAICS 334413)",
+        "contract_manufacturing_ems": "Electronics Contract Manufacturing Services (EMS, NAICS 334418)",
+        "energy_services": "Energy Technology & Oilfield Services (NAICS 213112)",
         "custom_fabrication": "Contract Manufacturing & Fabrication"
       }
     },
@@ -71,13 +76,14 @@
     },
     "professional_services": {
       "naics_code": "541611",
-      "label": "Professional, Consulting & Technical Assurance Services",
+      "label": "Professional, Engineering, Consulting & Technical Assurance Services",
       "subindustries": {
         "management_consulting": "Strategy & Management Consulting",
         "legal_accounting": "Legal, Tax & Accounting Services",
         "agency_engineering": "Creative Agency & Custom Engineering Services",
         "testing_inspection_certification": "Testing, Inspection, Certification & Classification (NAICS 541380)",
-        "maritime_engineering_assurance": "Maritime, Energy & Safety-Critical Technical Assurance"
+        "maritime_engineering_assurance": "Maritime, Energy & Safety-Critical Technical Assurance",
+        "infrastructure_environmental_engineering": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)"
       }
     },
     "marketplace": {

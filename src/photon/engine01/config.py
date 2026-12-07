@@ -17,7 +17,11 @@ class ResourceBudget:
     max_page_bytes: int = 2 * 1024 * 1024
     max_redirects: int = 5
     request_timeout_seconds: float = 10.0
+    acquisition_timeout_seconds: float = 45.0
     max_concurrent_fetches: int = 4
+    max_request_attempts: int = 80
+    max_consecutive_origin_failures: int = 3
+    max_sitemaps: int = 6
     lease_seconds: int = 30
     run_timeout_seconds: float = 120.0
 
@@ -28,10 +32,20 @@ class ResourceBudget:
             raise ValueError("invalid task retry or total task budget")
         if self.max_page_bytes < 1024 or self.max_redirects < 0:
             raise ValueError("invalid HTTP size or redirect budget")
-        if self.request_timeout_seconds <= 0 or self.lease_seconds <= 0:
+        if (
+            self.request_timeout_seconds <= 0
+            or self.acquisition_timeout_seconds <= 0
+            or self.lease_seconds <= 0
+        ):
             raise ValueError("timeouts and leases must be positive")
-        if self.max_concurrent_fetches < 1 or self.run_timeout_seconds <= 0:
-            raise ValueError("invalid concurrency or run timeout")
+        if (
+            self.max_concurrent_fetches < 1
+            or self.run_timeout_seconds <= 0
+            or self.max_request_attempts < 1
+            or self.max_consecutive_origin_failures < 1
+            or self.max_sitemaps < 0
+        ):
+            raise ValueError("invalid concurrency, attempt, failure, sitemap, or run timeout budget")
 
 
 @dataclass(frozen=True)
@@ -40,14 +54,36 @@ class EngineConfig:
 
     database_dsn: str | None = None
     app_role_dsn: str | None = None
+    require_postgres: bool = False
     offline_only: bool = True
     allow_live_acquisition: bool = False
-    user_agent: str = "PhotonBUE/0.1 (+authorized-business-analysis)"
+    user_agent: str = "PhotonBUE/0.2 (+authorized-business-analysis)"
     budget: ResourceBudget = field(default_factory=ResourceBudget)
     resources_dir: Path = field(
         default_factory=lambda: Path(__file__).resolve().parents[3] / "resources"
     )
-    extractor_version: str = "photon-bue-0.1.0"
+    extractor_version: str = "photon-bue-0.2.0"
+
+    @classmethod
+    def production(
+        cls,
+        app_role_dsn: str,
+        *,
+        allow_live_acquisition: bool = True,
+        budget: ResourceBudget | None = None,
+    ) -> EngineConfig:
+        """Construct a production configuration that hard-enforces native PostgreSQL."""
+        if not app_role_dsn or not app_role_dsn.strip():
+            raise ValueError("production mode requires a non-empty PostgreSQL app_role_dsn")
+        cfg = cls(
+            app_role_dsn=app_role_dsn,
+            require_postgres=True,
+            offline_only=not allow_live_acquisition,
+            allow_live_acquisition=allow_live_acquisition,
+            budget=budget or ResourceBudget(),
+        )
+        cfg.validate()
+        return cfg
 
     def validate(self) -> None:
         self.budget.validate()

@@ -1,0 +1,2055 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "professional_advisory_and_assurance"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "bakerhughes.com",
+      "investors.bakerhughes.com"
+    ],
+    "requested_name": "Baker Hughes",
+    "resolved_identities": [
+      "Baker Hughes"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "We are committed to reducing our emissions by 50% by 2030 and net-zero by 2050, and we're on track to achieve this goal",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8197,
+    "scored_claim_count": 28
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_0053d8929e039b59",
+        "end_offset": 120,
+        "quote": "@type: Corporation | description: Sustainability Advisory Services | name: Baker Hughes | url: https://www.bakerhughes.c",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_0053d8929e039b59_s0001",
+        "section_sha256": "97858160b11a7a1f043a4490d5667eba75714ae5858923c2cdf864e8c74c75f9",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_154c2feef5228647",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:06.362703+00:00",
+      "document_hash": "97858160b11a7a1f043a4490d5667eba75714ae5858923c2cdf864e8c74c75f9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "bakerhughes.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_cd82e5411f3f6a15",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_0053d8929e039b59_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/gaffneycline-energy-advisory/sustainability-advisory-services",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_0053d8929e039b59_s0001"
+      ],
+      "supporting_quote": "@type: Corporation | description: Sustainability Advisory Services | name: Baker Hughes | url: https://www.bakerhughes.c",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_0053d8929e039b59",
+        "end_offset": 87,
+        "quote": "Baker Hughes",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_0053d8929e039b59_s0001",
+        "section_sha256": "97858160b11a7a1f043a4490d5667eba75714ae5858923c2cdf864e8c74c75f9",
+        "start_offset": 75,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_141f278f079d55d4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:06.362703+00:00",
+      "document_hash": "97858160b11a7a1f043a4490d5667eba75714ae5858923c2cdf864e8c74c75f9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "Baker Hughes",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_cd82e5411f3f6a15",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_0053d8929e039b59_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/gaffneycline-energy-advisory/sustainability-advisory-services",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_0053d8929e039b59_s0001"
+      ],
+      "supporting_quote": "Baker Hughes",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_07281a4986716a9d",
+        "end_offset": 165,
+        "quote": "testing capabilities to securely serve critical industries around the world. Our customers benefit from better insights,",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_07281a4986716a9d_s0027",
+        "section_sha256": "48aeaa3c5a70218880a3dc62019a9f959cd033882281cfce029a60534b719ac7",
+        "start_offset": 45,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.2888,
+      "claim_id": "clm_7f908b2debd1a343",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:56.137456+00:00",
+      "document_hash": "48aeaa3c5a70218880a3dc62019a9f959cd033882281cfce029a60534b719ac7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "secondary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_eec1a6ca740dfdfa",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_07281a4986716a9d_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_07281a4986716a9d_s0027"
+      ],
+      "supporting_quote": "testing capabilities to securely serve critical industries around the world. Our customers benefit from better insights,",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_39f6bad3e0019002",
+        "end_offset": 288,
+        "quote": "AccessESP rigless ESP system AccessESP rigless ESP system ACE Plus gas handler pumps ACE Plus gas handler pumps Advanced",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_39f6bad3e0019002_s0028",
+        "section_sha256": "1ca9b48fe822b810d279931dbc2570b6d64f094541c74ced60c75dd01d26f1a2",
+        "start_offset": 168,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.503582,
+      "claim_id": "clm_1a656a59371ddaf5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:05.580927+00:00",
+      "document_hash": "1ca9b48fe822b810d279931dbc2570b6d64f094541c74ced60c75dd01d26f1a2",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "manufacturing",
+        "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "naics_code": "332710"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_1fa3bbec2e21c7e1",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_39f6bad3e0019002_s0028"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production/artificial-lift",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_39f6bad3e0019002_s0028"
+      ],
+      "supporting_quote": "AccessESP rigless ESP system AccessESP rigless ESP system ACE Plus gas handler pumps ACE Plus gas handler pumps Advanced",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_c6e443f6f094547c",
+        "end_offset": 140,
+        "quote": "energy technology company, brings a unique value proposition to the geothermal market with an expansive portfolio, enabl",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_c6e443f6f094547c_s0034",
+        "section_sha256": "b8e3eee3a687381b83bd3aa3f919f542103858d4115034bc5123e775f4c76193",
+        "start_offset": 20,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.4985,
+      "claim_id": "clm_b09fcbe11f3cfaa3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:12.705674+00:00",
+      "document_hash": "b8e3eee3a687381b83bd3aa3f919f542103858d4115034bc5123e775f4c76193",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "energy_services",
+        "label": "Energy Technology & Oilfield Services (NAICS 213112)",
+        "parent_industry": "manufacturing"
+      },
+      "predicate": "subindustry",
+      "published_at": "Wed, 06/23/2021 - 15:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2323eb13d76a288b",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_c6e443f6f094547c_s0034"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/company/stories/5-things-you-should-know-about-geothermal-energy",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_c6e443f6f094547c_s0034"
+      ],
+      "supporting_quote": "energy technology company, brings a unique value proposition to the geothermal market with an expansive portfolio, enabl",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_0053d8929e039b59",
+        "end_offset": 66,
+        "quote": "Advisory Services",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_0053d8929e039b59_s0001",
+        "section_sha256": "97858160b11a7a1f043a4490d5667eba75714ae5858923c2cdf864e8c74c75f9",
+        "start_offset": 49,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_a37b0d3064b49b53",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:06.362703+00:00",
+      "document_hash": "97858160b11a7a1f043a4490d5667eba75714ae5858923c2cdf864e8c74c75f9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "professional_advisory_and_assurance",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_cd82e5411f3f6a15",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_0053d8929e039b59_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/gaffneycline-energy-advisory/sustainability-advisory-services",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_0053d8929e039b59_s0001"
+      ],
+      "supporting_quote": "Advisory Services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0275563dd43800b0",
+        "end_offset": 10,
+        "quote": "Production",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_0275563dd43800b0_s0014",
+        "section_sha256": "13a7c655a7d4213c0c7e77e83a7be6b267baa3f16937c401bf73371545cc9db8",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_d74a8d133af6077b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:05.358628+00:00",
+      "document_hash": "13a7c655a7d4213c0c7e77e83a7be6b267baa3f16937c401bf73371545cc9db8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Production",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Production"
+      },
+      "snapshot_id": "snap_f912886bbbc8b4a7",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_0275563dd43800b0_s0014"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_0275563dd43800b0_s0014"
+      ],
+      "supporting_quote": "Production",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_39f6bad3e0019002",
+        "end_offset": 15,
+        "quote": "Artificial lift",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_39f6bad3e0019002_s0026",
+        "section_sha256": "0a084207e2963899267a44865f693f1dd2b74e7f6a7c8a5a501e5f965fdc31b6",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_c5408fab10c283ec",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:05.580927+00:00",
+      "document_hash": "0a084207e2963899267a44865f693f1dd2b74e7f6a7c8a5a501e5f965fdc31b6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Artificial lift",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Artificial lift"
+      },
+      "snapshot_id": "snap_dca4c3b0b0cf012c",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_39f6bad3e0019002_s0026"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production/artificial-lift",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_39f6bad3e0019002_s0026"
+      ],
+      "supporting_quote": "Artificial lift",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_39f6bad3e0019002",
+        "end_offset": 299,
+        "quote": "help you achieve your business objectives",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_39f6bad3e0019002_s0005",
+        "section_sha256": "d54622c46dfa80eec3c49c17d61d9d7f8cfda6b4f7251811eee9fc0526ea833a",
+        "start_offset": 258,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_00835a7d647ae6b5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:05.580927+00:00",
+      "document_hash": "d54622c46dfa80eec3c49c17d61d9d7f8cfda6b4f7251811eee9fc0526ea833a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you achieve your business objectives",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_de6d1e00e6d637df",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_39f6bad3e0019002_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production/artificial-lift",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_39f6bad3e0019002_s0005"
+      ],
+      "supporting_quote": "help you achieve your business objectives",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_39f6bad3e0019002",
+        "end_offset": 33,
+        "quote": "Reliable systems for any location",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_39f6bad3e0019002_s0014",
+        "section_sha256": "c1e186e528891e66c35c5f9642fe305680156e83dc423eb1a5a09cf7eb610e12",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_0afa15120aca96c1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:05.580927+00:00",
+      "document_hash": "c1e186e528891e66c35c5f9642fe305680156e83dc423eb1a5a09cf7eb610e12",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Reliable systems for any location",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Reliable systems for any location"
+      },
+      "snapshot_id": "snap_b5131f2277064052",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_39f6bad3e0019002_s0014"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production/artificial-lift",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_39f6bad3e0019002_s0014"
+      ],
+      "supporting_quote": "Reliable systems for any location",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_528aae32a32f3401",
+        "end_offset": 18,
+        "quote": "Featured resources",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_528aae32a32f3401_s0022",
+        "section_sha256": "1f4c31464c0e021a2b1f6ab57a069e5206b7ec8ae4509f53e55aa8550f048b2e",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_5f66c2e04db3165c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:04.555757+00:00",
+      "document_hash": "1f4c31464c0e021a2b1f6ab57a069e5206b7ec8ae4509f53e55aa8550f048b2e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Featured resources",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Featured resources"
+      },
+      "snapshot_id": "snap_d1f17bc574073742",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_528aae32a32f3401_s0022"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production-solutions",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_528aae32a32f3401_s0022"
+      ],
+      "supporting_quote": "Featured resources",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_528aae32a32f3401",
+        "end_offset": 45,
+        "quote": "Asset integrity management",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_528aae32a32f3401_s0019",
+        "section_sha256": "80b6fc5272aa8219293236957e7cc31f589832d78894c7ac69a8761b24b49a71",
+        "start_offset": 19,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_501a360c34308beb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:04.555757+00:00",
+      "document_hash": "80b6fc5272aa8219293236957e7cc31f589832d78894c7ac69a8761b24b49a71",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Asset integrity management",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Asset integrity management"
+      },
+      "snapshot_id": "snap_1b9ba5939e3b5b33",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_528aae32a32f3401_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production-solutions",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_528aae32a32f3401_s0019"
+      ],
+      "supporting_quote": "Asset integrity management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_77984f626cbc1b64",
+        "end_offset": 500,
+        "quote": "helps our customers navigate complexity, make informed choices, and deliver the outcomes the world is asking for",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_77984f626cbc1b64_s0006",
+        "section_sha256": "b72d75f63d2f3e154af20132436a37c50820aa5565b2706b6e4ae2f5a390a6d8",
+        "start_offset": 388,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_fe4e57850f1db17a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:06.406285+00:00",
+      "document_hash": "b72d75f63d2f3e154af20132436a37c50820aa5565b2706b6e4ae2f5a390a6d8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "helps our customers navigate complexity, make informed choices, and deliver the outcomes the world is asking for",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f73216864ac1b90f",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_77984f626cbc1b64_s0006"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/sustainability",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_77984f626cbc1b64_s0006"
+      ],
+      "supporting_quote": "helps our customers navigate complexity, make informed choices, and deliver the outcomes the world is asking for",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b3d1c738b99a36c2",
+        "end_offset": 18,
+        "quote": "Emulsion treatment",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_b3d1c738b99a36c2_s0007",
+        "section_sha256": "432ea4eb6c53cdd2aa3f07487e0882b5c3a934f1339dcdc9cc5dc0e1380e98d0",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_2f381569a0841163",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:05.592937+00:00",
+      "document_hash": "432ea4eb6c53cdd2aa3f07487e0882b5c3a934f1339dcdc9cc5dc0e1380e98d0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Emulsion treatment",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Emulsion treatment"
+      },
+      "snapshot_id": "snap_2654d15ee8e0424d",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_b3d1c738b99a36c2_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production-optimization/production-optimization",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_b3d1c738b99a36c2_s0007"
+      ],
+      "supporting_quote": "Emulsion treatment",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b3d1c738b99a36c2",
+        "end_offset": 19,
+        "quote": "Water clarification",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_b3d1c738b99a36c2_s0009",
+        "section_sha256": "b820b93488b7cc2935cf05fc4be6a9727a29744df3db494e6de1e1c9f025be11",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_f9b4b68f6d115d12",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:05.592937+00:00",
+      "document_hash": "b820b93488b7cc2935cf05fc4be6a9727a29744df3db494e6de1e1c9f025be11",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Water clarification",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Water clarification"
+      },
+      "snapshot_id": "snap_53efadea80417152",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_b3d1c738b99a36c2_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production-optimization/production-optimization",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_b3d1c738b99a36c2_s0009"
+      ],
+      "supporting_quote": "Water clarification",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b3d1c738b99a36c2",
+        "end_offset": 27,
+        "quote": "Well stimulation treatments",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_b3d1c738b99a36c2_s0013",
+        "section_sha256": "bea87b3bbc939f6a77ca70002cbab1fef1d46c17afea48d6d0558be1f71184fb",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_3ce57e18ff7e0531",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:05.592937+00:00",
+      "document_hash": "bea87b3bbc939f6a77ca70002cbab1fef1d46c17afea48d6d0558be1f71184fb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Well stimulation treatments",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Well stimulation treatments"
+      },
+      "snapshot_id": "snap_b9c52c2d8a13a0d3",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_b3d1c738b99a36c2_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production-optimization/production-optimization",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_b3d1c738b99a36c2_s0013"
+      ],
+      "supporting_quote": "Well stimulation treatments",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b3d1c738b99a36c2",
+        "end_offset": 28,
+        "quote": "Chemical automation services",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_b3d1c738b99a36c2_s0015",
+        "section_sha256": "cb00c058fe2350e525a6c9f7dc4c6fa3e5a7c76a578fb570e832fd6a49080036",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_29395aa631aa80e5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:05.592937+00:00",
+      "document_hash": "cb00c058fe2350e525a6c9f7dc4c6fa3e5a7c76a578fb570e832fd6a49080036",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Chemical automation services",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Chemical automation services"
+      },
+      "snapshot_id": "snap_8443611796e1a03e",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_b3d1c738b99a36c2_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production-optimization/production-optimization",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_b3d1c738b99a36c2_s0015"
+      ],
+      "supporting_quote": "Chemical automation services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b3d1c738b99a36c2",
+        "end_offset": 29,
+        "quote": "Foamer and defoamer treatment",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_b3d1c738b99a36c2_s0011",
+        "section_sha256": "c13fa29c5e8cda9cbefaca509ba4dc7fa0e6a8a2b35aa91f71cf735ab541bdf5",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_467e3f49f0d2c026",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:05.592937+00:00",
+      "document_hash": "c13fa29c5e8cda9cbefaca509ba4dc7fa0e6a8a2b35aa91f71cf735ab541bdf5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Foamer and defoamer treatment",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Foamer and defoamer treatment"
+      },
+      "snapshot_id": "snap_121f612fe25c5ab5",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_b3d1c738b99a36c2_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production-optimization/production-optimization",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_b3d1c738b99a36c2_s0011"
+      ],
+      "supporting_quote": "Foamer and defoamer treatment",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_0053d8929e039b59",
+        "end_offset": 60,
+        "quote": "regulators",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_0053d8929e039b59_s0008",
+        "section_sha256": "ce320e08bf433711210e8b84bbeaddf7513a11e46c070c910da9615f07862451",
+        "start_offset": 50,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_cb8d71f07577a7d3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:06.362703+00:00",
+      "document_hash": "ce320e08bf433711210e8b84bbeaddf7513a11e46c070c910da9615f07862451",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_b090db93f87e2b3f",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_0053d8929e039b59_s0008"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/gaffneycline-energy-advisory/sustainability-advisory-services",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_0053d8929e039b59_s0008"
+      ],
+      "supporting_quote": "regulators",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_07281a4986716a9d",
+        "end_offset": 166,
+        "quote": "hospital",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_07281a4986716a9d_s0035",
+        "section_sha256": "7ef0a689fa57e55831bdb6b17d1180644430ad011e95bb9dc26bc2902e495812",
+        "start_offset": 158,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_1f590ddb410129cc",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:56.137456+00:00",
+      "document_hash": "7ef0a689fa57e55831bdb6b17d1180644430ad011e95bb9dc26bc2902e495812",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "healthcare_providers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "healthcare_providers"
+      },
+      "snapshot_id": "snap_c974cd539072e048",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_07281a4986716a9d_s0035"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_07281a4986716a9d_s0035"
+      ],
+      "supporting_quote": "hospital",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_13feceb8fab9f7ec",
+        "end_offset": 227,
+        "quote": "runner",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_13feceb8fab9f7ec_s0016",
+        "section_sha256": "7c266bf0dff79da028aaf4bdbdf2427ab70e1333bcfbb42d4fc57cd448fc1b71",
+        "start_offset": 221,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_149b4ff271e12d95",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:12.514425+00:00",
+      "document_hash": "7c266bf0dff79da028aaf4bdbdf2427ab70e1333bcfbb42d4fc57cd448fc1b71",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "consumers_individuals",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "consumers_individuals"
+      },
+      "snapshot_id": "snap_50be1c16976412a0",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_13feceb8fab9f7ec_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/company/stories/8-things-you-should-know-about-hydrogen-energy",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_13feceb8fab9f7ec_s0016"
+      ],
+      "supporting_quote": "runner",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_13feceb8fab9f7ec",
+        "end_offset": 40,
+        "quote": "carrier",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_13feceb8fab9f7ec_s0015",
+        "section_sha256": "ff30792dd63bfcbb8fe3b67aeb81b8560db257dc3b329fbd7d2459ea02ed2d7a",
+        "start_offset": 33,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_3b3d38a86994aa20",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:12.514425+00:00",
+      "document_hash": "ff30792dd63bfcbb8fe3b67aeb81b8560db257dc3b329fbd7d2459ea02ed2d7a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "logistics_shippers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "logistics_shippers"
+      },
+      "snapshot_id": "snap_077b2b0f1c7cac4a",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_13feceb8fab9f7ec_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/company/stories/8-things-you-should-know-about-hydrogen-energy",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_13feceb8fab9f7ec_s0015"
+      ],
+      "supporting_quote": "carrier",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_39f6bad3e0019002",
+        "end_offset": 405,
+        "quote": "engineering teams",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_39f6bad3e0019002_s0005",
+        "section_sha256": "d54622c46dfa80eec3c49c17d61d9d7f8cfda6b4f7251811eee9fc0526ea833a",
+        "start_offset": 388,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_e640a6fedaaf08fb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:05.580927+00:00",
+      "document_hash": "d54622c46dfa80eec3c49c17d61d9d7f8cfda6b4f7251811eee9fc0526ea833a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "developers_engineering",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "developers_engineering"
+      },
+      "snapshot_id": "snap_de6d1e00e6d637df",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_39f6bad3e0019002_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production/artificial-lift",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_39f6bad3e0019002_s0005"
+      ],
+      "supporting_quote": "engineering teams",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_528aae32a32f3401",
+        "end_offset": 45,
+        "quote": "Asset integrity management",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_528aae32a32f3401_s0019",
+        "section_sha256": "80b6fc5272aa8219293236957e7cc31f589832d78894c7ac69a8761b24b49a71",
+        "start_offset": 19,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_dc233187a15b9766",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:04.555757+00:00",
+      "document_hash": "80b6fc5272aa8219293236957e7cc31f589832d78894c7ac69a8761b24b49a71",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-enterprise-workflow-v1",
+      "object_value": "Asset integrity management",
+      "predicate": "customer_workflow",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_1b9ba5939e3b5b33",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_528aae32a32f3401_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/production-solutions",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_528aae32a32f3401_s0019"
+      ],
+      "supporting_quote": "Asset integrity management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_77984f626cbc1b64",
+        "end_offset": 97,
+        "quote": "small businesses",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_77984f626cbc1b64_s0047",
+        "section_sha256": "fd65db21b0b4cfb2c1e43852fddc22687368ff692e96de58744c0192de6dc3c6",
+        "start_offset": 81,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_e13310f44dd06d0a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:06.406285+00:00",
+      "document_hash": "fd65db21b0b4cfb2c1e43852fddc22687368ff692e96de58744c0192de6dc3c6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "smb",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "smb"
+      },
+      "snapshot_id": "snap_2e8969433132abd5",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_77984f626cbc1b64_s0047"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/sustainability",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_77984f626cbc1b64_s0047"
+      ],
+      "supporting_quote": "small businesses",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_7fb856583b7927a7",
+        "end_offset": 104,
+        "quote": "OEM",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_7fb856583b7927a7_s0020",
+        "section_sha256": "6898d3a5b48f2b14a1fbe83d84b8bfbde2489234f1bda0073eaff140fef938df",
+        "start_offset": 101,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_8544c18f3b3ebf97",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:01.642894+00:00",
+      "document_hash": "6898d3a5b48f2b14a1fbe83d84b8bfbde2489234f1bda0073eaff140fef938df",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": "Thu, 08/12/2021 - 05:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_d3e898c0fb6c94d1",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_7fb856583b7927a7_s0020"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/company/stories/5-things-you-should-know-about-compressor-technology",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_7fb856583b7927a7_s0020"
+      ],
+      "supporting_quote": "OEM",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_b9374d4ccad507fb",
+        "end_offset": 33,
+        "quote": "operational risk",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_b9374d4ccad507fb_s0028",
+        "section_sha256": "5fed4c6cec88a9617023587ef13e31603d7c53d249775400680b26e924787a7a",
+        "start_offset": 17,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_8a00d0896e1dcd0a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:12.851856+00:00",
+      "document_hash": "5fed4c6cec88a9617023587ef13e31603d7c53d249775400680b26e924787a7a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "operational_safety_risk",
+        "summary": "operational risk"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": "Thu, 04/08/2021 - 05:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_a5a4fd22ce12c43b",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_b9374d4ccad507fb_s0028"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/company/stories/7-things-you-should-know-about-nonmetallic-flexible-pipe",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_b9374d4ccad507fb_s0028"
+      ],
+      "supporting_quote": "operational risk",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_77984f626cbc1b64",
+        "end_offset": 119,
+        "quote": "We are committed to reducing our emissions by 50% by 2030 and net-zero by 2050, and we're on track to achieve this goal",
+        "run_id": "u20_18_bakerhughes_v2",
+        "section_id": "doc_77984f626cbc1b64_s0008",
+        "section_sha256": "73870c9d50b562143c6b6919c636dcce42e375761e20a80ed7d7e78d8b71e36d",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_d7a14886af26f912",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:06.406285+00:00",
+      "document_hash": "73870c9d50b562143c6b6919c636dcce42e375761e20a80ed7d7e78d8b71e36d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "We are committed to reducing our emissions by 50% by 2030 and net-zero by 2050, and we're on track to achieve this goal"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_64bf702b3bc2ac09",
+      "source_family": "bakerhughes.com",
+      "source_lineage": [
+        "doc_77984f626cbc1b64_s0008"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bakerhughes.com/sustainability",
+      "subject_entity": "Baker Hughes",
+      "supporting_evidence_ids": [
+        "doc_77984f626cbc1b64_s0008"
+      ],
+      "supporting_quote": "We are committed to reducing our emissions by 50% by 2030 and net-zero by 2050, and we're on track to achieve this goal",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "operational_safety_risk",
+      "status": "inferred",
+      "summary": "operational risk"
+    }
+  ],
+  "customer_workflows": [
+    "Asset integrity management"
+  ],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_sources",
+      "data_volume",
+      "labeling_availability",
+      "privacy_governance"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://dam.bakerhughes.com/asset/84a5b7c7-26c9-4475-a3f9-1246e2df095c/Production-Solution-improved-run-life-50-percent-California-cs-PDF.pdf",
+        "https://dam.bakerhughes.com/asset/8526aae4-5717-40f3-bea0-df395f62bc33/Production-Solution-saved-customer-370K-per-well-Argentina-cs-PDF.pdf",
+        "https://dam.bakerhughes.com/asset/86d7c0ed-c97c-43a4-98ba-68111e96e659/Letter-from-our-Leaders-2025-sustainability-Report.pdf",
+        "https://dam.bakerhughes.com/asset/9f52d6ff-2ab0-463f-b53b-db20e6c11e59/sustainability-advisory-services-slsh.pdf",
+        "https://dam.bakerhughes.com/asset/b904e1ab-3bb5-446e-bb61-883652b30d39/Production-Solution-improves-daily-oil-production-34-percent-Texas-cs.pdf",
+        "https://dam.bakerhughes.com/asset/f8a2afdb-8926-4aeb-9245-2597a7d95f2e/Sustainability-Report-2025-CSR.pdf",
+        "https://dam.bakerhughes.com/m/19aeadf9788a204b/original/production-solution-saved-4million-italy-cs.pdf",
+        "https://www.bakerhughes.com/sites/bakerhughes/files/2020-07/BakerHughes_Case_TEXGen_ORC_A4-062520-2.pdf",
+        "https://www.bakerhughes.com/sites/bakerhughes/files/2021-08/Geothermal_brochure_31-August_2021.pdf",
+        "https://www.bakerhughes.com/sites/bakerhughes/files/2024-10/position_statement_sustainable_supply_chain.pdf"
+      ],
+      "discovered_links_count": 716,
+      "fetched_urls": [
+        "https://www.bakerhughes.com/",
+        "https://www.bakerhughes.com/company/newsroom/wt-offshore-and-bhge-announce-strategic-agreement-joint-exploration-development-program-14-drilling",
+        "https://www.bakerhughes.com/company/stories/5-things-you-should-know-about-compressor-technology",
+        "https://www.bakerhughes.com/production",
+        "https://www.bakerhughes.com/production-optimization/production-optimization",
+        "https://www.bakerhughes.com/production-solutions",
+        "https://www.bakerhughes.com/production/artificial-lift",
+        "https://www.bakerhughes.com/gaffneycline-energy-advisory/sustainability-advisory-services",
+        "https://www.bakerhughes.com/sustainability",
+        "https://careers.bakerhughes.com/",
+        "https://investors.bakerhughes.com/",
+        "https://www.bakerhughes.com/company/news/pricing-offering-3950000000-senior-notes-baker-hughes-ge-company-llc",
+        "https://www.bakerhughes.com/company/stories/5-things-you-should-know-about-geothermal-energy",
+        "https://www.bakerhughes.com/company/stories/7-things-you-should-know-about-nonmetallic-flexible-pipe",
+        "https://www.bakerhughes.com/company/stories/8-things-you-should-know-about-hydrogen-energy"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 300,
+      "skipped_or_failed_count": 1,
+      "telemetry": {
+        "bytes_downloaded": 6837135,
+        "deadline_reached": false,
+        "dns_cache_hits": 17,
+        "dns_lookups": 3,
+        "elapsed_seconds": 19.64,
+        "failure_counts": {
+          "read_timeout": 1
+        },
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://careers.bakerhughes.com": "http_200_parsed",
+          "https://investors.bakerhughes.com": "http_200_parsed",
+          "https://www.bakerhughes.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.6364,
+    "evidence_backed_coverage": 0.5455,
+    "independent_source_counts": {
+      "business_activity": 1,
+      "business_identity": 1,
+      "business_objective": 1,
+      "customer_pain_point": 1,
+      "customer_workflow": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "product_offering": 10,
+      "secondary_industry": 1,
+      "subindustry": 1,
+      "target_customer_segment": 7,
+      "value_proposition": 2
+    },
+    "inferred_coverage": 0.0909,
+    "marketing_logo_sections_ignored_as_stats": 1,
+    "provenance_audit": {
+      "independent_source_families": 24,
+      "manifest_sha256": "6d5d6930786e84b9d2119ad2eebc9302a510a01b1296f35c015cff14264f3c56",
+      "registered_sections": 465,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 28
+    },
+    "registered_sections": 465
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_docs",
+      "priority": 25,
+      "reason": "missing evidence for required dimension: existing_ai_capabilities",
+      "requesting_agent": "A13",
+      "target_agent": "A09",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_security",
+      "priority": 35,
+      "reason": "missing evidence for required dimension: data_readiness",
+      "requesting_agent": "A13",
+      "target_agent": "A11",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.503582,
+    "model_metadata": {
+      "margin": 0.214746,
+      "matched_terms": [
+        "10",
+        "12",
+        "3d",
+        "500",
+        "access",
+        "adaptive",
+        "additive",
+        "additive manufacturing",
+        "advance",
+        "advisory",
+        "agency",
+        "agricultural",
+        "analytics",
+        "and",
+        "and asset"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.093486,
+        "consumer_apps": 0.013107,
+        "ecommerce": 0.008593,
+        "education": 0.014171,
+        "fintech": 0.01538,
+        "healthcare": 0.020388,
+        "logistics": 0.022885,
+        "manufacturing": 0.503582,
+        "marketplace": 0.019573,
+        "professional_services": 0.288835
+      }
+    },
+    "primary": {
+      "code": "manufacturing",
+      "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+      "naics_code": "332710"
+    },
+    "secondary": [
+      {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      }
+    ],
+    "subindustry": {
+      "code": "energy_services",
+      "label": "Energy Technology & Oilfield Services (NAICS 213112)",
+      "parent_industry": "manufacturing"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "operational_safety_risk",
+        "entity_id": "ent_0aeee808ee406963",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Reliable systems for any location",
+        "entity_id": "ent_0c39932818ef14c8",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "entity_id": "ent_12aba637b63b75a5",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "helps our customers navigate complexity, make informed choices, and deliver the outcomes the world is asking for",
+        "entity_id": "ent_1cf0efc10d0b2584",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "healthcare_providers",
+        "entity_id": "ent_2167e9078e631a70",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "smb",
+        "entity_id": "ent_471d6fda394b46e7",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Asset integrity management",
+        "entity_id": "ent_4e6fca15cf541c11",
+        "entity_type": "workflow"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you achieve your business objectives",
+        "entity_id": "ent_5fd781c2f25687cb",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Production",
+        "entity_id": "ent_641a92ac48fe6296",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Foamer and defoamer treatment",
+        "entity_id": "ent_651c322e9b2e15aa",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "consumers_individuals",
+        "entity_id": "ent_652e0b05017d148f",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Energy Technology & Oilfield Services (NAICS 213112)",
+        "entity_id": "ent_68f9a496a2191716",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Well stimulation treatments",
+        "entity_id": "ent_6b62b0f9c3011322",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "logistics_shippers",
+        "entity_id": "ent_7c037cfb720729b1",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Chemical automation services",
+        "entity_id": "ent_8f3e04b56440258e",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Featured resources",
+        "entity_id": "ent_9877cfcfe8759242",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Baker Hughes",
+        "entity_id": "ent_a382bd32c00c23ec",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Emulsion treatment",
+        "entity_id": "ent_a3ba51898f189c50",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_advisory_and_assurance",
+        "entity_id": "ent_b7d340d4290a6816",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "developers_engineering",
+        "entity_id": "ent_bd12ad64cbea7c77",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Water clarification",
+        "entity_id": "ent_d7a3b9437742a8a7",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=We are committed to reducing our emissions by 50% by 2030 and net-zero by 2050, and we're on track to achieve this goal",
+        "entity_id": "ent_f1bb7779a5613a6c",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Asset integrity management",
+        "entity_id": "ent_ff0de062a8abba86",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Artificial lift",
+        "entity_id": "ent_ffcd7baee29c28c1",
+        "entity_type": "product"
+      }
+    ],
+    "entity_count": 27,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 26,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8a00d0896e1dcd0a"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_e6ab6f23090878ca",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_0aeee808ee406963",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_fe4e57850f1db17a"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_f990c0062257b4ce",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_1cf0efc10d0b2584",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_00835a7d647ae6b5"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_9be5d1f1b4fe45c5",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_5fd781c2f25687cb",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0afa15120aca96c1"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_a949f9f721da4e5a",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_0c39932818ef14c8",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d74a8d133af6077b"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_16d33e4542bbb5a1",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_641a92ac48fe6296",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_467e3f49f0d2c026"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_aa6e3515574bcb93",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_651c322e9b2e15aa",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3ce57e18ff7e0531"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_02fa7b95caa8f149",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_6b62b0f9c3011322",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_29395aa631aa80e5"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_d2e2809d7f38b9d4",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_8f3e04b56440258e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5f66c2e04db3165c"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_ac1b0dd21676df0c",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_9877cfcfe8759242",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2f381569a0841163"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_531c5e841c0d8b13",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_a3ba51898f189c50",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f9b4b68f6d115d12"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_6627f22ac583228b",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_d7a3b9437742a8a7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_501a360c34308beb"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_b2bea70c079e2c6c",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_ff0de062a8abba86",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c5408fab10c283ec"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_c21c9ae182416f22",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_ffcd7baee29c28c1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1a656a59371ddaf5"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_d115cfc641edcc38",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_12aba637b63b75a5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7f908b2debd1a343"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_eb234e7adb8529db",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b09fcbe11f3cfaa3"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_7cb76baf6164f890",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_68f9a496a2191716",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a37b0d3064b49b53"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_3f430cc412b4c49e",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_b7d340d4290a6816",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d7a14886af26f912"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_37ea411b5120d8e8",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_f1bb7779a5613a6c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_dc233187a15b9766"
+        ],
+        "relation_type": "SUPPORTS_WORKFLOW",
+        "relationship_id": "rel_997bb46904d9ad83",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_4e6fca15cf541c11",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1f590ddb410129cc"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_0f0aaad321f32507",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_2167e9078e631a70",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e13310f44dd06d0a"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_3cb762f917181d83",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_471d6fda394b46e7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_cb8d71f07577a7d3"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_a2dd9e8d7caa427b",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_149b4ff271e12d95"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_9b2ac9da23dbc3a8",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_652e0b05017d148f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3b3d38a86994aa20"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_0a79fc7f347f668d",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_7c037cfb720729b1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e640a6fedaaf08fb"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_c6d924abd5a80276",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_bd12ad64cbea7c77",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8544c18f3b3ebf97"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_6ad1aeb2ecb86d60",
+        "source_entity_id": "ent_a382bd32c00c23ec",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "6d5d6930786e84b9d2119ad2eebc9302a510a01b1296f35c015cff14264f3c56",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "existing_ai_capabilities",
+    "data_readiness"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "Production",
+    "Artificial lift",
+    "Reliable systems for any location",
+    "Featured resources",
+    "Asset integrity management",
+    "Emulsion treatment",
+    "Water clarification",
+    "Well stimulation treatments",
+    "Chemical automation services",
+    "Foamer and defoamer treatment"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_18_bakerhughes_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "government_regulators",
+    "healthcare_providers",
+    "consumers_individuals",
+    "logistics_shippers",
+    "developers_engineering",
+    "smb",
+    "industrial_manufacturers"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [
+    "help you achieve your business objectives",
+    "helps our customers navigate complexity, make informed choices, and deliver the outcomes the world is asking for"
+  ],
+  "verification_status": "not_independently_verified"
+}

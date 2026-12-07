@@ -22,7 +22,11 @@ from photon.engine01.runtime.base_agent import (
     AgentObservation,
     ProductionAgent,
 )
-from photon.engine01.security.url_guard import is_authorized_domain, normalize_domain
+from photon.engine01.security.url_guard import (
+    is_authorized_domain,
+    normalize_domain,
+    registrable_domain,
+)
 
 _LEGAL_ENTITY_RE = re.compile(
     r"\b([A-Z][A-Za-z0-9&'.\- ]{1,48}\s+(?:Inc\.|LLC|Ltd\.|Limited|Corp\.|Corporation|GmbH|PLC|S\.A\.|AG|B\.V\.|Group\s+Limited))\b"
@@ -35,6 +39,18 @@ _PARENT_ORG_RE = re.compile(
 _SUBSIDIARY_RE = re.compile(
     r"\b(?:acquired|acquisition\s+of|subOrganization:\s*|subsidiaries?\s+include)\s+"
     r"(?:the\s+)?([A-Z][A-Za-z0-9&'.\- ]{2,45}?)(?:,|\.|;|\s+in\s+20\d{2}|\s+to\s+|\s+which\b|\s+a\s+|$)"
+)
+_FORMER_SUBSIDIARY_RE = re.compile(
+    r"\b(?:former\s+subsidiary|formerly\s+(?:a\s+subsidiary|part)\s+of)\s+"
+    r"(?:the\s+)?([A-Z][A-Za-z0-9&'.\- ]{2,50}?)(?:,|\.|;|\s+until\b|\s+before\b|\s+which\b|$)"
+)
+_JOINT_VENTURE_RE = re.compile(
+    r"\bjoint\s+venture\s+(?:with|between)\s+"
+    r"(?:the\s+)?([A-Z][A-Za-z0-9&'.\- ]{2,50}?)(?:,|\.|;|\s+to\b|\s+for\b|\s+in\b|$)"
+)
+_PARTNER_ORG_RE = re.compile(
+    r"\b(?:strategic\s+partner(?:ship)?\s+with|in\s+partnership\s+with|partnered\s+with)\s+"
+    r"(?:the\s+)?([A-Z][A-Za-z0-9&'.\- ]{2,45}?)(?:,|\.|;|\s+to\b|\s+for\b|\s+on\b|$)"
 )
 _DIVESTMENT_RE = re.compile(
     r"\b(?:divested|divestment\s+of|sale\s+of|sold\s+(?:its\s+)?(?:100%\s+of\s+)?|spun\s+off)\s+"
@@ -122,32 +138,40 @@ class A01BusinessDiscoveryAgent(ProductionAgent):
         legal_names: set[str] = set()
         seen_parents: set[str] = set()
         seen_subs: set[str] = set()
+        seen_former_subs: set[str] = set()
+        seen_jvs: set[str] = set()
+        seen_partners: set[str] = set()
         seen_divested: set[str] = set()
         expected_lower = ctx.business_input.business_name.lower().strip()
         identity_anchored = False
+        evidence_corroborated_identity = False
 
         for rec in ctx.registered_evidence:
             text = rec.section.text
+            is_external_or_site = rec.source_family != "authorized_input"
             idx = text.lower().find(expected_lower)
-            if idx != -1 and not identity_anchored:
-                claims.append(
-                    build_claim(
-                        rec,
-                        subject_entity=ctx.business_input.business_name,
-                        predicate="business_identity",
-                        object_value=ctx.business_input.business_name,
-                        start=idx,
-                        end=idx + len(ctx.business_input.business_name),
-                        agent_id=self.agent_id,
-                        extractor_version=ctx.config.extractor_version,
-                        assertion_origin=AssertionOrigin.DOCUMENTED
-                        if rec.section.origin != SourceOrigin.VENDOR_MARKETING
-                        else AssertionOrigin.ADVERTISED,
-                        calibrated_confidence=0.96,
-                        inference_rule_id="a01-identity-exact-v1",
+            if idx != -1:
+                if is_external_or_site:
+                    evidence_corroborated_identity = True
+                if not identity_anchored:
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="business_identity",
+                            object_value=ctx.business_input.business_name,
+                            start=idx,
+                            end=idx + len(ctx.business_input.business_name),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED
+                            if rec.section.origin != SourceOrigin.VENDOR_MARKETING
+                            else AssertionOrigin.ADVERTISED,
+                            calibrated_confidence=0.96,
+                            inference_rule_id="a01-identity-exact-v1",
+                        )
                     )
-                )
-                identity_anchored = True
+                    identity_anchored = True
 
             for m in _LEGAL_ENTITY_RE.finditer(text):
                 cand = m.group(1).strip()
@@ -242,6 +266,71 @@ class A01BusinessDiscoveryAgent(ProductionAgent):
                         )
                     )
 
+            # Former subsidiaries, joint ventures, and strategic partners (distinct from owned subsidiaries)
+            for m in _FORMER_SUBSIDIARY_RE.finditer(text):
+                fsub = m.group(1).strip(" ,.;:")
+                if len(fsub) >= 3 and fsub.lower() not in seen_former_subs:
+                    seen_former_subs.add(fsub.lower())
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="former_subsidiary",
+                            object_value=fsub,
+                            start=m.start(),
+                            end=m.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED,
+                            calibrated_confidence=0.88,
+                            inference_rule_id="a01-former-subsidiary-v1",
+                        )
+                    )
+
+            for m in _JOINT_VENTURE_RE.finditer(text):
+                jv = m.group(1).strip(" ,.;:")
+                if len(jv) >= 3 and jv.lower() != expected_lower and jv.lower() not in seen_jvs:
+                    seen_jvs.add(jv.lower())
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="joint_venture",
+                            object_value=jv,
+                            start=m.start(),
+                            end=m.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED,
+                            calibrated_confidence=0.86,
+                            inference_rule_id="a01-joint-venture-v1",
+                        )
+                    )
+
+            for m in _PARTNER_ORG_RE.finditer(text):
+                partner = m.group(1).strip(" ,.;:")
+                if (
+                    len(partner) >= 3
+                    and partner.lower() != expected_lower
+                    and partner.lower() not in seen_partners
+                ):
+                    seen_partners.add(partner.lower())
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="partner_organization",
+                            object_value=partner,
+                            start=m.start(),
+                            end=m.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED,
+                            calibrated_confidence=0.82,
+                            inference_rule_id="a01-partner-org-v1",
+                        )
+                    )
+
             # Founding year — only attribute to target business if not referring to a separate parent/foundation/subsidiary
             if (fm := _FOUNDED_RE.search(text)) and not any(c.predicate == "founded_year" for c in claims):
                 prefix_window = text[max(0, fm.start() - 60) : fm.start()].lower()
@@ -270,18 +359,21 @@ class A01BusinessDiscoveryAgent(ProductionAgent):
         unrelated_legal = sorted(n for n in legal_names if base_token and base_token not in n.lower())
         ambiguous = bool(unrelated_legal and not identity_anchored)
 
-        # Anchor official domain if present in a registered source URL
+        # Anchor official domain if present in a registered source URL (supports sibling subdomains)
         if ctx.business_input.official_website:
             official_dom = normalize_domain(ctx.business_input.official_website)
+            official_reg = registrable_domain(ctx.business_input.official_website)
             for rec in ctx.registered_evidence:
-                if normalize_domain(rec.source_url) == official_dom:
+                src_dom = normalize_domain(rec.source_url)
+                src_reg = registrable_domain(rec.source_url)
+                if src_dom == official_dom or (official_reg and src_reg == official_reg):
                     end_pos = min(len(rec.section.text), 120)
                     claims.append(
                         build_claim(
                             rec,
                             subject_entity=ctx.business_input.business_name,
                             predicate="official_domain",
-                            object_value=official_dom,
+                            object_value=src_dom or official_dom,
                             start=0,
                             end=end_pos,
                             agent_id=self.agent_id,
@@ -302,6 +394,7 @@ class A01BusinessDiscoveryAgent(ProductionAgent):
                 "official_domains": obs.signals["domains"],
                 "legal_entities_observed": sorted(legal_names),
                 "ambiguous_identity": ambiguous,
+                "evidence_corroborated_identity": evidence_corroborated_identity,
                 "unrelated_legal_mentions": unrelated_legal,
                 "coverage_limitations": [
                     k
@@ -328,9 +421,11 @@ class A02WebsiteIntelligenceAgent(ProductionAgent):
         )
 
     def assess(self, ctx: AgentContext, obs: AgentObservation) -> AgentAssessment:
-        authorized = list(ctx.business_input.authorized_domains)
+        authorized = list(ctx.business_input.authorized_domains) + list(
+            ctx.business_input.authorized_subsidiary_domains
+        )
         if ctx.business_input.official_website:
-            authorized.append(normalize_domain(ctx.business_input.official_website))
+            authorized.append(registrable_domain(ctx.business_input.official_website))
         fetched = set(obs.signals["fetched_urls"])
         permitted_unfetched = [
             u
@@ -361,9 +456,11 @@ class A02WebsiteIntelligenceAgent(ProductionAgent):
     def execute(
         self, ctx: AgentContext, obs: AgentObservation, decision: AgentDecision
     ) -> AgentEmission:
-        authorized = list(ctx.business_input.authorized_domains)
+        authorized = list(ctx.business_input.authorized_domains) + list(
+            ctx.business_input.authorized_subsidiary_domains
+        )
         if ctx.business_input.official_website:
-            authorized.append(normalize_domain(ctx.business_input.official_website))
+            authorized.append(registrable_domain(ctx.business_input.official_website))
         fetched = set(obs.signals["fetched_urls"])
 
         ranked_urls = sorted(

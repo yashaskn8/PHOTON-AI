@@ -1,0 +1,2385 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "contract_manufacturing_delivery",
+    "global_logistics_execution"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "home.kuehne-nagel.com",
+      "kuehne-nagel.com",
+      "newsroom.kuehne-nagel.com"
+    ],
+    "requested_name": "Kuehne+Nagel",
+    "resolved_identities": [
+      "Kuehne+Nagel"
+    ]
+  },
+  "business_models": [
+    "enterprise_licensing",
+    "professional_services_retainer"
+  ],
+  "business_objectives": [],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8084,
+    "scored_claim_count": 34
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_1044dd60eb9ab6c4",
+        "end_offset": 40,
+        "quote": "Kuehne+Nagel",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_1044dd60eb9ab6c4_s0001",
+        "section_sha256": "a0ee374ac6b8439e26c1bafae5f7c0d32d7fd5e1d1b7626d2525e3a00a2d485e",
+        "start_offset": 28,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_a47cf0ae173e4f99",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.572948+00:00",
+      "document_hash": "a0ee374ac6b8439e26c1bafae5f7c0d32d7fd5e1d1b7626d2525e3a00a2d485e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "Kuehne+Nagel",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c56261b775b93de9",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_1044dd60eb9ab6c4_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/supply-chain-consulting",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_1044dd60eb9ab6c4_s0001"
+      ],
+      "supporting_quote": "Kuehne+Nagel",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_1044dd60eb9ab6c4",
+        "end_offset": 76,
+        "quote": "@type: Organization | name: Kuehne+Nagel | url: https://www.kuehne-nagel.com",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_1044dd60eb9ab6c4_s0001",
+        "section_sha256": "a0ee374ac6b8439e26c1bafae5f7c0d32d7fd5e1d1b7626d2525e3a00a2d485e",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_5a35f1fda0747f1d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.572948+00:00",
+      "document_hash": "a0ee374ac6b8439e26c1bafae5f7c0d32d7fd5e1d1b7626d2525e3a00a2d485e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "kuehne-nagel.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c56261b775b93de9",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_1044dd60eb9ab6c4_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/supply-chain-consulting",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_1044dd60eb9ab6c4_s0001"
+      ],
+      "supporting_quote": "@type: Organization | name: Kuehne+Nagel | url: https://www.kuehne-nagel.com",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_1c16d4e456ea170c",
+        "end_offset": 212,
+        "quote": "electronics and power electronics before moving into the semiconductor industry and spending many years all around Europ",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_1c16d4e456ea170c_s0009",
+        "section_sha256": "4a13ad4060bb7d11def74b7e42af8d6e54adce518e0e8261e4af2dfb17ada440",
+        "start_offset": 92,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.1763,
+      "claim_id": "clm_42d8d2e0e6be30a6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:29.852407+00:00",
+      "document_hash": "4a13ad4060bb7d11def74b7e42af8d6e54adce518e0e8261e4af2dfb17ada440",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "manufacturing",
+        "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "naics_code": "332710"
+      },
+      "predicate": "secondary_industry",
+      "published_at": "2025-06-11T03:56:54.427Z",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_97129e7e0aca42e4",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_1c16d4e456ea170c_s0009"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/market-insights/air-freight/10-questions-with-semicon",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_1c16d4e456ea170c_s0009"
+      ],
+      "supporting_quote": "electronics and power electronics before moving into the semiconductor industry and spending many years all around Europ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_5c34238a2e3a5c63",
+        "end_offset": 168,
+        "quote": "tics experts behind our transportation, warehousing and fulfilment services ensure your products arrive on time and in p",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c34238a2e3a5c63_s0007",
+        "section_sha256": "82b8fb4596d04dc4a7f105b62ce61f79384f180b525e8215cc7981203b15288a",
+        "start_offset": 48,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.2132,
+      "claim_id": "clm_6a2c13e330ec9bb6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.551420+00:00",
+      "document_hash": "82b8fb4596d04dc4a7f105b62ce61f79384f180b525e8215cc7981203b15288a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "secondary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_67260d9bf09796ef",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c34238a2e3a5c63_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/services",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c34238a2e3a5c63_s0007"
+      ],
+      "supporting_quote": "tics experts behind our transportation, warehousing and fulfilment services ensure your products arrive on time and in p",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_b3349e485fd5b3be",
+        "end_offset": 184,
+        "quote": "air cargo shipments to the EU, Switzerland and Norway and provide advanced data for security risk assessment. | url: htt",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_b3349e485fd5b3be_s0003",
+        "section_sha256": "5758826ed8898594d81cde8c21a8ff837698d4a08f26ca93516157dd339d66cb",
+        "start_offset": 64,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.2771,
+      "claim_id": "clm_5fc2f653e22d71e4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:29.754326+00:00",
+      "document_hash": "5758826ed8898594d81cde8c21a8ff837698d4a08f26ca93516157dd339d66cb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "freight_shipping",
+        "label": "Freight Brokerage, Fleet & Carrier Operations",
+        "parent_industry": "logistics"
+      },
+      "predicate": "subindustry",
+      "published_at": "2025-05-15T08:40:40.257Z",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_427fadbff0e5481b",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_b3349e485fd5b3be_s0003"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/how-to/air-freight/import-control-system-2-ics2",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_b3349e485fd5b3be_s0003"
+      ],
+      "supporting_quote": "air cargo shipments to the EU, Switzerland and Norway and provide advanced data for security risk assessment. | url: htt",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_b3349e485fd5b3be",
+        "end_offset": 184,
+        "quote": "air cargo shipments to the EU, Switzerland and Norway and provide advanced data for security risk assessment. | url: htt",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_b3349e485fd5b3be_s0003",
+        "section_sha256": "5758826ed8898594d81cde8c21a8ff837698d4a08f26ca93516157dd339d66cb",
+        "start_offset": 64,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.279937,
+      "claim_id": "clm_c651efb29945099d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:29.754326+00:00",
+      "document_hash": "5758826ed8898594d81cde8c21a8ff837698d4a08f26ca93516157dd339d66cb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "logistics",
+        "label": "Logistics, Freight & Supply Chain",
+        "naics_code": "488510"
+      },
+      "predicate": "primary_industry",
+      "published_at": "2025-05-15T08:40:40.257Z",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_427fadbff0e5481b",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_b3349e485fd5b3be_s0003"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/how-to/air-freight/import-control-system-2-ics2",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_b3349e485fd5b3be_s0003"
+      ],
+      "supporting_quote": "air cargo shipments to the EU, Switzerland and Norway and provide advanced data for security risk assessment. | url: htt",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_1c16d4e456ea170c",
+        "end_offset": 794,
+        "quote": "Electronics Manufacturing",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_1c16d4e456ea170c_s0009",
+        "section_sha256": "4a13ad4060bb7d11def74b7e42af8d6e54adce518e0e8261e4af2dfb17ada440",
+        "start_offset": 769,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_ae267ac272d4d61d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:29.852407+00:00",
+      "document_hash": "4a13ad4060bb7d11def74b7e42af8d6e54adce518e0e8261e4af2dfb17ada440",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "contract_manufacturing_delivery",
+      "predicate": "business_activity",
+      "published_at": "2025-06-11T03:56:54.427Z",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_97129e7e0aca42e4",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_1c16d4e456ea170c_s0009"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/market-insights/air-freight/10-questions-with-semicon",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_1c16d4e456ea170c_s0009"
+      ],
+      "supporting_quote": "Electronics Manufacturing",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_1c16d4e456ea170c",
+        "end_offset": 794,
+        "quote": "Electronics Manufacturing",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_1c16d4e456ea170c_s0009",
+        "section_sha256": "4a13ad4060bb7d11def74b7e42af8d6e54adce518e0e8261e4af2dfb17ada440",
+        "start_offset": 769,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8,
+      "claim_id": "clm_8ad832a19e499c88",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:29.852407+00:00",
+      "document_hash": "4a13ad4060bb7d11def74b7e42af8d6e54adce518e0e8261e4af2dfb17ada440",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-bm-from-activity-v1",
+      "object_value": "enterprise_licensing",
+      "predicate": "business_model",
+      "published_at": "2025-06-11T03:56:54.427Z",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_97129e7e0aca42e4",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_1c16d4e456ea170c_s0009"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/market-insights/air-freight/10-questions-with-semicon",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_1c16d4e456ea170c_s0009"
+      ],
+      "supporting_quote": "Electronics Manufacturing",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_5e0f1808bbcb6cab",
+        "end_offset": 351,
+        "quote": "Sea Logistics",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5e0f1808bbcb6cab_s0001",
+        "section_sha256": "73a137acbdd36b5a43a03c9a5e2a5d1decb9d22a9845f76d71ee1ee639cc8b0f",
+        "start_offset": 338,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_bd69b4b686e5a20f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:30.866383+00:00",
+      "document_hash": "73a137acbdd36b5a43a03c9a5e2a5d1decb9d22a9845f76d71ee1ee639cc8b0f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "global_logistics_execution",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_33caa2f57d2ea6ae",
+      "source_family": "newsroom.kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5e0f1808bbcb6cab_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://newsroom.kuehne-nagel.com/media-contacts",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5e0f1808bbcb6cab_s0001"
+      ],
+      "supporting_quote": "Sea Logistics",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_5e0f1808bbcb6cab",
+        "end_offset": 351,
+        "quote": "Sea Logistics",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5e0f1808bbcb6cab_s0001",
+        "section_sha256": "73a137acbdd36b5a43a03c9a5e2a5d1decb9d22a9845f76d71ee1ee639cc8b0f",
+        "start_offset": 338,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8,
+      "claim_id": "clm_21d1438796bac06a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:30.866383+00:00",
+      "document_hash": "73a137acbdd36b5a43a03c9a5e2a5d1decb9d22a9845f76d71ee1ee639cc8b0f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-bm-from-activity-v1",
+      "object_value": "professional_services_retainer",
+      "predicate": "business_model",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_33caa2f57d2ea6ae",
+      "source_family": "newsroom.kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5e0f1808bbcb6cab_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://newsroom.kuehne-nagel.com/media-contacts",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5e0f1808bbcb6cab_s0001"
+      ],
+      "supporting_quote": "Sea Logistics",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1044dd60eb9ab6c4",
+        "end_offset": 257,
+        "quote": "Digital supply chain consulting: Expert advice and solutions",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_1044dd60eb9ab6c4_s0003",
+        "section_sha256": "1bd8a6006890988381e2b6882f16bfa41d2ed99ee406747f07b559a6e31b6299",
+        "start_offset": 197,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_639904e5e559bc0f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.572948+00:00",
+      "document_hash": "1bd8a6006890988381e2b6882f16bfa41d2ed99ee406747f07b559a6e31b6299",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "Digital supply chain consulting: Expert advice and solutions",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Digital supply chain consulting: Expert advice and solutions"
+      },
+      "snapshot_id": "snap_134f54019b1f9ee7",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_1044dd60eb9ab6c4_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/supply-chain-consulting",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_1044dd60eb9ab6c4_s0003"
+      ],
+      "supporting_quote": "Digital supply chain consulting: Expert advice and solutions",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1044dd60eb9ab6c4",
+        "end_offset": 56,
+        "quote": "help you to navigate through your logistics questions",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_1044dd60eb9ab6c4_s0010",
+        "section_sha256": "6ec103c540a704e838add30ea4bbffb1f142fcc1a46e92ca67a7e93d4000c5ee",
+        "start_offset": 3,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_f6c8bb4ad1ee0554",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.572948+00:00",
+      "document_hash": "6ec103c540a704e838add30ea4bbffb1f142fcc1a46e92ca67a7e93d4000c5ee",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you to navigate through your logistics questions",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_6ba2dfa6de50c478",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_1044dd60eb9ab6c4_s0010"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/supply-chain-consulting",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_1044dd60eb9ab6c4_s0010"
+      ],
+      "supporting_quote": "help you to navigate through your logistics questions",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1044dd60eb9ab6c4",
+        "end_offset": 89,
+        "quote": "supply chain management",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_1044dd60eb9ab6c4_s0040",
+        "section_sha256": "f61c1f3bc9d2fc532a9bc083762d7a506cdf3a63c4cb35e666877f95ae5a1774",
+        "start_offset": 66,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_1f3cbfb25321a2d5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.572948+00:00",
+      "document_hash": "f61c1f3bc9d2fc532a9bc083762d7a506cdf3a63c4cb35e666877f95ae5a1774",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "supply chain management",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "supply chain management"
+      },
+      "snapshot_id": "snap_b35b92c0953219e8",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_1044dd60eb9ab6c4_s0040"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/supply-chain-consulting",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_1044dd60eb9ab6c4_s0040"
+      ],
+      "supporting_quote": "supply chain management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1c16d4e456ea170c",
+        "end_offset": 794,
+        "quote": "Electronics Manufacturing",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_1c16d4e456ea170c_s0009",
+        "section_sha256": "4a13ad4060bb7d11def74b7e42af8d6e54adce518e0e8261e4af2dfb17ada440",
+        "start_offset": 769,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_b58312e0cdf72fbe",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:29.852407+00:00",
+      "document_hash": "4a13ad4060bb7d11def74b7e42af8d6e54adce518e0e8261e4af2dfb17ada440",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Electronics Manufacturing",
+      "predicate": "product_offering",
+      "published_at": "2025-06-11T03:56:54.427Z",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Electronics Manufacturing"
+      },
+      "snapshot_id": "snap_97129e7e0aca42e4",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_1c16d4e456ea170c_s0009"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/market-insights/air-freight/10-questions-with-semicon",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_1c16d4e456ea170c_s0009"
+      ],
+      "supporting_quote": "Electronics Manufacturing",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_263a1a7619e54af5",
+        "end_offset": 212,
+        "quote": "myKN for full shipment control",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_263a1a7619e54af5_s0003",
+        "section_sha256": "e929af953f52e504c14f16599856a67554c981e43baca7f721d4232f28ab743f",
+        "start_offset": 182,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_b0c0b334a8ae4215",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.595432+00:00",
+      "document_hash": "e929af953f52e504c14f16599856a67554c981e43baca7f721d4232f28ab743f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "myKN for full shipment control",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "myKN for full shipment control"
+      },
+      "snapshot_id": "snap_8d7c3a5184c8c55f",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_263a1a7619e54af5_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/mykn",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_263a1a7619e54af5_s0003"
+      ],
+      "supporting_quote": "myKN for full shipment control",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5c34238a2e3a5c63",
+        "end_offset": 142,
+        "quote": "help you navigate international trade smoothly and securely",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c34238a2e3a5c63_s0009",
+        "section_sha256": "1c7ead908f25c9b55c550041c452f4cd2c9b9adfa751cec9702518f6e1c5adbb",
+        "start_offset": 83,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_594b986b1c7524ab",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.551420+00:00",
+      "document_hash": "1c7ead908f25c9b55c550041c452f4cd2c9b9adfa751cec9702518f6e1c5adbb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you navigate international trade smoothly and securely",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_bf6ac986d2894142",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c34238a2e3a5c63_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/services",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c34238a2e3a5c63_s0009"
+      ],
+      "supporting_quote": "help you navigate international trade smoothly and securely",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5c34238a2e3a5c63",
+        "end_offset": 16,
+        "quote": "Digital services",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c34238a2e3a5c63_s0012",
+        "section_sha256": "3f5deeface13b4f56edf9b80f0034c9f2e9bf278c2b2947a5710aca282e030b6",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_a336b2a74c95d4f7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.551420+00:00",
+      "document_hash": "3f5deeface13b4f56edf9b80f0034c9f2e9bf278c2b2947a5710aca282e030b6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Digital services",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Digital services"
+      },
+      "snapshot_id": "snap_dba96d20a5a3938a",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c34238a2e3a5c63_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/services",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c34238a2e3a5c63_s0012"
+      ],
+      "supporting_quote": "Digital services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5c34238a2e3a5c63",
+        "end_offset": 20,
+        "quote": "Value-added services",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c34238a2e3a5c63_s0008",
+        "section_sha256": "21560ffdf3957fb753a9b9c320bb2bd6e24b22d3f0fcec43caa011e9433b61d0",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_a3d8dc82bca57d47",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.551420+00:00",
+      "document_hash": "21560ffdf3957fb753a9b9c320bb2bd6e24b22d3f0fcec43caa011e9433b61d0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Value-added services",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Value-added services"
+      },
+      "snapshot_id": "snap_f118bfb0e294005f",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c34238a2e3a5c63_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/services",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c34238a2e3a5c63_s0008"
+      ],
+      "supporting_quote": "Value-added services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5c34238a2e3a5c63",
+        "end_offset": 228,
+        "quote": "supply chain visibility",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c34238a2e3a5c63_s0007",
+        "section_sha256": "82b8fb4596d04dc4a7f105b62ce61f79384f180b525e8215cc7981203b15288a",
+        "start_offset": 205,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_2a862c313f88bd3f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.551420+00:00",
+      "document_hash": "82b8fb4596d04dc4a7f105b62ce61f79384f180b525e8215cc7981203b15288a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "supply chain visibility",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "supply chain visibility"
+      },
+      "snapshot_id": "snap_67260d9bf09796ef",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c34238a2e3a5c63_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/services",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c34238a2e3a5c63_s0007"
+      ],
+      "supporting_quote": "supply chain visibility",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5c34238a2e3a5c63",
+        "end_offset": 51,
+        "quote": "Transportation, warehousing and fulfilment services",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c34238a2e3a5c63_s0006",
+        "section_sha256": "a0ff8f4d991c3d5f95024f298a53fcfb346ca262ffce977fae4ca6d08b7b8d55",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_b1bec83476a1e1b9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.551420+00:00",
+      "document_hash": "a0ff8f4d991c3d5f95024f298a53fcfb346ca262ffce977fae4ca6d08b7b8d55",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Transportation, warehousing and fulfilment services",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Transportation, warehousing and fulfilment services"
+      },
+      "snapshot_id": "snap_75c36e1b80c01843",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c34238a2e3a5c63_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/services",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c34238a2e3a5c63_s0006"
+      ],
+      "supporting_quote": "Transportation, warehousing and fulfilment services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5c96f77beab5090e",
+        "end_offset": 205,
+        "quote": "Digital solutions: Connectivity",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c96f77beab5090e_s0003",
+        "section_sha256": "7b78a5a645e2b76ebc9a0d3cd879caf3ce722b2888c28757e6e89e4c02bec279",
+        "start_offset": 174,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_0b233bb362637480",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.542757+00:00",
+      "document_hash": "7b78a5a645e2b76ebc9a0d3cd879caf3ce722b2888c28757e6e89e4c02bec279",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "Digital solutions: Connectivity",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Digital solutions: Connectivity"
+      },
+      "snapshot_id": "snap_2f1a220d4ec61bcc",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c96f77beab5090e_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/data-integration",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c96f77beab5090e_s0003"
+      ],
+      "supporting_quote": "Digital solutions: Connectivity",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5c96f77beab5090e",
+        "end_offset": 248,
+        "quote": "help you create leaner processes, improve data quality and maximise your technology investment",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c96f77beab5090e_s0033",
+        "section_sha256": "6d1452ab5604cc0850dad1a5b9c1d745a2096a1cda7a5b69c7053cd37bcd581b",
+        "start_offset": 154,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_7553306ad3b0ab9e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.542757+00:00",
+      "document_hash": "6d1452ab5604cc0850dad1a5b9c1d745a2096a1cda7a5b69c7053cd37bcd581b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you create leaner processes, improve data quality and maximise your technology investment",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b651e08412b34cc9",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c96f77beab5090e_s0033"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/data-integration",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c96f77beab5090e_s0033"
+      ],
+      "supporting_quote": "help you create leaner processes, improve data quality and maximise your technology investment",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5c96f77beab5090e",
+        "end_offset": 56,
+        "quote": "help you to navigate through your logistics questions",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c96f77beab5090e_s0010",
+        "section_sha256": "6ec103c540a704e838add30ea4bbffb1f142fcc1a46e92ca67a7e93d4000c5ee",
+        "start_offset": 3,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_424cbb8e477f738c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.542757+00:00",
+      "document_hash": "6ec103c540a704e838add30ea4bbffb1f142fcc1a46e92ca67a7e93d4000c5ee",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you to navigate through your logistics questions",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_32d70e2b00bbfa57",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c96f77beab5090e_s0010"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/data-integration",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c96f77beab5090e_s0010"
+      ],
+      "supporting_quote": "help you to navigate through your logistics questions",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5e0f1808bbcb6cab",
+        "end_offset": 18,
+        "quote": "Contract Logistics",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5e0f1808bbcb6cab_s0010",
+        "section_sha256": "9a7e19f3666c2030103e87a4feb820c9b1454c60e1398bdd837b57dde370f48f",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_90d128a67f8d00c2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:30.866383+00:00",
+      "document_hash": "9a7e19f3666c2030103e87a4feb820c9b1454c60e1398bdd837b57dde370f48f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Contract Logistics",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Contract Logistics"
+      },
+      "snapshot_id": "snap_fafda2750431d25f",
+      "source_family": "newsroom.kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5e0f1808bbcb6cab_s0010"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://newsroom.kuehne-nagel.com/media-contacts",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5e0f1808bbcb6cab_s0010"
+      ],
+      "supporting_quote": "Contract Logistics",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b3349e485fd5b3be",
+        "end_offset": 56,
+        "quote": "help you to navigate through your logistics questions",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_b3349e485fd5b3be_s0010",
+        "section_sha256": "6ec103c540a704e838add30ea4bbffb1f142fcc1a46e92ca67a7e93d4000c5ee",
+        "start_offset": 3,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_c0d6830edb8b8572",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:29.754326+00:00",
+      "document_hash": "6ec103c540a704e838add30ea4bbffb1f142fcc1a46e92ca67a7e93d4000c5ee",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you to navigate through your logistics questions",
+      "predicate": "value_proposition",
+      "published_at": "2025-05-15T08:40:40.257Z",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_0225dd37660f8532",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_b3349e485fd5b3be_s0010"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/how-to/air-freight/import-control-system-2-ics2",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_b3349e485fd5b3be_s0010"
+      ],
+      "supporting_quote": "help you to navigate through your logistics questions",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_5c34238a2e3a5c63",
+        "end_offset": 143,
+        "quote": "customs clearance",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c34238a2e3a5c63_s0003",
+        "section_sha256": "32846791666c40696814d448a598446613db21ee999d1bee8dc1100daf72a56c",
+        "start_offset": 126,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_a5972e550d4a2e9e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.551420+00:00",
+      "document_hash": "32846791666c40696814d448a598446613db21ee999d1bee8dc1100daf72a56c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-enterprise-workflow-v1",
+      "object_value": "customs clearance",
+      "predicate": "customer_workflow",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_58c8c0e90416d390",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c34238a2e3a5c63_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/services",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c34238a2e3a5c63_s0003"
+      ],
+      "supporting_quote": "customs clearance",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_5c96f77beab5090e",
+        "end_offset": 56,
+        "quote": "carriers",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c96f77beab5090e_s0023",
+        "section_sha256": "22f85b7fde50d9b351845a68a804157aa9cd31762a5085528980190d21172411",
+        "start_offset": 48,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_f452d868a2446fce",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.542757+00:00",
+      "document_hash": "22f85b7fde50d9b351845a68a804157aa9cd31762a5085528980190d21172411",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "logistics_shippers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "logistics_shippers"
+      },
+      "snapshot_id": "snap_e13eef279480acc2",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c96f77beab5090e_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/data-integration",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c96f77beab5090e_s0023"
+      ],
+      "supporting_quote": "carriers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_c9c256c6ca95bada",
+        "end_offset": 231,
+        "quote": "enterprise",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_c9c256c6ca95bada_s0015",
+        "section_sha256": "5e0cf09daf4d6ab69d4009a28b142e306aae0c25756ef9e802ebadbb8dfc6e12",
+        "start_offset": 221,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_eb0c899ae7401069",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.300082+00:00",
+      "document_hash": "5e0cf09daf4d6ab69d4009a28b142e306aae0c25756ef9e802ebadbb8dfc6e12",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_316732b06c2657e0",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_c9c256c6ca95bada_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_c9c256c6ca95bada_s0015"
+      ],
+      "supporting_quote": "enterprise",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_5c96f77beab5090e",
+        "end_offset": 107,
+        "quote": "manual data entry and processing, lowering operating costs while enabling staff to focus on highe",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c96f77beab5090e_s0017",
+        "section_sha256": "c12040e2e59cf2248afd01f20953a2192b4319c18baee9c2766166ab237dcec8",
+        "start_offset": 10,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_909e3d6e301997dc",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.542757+00:00",
+      "document_hash": "c12040e2e59cf2248afd01f20953a2192b4319c18baee9c2766166ab237dcec8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "manual_processes",
+        "summary": "manual data entry and processing, lowering operating costs while enabling staff to focus on highe"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b314342616285342",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c96f77beab5090e_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/data-integration",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c96f77beab5090e_s0017"
+      ],
+      "supporting_quote": "manual data entry and processing, lowering operating costs while enabling staff to focus on highe",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_5c34238a2e3a5c63",
+        "end_offset": 147,
+        "quote": "automated reporting",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c34238a2e3a5c63_s0013",
+        "section_sha256": "294e32aeb15e57cf9e24c1d820617f6a8d711ca17e3eb427fcc89bee5018b639",
+        "start_offset": 128,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.92,
+      "claim_id": "clm_d4af49d4e182bf4f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.551420+00:00",
+      "document_hash": "294e32aeb15e57cf9e24c1d820617f6a8d711ca17e3eb427fcc89bee5018b639",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-deterministic-auto-v1",
+      "object_value": "automated reporting",
+      "predicate": "deterministic_automation",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_bf7c371a60e9fbc5",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c34238a2e3a5c63_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/services",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c34238a2e3a5c63_s0013"
+      ],
+      "supporting_quote": "automated reporting",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_1c16d4e456ea170c",
+        "end_offset": 298,
+        "quote": "ISO 9001",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_1c16d4e456ea170c_s0016",
+        "section_sha256": "8b0ef34f9f3f3291e288a149d5432bf4bba68cf89ec6ec2f0a070c0bf7514cd8",
+        "start_offset": 290,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_0870796b2fcf81e6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:29.852407+00:00",
+      "document_hash": "8b0ef34f9f3f3291e288a149d5432bf4bba68cf89ec6ec2f0a070c0bf7514cd8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 9001",
+      "predicate": "regulatory_constraint",
+      "published_at": "2025-06-11T03:56:54.427Z",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b0ace87fbada07df",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_1c16d4e456ea170c_s0016"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/market-insights/air-freight/10-questions-with-semicon",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_1c16d4e456ea170c_s0016"
+      ],
+      "supporting_quote": "ISO 9001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_5c96f77beab5090e",
+        "end_offset": 109,
+        "quote": "EDI",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c96f77beab5090e_s0013",
+        "section_sha256": "08e179c6da512c329a1d042b2acc62865430f5bb825fda4af09fa4314e201957",
+        "start_offset": 106,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_478c8870d9f8b3a5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.542757+00:00",
+      "document_hash": "08e179c6da512c329a1d042b2acc62865430f5bb825fda4af09fa4314e201957",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-format-v1",
+      "object_value": "EDI",
+      "predicate": "data_format",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_67a4657c2cfbe4e8",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c96f77beab5090e_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/data-integration",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c96f77beab5090e_s0013"
+      ],
+      "supporting_quote": "EDI",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_5c96f77beab5090e",
+        "end_offset": 20,
+        "quote": "ERP",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c96f77beab5090e_s0029",
+        "section_sha256": "f92a505602a53bc26b9f21b20b03ded3f57016e300ad584c3051ebb899b88c66",
+        "start_offset": 17,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_93f57b795ed990cc",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.542757+00:00",
+      "document_hash": "f92a505602a53bc26b9f21b20b03ded3f57016e300ad584c3051ebb899b88c66",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "ERP",
+      "predicate": "data_source",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_a9a4f7ab57705593",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c96f77beab5090e_s0029"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/data-integration",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c96f77beab5090e_s0029"
+      ],
+      "supporting_quote": "ERP",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_5c96f77beab5090e",
+        "end_offset": 38,
+        "quote": "XML",
+        "run_id": "reg06_kn_v2",
+        "section_id": "doc_5c96f77beab5090e_s0035",
+        "section_sha256": "465fb48302dfb93c86f98369b75baca1d8d3c5db830c9f99c5e3249d68841d56",
+        "start_offset": 35,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_9b676840c7498361",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:27.542757+00:00",
+      "document_hash": "465fb48302dfb93c86f98369b75baca1d8d3c5db830c9f99c5e3249d68841d56",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-format-v1",
+      "object_value": "XML",
+      "predicate": "data_format",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e57cb86222ea3169",
+      "source_family": "kuehne-nagel.com",
+      "source_lineage": [
+        "doc_5c96f77beab5090e_s0035"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.kuehne-nagel.com/digital-services/data-integration",
+      "subject_entity": "Kuehne+Nagel",
+      "supporting_evidence_ids": [
+        "doc_5c96f77beab5090e_s0035"
+      ],
+      "supporting_quote": "XML",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "manual_processes",
+      "status": "inferred",
+      "summary": "manual data entry and processing, lowering operating costs while enabling staff to focus on highe"
+    }
+  ],
+  "customer_workflows": [
+    "customs clearance"
+  ],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [
+      "EDI",
+      "XML"
+    ],
+    "privacy_restrictions": [],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [
+      "ISO 9001"
+    ],
+    "sources": [
+      "ERP"
+    ],
+    "unknown_dimensions": [
+      "data_quality_constraints",
+      "data_volume",
+      "labeling_availability",
+      "privacy_governance"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://assets.kuehne-nagel.com/f/331466/x/0e3225058e/company-corporate-governance-einladung-generalversammlung-2026.pdf",
+        "https://assets.kuehne-nagel.com/f/331466/x/12aa1e921d/company-corporate-governance-datenschutzhinweis-gv.pdf",
+        "https://assets.kuehne-nagel.com/f/331466/x/4b3a6bd525/company-corporate-governance-invitation-agm-2026.pdf",
+        "https://assets.kuehne-nagel.com/f/331466/x/4eb14c4c18/company-kuehne-nagel-kni-protokoll-gv-2026.pdf",
+        "https://assets.kuehne-nagel.com/f/331466/x/532c1e005c/company-corporate-governance-code-of-conduct.pdf",
+        "https://assets.kuehne-nagel.com/f/331466/x/73059f6f70/company-corporate-governance-articles-of-association-2024.pdf",
+        "https://assets.kuehne-nagel.com/f/331466/x/8031c48f5e/company-corporate-governance-privacy-notice-agm.pdf",
+        "https://assets.kuehne-nagel.com/f/331466/x/996978d0f1/company-corporate-governance-corporate-governance-report-2025.pdf",
+        "https://assets.kuehne-nagel.com/f/331466/x/ed31c35466/company-corporate-governance-statuten-2024.pdf"
+      ],
+      "discovered_links_count": 924,
+      "fetched_urls": [
+        "https://www.kuehne-nagel.com",
+        "https://www.kuehne-nagel.com/company/about/our-values",
+        "https://www.kuehne-nagel.com/company/corporate-governance",
+        "https://www.kuehne-nagel.com/digital-services/data-integration",
+        "https://www.kuehne-nagel.com/digital-services/mykn",
+        "https://www.kuehne-nagel.com/digital-services/supply-chain-consulting",
+        "https://www.kuehne-nagel.com/services",
+        "https://www.kuehne-nagel.com/stories",
+        "https://newsroom.kuehne-nagel.com/",
+        "https://www.kuehne-nagel.com/how-to/air-freight/import-control-system-2-ics2",
+        "https://www.kuehne-nagel.com/success-stories/air-freight/air-sustainable-aviation-fuel-with-atlas-copco",
+        "https://www.kuehne-nagel.com/market-insights/air-freight/10-questions-with-semicon",
+        "https://newsroom.kuehne-nagel.com/media-calendar",
+        "https://newsroom.kuehne-nagel.com/media-contacts",
+        "https://newsroom.kuehne-nagel.com/media-library?tab=file"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 300,
+      "skipped_or_failed_count": 3,
+      "telemetry": {
+        "bytes_downloaded": 6166761,
+        "deadline_reached": false,
+        "dns_cache_hits": 30,
+        "dns_lookups": 6,
+        "elapsed_seconds": 4.922,
+        "failure_counts": {
+          "http_403_denied": 1,
+          "http_404_not_found": 1,
+          "robots_disallowed": 1
+        },
+        "requests_attempted": 19,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://assets.kuehne-nagel.com": "http_403_unavailable_allow",
+          "https://home.kuehne-nagel.com": "http_200_parsed",
+          "https://mykn.kuehne-nagel.com": "http_200_parsed",
+          "https://newsroom.kuehne-nagel.com": "http_200_parsed",
+          "https://www.kuehne-nagel.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.6364,
+    "independent_source_counts": {
+      "business_activity": 2,
+      "business_identity": 1,
+      "business_model": 2,
+      "customer_pain_point": 1,
+      "customer_workflow": 1,
+      "data_format": 2,
+      "data_source": 1,
+      "deterministic_automation": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "product_offering": 10,
+      "regulatory_constraint": 1,
+      "secondary_industry": 2,
+      "subindustry": 1,
+      "target_customer_segment": 2,
+      "value_proposition": 3
+    },
+    "inferred_coverage": 0.0909,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 25,
+      "manifest_sha256": "ed9b6f09cf8a336ec5a4d10f7a3971619519e7258b20822978bb27eb4ffbd8f0",
+      "registered_sections": 533,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 34
+    },
+    "registered_sections": 533
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [],
+    "deterministic_automation": [
+      "automated reporting"
+    ],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_about",
+      "priority": 40,
+      "reason": "missing evidence for required dimension: business_objectives",
+      "requesting_agent": "A13",
+      "target_agent": "A10",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.279937,
+    "model_metadata": {
+      "margin": 0.066697,
+      "matched_terms": [
+        "10",
+        "12",
+        "9001",
+        "access",
+        "advance",
+        "aerospace",
+        "air",
+        "air cargo",
+        "alerts",
+        "allowing",
+        "analytics",
+        "and",
+        "and book",
+        "and engineering",
+        "and global"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.127146,
+        "consumer_apps": 0.025732,
+        "ecommerce": 0.019562,
+        "education": 0.020782,
+        "fintech": 0.047954,
+        "healthcare": 0.049063,
+        "logistics": 0.279937,
+        "manufacturing": 0.176298,
+        "marketplace": 0.040284,
+        "professional_services": 0.21324
+      }
+    },
+    "primary": {
+      "code": "logistics",
+      "label": "Logistics, Freight & Supply Chain",
+      "naics_code": "488510"
+    },
+    "secondary": [
+      {
+        "code": "manufacturing",
+        "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "naics_code": "332710"
+      },
+      {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      }
+    ],
+    "subindustry": {
+      "code": "freight_shipping",
+      "label": "Freight Brokerage, Fleet & Carrier Operations",
+      "parent_industry": "logistics"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "automated reporting",
+        "entity_id": "ent_068f2e6bde390e00",
+        "entity_type": "automation"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital supply chain consulting: Expert advice and solutions",
+        "entity_id": "ent_0c8a3175446db309",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "entity_id": "ent_12aba637b63b75a5",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Contract Logistics",
+        "entity_id": "ent_283d491159897b9b",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "supply chain management",
+        "entity_id": "ent_406212e0d16bee90",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital services",
+        "entity_id": "ent_474fe3e5765bcc43",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you create leaner processes, improve data quality and maximise your technology investment",
+        "entity_id": "ent_4f3f258818a17dd6",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Logistics, Freight & Supply Chain",
+        "entity_id": "ent_5f6159ef9dc41eca",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "EDI",
+        "entity_id": "ent_62de0e7d74f7b78e",
+        "entity_type": "data_format"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "logistics_shippers",
+        "entity_id": "ent_7c037cfb720729b1",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ERP",
+        "entity_id": "ent_7e7d0489eda5d31d",
+        "entity_type": "data_source"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Freight Brokerage, Fleet & Carrier Operations",
+        "entity_id": "ent_85dbfdbd1a59df9b",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [
+          "Nagel International AG"
+        ],
+        "attributes": {},
+        "canonical_name": "Kuehne+Nagel",
+        "entity_id": "ent_8921832819f6ef2c",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you to navigate through your logistics questions",
+        "entity_id": "ent_89c317daee1408bc",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "customs clearance",
+        "entity_id": "ent_90dacf6097984a94",
+        "entity_type": "workflow"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "manual_processes",
+        "entity_id": "ent_938863cb7aed8f02",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "XML",
+        "entity_id": "ent_a58111b2a5532ece",
+        "entity_type": "data_format"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Value-added services",
+        "entity_id": "ent_aedb24367f5c8d0d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Electronics Manufacturing",
+        "entity_id": "ent_b658e4ce154b722d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital solutions: Connectivity",
+        "entity_id": "ent_b6773c3da17ebfd9",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Transportation, warehousing and fulfilment services",
+        "entity_id": "ent_be44e40e5b35c483",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_services_retainer",
+        "entity_id": "ent_d087001f82c82053",
+        "entity_type": "business_model"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 9001",
+        "entity_id": "ent_d0a9f371acb17c0b",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you navigate international trade smoothly and securely",
+        "entity_id": "ent_d38f1fa67990c8df",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "global_logistics_execution",
+        "entity_id": "ent_d9c72bc62d963476",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "supply chain visibility",
+        "entity_id": "ent_e60aefbf33dc5468",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "myKN for full shipment control",
+        "entity_id": "ent_f0a9bb7adf41fabd",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise_licensing",
+        "entity_id": "ent_f198887b5e240dac",
+        "entity_type": "business_model"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "contract_manufacturing_delivery",
+        "entity_id": "ent_fc5f311200445f4d",
+        "entity_type": "business_activity"
+      }
+    ],
+    "entity_count": 31,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 30,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_909e3d6e301997dc"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_a301d99ae186ee9f",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_938863cb7aed8f02",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7553306ad3b0ab9e"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_3e2e5538f26e13d8",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_4f3f258818a17dd6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_424cbb8e477f738c",
+          "clm_c0d6830edb8b8572",
+          "clm_f6c8bb4ad1ee0554"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_18dd281155872e6a",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_89c317daee1408bc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_594b986b1c7524ab"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_3ab6902b5758866e",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_d38f1fa67990c8df",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_639904e5e559bc0f"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_cb4d770752c5d312",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_0c8a3175446db309",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_90d128a67f8d00c2"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_085dd868b2f66da3",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_283d491159897b9b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1f3cbfb25321a2d5"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_61c02f1e1196bd8a",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_406212e0d16bee90",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a336b2a74c95d4f7"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_2d685c8344a0430f",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_474fe3e5765bcc43",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a3d8dc82bca57d47"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_ef4393b26c31885f",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_aedb24367f5c8d0d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b58312e0cdf72fbe"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_ec9cdc208cbf0f09",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_b658e4ce154b722d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0b233bb362637480"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_a9f459d988c2898f",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_b6773c3da17ebfd9",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b1bec83476a1e1b9"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_251dcdaedf960008",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_be44e40e5b35c483",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2a862c313f88bd3f"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_d31daf4600d49820",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_e60aefbf33dc5468",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b0c0b334a8ae4215"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_f056c306250c974d",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_f0a9bb7adf41fabd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c651efb29945099d"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_b11ca8323e11f3a1",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_5f6159ef9dc41eca",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_42d8d2e0e6be30a6"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_44ff8be9129656f1",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_12aba637b63b75a5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6a2c13e330ec9bb6"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_0db3c97cbbfb0b85",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5fc2f653e22d71e4"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_07290c1c67f1c545",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_85dbfdbd1a59df9b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_bd69b4b686e5a20f"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_b475aea89109d07f",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_d9c72bc62d963476",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ae267ac272d4d61d"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_4cfb8b37daa856ff",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_fc5f311200445f4d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0870796b2fcf81e6"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_67f47cb41794441e",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_d0a9f371acb17c0b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_478c8870d9f8b3a5"
+        ],
+        "relation_type": "SUPPORTS_DATA_FORMAT",
+        "relationship_id": "rel_bf3706dbbece21c6",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_62de0e7d74f7b78e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9b676840c7498361"
+        ],
+        "relation_type": "SUPPORTS_DATA_FORMAT",
+        "relationship_id": "rel_d3a0e5695ffd8e8f",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_a58111b2a5532ece",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a5972e550d4a2e9e"
+        ],
+        "relation_type": "SUPPORTS_WORKFLOW",
+        "relationship_id": "rel_b43d7e7af0b1873b",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_90dacf6097984a94",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f452d868a2446fce"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_3ffb03d18acee17f",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_7c037cfb720729b1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_eb0c899ae7401069"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_78921b82f3109113",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d4af49d4e182bf4f"
+        ],
+        "relation_type": "USES_AUTOMATION",
+        "relationship_id": "rel_5c356f8a61825820",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_068f2e6bde390e00",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_21d1438796bac06a"
+        ],
+        "relation_type": "USES_BUSINESS_MODEL",
+        "relationship_id": "rel_58bee4ba5b4ec5c3",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_d087001f82c82053",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8ad832a19e499c88"
+        ],
+        "relation_type": "USES_BUSINESS_MODEL",
+        "relationship_id": "rel_5604f172dc8236f1",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_f198887b5e240dac",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_93f57b795ed990cc"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_7a27fd4d530a9db3",
+        "source_entity_id": "ent_8921832819f6ef2c",
+        "target_entity_id": "ent_7e7d0489eda5d31d",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "ed9b6f09cf8a336ec5a4d10f7a3971619519e7258b20822978bb27eb4ffbd8f0",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "business_objectives"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "Digital supply chain consulting: Expert advice and solutions",
+    "supply chain management",
+    "Electronics Manufacturing",
+    "myKN for full shipment control",
+    "Digital services",
+    "Value-added services",
+    "supply chain visibility",
+    "Transportation, warehousing and fulfilment services",
+    "Digital solutions: Connectivity",
+    "Contract Logistics"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "reg06_kn_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "logistics_shippers",
+    "enterprise"
+  ],
+  "tenant_id": "live_regression_6_v2",
+  "value_propositions": [
+    "help you to navigate through your logistics questions",
+    "help you navigate international trade smoothly and securely",
+    "help you create leaner processes, improve data quality and maximise your technology investment",
+    "help you to navigate through your logistics questions",
+    "help you to navigate through your logistics questions"
+  ],
+  "verification_status": "not_independently_verified"
+}

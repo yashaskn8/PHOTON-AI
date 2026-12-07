@@ -1,0 +1,1769 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "professional_advisory_and_assurance",
+    "enterprise_software_delivery"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "africa.dnv.com",
+      "dnv.com"
+    ],
+    "requested_name": "DNV",
+    "resolved_identities": [
+      "DNV"
+    ]
+  },
+  "business_models": [
+    "professional_services_retainer",
+    "b2b_subscription_saas",
+    "enterprise_licensing"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "We are committed to support our customers to transition and realize their long-term strategic goals sustainably, collectively contributing to the UN Sustainable",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8577,
+    "scored_claim_count": 24
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_1d389ae6a27c452e",
+        "end_offset": 120,
+        "quote": "@type: Organization | description: DNV is a global independent assurance and risk management company. We pride ourselves",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_1d389ae6a27c452e_s0001",
+        "section_sha256": "8afd2e938ad95a936425f9d435d0a0bf53812e4fef39a3aaf68a10020fdb480b",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_8ec8d552cd2b39ab",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.800800+00:00",
+      "document_hash": "8afd2e938ad95a936425f9d435d0a0bf53812e4fef39a3aaf68a10020fdb480b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "africa.dnv.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_7a6e3e02cfa848a1",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_1d389ae6a27c452e_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/assurance/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_1d389ae6a27c452e_s0001"
+      ],
+      "supporting_quote": "@type: Organization | description: DNV is a global independent assurance and risk management company. We pride ourselves",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_1d389ae6a27c452e",
+        "end_offset": 38,
+        "quote": "DNV",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_1d389ae6a27c452e_s0001",
+        "section_sha256": "8afd2e938ad95a936425f9d435d0a0bf53812e4fef39a3aaf68a10020fdb480b",
+        "start_offset": 35,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_b0e6fce830fcbcd0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.800800+00:00",
+      "document_hash": "8afd2e938ad95a936425f9d435d0a0bf53812e4fef39a3aaf68a10020fdb480b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "DNV",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_7a6e3e02cfa848a1",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_1d389ae6a27c452e_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/assurance/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_1d389ae6a27c452e_s0001"
+      ],
+      "supporting_quote": "DNV",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_1d389ae6a27c452e",
+        "end_offset": 312,
+        "quote": "certification, assurance and risk management providers. Whether certifying a company\u2019s management system or products, pr",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_1d389ae6a27c452e_s0012",
+        "section_sha256": "2403d4570eed8450eea416ac3de0dcda281037b35827643b4462c3489aff62eb",
+        "start_offset": 192,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.6546,
+      "claim_id": "clm_65f59822d74968c9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.800800+00:00",
+      "document_hash": "2403d4570eed8450eea416ac3de0dcda281037b35827643b4462c3489aff62eb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "testing_inspection_certification",
+        "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "parent_industry": "professional_services"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b9501fce66b7d896",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_1d389ae6a27c452e_s0012"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/assurance/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_1d389ae6a27c452e_s0012"
+      ],
+      "supporting_quote": "certification, assurance and risk management providers. Whether certifying a company\u2019s management system or products, pr",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_31f114656054decf",
+        "end_offset": 150,
+        "quote": "Access DNV rules and standards for reliable guidance on safety, quality, and compliance across industries, supporting in",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_31f114656054decf_s0003",
+        "section_sha256": "ed79f614764ac68b92ab2a1c2ab697b1b921d1a850ace7a5d089cc731a3d9278",
+        "start_offset": 30,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.661192,
+      "claim_id": "clm_d4f5051538306967",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:04.011107+00:00",
+      "document_hash": "ed79f614764ac68b92ab2a1c2ab697b1b921d1a850ace7a5d089cc731a3d9278",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_7048e2f4cfff64e6",
+      "source_family": "dnv.com",
+      "source_lineage": [
+        "doc_31f114656054decf_s0003"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.dnv.com/rules-standards/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_31f114656054decf_s0003"
+      ],
+      "supporting_quote": "Access DNV rules and standards for reliable guidance on safety, quality, and compliance across industries, supporting in",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_1d389ae6a27c452e",
+        "end_offset": 44,
+        "quote": "inspection and certification",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_1d389ae6a27c452e_s0018",
+        "section_sha256": "e9bc5c2fa03f8ddc1d82c6f57ff41912385ead11820ff1da7eb824a78401047d",
+        "start_offset": 16,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_330b6fd6582ccd92",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.800800+00:00",
+      "document_hash": "e9bc5c2fa03f8ddc1d82c6f57ff41912385ead11820ff1da7eb824a78401047d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "professional_advisory_and_assurance",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9388b684e78588f7",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_1d389ae6a27c452e_s0018"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/assurance/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_1d389ae6a27c452e_s0018"
+      ],
+      "supporting_quote": "inspection and certification",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_1d389ae6a27c452e",
+        "end_offset": 44,
+        "quote": "inspection and certification",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_1d389ae6a27c452e_s0018",
+        "section_sha256": "e9bc5c2fa03f8ddc1d82c6f57ff41912385ead11820ff1da7eb824a78401047d",
+        "start_offset": 16,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8,
+      "claim_id": "clm_2cf7b506deabc883",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.800800+00:00",
+      "document_hash": "e9bc5c2fa03f8ddc1d82c6f57ff41912385ead11820ff1da7eb824a78401047d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-bm-from-activity-v1",
+      "object_value": "professional_services_retainer",
+      "predicate": "business_model",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9388b684e78588f7",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_1d389ae6a27c452e_s0018"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/assurance/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_1d389ae6a27c452e_s0018"
+      ],
+      "supporting_quote": "inspection and certification",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_7d47aadedead45fd",
+        "end_offset": 64,
+        "quote": "cloud platform",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_7d47aadedead45fd_s0027",
+        "section_sha256": "efa526897909ead48093fb7af8594dcf5ca9b59d1b3b6be9f72f002351693809",
+        "start_offset": 50,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_d0c960de980b1090",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:01.265158+00:00",
+      "document_hash": "efa526897909ead48093fb7af8594dcf5ca9b59d1b3b6be9f72f002351693809",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "enterprise_software_delivery",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b542fa875718edc3",
+      "source_family": "dnv.com",
+      "source_lineage": [
+        "doc_7d47aadedead45fd_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.dnv.com/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_7d47aadedead45fd_s0027"
+      ],
+      "supporting_quote": "cloud platform",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_7d47aadedead45fd",
+        "end_offset": 64,
+        "quote": "cloud platform",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_7d47aadedead45fd_s0027",
+        "section_sha256": "efa526897909ead48093fb7af8594dcf5ca9b59d1b3b6be9f72f002351693809",
+        "start_offset": 50,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8,
+      "claim_id": "clm_02b0baf8274635da",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:01.265158+00:00",
+      "document_hash": "efa526897909ead48093fb7af8594dcf5ca9b59d1b3b6be9f72f002351693809",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-bm-from-activity-v1",
+      "object_value": "b2b_subscription_saas",
+      "predicate": "business_model",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b542fa875718edc3",
+      "source_family": "dnv.com",
+      "source_lineage": [
+        "doc_7d47aadedead45fd_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.dnv.com/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_7d47aadedead45fd_s0027"
+      ],
+      "supporting_quote": "cloud platform",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_7d47aadedead45fd",
+        "end_offset": 64,
+        "quote": "cloud platform",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_7d47aadedead45fd_s0027",
+        "section_sha256": "efa526897909ead48093fb7af8594dcf5ca9b59d1b3b6be9f72f002351693809",
+        "start_offset": 50,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8,
+      "claim_id": "clm_b800430f6e62e614",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:01.265158+00:00",
+      "document_hash": "efa526897909ead48093fb7af8594dcf5ca9b59d1b3b6be9f72f002351693809",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-bm-from-activity-v1",
+      "object_value": "enterprise_licensing",
+      "predicate": "business_model",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b542fa875718edc3",
+      "source_family": "dnv.com",
+      "source_lineage": [
+        "doc_7d47aadedead45fd_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.dnv.com/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_7d47aadedead45fd_s0027"
+      ],
+      "supporting_quote": "cloud platform",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1d389ae6a27c452e",
+        "end_offset": 141,
+        "quote": "supply chain assurance",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_1d389ae6a27c452e_s0003",
+        "section_sha256": "5c91a17f581316dddd36be745f943c4935635379510fcc8b372695600706017a",
+        "start_offset": 119,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_f9ed5e4387b8ad3a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.800800+00:00",
+      "document_hash": "5c91a17f581316dddd36be745f943c4935635379510fcc8b372695600706017a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "supply chain assurance",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "supply chain assurance"
+      },
+      "snapshot_id": "snap_5459037b5fb3e2a4",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_1d389ae6a27c452e_s0003"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/assurance/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_1d389ae6a27c452e_s0003"
+      ],
+      "supporting_quote": "supply chain assurance",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_70e7080206986114",
+        "end_offset": 316,
+        "quote": "help you stay in control and improve before, during and after every audit",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_70e7080206986114_s0011",
+        "section_sha256": "56be81236064fc340da3ffc9cc74c9733a742987745feb827cbee469dded1aa0",
+        "start_offset": 243,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_621bfeb90207f79f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:02.655256+00:00",
+      "document_hash": "56be81236064fc340da3ffc9cc74c9733a742987745feb827cbee469dded1aa0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you stay in control and improve before, during and after every audit",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_16d061f733a7a4dc",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_70e7080206986114_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/assurance/digital-services/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_70e7080206986114_s0011"
+      ],
+      "supporting_quote": "help you stay in control and improve before, during and after every audit",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_f7b73be255b78628",
+        "end_offset": 27,
+        "quote": "IFS V6 Food 2014 \u2013 Advanced",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_f7b73be255b78628_s0032",
+        "section_sha256": "60e5138138310dff76294e38b4df23cf087f5bf50c2cd6efba86cbf1bf20fda1",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_0f6d4f9beecaef60",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.014789+00:00",
+      "document_hash": "60e5138138310dff76294e38b4df23cf087f5bf50c2cd6efba86cbf1bf20fda1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "IFS V6 Food 2014 \u2013 Advanced",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "IFS V6 Food 2014 \u2013 Advanced"
+      },
+      "snapshot_id": "snap_ba6dabe95b73549b",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_f7b73be255b78628_s0032"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/services/food-safety-management-training-63725/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_f7b73be255b78628_s0032"
+      ],
+      "supporting_quote": "IFS V6 Food 2014 \u2013 Advanced",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_f7b73be255b78628",
+        "end_offset": 32,
+        "quote": "Food Hygiene - Foundation Course",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_f7b73be255b78628_s0013",
+        "section_sha256": "845ed7973aa9caf4a6303c51d380a78f8ba38cbec661f93de301a62e93d84035",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_dd0ed8acd822e80e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.014789+00:00",
+      "document_hash": "845ed7973aa9caf4a6303c51d380a78f8ba38cbec661f93de301a62e93d84035",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Food Hygiene - Foundation Course",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Food Hygiene - Foundation Course"
+      },
+      "snapshot_id": "snap_92ef913aab412109",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_f7b73be255b78628_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/services/food-safety-management-training-63725/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_f7b73be255b78628_s0013"
+      ],
+      "supporting_quote": "Food Hygiene - Foundation Course",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_f7b73be255b78628",
+        "end_offset": 9,
+        "quote": "Trainings",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_f7b73be255b78628_s0007",
+        "section_sha256": "6b7c0fb106a13f454cc0f1370d12f8e33fa221b8fd12f8f385aff64d8b3ccdab",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_3edcd8dafced7eba",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.014789+00:00",
+      "document_hash": "6b7c0fb106a13f454cc0f1370d12f8e33fa221b8fd12f8f385aff64d8b3ccdab",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Trainings",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Trainings"
+      },
+      "snapshot_id": "snap_3f11e9c838d532cb",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_f7b73be255b78628_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/services/food-safety-management-training-63725/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_f7b73be255b78628_s0007"
+      ],
+      "supporting_quote": "Trainings",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_426b7370b4202809",
+        "end_offset": 121,
+        "quote": "Manufacturers",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_426b7370b4202809_s0011",
+        "section_sha256": "795b35219fc45deeb5086d3e6fff75d709bdd0c4a18f865eed21b08e02e3625b",
+        "start_offset": 108,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_362db196c3c9a3fa",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:04.131734+00:00",
+      "document_hash": "795b35219fc45deeb5086d3e6fff75d709bdd0c4a18f865eed21b08e02e3625b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_d402d81f9009bd69",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_426b7370b4202809_s0011"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/assurance/apqp4wind/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_426b7370b4202809_s0011"
+      ],
+      "supporting_quote": "Manufacturers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_5fefcacba339d0ef",
+        "end_offset": 54,
+        "quote": "carriers",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_5fefcacba339d0ef_s0110",
+        "section_sha256": "8b50d563ffc90e53425854fcdcbbaf4bfff10908589c042080bf219b769d8d05",
+        "start_offset": 46,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_810019482d9476fe",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:05.692345+00:00",
+      "document_hash": "8b50d563ffc90e53425854fcdcbbaf4bfff10908589c042080bf219b769d8d05",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "logistics_shippers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "logistics_shippers"
+      },
+      "snapshot_id": "snap_db2dcbfd6ad35cfa",
+      "source_family": "dnv.com",
+      "source_lineage": [
+        "doc_5fefcacba339d0ef_s0110"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.dnv.com/energy-transition-outlook/2026/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_5fefcacba339d0ef_s0110"
+      ],
+      "supporting_quote": "carriers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_5fefcacba339d0ef",
+        "end_offset": 67,
+        "quote": "utilities",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_5fefcacba339d0ef_s0038",
+        "section_sha256": "bd5b967c2f36b052bc76e88fa51eff8d4802ed44da9c746b63ea54ab054ee98d",
+        "start_offset": 58,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_0ea60471f0d5a1f7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:05.692345+00:00",
+      "document_hash": "bd5b967c2f36b052bc76e88fa51eff8d4802ed44da9c746b63ea54ab054ee98d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "energy_utilities",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "energy_utilities"
+      },
+      "snapshot_id": "snap_f1f71ea8c6f188ad",
+      "source_family": "dnv.com",
+      "source_lineage": [
+        "doc_5fefcacba339d0ef_s0038"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.dnv.com/energy-transition-outlook/2026/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_5fefcacba339d0ef_s0038"
+      ],
+      "supporting_quote": "utilities",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_f7b73be255b78628",
+        "end_offset": 95,
+        "quote": "safety audit",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_f7b73be255b78628_s0021",
+        "section_sha256": "20cbcc3611dc398b02b63d98e50370678f1bfe2aed12697cd1b556842b0bffa4",
+        "start_offset": 83,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_2f5f8ca67f89c711",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.014789+00:00",
+      "document_hash": "20cbcc3611dc398b02b63d98e50370678f1bfe2aed12697cd1b556842b0bffa4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-enterprise-workflow-v1",
+      "object_value": "safety audit",
+      "predicate": "customer_workflow",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_de3db52a4dd5f53d",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_f7b73be255b78628_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/services/food-safety-management-training-63725/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_f7b73be255b78628_s0021"
+      ],
+      "supporting_quote": "safety audit",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_5fefcacba339d0ef",
+        "end_offset": 1114,
+        "quote": "supply chain risks",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_5fefcacba339d0ef_s0031",
+        "section_sha256": "6f33f938ba5b227cd8880eee0a5213f7a11988a98db1f47bc9519764f34e7aeb",
+        "start_offset": 1096,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_7f09c3669810d6b5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:05.692345+00:00",
+      "document_hash": "6f33f938ba5b227cd8880eee0a5213f7a11988a98db1f47bc9519764f34e7aeb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "supply_chain_disruption",
+        "summary": "supply chain risks"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_6966bf9622ec3c24",
+      "source_family": "dnv.com",
+      "source_lineage": [
+        "doc_5fefcacba339d0ef_s0031"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.dnv.com/energy-transition-outlook/2026/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_5fefcacba339d0ef_s0031"
+      ],
+      "supporting_quote": "supply chain risks",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_f7b73be255b78628",
+        "end_offset": 45,
+        "quote": "Safety Hazard",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_f7b73be255b78628_s0028",
+        "section_sha256": "efa7b85259bf4401b81f0d466e19a4ae74a598eb149a6964251a6ec15e3928fe",
+        "start_offset": 32,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_9f1988cd60ed51b2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.014789+00:00",
+      "document_hash": "efa7b85259bf4401b81f0d466e19a4ae74a598eb149a6964251a6ec15e3928fe",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "operational_safety_risk",
+        "summary": "Safety Hazard"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_8bce3a687a1ddae9",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_f7b73be255b78628_s0028"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/services/food-safety-management-training-63725/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_f7b73be255b78628_s0028"
+      ],
+      "supporting_quote": "Safety Hazard",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_1d389ae6a27c452e",
+        "end_offset": 619,
+        "quote": "We are committed to support our customers to transition and realize their long-term strategic goals sustainably, collectively contributing to the UN Sustainable",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_1d389ae6a27c452e_s0012",
+        "section_sha256": "2403d4570eed8450eea416ac3de0dcda281037b35827643b4462c3489aff62eb",
+        "start_offset": 459,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_c6f613036715ef43",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.800800+00:00",
+      "document_hash": "2403d4570eed8450eea416ac3de0dcda281037b35827643b4462c3489aff62eb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "We are committed to support our customers to transition and realize their long-term strategic goals sustainably, collectively contributing to the UN Sustainable"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b9501fce66b7d896",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_1d389ae6a27c452e_s0012"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/assurance/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_1d389ae6a27c452e_s0012"
+      ],
+      "supporting_quote": "We are committed to support our customers to transition and realize their long-term strategic goals sustainably, collectively contributing to the UN Sustainable",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_64f13c5158f43822",
+        "end_offset": 13,
+        "quote": "ISO 14001",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_64f13c5158f43822_s0010",
+        "section_sha256": "6316e42bb40341f285efc79d7b9c1a0dcf08d71fe3722c461633119630dcb09a",
+        "start_offset": 4,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_ff0aea1e2653fd38",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:05.126458+00:00",
+      "document_hash": "6316e42bb40341f285efc79d7b9c1a0dcf08d71fe3722c461633119630dcb09a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 14001",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_43332b63998fe748",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_64f13c5158f43822_s0010"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/energy-transition/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_64f13c5158f43822_s0010"
+      ],
+      "supporting_quote": "ISO 14001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_a1033e31adfdb952",
+        "end_offset": 18,
+        "quote": "ISO 45001",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_a1033e31adfdb952_s0012",
+        "section_sha256": "69be88121ca70720be204380d8c4a461d0d5b029205c5b597ea7e6d77163d532",
+        "start_offset": 9,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_635c27c83785bbaa",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.871134+00:00",
+      "document_hash": "69be88121ca70720be204380d8c4a461d0d5b029205c5b597ea7e6d77163d532",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 45001",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_505836c8f04374f6",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_a1033e31adfdb952_s0012"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/assurance/Management-Systems/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_a1033e31adfdb952_s0012"
+      ],
+      "supporting_quote": "ISO 45001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_f7b73be255b78628",
+        "end_offset": 164,
+        "quote": "PDF",
+        "run_id": "reg02_dnv_v2",
+        "section_id": "doc_f7b73be255b78628_s0005",
+        "section_sha256": "3d219f355ff32ccf963bd22238b360cd04b189d2a4a65b58909467683332d8f5",
+        "start_offset": 161,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_009faeb083bb2fcb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:03.014789+00:00",
+      "document_hash": "3d219f355ff32ccf963bd22238b360cd04b189d2a4a65b58909467683332d8f5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-format-v1",
+      "object_value": "PDF",
+      "predicate": "public_document_artifact",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f8f5e419f7397374",
+      "source_family": "africa.dnv.com",
+      "source_lineage": [
+        "doc_f7b73be255b78628_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://africa.dnv.com/services/food-safety-management-training-63725/",
+      "subject_entity": "DNV",
+      "supporting_evidence_ids": [
+        "doc_f7b73be255b78628_s0005"
+      ],
+      "supporting_quote": "PDF",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "documented",
+      "category": "supply_chain_disruption",
+      "status": "supported",
+      "summary": "supply chain risks"
+    },
+    {
+      "assertion_origin": "inferred",
+      "category": "operational_safety_risk",
+      "status": "inferred",
+      "summary": "Safety Hazard"
+    }
+  ],
+  "customer_workflows": [
+    "safety audit"
+  ],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [],
+    "public_document_artifacts": [
+      "PDF"
+    ],
+    "regulatory_constraints": [
+      "ISO 14001",
+      "ISO 45001"
+    ],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_sources",
+      "data_volume",
+      "labeling_availability",
+      "privacy_governance"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://brandcentral.dnv.com/original/gallery/10651/files/original/41e71811-9b32-4004-a7d7-694d92f426f4.pdf?cacheVersion=1783586156"
+      ],
+      "discovered_links_count": 541,
+      "fetched_urls": [
+        "https://www.dnv.com/",
+        "https://africa.dnv.com/about/about-dnv---business-assurance/",
+        "https://africa.dnv.com/about/digital-solutions/",
+        "https://africa.dnv.com/about/gss-group/",
+        "https://africa.dnv.com/assurance/digital-services/",
+        "https://africa.dnv.com/contact/digital-solutions/",
+        "https://africa.dnv.com/digital-trust/",
+        "https://africa.dnv.com/services/food-safety-management-training-63725/",
+        "https://www.dnv.com/rules-standards/",
+        "https://africa.dnv.com/assurance/",
+        "https://africa.dnv.com/assurance/Management-Systems/",
+        "https://africa.dnv.com/assurance/apqp4wind/",
+        "https://africa.dnv.com/energy-transition/",
+        "https://www.dnv.com/energy/",
+        "https://www.dnv.com/energy-transition-outlook/2026/"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 302,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 2266937,
+        "deadline_reached": false,
+        "dns_cache_hits": 37,
+        "dns_lookups": 2,
+        "elapsed_seconds": 8.562,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://africa.dnv.com": "http_200_parsed",
+          "https://www.dnv.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.7273,
+    "independent_source_counts": {
+      "business_activity": 2,
+      "business_identity": 1,
+      "business_model": 2,
+      "business_objective": 1,
+      "customer_pain_point": 2,
+      "customer_workflow": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "product_offering": 4,
+      "public_document_artifact": 1,
+      "regulatory_constraint": 2,
+      "subindustry": 1,
+      "target_customer_segment": 3,
+      "value_proposition": 1
+    },
+    "inferred_coverage": 0.0,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 19,
+      "manifest_sha256": "ac53104578644c53a930c2da148c340e54bbd1a2af0afbee394a4c1473128e8a",
+      "registered_sections": 592,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 24
+    },
+    "registered_sections": 592
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_docs",
+      "priority": 25,
+      "reason": "missing evidence for required dimension: existing_ai_capabilities",
+      "requesting_agent": "A13",
+      "target_agent": "A09",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.661192,
+    "model_metadata": {
+      "margin": 0.56359,
+      "matched_terms": [
+        "10",
+        "12",
+        "academy",
+        "access",
+        "accounting",
+        "accounts",
+        "administration",
+        "advance",
+        "advisory",
+        "aerospace",
+        "air",
+        "analytics",
+        "and",
+        "and certification",
+        "and compliance"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.097603,
+        "consumer_apps": 0.009097,
+        "ecommerce": 0.006731,
+        "education": 0.040777,
+        "fintech": 0.017294,
+        "healthcare": 0.043357,
+        "logistics": 0.02698,
+        "manufacturing": 0.077731,
+        "marketplace": 0.019238,
+        "professional_services": 0.661192
+      }
+    },
+    "primary": {
+      "code": "professional_services",
+      "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+      "naics_code": "541611"
+    },
+    "secondary": [],
+    "subindustry": {
+      "code": "testing_inspection_certification",
+      "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+      "parent_industry": "professional_services"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "operational_safety_risk",
+        "entity_id": "ent_0aeee808ee406963",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Food Hygiene - Foundation Course",
+        "entity_id": "ent_1aeaaabc3cff3536",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "supply_chain_disruption",
+        "entity_id": "ent_25e425fa00eb6e14",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "PDF",
+        "entity_id": "ent_3a8a3c638e6b7623",
+        "entity_type": "document_artifact"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 14001",
+        "entity_id": "ent_436aa73e66e661bc",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=We are committed to support our customers to transition and realize their long-term strategic goals sustainably, collectively contributing to the UN Sustainable",
+        "entity_id": "ent_5a9e4a4e2fd74192",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "IFS V6 Food 2014 \u2013 Advanced",
+        "entity_id": "ent_5e1985451269aa30",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "b2b_subscription_saas",
+        "entity_id": "ent_7b46fda8e5bb080d",
+        "entity_type": "business_model"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "logistics_shippers",
+        "entity_id": "ent_7c037cfb720729b1",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise_software_delivery",
+        "entity_id": "ent_955212a689efcb5d",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "DNV",
+        "entity_id": "ent_99641959d6b6588e",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Trainings",
+        "entity_id": "ent_a447ee14bfef1bc5",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "energy_utilities",
+        "entity_id": "ent_a917bf9621b59c20",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 45001",
+        "entity_id": "ent_b4391be0d779f644",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_advisory_and_assurance",
+        "entity_id": "ent_b7d340d4290a6816",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "supply chain assurance",
+        "entity_id": "ent_c77f4cd5292b8403",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_services_retainer",
+        "entity_id": "ent_d087001f82c82053",
+        "entity_type": "business_model"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "safety audit",
+        "entity_id": "ent_d347a041272e6ea8",
+        "entity_type": "workflow"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "entity_id": "ent_df95ab0119f07b5c",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you stay in control and improve before, during and after every audit",
+        "entity_id": "ent_f0bec18e61d2d338",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise_licensing",
+        "entity_id": "ent_f198887b5e240dac",
+        "entity_type": "business_model"
+      }
+    ],
+    "entity_count": 23,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 22,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9f1988cd60ed51b2"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_7fedaedd1fd9100b",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_0aeee808ee406963",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7f09c3669810d6b5"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_f2cb5899a1fb4e33",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_25e425fa00eb6e14",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_621bfeb90207f79f"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_169d20a6d5a3b9c4",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_f0bec18e61d2d338",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_dd0ed8acd822e80e"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_6dbc3838157d60e9",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_1aeaaabc3cff3536",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0f6d4f9beecaef60"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_e3d946601a41b942",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_5e1985451269aa30",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3edcd8dafced7eba"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_e35acd542dee740c",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_a447ee14bfef1bc5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f9ed5e4387b8ad3a"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_bdabe48d6de0f5b3",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_c77f4cd5292b8403",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d4f5051538306967"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_91239b002b3a1bc6",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_65f59822d74968c9"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_0660381dcd460d51",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_df95ab0119f07b5c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d0c960de980b1090"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_0f800d1406fec322",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_955212a689efcb5d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_330b6fd6582ccd92"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_0210a4e3f586412a",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_b7d340d4290a6816",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_009faeb083bb2fcb"
+        ],
+        "relation_type": "PUBLISHES_DOCUMENT_FORMAT",
+        "relationship_id": "rel_87a6b7e59c42a9d9",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_3a8a3c638e6b7623",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c6f613036715ef43"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_9ee4cffeba9fef6f",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_5a9e4a4e2fd74192",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ff0aea1e2653fd38"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_35582074cc9cc16b",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_436aa73e66e661bc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_635c27c83785bbaa"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_7ec455766f5e9728",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_b4391be0d779f644",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2f5f8ca67f89c711"
+        ],
+        "relation_type": "SUPPORTS_WORKFLOW",
+        "relationship_id": "rel_66c13a7b75b97d11",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_d347a041272e6ea8",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_810019482d9476fe"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_c53e170e7ce628cf",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_7c037cfb720729b1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0ea60471f0d5a1f7"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_85bf915f1bb9c7f6",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_a917bf9621b59c20",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_362db196c3c9a3fa"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_f043215246ee6aa4",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_02b0baf8274635da"
+        ],
+        "relation_type": "USES_BUSINESS_MODEL",
+        "relationship_id": "rel_272a3aeff2307800",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_7b46fda8e5bb080d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2cf7b506deabc883"
+        ],
+        "relation_type": "USES_BUSINESS_MODEL",
+        "relationship_id": "rel_db89afc9f428053f",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_d087001f82c82053",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b800430f6e62e614"
+        ],
+        "relation_type": "USES_BUSINESS_MODEL",
+        "relationship_id": "rel_0a21e314bcc086e7",
+        "source_entity_id": "ent_99641959d6b6588e",
+        "target_entity_id": "ent_f198887b5e240dac",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "ac53104578644c53a930c2da148c340e54bbd1a2af0afbee394a4c1473128e8a",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "existing_ai_capabilities"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "supply chain assurance",
+    "IFS V6 Food 2014 \u2013 Advanced",
+    "Food Hygiene - Foundation Course",
+    "Trainings"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "reg02_dnv_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "industrial_manufacturers",
+    "logistics_shippers",
+    "energy_utilities"
+  ],
+  "tenant_id": "live_regression_6_v2",
+  "value_propositions": [
+    "help you stay in control and improve before, during and after every audit"
+  ],
+  "verification_status": "not_independently_verified"
+}

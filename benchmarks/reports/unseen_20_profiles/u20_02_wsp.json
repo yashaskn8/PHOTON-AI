@@ -1,0 +1,2019 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "professional_advisory_and_assurance"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": [
+        "GCM Corpo",
+        "POCH"
+      ]
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "wsp.com"
+    ],
+    "requested_name": "WSP",
+    "resolved_identities": [
+      "WSP"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8572,
+    "scored_claim_count": 27
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_05614647c9c50bc8",
+        "end_offset": 10,
+        "quote": "WSP",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_05614647c9c50bc8_s0002",
+        "section_sha256": "bad1e4e66b6de185216d9ee8f6ec0e0ed5c5a1b44671efa9f50c4355cf646afa",
+        "start_offset": 7,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_d2f5bbd5c6e27a93",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:09.836626+00:00",
+      "document_hash": "bad1e4e66b6de185216d9ee8f6ec0e0ed5c5a1b44671efa9f50c4355cf646afa",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "WSP",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f5209fe789c75ad6",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_05614647c9c50bc8_s0002"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/airports-become-solid-citizens",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_05614647c9c50bc8_s0002"
+      ],
+      "supporting_quote": "WSP",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_05614647c9c50bc8",
+        "end_offset": 120,
+        "quote": "Meta description: Airports are contributing in new ways to 21-st century commerce. Their long-term success requires mult",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_05614647c9c50bc8_s0001",
+        "section_sha256": "3d5116968a1b4371181e5ac0a62b7b495073bdd483a525cca52654708a85dc12",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_5de862254e5e3533",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:09.836626+00:00",
+      "document_hash": "3d5116968a1b4371181e5ac0a62b7b495073bdd483a525cca52654708a85dc12",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "wsp.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_44a9368da40f9484",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_05614647c9c50bc8_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/airports-become-solid-citizens",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_05614647c9c50bc8_s0001"
+      ],
+      "supporting_quote": "Meta description: Airports are contributing in new ways to 21-st century commerce. Their long-term success requires mult",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_1f0f9299a1d4118d",
+        "end_offset": 72,
+        "quote": "acquisition of GCM Corpo",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_1f0f9299a1d4118d_s0011",
+        "section_sha256": "bbc372d248d648cf33f43891667c05e90fc8df03de945cdfc4bb673fca64b3dd",
+        "start_offset": 48,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_c1f48a77f3e81ab2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:00.816513+00:00",
+      "document_hash": "bbc372d248d648cf33f43891667c05e90fc8df03de945cdfc4bb673fca64b3dd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-subsidiary-v1",
+      "object_value": "GCM Corpo",
+      "predicate": "subsidiary_or_acquisition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_000add35e007da89",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_1f0f9299a1d4118d_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-us",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_1f0f9299a1d4118d_s0011"
+      ],
+      "supporting_quote": "acquisition of GCM Corpo",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_4c1732fb3cb0c479",
+        "end_offset": 56,
+        "quote": "acquisition of POCH,",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_4c1732fb3cb0c479_s0068",
+        "section_sha256": "7abebbb26f15ab5c3d08dd49132fa9bf7d9c84fd291f2e028d6ab87e07c3c706",
+        "start_offset": 36,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_5ad011283c136bda",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:00.342635+00:00",
+      "document_hash": "7abebbb26f15ab5c3d08dd49132fa9bf7d9c84fd291f2e028d6ab87e07c3c706",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-subsidiary-v1",
+      "object_value": "POCH",
+      "predicate": "subsidiary_or_acquisition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_21c572b0f16d6cbc",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_4c1732fb3cb0c479_s0068"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/who-we-are/global-leadership",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_4c1732fb3cb0c479_s0068"
+      ],
+      "supporting_quote": "acquisition of POCH,",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_4c1732fb3cb0c479",
+        "end_offset": 126,
+        "quote": "air joined WSP in 2017 as Managing Director, New Zealand. Mr. Blair has built his reputation predominantly in the bankin",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_4c1732fb3cb0c479_s0049",
+        "section_sha256": "ca4761f49bdb6b59a72d97ada44a015c8ef912946fb7b42e2dadb8c00bc12e90",
+        "start_offset": 6,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.87099,
+      "claim_id": "clm_3949b138933b8a45",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:00.342635+00:00",
+      "document_hash": "ca4761f49bdb6b59a72d97ada44a015c8ef912946fb7b42e2dadb8c00bc12e90",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_da28b4f099fef0ce",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_4c1732fb3cb0c479_s0049"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/who-we-are/global-leadership",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_4c1732fb3cb0c479_s0049"
+      ],
+      "supporting_quote": "air joined WSP in 2017 as Managing Director, New Zealand. Mr. Blair has built his reputation predominantly in the bankin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_4c1732fb3cb0c479",
+        "end_offset": 376,
+        "quote": "infrastructure programs, regionally and internationally. Ms. McGrail holds an MBA from Imperial College London and a Mas",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_4c1732fb3cb0c479_s0093",
+        "section_sha256": "3cd0a16ed10f80e9375390110e47f281ff1c6b31d746bc2e52eab8b8f33f9746",
+        "start_offset": 256,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8623,
+      "claim_id": "clm_208dfe5c39139ab0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:00.342635+00:00",
+      "document_hash": "3cd0a16ed10f80e9375390110e47f281ff1c6b31d746bc2e52eab8b8f33f9746",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "infrastructure_environmental_engineering",
+        "label": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)",
+        "parent_industry": "professional_services"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_7a884303b58bce66",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_4c1732fb3cb0c479_s0093"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/who-we-are/global-leadership",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_4c1732fb3cb0c479_s0093"
+      ],
+      "supporting_quote": "infrastructure programs, regionally and internationally. Ms. McGrail holds an MBA from Imperial College London and a Mas",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_35f7fcea6f2c7e85",
+        "end_offset": 74,
+        "quote": "engineering consulting",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_35f7fcea6f2c7e85_s0001",
+        "section_sha256": "2087e25f336fe71e8916a04df0ea5634956446692d689247645e2f4fd7568d9b",
+        "start_offset": 52,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_5413c42e43d86ec0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:29.247216+00:00",
+      "document_hash": "2087e25f336fe71e8916a04df0ea5634956446692d689247645e2f4fd7568d9b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "professional_advisory_and_assurance",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_1b23374dd41fceda",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_35f7fcea6f2c7e85_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-gl/sites/india",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_35f7fcea6f2c7e85_s0001"
+      ],
+      "supporting_quote": "engineering consulting",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_53ad7b86576e529b",
+        "end_offset": 124,
+        "quote": "help manage their water-supply operations and improve system performance, water utilities are making use of digital twins",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_53ad7b86576e529b_s0008",
+        "section_sha256": "461c9ee8cb93de8537c70c3a34ce71135384ccda980a75d6f7e570a13185a27c",
+        "start_offset": 3,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_d8cd7ae5f4f07867",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:25.687506+00:00",
+      "document_hash": "461c9ee8cb93de8537c70c3a34ce71135384ccda980a75d6f7e570a13185a27c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help manage their water-supply operations and improve system performance, water utilities are making use of digital twins",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b2b4ea192be5c496",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_53ad7b86576e529b_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/digital-twin-your-essential-partner-in-water-management",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_53ad7b86576e529b_s0008"
+      ],
+      "supporting_quote": "help manage their water-supply operations and improve system performance, water utilities are making use of digital twins",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_53ad7b86576e529b",
+        "end_offset": 87,
+        "quote": "digital twin",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_53ad7b86576e529b_s0001",
+        "section_sha256": "f0fa831ab7cfb6430ff74ce975d8c0920a6c809a60413754c40aad5a2c9c85ca",
+        "start_offset": 75,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_8e10149834b87960",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:25.687506+00:00",
+      "document_hash": "f0fa831ab7cfb6430ff74ce975d8c0920a6c809a60413754c40aad5a2c9c85ca",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "digital twin",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "digital twin"
+      },
+      "snapshot_id": "snap_d561253b1e7248ec",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_53ad7b86576e529b_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/digital-twin-your-essential-partner-in-water-management",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_53ad7b86576e529b_s0001"
+      ],
+      "supporting_quote": "digital twin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_9d026767ffbd9fb2",
+        "end_offset": 17,
+        "quote": "Maritime Advisory",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_9d026767ffbd9fb2_s0174",
+        "section_sha256": "5bf24ba5f7d9cf2c1c1cde3bd73f902f9ee9f623e60375c8eecfa2188cc118eb",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_a96f34945052de26",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:01.026623+00:00",
+      "document_hash": "5bf24ba5f7d9cf2c1c1cde3bd73f902f9ee9f623e60375c8eecfa2188cc118eb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Maritime Advisory",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Maritime Advisory"
+      },
+      "snapshot_id": "snap_c827f429e599d39a",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_9d026767ffbd9fb2_s0174"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/services",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_9d026767ffbd9fb2_s0174"
+      ],
+      "supporting_quote": "Maritime Advisory",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_9d026767ffbd9fb2",
+        "end_offset": 28,
+        "quote": "laboratory testing",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_9d026767ffbd9fb2_s0040",
+        "section_sha256": "81d83444a610b922a301b439a41b2af08cb33c9b095018f3eb95d13adaac24be",
+        "start_offset": 10,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_1a13c247ed761391",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:01.026623+00:00",
+      "document_hash": "81d83444a610b922a301b439a41b2af08cb33c9b095018f3eb95d13adaac24be",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "laboratory testing",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "laboratory testing"
+      },
+      "snapshot_id": "snap_02c2ed4676f2932a",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_9d026767ffbd9fb2_s0040"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/services",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_9d026767ffbd9fb2_s0040"
+      ],
+      "supporting_quote": "laboratory testing",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_9d026767ffbd9fb2",
+        "end_offset": 30,
+        "quote": "program management",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_9d026767ffbd9fb2_s0074",
+        "section_sha256": "7d621ff9675086fa697eea7fbacad6da759e367afbc8b0e6d19c7e4bb72aa9e7",
+        "start_offset": 12,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_d9474b4bf514e4dd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:01.026623+00:00",
+      "document_hash": "7d621ff9675086fa697eea7fbacad6da759e367afbc8b0e6d19c7e4bb72aa9e7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "program management",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "program management"
+      },
+      "snapshot_id": "snap_615d647edd5eaecc",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_9d026767ffbd9fb2_s0074"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/services",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_9d026767ffbd9fb2_s0074"
+      ],
+      "supporting_quote": "program management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_4c1732fb3cb0c479",
+        "end_offset": 451,
+        "quote": "enterprise",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_4c1732fb3cb0c479_s0069",
+        "section_sha256": "da13ba7966f81865ebd6c2f4cdf201c7aa5c96b3c49b96ce7e80b02eae07529e",
+        "start_offset": 441,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_b435e048139b29ab",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:00.342635+00:00",
+      "document_hash": "da13ba7966f81865ebd6c2f4cdf201c7aa5c96b3c49b96ce7e80b02eae07529e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_0f732d30410085be",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_4c1732fb3cb0c479_s0069"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/who-we-are/global-leadership",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_4c1732fb3cb0c479_s0069"
+      ],
+      "supporting_quote": "enterprise",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_4c1732fb3cb0c479",
+        "end_offset": 462,
+        "quote": "utilities",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_4c1732fb3cb0c479_s0100",
+        "section_sha256": "c21c3178bdfe096c85ee02261a93ca379de50956c9bc200bb6af37751aa4f68a",
+        "start_offset": 453,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_f57d56560e029288",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:00.342635+00:00",
+      "document_hash": "c21c3178bdfe096c85ee02261a93ca379de50956c9bc200bb6af37751aa4f68a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "energy_utilities",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "energy_utilities"
+      },
+      "snapshot_id": "snap_874b1b32480f6e7a",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_4c1732fb3cb0c479_s0100"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/who-we-are/global-leadership",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_4c1732fb3cb0c479_s0100"
+      ],
+      "supporting_quote": "utilities",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_4c1732fb3cb0c479",
+        "end_offset": 63,
+        "quote": "CFO",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_4c1732fb3cb0c479_s0016",
+        "section_sha256": "032ee9fac440d66fb3899be9c25108b60f0753853dcfda2c2be84568d5122bf6",
+        "start_offset": 60,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_e1489758ad3e7afd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:00.342635+00:00",
+      "document_hash": "032ee9fac440d66fb3899be9c25108b60f0753853dcfda2c2be84568d5122bf6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "financial_institutions",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "financial_institutions"
+      },
+      "snapshot_id": "snap_51683e8904c5d692",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_4c1732fb3cb0c479_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/who-we-are/global-leadership",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_4c1732fb3cb0c479_s0016"
+      ],
+      "supporting_quote": "CFO",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_db01ab2818bf090e",
+        "end_offset": 776,
+        "quote": "homeowners",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_db01ab2818bf090e_s0026",
+        "section_sha256": "21d8d86383a04f8960799f3f87cb6cecde0846b2571d5b3467de09f445d42715",
+        "start_offset": 766,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_393cb0ac951d9bfe",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:17.277209+00:00",
+      "document_hash": "21d8d86383a04f8960799f3f87cb6cecde0846b2571d5b3467de09f445d42715",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "consumers_individuals",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "consumers_individuals"
+      },
+      "snapshot_id": "snap_07734c042bef5a6c",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_db01ab2818bf090e_s0026"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-gl/legal/privacy-notice",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_db01ab2818bf090e_s0026"
+      ],
+      "supporting_quote": "homeowners",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_53ad7b86576e529b",
+        "end_offset": 102,
+        "quote": "digital twin? A digital twin is a virtual replica of an asset that incorporates associated r",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_53ad7b86576e529b_s0011",
+        "section_sha256": "0990e29aaf6b37cc3432243e732f51d307ff5ed6c7ba6425df05d300b38f7765",
+        "start_offset": 10,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_468daa0dbf851743",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:25.687506+00:00",
+      "document_hash": "0990e29aaf6b37cc3432243e732f51d307ff5ed6c7ba6425df05d300b38f7765",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twin? A digital twin is a virtual replica of an asset that incorporates associated r",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_bfbd734bb91f2592",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_53ad7b86576e529b_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/digital-twin-your-essential-partner-in-water-management",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_53ad7b86576e529b_s0011"
+      ],
+      "supporting_quote": "digital twin? A digital twin is a virtual replica of an asset that incorporates associated r",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_53ad7b86576e529b",
+        "end_offset": 124,
+        "quote": "digital twins",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_53ad7b86576e529b_s0008",
+        "section_sha256": "461c9ee8cb93de8537c70c3a34ce71135384ccda980a75d6f7e570a13185a27c",
+        "start_offset": 111,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_4228f1fb2ab9a5e9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:25.687506+00:00",
+      "document_hash": "461c9ee8cb93de8537c70c3a34ce71135384ccda980a75d6f7e570a13185a27c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twins",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b2b4ea192be5c496",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_53ad7b86576e529b_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/digital-twin-your-essential-partner-in-water-management",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_53ad7b86576e529b_s0008"
+      ],
+      "supporting_quote": "digital twins",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_53ad7b86576e529b",
+        "end_offset": 156,
+        "quote": "digital twin technologies help water-system professionals make the best decisions",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_53ad7b86576e529b_s0001",
+        "section_sha256": "f0fa831ab7cfb6430ff74ce975d8c0920a6c809a60413754c40aad5a2c9c85ca",
+        "start_offset": 75,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_8182f0a8fd58a737",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:25.687506+00:00",
+      "document_hash": "f0fa831ab7cfb6430ff74ce975d8c0920a6c809a60413754c40aad5a2c9c85ca",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twin technologies help water-system professionals make the best decisions",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_d561253b1e7248ec",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_53ad7b86576e529b_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/digital-twin-your-essential-partner-in-water-management",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_53ad7b86576e529b_s0001"
+      ],
+      "supporting_quote": "digital twin technologies help water-system professionals make the best decisions",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_53ad7b86576e529b",
+        "end_offset": 56,
+        "quote": "Digital Twin: Your Essential Partner in Water Management",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_53ad7b86576e529b_s0005",
+        "section_sha256": "a46ba840c75a1e111b91a438ba179c8529a33ece3b888ed7d2cc980866491acd",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_0a6b7af3d6f4f17f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:25.687506+00:00",
+      "document_hash": "a46ba840c75a1e111b91a438ba179c8529a33ece3b888ed7d2cc980866491acd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Digital Twin: Your Essential Partner in Water Management",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_d79288f1a8f1384f",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_53ad7b86576e529b_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/digital-twin-your-essential-partner-in-water-management",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_53ad7b86576e529b_s0005"
+      ],
+      "supporting_quote": "Digital Twin: Your Essential Partner in Water Management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_53ad7b86576e529b",
+        "end_offset": 89,
+        "quote": "digital twins: \u201cDigital Twins Contribute to Infrastructure Resilience\u201d",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_53ad7b86576e529b_s0043",
+        "section_sha256": "471cc972b8e10f1995367502aa318de1f9f59079628c246636d447ce5f816ca6",
+        "start_offset": 19,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_898101b2528761c1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:25.687506+00:00",
+      "document_hash": "471cc972b8e10f1995367502aa318de1f9f59079628c246636d447ce5f816ca6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twins: \u201cDigital Twins Contribute to Infrastructure Resilience\u201d",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_90ebae504e4658d2",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_53ad7b86576e529b_s0043"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/digital-twin-your-essential-partner-in-water-management",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_53ad7b86576e529b_s0043"
+      ],
+      "supporting_quote": "digital twins: \u201cDigital Twins Contribute to Infrastructure Resilience\u201d",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_9d026767ffbd9fb2",
+        "end_offset": 18,
+        "quote": "Demand Forecasting",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_9d026767ffbd9fb2_s0144",
+        "section_sha256": "ff142d6cb3aad747c3f16865091292da65604ed95158c3bddd8f0eac135b011d",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_24dec9e75afebd9c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:01.026623+00:00",
+      "document_hash": "ff142d6cb3aad747c3f16865091292da65604ed95158c3bddd8f0eac135b011d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Demand Forecasting",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f4fc6eb7078a69d3",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_9d026767ffbd9fb2_s0144"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/services",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_9d026767ffbd9fb2_s0144"
+      ],
+      "supporting_quote": "Demand Forecasting",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_ab0042375cd1b458",
+        "end_offset": 776,
+        "quote": "predictive maintenance",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_ab0042375cd1b458_s0008",
+        "section_sha256": "7547ce8741d33ef07febdd4a77619fa195ad56caca3a85b4ada34ed9a6b03f96",
+        "start_offset": 754,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_6fb5a9db6572158e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:25.425710+00:00",
+      "document_hash": "7547ce8741d33ef07febdd4a77619fa195ad56caca3a85b4ada34ed9a6b03f96",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "predictive maintenance",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_bca804e3f230e3d3",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_ab0042375cd1b458_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/digital-twins-and-nudge-theory-water-gets-a-shake-up",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_ab0042375cd1b458_s0008"
+      ],
+      "supporting_quote": "predictive maintenance",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_53ad7b86576e529b",
+        "end_offset": 212,
+        "quote": "SCADA",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_53ad7b86576e529b_s0013",
+        "section_sha256": "206c8d6c2caa33e61e078d50662a2928e2d4cbe831406f77a06a419f422d596d",
+        "start_offset": 207,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_52680c1af737bf43",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:25.687506+00:00",
+      "document_hash": "206c8d6c2caa33e61e078d50662a2928e2d4cbe831406f77a06a419f422d596d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "SCADA",
+      "predicate": "data_source",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5340384b6f6a0497",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_53ad7b86576e529b_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/digital-twin-your-essential-partner-in-water-management",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_53ad7b86576e529b_s0013"
+      ],
+      "supporting_quote": "SCADA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_53ad7b86576e529b",
+        "end_offset": 87,
+        "quote": "IoT sensors",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_53ad7b86576e529b_s0022",
+        "section_sha256": "76176735aa13645ee8971a2ed4064d94782c4f461796a29144be28df70ce5acf",
+        "start_offset": 76,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_73a2dae2231060fd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:25.687506+00:00",
+      "document_hash": "76176735aa13645ee8971a2ed4064d94782c4f461796a29144be28df70ce5acf",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "IoT sensors",
+      "predicate": "data_source",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_0922dfb1b4382735",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_53ad7b86576e529b_s0022"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/digital-twin-your-essential-partner-in-water-management",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_53ad7b86576e529b_s0022"
+      ],
+      "supporting_quote": "IoT sensors",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_53ad7b86576e529b",
+        "end_offset": 87,
+        "quote": "digital twin",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_53ad7b86576e529b_s0001",
+        "section_sha256": "f0fa831ab7cfb6430ff74ce975d8c0920a6c809a60413754c40aad5a2c9c85ca",
+        "start_offset": 75,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_c206cc120ab868fb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:25.687506+00:00",
+      "document_hash": "f0fa831ab7cfb6430ff74ce975d8c0920a6c809a60413754c40aad5a2c9c85ca",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "digital twin",
+      "predicate": "data_source",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_d561253b1e7248ec",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_53ad7b86576e529b_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-au/insights/digital-twin-your-essential-partner-in-water-management",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_53ad7b86576e529b_s0001"
+      ],
+      "supporting_quote": "digital twin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_db01ab2818bf090e",
+        "end_offset": 53,
+        "quote": "CCPA",
+        "run_id": "u20_02_wsp_v2",
+        "section_id": "doc_db01ab2818bf090e_s0096",
+        "section_sha256": "00b2945c2858289d50490e7c07e19c102a4bf566f31dbc92905a129b0d301c79",
+        "start_offset": 49,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_7f623f36f4a82a48",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:17.277209+00:00",
+      "document_hash": "00b2945c2858289d50490e7c07e19c102a4bf566f31dbc92905a129b0d301c79",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "CCPA",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_a478a1404deae867",
+      "source_family": "wsp.com",
+      "source_lineage": [
+        "doc_db01ab2818bf090e_s0096"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.wsp.com/en-gl/legal/privacy-notice",
+      "subject_entity": "WSP",
+      "supporting_evidence_ids": [
+        "doc_db01ab2818bf090e_s0096"
+      ],
+      "supporting_quote": "CCPA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [
+      "CCPA"
+    ],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [],
+    "sources": [
+      "SCADA",
+      "IoT sensors",
+      "digital twin"
+    ],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_volume",
+      "labeling_availability"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://www.wsp.com/-/media/insights/global/documents/wsp---digital-twin--your-essential-partner-in-water-management.pdf",
+        "https://www.wsp.com/-/media/policy/uk/document/corporate-governance-statements.pdf",
+        "https://www.wsp.com/en-au/insights/-/media/Insights/Global/Documents/Airports Become Digital Ecosystems_WSP.pdf",
+        "https://www.wsp.com/en-au/insights/-/media/Insights/Global/Documents/Airports Become Solid Citizens_WSP.pdf"
+      ],
+      "discovered_links_count": 1390,
+      "fetched_urls": [
+        "https://www.wsp.com/en-gl/sites/india",
+        "https://www.wsp.com/en-au/who-we-are",
+        "https://www.wsp.com/en-au/who-we-are/corporate-responsibility",
+        "https://www.wsp.com/en-au/who-we-are/global-leadership",
+        "https://www.wsp.com/en-gb",
+        "https://www.wsp.com/en-us",
+        "https://www.wsp.com/en-au/services",
+        "https://www.wsp.com/en-au/sectors",
+        "https://www.wsp.com/en-au/insights/airports-become-digital-ecosystems",
+        "https://www.wsp.com/en-au/insights/airports-become-solid-citizens",
+        "https://www.wsp.com/en-gl/legal/privacy-notice",
+        "https://www.wsp.com/en-au/insights",
+        "https://www.wsp.com/en-au/insights/digital-twin-your-essential-partner-in-water-management",
+        "https://www.wsp.com/en-au/insights/digital-twins-and-nudge-theory-water-gets-a-shake-up",
+        "https://www.wsp.com/en-gl/sites/india"
+      ],
+      "followup_pages_fetched": 1,
+      "followup_passes_executed": 1,
+      "followup_telemetry": {
+        "bytes_downloaded": 89617,
+        "deadline_reached": false,
+        "dns_cache_hits": 36,
+        "dns_lookups": 1,
+        "elapsed_seconds": 1.266,
+        "failure_counts": {},
+        "requests_attempted": 1,
+        "requests_succeeded": 1,
+        "robots_policies": {
+          "https://www.wsp.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      },
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 300,
+      "skipped_or_failed_count": 5,
+      "telemetry": {
+        "bytes_downloaded": 3784492,
+        "deadline_reached": true,
+        "dns_cache_hits": 28,
+        "dns_lookups": 1,
+        "elapsed_seconds": 28.031,
+        "failure_counts": {
+          "read_timeout": 5
+        },
+        "requests_attempted": 19,
+        "requests_succeeded": 14,
+        "robots_policies": {
+          "https://www.wsp.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.6364,
+    "evidence_backed_coverage": 0.5455,
+    "independent_source_counts": {
+      "ai_capability": 7,
+      "business_activity": 1,
+      "business_identity": 1,
+      "data_source": 3,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "privacy_restriction": 1,
+      "product_offering": 4,
+      "subindustry": 1,
+      "subsidiary_or_acquisition": 2,
+      "target_customer_segment": 4,
+      "value_proposition": 1
+    },
+    "inferred_coverage": 0.0909,
+    "marketing_logo_sections_ignored_as_stats": 1,
+    "provenance_audit": {
+      "independent_source_families": 24,
+      "manifest_sha256": "945ffdeba21a647410304e949171c077cf81718a8e6b7ec302bec308b00afe12",
+      "registered_sections": 718,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 27
+    },
+    "registered_sections": 718
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twin? A digital twin is a virtual replica of an asset that incorporates associated r",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twins",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twin technologies help water-system professionals make the best decisions",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "Digital Twin: Your Essential Partner in Water Management",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twins: \u201cDigital Twins Contribute to Infrastructure Resilience\u201d",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "Demand Forecasting",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "predictive maintenance",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_about",
+      "priority": 40,
+      "reason": "missing evidence for required dimension: business_objectives",
+      "requesting_agent": "A13",
+      "target_agent": "A10",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.87099,
+    "model_metadata": {
+      "margin": 0.808002,
+      "matched_terms": [
+        "10",
+        "12",
+        "3d",
+        "access",
+        "accounts",
+        "adaptive",
+        "administration",
+        "administration and",
+        "advance",
+        "advisory",
+        "agency",
+        "air",
+        "alerts",
+        "analytics",
+        "and"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.062988,
+        "consumer_apps": 0.004858,
+        "ecommerce": 0.002509,
+        "education": 0.006489,
+        "fintech": 0.007358,
+        "healthcare": 0.012423,
+        "logistics": 0.007568,
+        "manufacturing": 0.0186,
+        "marketplace": 0.006218,
+        "professional_services": 0.87099
+      }
+    },
+    "primary": {
+      "code": "professional_services",
+      "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+      "naics_code": "541611"
+    },
+    "secondary": [],
+    "subindustry": {
+      "code": "infrastructure_environmental_engineering",
+      "label": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)",
+      "parent_industry": "professional_services"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twin technologies help water-system professionals make the best decisions",
+        "entity_id": "ent_205ff81d8e6d4310",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Maritime Advisory",
+        "entity_id": "ent_2970a0749f412f7b",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [
+          "Advisory in the Middle East. Before joining the Corporation",
+          "Alain Michaud is the Corporation",
+          "He has worked throughout the Corporation",
+          "Mark Naysmith joined the Corporation",
+          "Principal Consultant at Sapience Limited",
+          "Sears Holdings Corporation"
+        ],
+        "attributes": {},
+        "canonical_name": "WSP",
+        "entity_id": "ent_3a1a67d7933afdf4",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "GCM Corpo",
+        "entity_id": "ent_4712be2c44e87642",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "SCADA",
+        "entity_id": "ent_48cf39a66baab415",
+        "entity_type": "data_source"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "program management",
+        "entity_id": "ent_532f153746cfb13a",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "consumers_individuals",
+        "entity_id": "ent_652e0b05017d148f",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "predictive maintenance",
+        "entity_id": "ent_67e03fff98718f0b",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "POCH",
+        "entity_id": "ent_686c4cb6a5d49cde",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twins",
+        "entity_id": "ent_6e858618539228c4",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twin? A digital twin is a virtual replica of an asset that incorporates associated r",
+        "entity_id": "ent_83e90a48dfa54d33",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twin",
+        "entity_id": "ent_91b8286534adf8c6",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "IoT sensors",
+        "entity_id": "ent_975edd41d65a753e",
+        "entity_type": "data_source"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)",
+        "entity_id": "ent_9bdbacaded06bddd",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "CCPA",
+        "entity_id": "ent_a166265209103d82",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Demand Forecasting",
+        "entity_id": "ent_a69179c1da0b0825",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "energy_utilities",
+        "entity_id": "ent_a917bf9621b59c20",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "financial_institutions",
+        "entity_id": "ent_a9ee8e45939b1cbc",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_advisory_and_assurance",
+        "entity_id": "ent_b7d340d4290a6816",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help manage their water-supply operations and improve system performance, water utilities are making use of digital twins",
+        "entity_id": "ent_ce908a5ec6d03872",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital Twin: Your Essential Partner in Water Management",
+        "entity_id": "ent_cf6f2542a7d84d2f",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twins: \u201cDigital Twins Contribute to Infrastructure Resilience\u201d",
+        "entity_id": "ent_d685620fad7f9d7c",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "laboratory testing",
+        "entity_id": "ent_ea00200bd98bd3c2",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twin",
+        "entity_id": "ent_f9c4dab101256e64",
+        "entity_type": "data_source"
+      }
+    ],
+    "entity_count": 26,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 25,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d8cd7ae5f4f07867"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_c8b4a213b4619f39",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_ce908a5ec6d03872",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8182f0a8fd58a737"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_c518d8fc041b166c",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_205ff81d8e6d4310",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6fb5a9db6572158e"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_659b328e726b570f",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_67e03fff98718f0b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_4228f1fb2ab9a5e9"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_6188cfa3e5ac0e42",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_6e858618539228c4",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_468daa0dbf851743"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_6e7d3bb25b5ddb6a",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_83e90a48dfa54d33",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_24dec9e75afebd9c"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_97c8b1b9ca200c91",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_a69179c1da0b0825",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0a6b7af3d6f4f17f"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_674d01c5a3332f48",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_cf6f2542a7d84d2f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_898101b2528761c1"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_5a1999a4c2154fa3",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_d685620fad7f9d7c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c1f48a77f3e81ab2"
+        ],
+        "relation_type": "HAS_SUBSIDIARY",
+        "relationship_id": "rel_dabbb3e71e14f4a3",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_4712be2c44e87642",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5ad011283c136bda"
+        ],
+        "relation_type": "HAS_SUBSIDIARY",
+        "relationship_id": "rel_bd9d26816bcb2ac5",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_686c4cb6a5d49cde",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a96f34945052de26"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_a42b29cf1f0b9932",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_2970a0749f412f7b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d9474b4bf514e4dd"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_2a859bdfdb37f3da",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_532f153746cfb13a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8e10149834b87960"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_fe8c3011106785f1",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_91b8286534adf8c6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1a13c247ed761391"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_aeb2f739669e8b96",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_ea00200bd98bd3c2",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3949b138933b8a45"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_e22fd618b22cf1ea",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_208dfe5c39139ab0"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_8b07f5ab3b450f76",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_9bdbacaded06bddd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5413c42e43d86ec0"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_dbe41d834e3e3b2d",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_b7d340d4290a6816",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7f623f36f4a82a48"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_f78f13204fc57e3f",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_a166265209103d82",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_393cb0ac951d9bfe"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_a570a7448a2fafac",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_652e0b05017d148f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f57d56560e029288"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_0bf9c2b04b285d35",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_a917bf9621b59c20",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e1489758ad3e7afd"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_542ecbf867697075",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_a9ee8e45939b1cbc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b435e048139b29ab"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_3df606d0e93a055e",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_52680c1af737bf43"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_1920cd370096944b",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_48cf39a66baab415",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_73a2dae2231060fd"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_6a9848df89b38b37",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_975edd41d65a753e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c206cc120ab868fb"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_34572246af884921",
+        "source_entity_id": "ent_3a1a67d7933afdf4",
+        "target_entity_id": "ent_f9c4dab101256e64",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "945ffdeba21a647410304e949171c077cf81718a8e6b7ec302bec308b00afe12",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "customer_pain_points",
+    "business_objectives"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "digital twin",
+    "Maritime Advisory",
+    "laboratory testing",
+    "program management"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_02_wsp_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "enterprise",
+    "energy_utilities",
+    "financial_institutions",
+    "consumers_individuals"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [
+    "help manage their water-supply operations and improve system performance, water utilities are making use of digital twins"
+  ],
+  "verification_status": "not_independently_verified"
+}

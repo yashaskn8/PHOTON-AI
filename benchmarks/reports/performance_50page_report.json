@@ -6,17 +6,17 @@
   },
   "iterations": 5,
   "latency_seconds": {
-    "max": 0.4274,
-    "median": 0.4065,
-    "min": 0.3894,
-    "p95": 0.4274,
+    "max": 0.5218,
+    "median": 0.4659,
+    "min": 0.4288,
+    "p95": 0.5218,
     "passes_target": true,
     "target_p95_max": 120.0
   },
   "memory_mb": {
     "passes_target": true,
     "target_peak_max_mb": 1024.0,
-    "tracemalloc_peak_mb": 1.935
+    "tracemalloc_peak_mb": 1.963
   },
   "workload": "50-page non-browser HTML business analysis"
 }

@@ -1,0 +1,2870 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "professional_advisory_and_assurance",
+    "enterprise_software_delivery"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": [
+        "OneOcean"
+      ]
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": "1760",
+    "official_domains": [
+      "lr.org"
+    ],
+    "requested_name": "Lloyd's Register",
+    "resolved_identities": [
+      "Lloyd's Register"
+    ]
+  },
+  "business_models": [
+    "professional_services_retainer",
+    "b2b_subscription_saas",
+    "enterprise_licensing"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "engineer a safer world",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "We are committed to working with our industry stakeholders to uncover new digitalisation opportunities to drive digital transformation at LR and across the",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8811,
+    "scored_claim_count": 42
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_03e3e6ff54b9a96d",
+        "end_offset": 120,
+        "quote": "Meta description: AiP for Zulu Mass Short Sea Autonomous Zero Emission vessel shows advancement in autonomous and zero e",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_03e3e6ff54b9a96d_s0001",
+        "section_sha256": "57a5d266c38e18b0f8b0fc6cd2d678fda0b130dd4e8d9f183390dd368eb45484",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_86dd420cc66be50a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:53.735277+00:00",
+      "document_hash": "57a5d266c38e18b0f8b0fc6cd2d678fda0b130dd4e8d9f183390dd368eb45484",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "lr.org",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e3cb5a237d3da245",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_03e3e6ff54b9a96d_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2022/aip-for-zulu-mass-zero-emissions-container/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_03e3e6ff54b9a96d_s0001"
+      ],
+      "supporting_quote": "Meta description: AiP for Zulu Mass Short Sea Autonomous Zero Emission vessel shows advancement in autonomous and zero e",
+      "units": null,
+      "validity_period": "2022",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_12a93ed338de28b8",
+        "end_offset": 34,
+        "quote": "Lloyd's Register",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_12a93ed338de28b8_s0001",
+        "section_sha256": "bca789a17ec4963980099bc7f690eac6db7b153cb7279caa62490bad71cef2c5",
+        "start_offset": 18,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_8b884ee795767f9f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.404346+00:00",
+      "document_hash": "bca789a17ec4963980099bc7f690eac6db7b153cb7279caa62490bad71cef2c5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "Lloyd's Register",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_4c977a06927cd734",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_12a93ed338de28b8_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/privacy-notice/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_12a93ed338de28b8_s0001"
+      ],
+      "supporting_quote": "Lloyd's Register",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_330d24f86a6ed990",
+        "end_offset": 420,
+        "quote": "acquisition of OneOcean in 2022",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_330d24f86a6ed990_s0024",
+        "section_sha256": "f4d9eb16a39ac02ef15e4d4f0255eeca44293ee36dd8f321b11d4ba8cb415fbf",
+        "start_offset": 389,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_28d90be6100137a1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:54.844815+00:00",
+      "document_hash": "f4d9eb16a39ac02ef15e4d4f0255eeca44293ee36dd8f321b11d4ba8cb415fbf",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-subsidiary-v1",
+      "object_value": "OneOcean",
+      "predicate": "subsidiary_or_acquisition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c85d0ee127a1fe06",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_330d24f86a6ed990_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/about-us/who-we-are/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_330d24f86a6ed990_s0024"
+      ],
+      "supporting_quote": "acquisition of OneOcean in 2022",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_330d24f86a6ed990",
+        "end_offset": 72,
+        "quote": "founded in 1760",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_330d24f86a6ed990_s0029",
+        "section_sha256": "28eb6401d7f149c731d3985c53bbb292abc23b894bbd2b835488ecd221d06b55",
+        "start_offset": 57,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_8a40309ee6381fed",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:54.844815+00:00",
+      "document_hash": "28eb6401d7f149c731d3985c53bbb292abc23b894bbd2b835488ecd221d06b55",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-founded-year-v1",
+      "object_value": "1760",
+      "predicate": "founded_year",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_96da44cd13e32fad",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_330d24f86a6ed990_s0029"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/about-us/who-we-are/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_330d24f86a6ed990_s0029"
+      ],
+      "supporting_quote": "founded in 1760",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_12a93ed338de28b8",
+        "end_offset": 134,
+        "quote": "and protect our business and this website including troubleshooting, data analysis, testing, system maintenance, support",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_12a93ed338de28b8_s0044",
+        "section_sha256": "1e0efaa86788c9dfb5cc3be161b2de9683fc58bfdd8b69cb7ec0bd68f2f6b3c3",
+        "start_offset": 14,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.655411,
+      "claim_id": "clm_9142c8bf827c97e0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.404346+00:00",
+      "document_hash": "1e0efaa86788c9dfb5cc3be161b2de9683fc58bfdd8b69cb7ec0bd68f2f6b3c3",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f9d87dededd337f4",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_12a93ed338de28b8_s0044"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/privacy-notice/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_12a93ed338de28b8_s0044"
+      ],
+      "supporting_quote": "and protect our business and this website including troubleshooting, data analysis, testing, system maintenance, support",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_12a93ed338de28b8",
+        "end_offset": 140,
+        "quote": "Classification services (including surveys, certification of class & certification of approved individuals) and interact",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_12a93ed338de28b8_s0038",
+        "section_sha256": "211c9755e6e886ffe8ec41180de07312cc78319020f7c373cfd63f1b0d187f32",
+        "start_offset": 20,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.6489,
+      "claim_id": "clm_50c38a2571d195ad",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.404346+00:00",
+      "document_hash": "211c9755e6e886ffe8ec41180de07312cc78319020f7c373cfd63f1b0d187f32",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "testing_inspection_certification",
+        "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "parent_industry": "professional_services"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_53411fe98822bbe9",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_12a93ed338de28b8_s0038"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/privacy-notice/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_12a93ed338de28b8_s0038"
+      ],
+      "supporting_quote": "Classification services (including surveys, certification of class & certification of approved individuals) and interact",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_12a93ed338de28b8",
+        "end_offset": 30,
+        "quote": "Advisory services",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_12a93ed338de28b8_s0039",
+        "section_sha256": "f1eded5bdeb36d25ac3256a59c0a71c93050b9ae836177a57a0593c05b9e4e04",
+        "start_offset": 13,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_405c3ef5e38f4f5f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.404346+00:00",
+      "document_hash": "f1eded5bdeb36d25ac3256a59c0a71c93050b9ae836177a57a0593c05b9e4e04",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "professional_advisory_and_assurance",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_39a924a5fc68fc7b",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_12a93ed338de28b8_s0039"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/privacy-notice/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_12a93ed338de28b8_s0039"
+      ],
+      "supporting_quote": "Advisory services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_12a93ed338de28b8",
+        "end_offset": 30,
+        "quote": "Advisory services",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_12a93ed338de28b8_s0039",
+        "section_sha256": "f1eded5bdeb36d25ac3256a59c0a71c93050b9ae836177a57a0593c05b9e4e04",
+        "start_offset": 13,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8,
+      "claim_id": "clm_93de8eb3cd9d8944",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.404346+00:00",
+      "document_hash": "f1eded5bdeb36d25ac3256a59c0a71c93050b9ae836177a57a0593c05b9e4e04",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-bm-from-activity-v1",
+      "object_value": "professional_services_retainer",
+      "predicate": "business_model",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_39a924a5fc68fc7b",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_12a93ed338de28b8_s0039"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/privacy-notice/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_12a93ed338de28b8_s0039"
+      ],
+      "supporting_quote": "Advisory services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_5abd2171622284c7",
+        "end_offset": 318,
+        "quote": "digital solutions platform",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_5abd2171622284c7_s0016",
+        "section_sha256": "a7e9cd7ef91c9332114be9e4407190435c15622ae2edadae2c34b59a07e4ad47",
+        "start_offset": 292,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_4a1f3ce1f7dd08b4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:54.519983+00:00",
+      "document_hash": "a7e9cd7ef91c9332114be9e4407190435c15622ae2edadae2c34b59a07e4ad47",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "enterprise_software_delivery",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_27eaea7c0d0ca503",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_5abd2171622284c7_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/expertise/digital-transformation/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_5abd2171622284c7_s0016"
+      ],
+      "supporting_quote": "digital solutions platform",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_5abd2171622284c7",
+        "end_offset": 318,
+        "quote": "digital solutions platform",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_5abd2171622284c7_s0016",
+        "section_sha256": "a7e9cd7ef91c9332114be9e4407190435c15622ae2edadae2c34b59a07e4ad47",
+        "start_offset": 292,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8,
+      "claim_id": "clm_72aa05c45f080100",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:54.519983+00:00",
+      "document_hash": "a7e9cd7ef91c9332114be9e4407190435c15622ae2edadae2c34b59a07e4ad47",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-bm-from-activity-v1",
+      "object_value": "b2b_subscription_saas",
+      "predicate": "business_model",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_27eaea7c0d0ca503",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_5abd2171622284c7_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/expertise/digital-transformation/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_5abd2171622284c7_s0016"
+      ],
+      "supporting_quote": "digital solutions platform",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_5abd2171622284c7",
+        "end_offset": 318,
+        "quote": "digital solutions platform",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_5abd2171622284c7_s0016",
+        "section_sha256": "a7e9cd7ef91c9332114be9e4407190435c15622ae2edadae2c34b59a07e4ad47",
+        "start_offset": 292,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8,
+      "claim_id": "clm_ffcb17af2aa4b0e8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:54.519983+00:00",
+      "document_hash": "a7e9cd7ef91c9332114be9e4407190435c15622ae2edadae2c34b59a07e4ad47",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-bm-from-activity-v1",
+      "object_value": "enterprise_licensing",
+      "predicate": "business_model",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_27eaea7c0d0ca503",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_5abd2171622284c7_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/expertise/digital-transformation/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_5abd2171622284c7_s0016"
+      ],
+      "supporting_quote": "digital solutions platform",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1d73495154df91ec",
+        "end_offset": 141,
+        "quote": "energy transition advisory",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_1d73495154df91ec_s0001",
+        "section_sha256": "b755843e448acce2c1b85c4b6f77036b5c1bdb69b6d79299d4af42eabc7cd511",
+        "start_offset": 115,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_ee00e7954fcb00b4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.503020+00:00",
+      "document_hash": "b755843e448acce2c1b85c4b6f77036b5c1bdb69b6d79299d4af42eabc7cd511",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "energy transition advisory",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "energy transition advisory"
+      },
+      "snapshot_id": "snap_0ed426c87da506a6",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_1d73495154df91ec_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_1d73495154df91ec_s0001"
+      ],
+      "supporting_quote": "energy transition advisory",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1d73495154df91ec",
+        "end_offset": 202,
+        "quote": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_1d73495154df91ec_s0015",
+        "section_sha256": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+        "start_offset": 99,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_ef170a3919ea22ac",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.503020+00:00",
+      "document_hash": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5ff5f3e7f1fc314d",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_1d73495154df91ec_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_1d73495154df91ec_s0015"
+      ],
+      "supporting_quote": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1d73495154df91ec",
+        "end_offset": 96,
+        "quote": "help shipowners navigate the growing complexity of retrofit projects",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_1d73495154df91ec_s0023",
+        "section_sha256": "82833b46e8484822cb8c4001b0b8dbc9420ed1698e8326d937cff434fd533e5b",
+        "start_offset": 28,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_d5ce3ddc9a875c02",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.503020+00:00",
+      "document_hash": "82833b46e8484822cb8c4001b0b8dbc9420ed1698e8326d937cff434fd533e5b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help shipowners navigate the growing complexity of retrofit projects",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_da45a7a19dc5e834",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_1d73495154df91ec_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_1d73495154df91ec_s0023"
+      ],
+      "supporting_quote": "help shipowners navigate the growing complexity of retrofit projects",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_4ea3078f963d316a",
+        "end_offset": 36,
+        "quote": "decarbonisation advisory",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_4ea3078f963d316a_s0002",
+        "section_sha256": "5788722a2d132961b75bc2666689ea15cec58d5d88967a0fdd68722b53c2adf2",
+        "start_offset": 12,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_89a6f79099d088e9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:53.730056+00:00",
+      "document_hash": "5788722a2d132961b75bc2666689ea15cec58d5d88967a0fdd68722b53c2adf2",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "decarbonisation advisory",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "decarbonisation advisory"
+      },
+      "snapshot_id": "snap_4dd0511362987d4f",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_4ea3078f963d316a_s0002"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2021/decarbonisation-advisory-centre-in-greece/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_4ea3078f963d316a_s0002"
+      ],
+      "supporting_quote": "decarbonisation advisory",
+      "units": null,
+      "validity_period": "2021",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_51eb6f2772d5df3b",
+        "end_offset": 202,
+        "quote": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_51eb6f2772d5df3b_s0015",
+        "section_sha256": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+        "start_offset": 99,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_588171be91db3cba",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:53.481120+00:00",
+      "document_hash": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e67c46f90538d0e4",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_51eb6f2772d5df3b_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_51eb6f2772d5df3b_s0015"
+      ],
+      "supporting_quote": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_51eb6f2772d5df3b",
+        "end_offset": 96,
+        "quote": "help shipowners navigate the growing complexity of retrofit projects",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_51eb6f2772d5df3b_s0023",
+        "section_sha256": "82833b46e8484822cb8c4001b0b8dbc9420ed1698e8326d937cff434fd533e5b",
+        "start_offset": 28,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_6f4f8049488e3905",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:53.481120+00:00",
+      "document_hash": "82833b46e8484822cb8c4001b0b8dbc9420ed1698e8326d937cff434fd533e5b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help shipowners navigate the growing complexity of retrofit projects",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5458015e5d19b5fb",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_51eb6f2772d5df3b_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_51eb6f2772d5df3b_s0023"
+      ],
+      "supporting_quote": "help shipowners navigate the growing complexity of retrofit projects",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5abd2171622284c7",
+        "end_offset": 186,
+        "quote": "classification and certification",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_5abd2171622284c7_s0012",
+        "section_sha256": "33f2b34fe5788ce7a8c7fc9fafafc1f6982226189cb0847411e8406baac02a0b",
+        "start_offset": 154,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_1bbcaab0cea45464",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:54.519983+00:00",
+      "document_hash": "33f2b34fe5788ce7a8c7fc9fafafc1f6982226189cb0847411e8406baac02a0b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "classification and certification",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "classification and certification"
+      },
+      "snapshot_id": "snap_097e9f492d2e3cdf",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_5abd2171622284c7_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/expertise/digital-transformation/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_5abd2171622284c7_s0012"
+      ],
+      "supporting_quote": "classification and certification",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5abd2171622284c7",
+        "end_offset": 355,
+        "quote": "technical advisory",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_5abd2171622284c7_s0021",
+        "section_sha256": "fb4198c3f31a98ccdfcbe807604738356b343bcb56e47fb21338a5e6988ab074",
+        "start_offset": 337,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_1a98e9680ab57f9f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:54.519983+00:00",
+      "document_hash": "fb4198c3f31a98ccdfcbe807604738356b343bcb56e47fb21338a5e6988ab074",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "technical advisory",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "technical advisory"
+      },
+      "snapshot_id": "snap_509cecaf50571de1",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_5abd2171622284c7_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/expertise/digital-transformation/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_5abd2171622284c7_s0021"
+      ],
+      "supporting_quote": "technical advisory",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b5e62fc56070b9cd",
+        "end_offset": 314,
+        "quote": "Statutory compliance",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_b5e62fc56070b9cd_s0003",
+        "section_sha256": "8b47b1db8490f8d74c1a62a4959579714bbc71a2fbf328beb2fa68de887fd054",
+        "start_offset": 294,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_549d1fdeac0c12d1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:54.469895+00:00",
+      "document_hash": "8b47b1db8490f8d74c1a62a4959579714bbc71a2fbf328beb2fa68de887fd054",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Statutory compliance",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Statutory compliance"
+      },
+      "snapshot_id": "snap_b35fc0bc565093e0",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_b5e62fc56070b9cd_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/services/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_b5e62fc56070b9cd_s0003"
+      ],
+      "supporting_quote": "Statutory compliance",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_03e3e6ff54b9a96d",
+        "end_offset": 105,
+        "quote": "developer",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_03e3e6ff54b9a96d_s0007",
+        "section_sha256": "877a1397cc002bcf43fae86624ab9d93efe96745be2e9754a3f22e13917e8642",
+        "start_offset": 96,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_dcb29b44e43e63f1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:53.735277+00:00",
+      "document_hash": "877a1397cc002bcf43fae86624ab9d93efe96745be2e9754a3f22e13917e8642",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "developers_engineering",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "developers_engineering"
+      },
+      "snapshot_id": "snap_607b10b23fc157da",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_03e3e6ff54b9a96d_s0007"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2022/aip-for-zulu-mass-zero-emissions-container/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_03e3e6ff54b9a96d_s0007"
+      ],
+      "supporting_quote": "developer",
+      "units": null,
+      "validity_period": "2022",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_12a93ed338de28b8",
+        "end_offset": 34,
+        "quote": "regulators",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_12a93ed338de28b8_s0056",
+        "section_sha256": "1a90e522286c0d3f1cfa29942e135563ef755788098256d02474e87ff7b048e3",
+        "start_offset": 24,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_bde200ec58430a54",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.404346+00:00",
+      "document_hash": "1a90e522286c0d3f1cfa29942e135563ef755788098256d02474e87ff7b048e3",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_bb4e23f859ebcdf3",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_12a93ed338de28b8_s0056"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/privacy-notice/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_12a93ed338de28b8_s0056"
+      ],
+      "supporting_quote": "regulators",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_1d73495154df91ec",
+        "end_offset": 105,
+        "quote": "carriers",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_1d73495154df91ec_s0008",
+        "section_sha256": "b05761a0e669be0c50645f36976f8015496e442f13a9ec251ecb9f22d0dc2167",
+        "start_offset": 97,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_446c4c7aeeacf427",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.503020+00:00",
+      "document_hash": "b05761a0e669be0c50645f36976f8015496e442f13a9ec251ecb9f22d0dc2167",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "logistics_shippers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "logistics_shippers"
+      },
+      "snapshot_id": "snap_5d5a4fbe64d07869",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_1d73495154df91ec_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_1d73495154df91ec_s0008"
+      ],
+      "supporting_quote": "carriers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_1d73495154df91ec",
+        "end_offset": 186,
+        "quote": "fleet renewal",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_1d73495154df91ec_s0015",
+        "section_sha256": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+        "start_offset": 173,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_dfe79cb1d288d168",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.503020+00:00",
+      "document_hash": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-enterprise-workflow-v1",
+      "object_value": "fleet renewal",
+      "predicate": "customer_workflow",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5ff5f3e7f1fc314d",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_1d73495154df91ec_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_1d73495154df91ec_s0015"
+      ],
+      "supporting_quote": "fleet renewal",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_1d73495154df91ec",
+        "end_offset": 43,
+        "quote": "shipowners",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_1d73495154df91ec_s0023",
+        "section_sha256": "82833b46e8484822cb8c4001b0b8dbc9420ed1698e8326d937cff434fd533e5b",
+        "start_offset": 33,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_0501f7d0dbc7e805",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.503020+00:00",
+      "document_hash": "82833b46e8484822cb8c4001b0b8dbc9420ed1698e8326d937cff434fd533e5b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "maritime_shipowners_operators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "maritime_shipowners_operators"
+      },
+      "snapshot_id": "snap_da45a7a19dc5e834",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_1d73495154df91ec_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_1d73495154df91ec_s0023"
+      ],
+      "supporting_quote": "shipowners",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_1d73495154df91ec",
+        "end_offset": 159,
+        "quote": "operational risk",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_1d73495154df91ec_s0015",
+        "section_sha256": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+        "start_offset": 143,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_ee42487503016450",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.503020+00:00",
+      "document_hash": "386feeee0072f59808320e25a587af86cff87ec47319c80104b84e63cbd9c76b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "operational_safety_risk",
+        "summary": "operational risk"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5ff5f3e7f1fc314d",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_1d73495154df91ec_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_1d73495154df91ec_s0015"
+      ],
+      "supporting_quote": "operational risk",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_4ea3078f963d316a",
+        "end_offset": 127,
+        "quote": "decarbonisation challenge",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_4ea3078f963d316a_s0008",
+        "section_sha256": "58add3e885c52f5923f6533a9412aca009399d063c44822ea177f69a2404b957",
+        "start_offset": 102,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_10d3ee0095598892",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:53.730056+00:00",
+      "document_hash": "58add3e885c52f5923f6533a9412aca009399d063c44822ea177f69a2404b957",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "decarbonisation_transition",
+        "summary": "decarbonisation challenge"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f3136177aa4e39fc",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_4ea3078f963d316a_s0008"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2021/decarbonisation-advisory-centre-in-greece/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_4ea3078f963d316a_s0008"
+      ],
+      "supporting_quote": "decarbonisation challenge",
+      "units": null,
+      "validity_period": "2021",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_5abd2171622284c7",
+        "end_offset": 203,
+        "quote": "supply chain volatility",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_5abd2171622284c7_s0003",
+        "section_sha256": "61cca87dbf4379109a73c0713d004ca200bad24ebc4e1339c897894085c3bc56",
+        "start_offset": 180,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_1b361ac7a051c903",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:54.519983+00:00",
+      "document_hash": "61cca87dbf4379109a73c0713d004ca200bad24ebc4e1339c897894085c3bc56",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "supply_chain_disruption",
+        "summary": "supply chain volatility"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_56b79a58fa9aaec3",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_5abd2171622284c7_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/expertise/digital-transformation/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_5abd2171622284c7_s0003"
+      ],
+      "supporting_quote": "supply chain volatility",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_330d24f86a6ed990",
+        "end_offset": 125,
+        "quote": "engineer a safer world",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_330d24f86a6ed990_s0017",
+        "section_sha256": "976ca67e55da32e781135bb67f3533ba18d95c805c27df25ddba66ce36bba8c3",
+        "start_offset": 103,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_6957aeee69234b78",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:54.844815+00:00",
+      "document_hash": "976ca67e55da32e781135bb67f3533ba18d95c805c27df25ddba66ce36bba8c3",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "engineer a safer world"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_067509109b6e38a9",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_330d24f86a6ed990_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/about-us/who-we-are/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_330d24f86a6ed990_s0017"
+      ],
+      "supporting_quote": "engineer a safer world",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_5abd2171622284c7",
+        "end_offset": 156,
+        "quote": "We are committed to working with our industry stakeholders to uncover new digitalisation opportunities to drive digital transformation at LR and across the ",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_5abd2171622284c7_s0013",
+        "section_sha256": "28fd6b6177cee63de230301bf5eca0323180c24f381a85300e77b5a6d326126d",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_1b1cf1e5964ae7f7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:54.519983+00:00",
+      "document_hash": "28fd6b6177cee63de230301bf5eca0323180c24f381a85300e77b5a6d326126d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "We are committed to working with our industry stakeholders to uncover new digitalisation opportunities to drive digital transformation at LR and across the"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_878578b6c2b4fd2d",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_5abd2171622284c7_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/expertise/digital-transformation/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_5abd2171622284c7_s0013"
+      ],
+      "supporting_quote": "We are committed to working with our industry stakeholders to uncover new digitalisation opportunities to drive digital transformation at LR and across the ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_12a93ed338de28b8",
+        "end_offset": 375,
+        "quote": "GDPR",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_12a93ed338de28b8_s0063",
+        "section_sha256": "96a5a5108c74e9edfc18fe57de4b18429e5ad9a569953074b04e7c9865377972",
+        "start_offset": 371,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_1fd2e09ad272fba4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.404346+00:00",
+      "document_hash": "96a5a5108c74e9edfc18fe57de4b18429e5ad9a569953074b04e7c9865377972",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "GDPR",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_07fa14fe2f2bf5d3",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_12a93ed338de28b8_s0063"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/privacy-notice/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_12a93ed338de28b8_s0063"
+      ],
+      "supporting_quote": "GDPR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_1d73495154df91ec",
+        "end_offset": 255,
+        "quote": "PDF",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_1d73495154df91ec_s0014",
+        "section_sha256": "e67c5c456b5e4c8c5da2303c92ea191f84d0be5a6b35f221b2db2fc4ddcba68a",
+        "start_offset": 252,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_a1d088da20b1ebe6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.503020+00:00",
+      "document_hash": "e67c5c456b5e4c8c5da2303c92ea191f84d0be5a6b35f221b2db2fc4ddcba68a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-format-v1",
+      "object_value": "PDF",
+      "predicate": "public_document_artifact",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_dc15af8f58aa4e54",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_1d73495154df91ec_s0014"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_1d73495154df91ec_s0014"
+      ],
+      "supporting_quote": "PDF",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_1d73495154df91ec",
+        "end_offset": 74,
+        "quote": "IMO",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_1d73495154df91ec_s0024",
+        "section_sha256": "1612aa7c285e8fbe5537e7b05e3db513528a77c67769828267bac983a8ab830d",
+        "start_offset": 71,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_923f2092b95d401c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.503020+00:00",
+      "document_hash": "1612aa7c285e8fbe5537e7b05e3db513528a77c67769828267bac983a8ab830d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "IMO",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c9ee16bf84b41448",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_1d73495154df91ec_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_1d73495154df91ec_s0024"
+      ],
+      "supporting_quote": "IMO",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_5688831ee4c6c0fb",
+        "end_offset": 154,
+        "quote": "IACS",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_5688831ee4c6c0fb_s0003",
+        "section_sha256": "e139f821bcf4e689a1638a1c2bf0b8563e290c1b24f36c9325e7d75fc840a0c7",
+        "start_offset": 150,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_b04d2b8fade77b39",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:56.246177+00:00",
+      "document_hash": "e139f821bcf4e689a1638a1c2bf0b8563e290c1b24f36c9325e7d75fc840a0c7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "IACS",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_7d2a34eb203f39b9",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_5688831ee4c6c0fb_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/knowledge/marine-structural-software/csrproducts/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_5688831ee4c6c0fb_s0003"
+      ],
+      "supporting_quote": "IACS",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_93ab8d0db8b31345",
+        "end_offset": 3,
+        "quote": "FDA",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_93ab8d0db8b31345_s0023",
+        "section_sha256": "6dc373a1902588f34f9721adac9d16c2bdbdf444d1407324b791ca2787ab23ba",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_f32e0bc1ae0d9ade",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.505026+00:00",
+      "document_hash": "6dc373a1902588f34f9721adac9d16c2bdbdf444d1407324b791ca2787ab23ba",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "FDA",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c2aff7db1fc5190f",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_93ab8d0db8b31345_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/knowledge/marine-structural-software/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_93ab8d0db8b31345_s0023"
+      ],
+      "supporting_quote": "FDA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_ffbc9defaa7f149f",
+        "end_offset": 232,
+        "quote": "ISO 9001",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_ffbc9defaa7f149f_s0004",
+        "section_sha256": "8cf54297e2a3d62c852e59308e87710bc364873f0aa81daef57bcb4d0333bdc3",
+        "start_offset": 224,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_f88308b2a459d0d0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.476932+00:00",
+      "document_hash": "8cf54297e2a3d62c852e59308e87710bc364873f0aa81daef57bcb4d0333bdc3",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 9001",
+      "predicate": "entity_compliance_posture",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e95eab3c6786a6df",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_ffbc9defaa7f149f_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/about-us/who-we-are/compliance/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_ffbc9defaa7f149f_s0004"
+      ],
+      "supporting_quote": "ISO 9001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_ffbc9defaa7f149f",
+        "end_offset": 243,
+        "quote": "ISO 14001",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_ffbc9defaa7f149f_s0004",
+        "section_sha256": "8cf54297e2a3d62c852e59308e87710bc364873f0aa81daef57bcb4d0333bdc3",
+        "start_offset": 234,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_cc965df90017de10",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.476932+00:00",
+      "document_hash": "8cf54297e2a3d62c852e59308e87710bc364873f0aa81daef57bcb4d0333bdc3",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 14001",
+      "predicate": "entity_compliance_posture",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e95eab3c6786a6df",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_ffbc9defaa7f149f_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/about-us/who-we-are/compliance/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_ffbc9defaa7f149f_s0004"
+      ],
+      "supporting_quote": "ISO 14001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_ffbc9defaa7f149f",
+        "end_offset": 257,
+        "quote": "ISO 45001",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_ffbc9defaa7f149f_s0004",
+        "section_sha256": "8cf54297e2a3d62c852e59308e87710bc364873f0aa81daef57bcb4d0333bdc3",
+        "start_offset": 248,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_e6031103947b8191",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.476932+00:00",
+      "document_hash": "8cf54297e2a3d62c852e59308e87710bc364873f0aa81daef57bcb4d0333bdc3",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 45001",
+      "predicate": "entity_compliance_posture",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e95eab3c6786a6df",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_ffbc9defaa7f149f_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/about-us/who-we-are/compliance/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_ffbc9defaa7f149f_s0004"
+      ],
+      "supporting_quote": "ISO 45001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_ffbc9defaa7f149f",
+        "end_offset": 8,
+        "quote": "ISO 9001",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_ffbc9defaa7f149f_s0017",
+        "section_sha256": "6c134efefb7e04d978eaa36e671bfb0f21aaddf3313c880428f667727f8bd08a",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_6f267ea3f7a7a9fb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.476932+00:00",
+      "document_hash": "6c134efefb7e04d978eaa36e671bfb0f21aaddf3313c880428f667727f8bd08a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 9001",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_8fc05e23731c8605",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_ffbc9defaa7f149f_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/about-us/who-we-are/compliance/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_ffbc9defaa7f149f_s0017"
+      ],
+      "supporting_quote": "ISO 9001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_ffbc9defaa7f149f",
+        "end_offset": 9,
+        "quote": "ISO 14001",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_ffbc9defaa7f149f_s0018",
+        "section_sha256": "a3ddc46b69ae4b6a3ff1ffbe8c16157dd0e124e7862290c3a4617bc9b5e25660",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_2a55f7211176421e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.476932+00:00",
+      "document_hash": "a3ddc46b69ae4b6a3ff1ffbe8c16157dd0e124e7862290c3a4617bc9b5e25660",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 14001",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_66a449f76af1820d",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_ffbc9defaa7f149f_s0018"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/about-us/who-we-are/compliance/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_ffbc9defaa7f149f_s0018"
+      ],
+      "supporting_quote": "ISO 14001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_ffbc9defaa7f149f",
+        "end_offset": 9,
+        "quote": "ISO 27001",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_ffbc9defaa7f149f_s0020",
+        "section_sha256": "f219c37b8410c8c2312639354b40f5c459aa9970d06cf859498e1dd5334ba19c",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_84f3a64c06dcb0c8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.476932+00:00",
+      "document_hash": "f219c37b8410c8c2312639354b40f5c459aa9970d06cf859498e1dd5334ba19c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "ISO 27001",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f4f26931695f2bac",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_ffbc9defaa7f149f_s0020"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/about-us/who-we-are/compliance/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_ffbc9defaa7f149f_s0020"
+      ],
+      "supporting_quote": "ISO 27001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_ffbc9defaa7f149f",
+        "end_offset": 9,
+        "quote": "ISO 45001",
+        "run_id": "reg01_lr_v2",
+        "section_id": "doc_ffbc9defaa7f149f_s0019",
+        "section_sha256": "d5baed9173c46c5fb95c1987db8a43380c3d0ab50a59d423094fe5e53773dabe",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_2f806ea19c5384bd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:39:55.476932+00:00",
+      "document_hash": "d5baed9173c46c5fb95c1987db8a43380c3d0ab50a59d423094fe5e53773dabe",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 45001",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b25b9a699ed30c66",
+      "source_family": "lr.org",
+      "source_lineage": [
+        "doc_ffbc9defaa7f149f_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.lr.org/en/about-us/who-we-are/compliance/",
+      "subject_entity": "Lloyd's Register",
+      "supporting_evidence_ids": [
+        "doc_ffbc9defaa7f149f_s0019"
+      ],
+      "supporting_quote": "ISO 45001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "operational_safety_risk",
+      "status": "inferred",
+      "summary": "operational risk"
+    },
+    {
+      "assertion_origin": "inferred",
+      "category": "decarbonisation_transition",
+      "status": "inferred",
+      "summary": "decarbonisation challenge"
+    },
+    {
+      "assertion_origin": "inferred",
+      "category": "supply_chain_disruption",
+      "status": "inferred",
+      "summary": "supply chain volatility"
+    }
+  ],
+  "customer_workflows": [
+    "fleet renewal"
+  ],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [
+      "ISO 9001",
+      "ISO 14001",
+      "ISO 45001"
+    ],
+    "formats": [],
+    "privacy_restrictions": [
+      "GDPR",
+      "ISO 27001"
+    ],
+    "public_document_artifacts": [
+      "PDF"
+    ],
+    "regulatory_constraints": [
+      "IMO",
+      "IACS",
+      "FDA",
+      "ISO 9001",
+      "ISO 14001",
+      "ISO 45001"
+    ],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_sources",
+      "data_volume",
+      "labeling_availability"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://go.lr.org/l/941163/2022-01-25/2vjpw/941163/1643124393n5auhtld/lr_45001.pdf",
+        "https://go.lr.org/l/941163/2022-01-25/2vjq7/941163/1790591884T8WnzIgK/BMS01_ISEC_001_Information_Security_Policy.pdf",
+        "https://go.lr.org/l/941163/2022-01-25/2vjq9/941163/1775660367LUwQZb2U/GMS02_11_07_Anti_Bribery__Corruption_and_Fraud_Policy.pdf",
+        "https://maritime.lr.org/l/941163/2022-01-26/2vnyp/941163/1643193843a8F0j5t4/ShipRight_FDA_Level_2_LPG_carriers_Feb2017.pdf",
+        "https://maritime.lr.org/l/941163/2024-09-02/brc7r/941163/1725273981JqZyrZLj/LR_CSR_PA_Release_Notes.pdf",
+        "https://maritime.lr.org/l/941163/2024-09-02/brc7v/941163/1725274025MEvrq2hg/LR_CSR_PA_User_Guide.pdf",
+        "https://maritime.lr.org/l/941163/2024-09-03/brgn5/941163/1725373571TLdgGY5b/LR_CSR_FEA_v1_User_Guide.pdf",
+        "https://maritime.lr.org/l/941163/2024-09-03/brgn8/941163/17253735786ANJyJm7/LR_CSR_FEA_v1_Release_Notes.pdf",
+        "https://maritime.lr.org/l/941163/2025-06-03/cg3bv/941163/1748935857yHzsZhSk/ISO_27001_Certificate_24_4_2024___23_04_2027.pdf",
+        "https://maritime.lr.org/l/941163/2025-07-28/ck44x/941163/1753688698OgCwslcR/BSI_14001_Certificate.pdf",
+        "https://maritime.lr.org/l/941163/2026-01-28/cx13q/941163/1769588535JfsRejq9/Argonaut___Quick_Reference_Guide_v6_final__1_.pdf",
+        "https://maritime.lr.org/l/941163/2026-07-01/d6psh/941163/1782904905z4EOzIev/RulesCalc_Release_Notes.pdf"
+      ],
+      "discovered_links_count": 438,
+      "fetched_urls": [
+        "https://www.lr.org/",
+        "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2021/decarbonisation-advisory-centre-in-greece/",
+        "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2022/aip-for-zulu-mass-zero-emissions-container/",
+        "https://www.lr.org/en/knowledge/press-room/press-listing/press-release/2022/aip-value-maritimes-carbon-capture-and-storage-system/",
+        "https://www.lr.org/en/about-us/who-we-are/",
+        "https://www.lr.org/en/services/",
+        "https://www.lr.org/en/expertise/digital-transformation/",
+        "https://www.lr.org/en/privacy-notice/",
+        "https://www.lr.org/en/",
+        "https://www.lr.org/en/knowledge/marine-structural-software/",
+        "https://www.lr.org/en/about-us/who-we-are/compliance/",
+        "https://www.lr.org/en/knowledge/marine-structural-software/rulescalc/",
+        "https://www.lr.org/en/knowledge/marine-structural-software/aquarius/",
+        "https://www.lr.org/en/knowledge/marine-structural-software/argonaut/",
+        "https://www.lr.org/en/knowledge/marine-structural-software/csrproducts/"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 300,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 2258527,
+        "deadline_reached": false,
+        "dns_cache_hits": 33,
+        "dns_lookups": 1,
+        "elapsed_seconds": 4.813,
+        "failure_counts": {},
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://www.lr.org": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.6364,
+    "independent_source_counts": {
+      "business_activity": 2,
+      "business_identity": 1,
+      "business_model": 2,
+      "business_objective": 2,
+      "customer_pain_point": 3,
+      "customer_workflow": 1,
+      "entity_compliance_posture": 1,
+      "founded_year": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "privacy_restriction": 2,
+      "product_offering": 5,
+      "public_document_artifact": 1,
+      "regulatory_constraint": 6,
+      "subindustry": 1,
+      "subsidiary_or_acquisition": 1,
+      "target_customer_segment": 4,
+      "value_proposition": 2
+    },
+    "inferred_coverage": 0.0909,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 29,
+      "manifest_sha256": "28a63f42d64fc9f3da2df234ba436acb7cd00c8bd36d121517b776e92202b2d0",
+      "registered_sections": 409,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 42
+    },
+    "registered_sections": 409
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_docs",
+      "priority": 25,
+      "reason": "missing evidence for required dimension: existing_ai_capabilities",
+      "requesting_agent": "A13",
+      "target_agent": "A09",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.655411,
+    "model_metadata": {
+      "margin": 0.519485,
+      "matched_terms": [
+        "27001",
+        "9001",
+        "9001 quality",
+        "access",
+        "accounting",
+        "administration",
+        "administration and",
+        "ads",
+        "advance",
+        "advisory",
+        "analytics",
+        "and",
+        "and certification",
+        "and collaborative",
+        "and compliance"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.135926,
+        "consumer_apps": 0.013995,
+        "ecommerce": 0.009657,
+        "education": 0.025296,
+        "fintech": 0.024419,
+        "healthcare": 0.043503,
+        "logistics": 0.029198,
+        "manufacturing": 0.033793,
+        "marketplace": 0.028801,
+        "professional_services": 0.655411
+      }
+    },
+    "primary": {
+      "code": "professional_services",
+      "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+      "naics_code": "541611"
+    },
+    "secondary": [],
+    "subindustry": {
+      "code": "testing_inspection_certification",
+      "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+      "parent_industry": "professional_services"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 14001",
+        "entity_id": "ent_09d20f919e32bb2b",
+        "entity_type": "compliance_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "operational_safety_risk",
+        "entity_id": "ent_0aeee808ee406963",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "fleet renewal",
+        "entity_id": "ent_16fb6aadd197c560",
+        "entity_type": "workflow"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "GDPR",
+        "entity_id": "ent_1fde51b2b0b45f17",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Statutory compliance",
+        "entity_id": "ent_20e37193329acf94",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "supply_chain_disruption",
+        "entity_id": "ent_25e425fa00eb6e14",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 45001",
+        "entity_id": "ent_2b591795c269f044",
+        "entity_type": "compliance_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "IMO",
+        "entity_id": "ent_2cb6f0a5206d3f9e",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=We are committed to working with our industry stakeholders to uncover new digitalisation opportunities to drive digital transformation at LR and across the",
+        "entity_id": "ent_320e0fd9b30ddc1f",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "IACS",
+        "entity_id": "ent_3297e4725708f096",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "PDF",
+        "entity_id": "ent_3a8a3c638e6b7623",
+        "entity_type": "document_artifact"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 14001",
+        "entity_id": "ent_436aa73e66e661bc",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "b2b_subscription_saas",
+        "entity_id": "ent_7b46fda8e5bb080d",
+        "entity_type": "business_model"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "logistics_shippers",
+        "entity_id": "ent_7c037cfb720729b1",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help shipowners navigate the growing complexity of retrofit projects",
+        "entity_id": "ent_7d79bfab4f6f5801",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 27001",
+        "entity_id": "ent_860c96a64881f9d2",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "FDA",
+        "entity_id": "ent_8ced39c524217452",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=engineer a safer world",
+        "entity_id": "ent_9269af4ba0d5cb46",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise_software_delivery",
+        "entity_id": "ent_955212a689efcb5d",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "energy transition advisory",
+        "entity_id": "ent_96660fa5a2878c5a",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "decarbonisation_transition",
+        "entity_id": "ent_96fbba355f1c7087",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "maritime_shipowners_operators",
+        "entity_id": "ent_a1e804d7128beedb",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 45001",
+        "entity_id": "ent_b4391be0d779f644",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [
+          "Register Group Limited",
+          "Register Group Services Limited"
+        ],
+        "attributes": {},
+        "canonical_name": "Lloyd's Register",
+        "entity_id": "ent_b4c00984c65e194b",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_advisory_and_assurance",
+        "entity_id": "ent_b7d340d4290a6816",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "OneOcean",
+        "entity_id": "ent_bbcb9890f9b012e1",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 9001",
+        "entity_id": "ent_bc5a51ee13c96272",
+        "entity_type": "compliance_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "developers_engineering",
+        "entity_id": "ent_bd12ad64cbea7c77",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_services_retainer",
+        "entity_id": "ent_d087001f82c82053",
+        "entity_type": "business_model"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 9001",
+        "entity_id": "ent_d0a9f371acb17c0b",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+        "entity_id": "ent_dc5793cd858069fd",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "entity_id": "ent_df95ab0119f07b5c",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "decarbonisation advisory",
+        "entity_id": "ent_e5c2143cf7d04bd3",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "classification and certification",
+        "entity_id": "ent_eed1a031e81494e1",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise_licensing",
+        "entity_id": "ent_f198887b5e240dac",
+        "entity_type": "business_model"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "technical advisory",
+        "entity_id": "ent_ffb5e9348c9d8d3a",
+        "entity_type": "product"
+      }
+    ],
+    "entity_count": 38,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 37,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ee42487503016450"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_f32aed50f52674bf",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_0aeee808ee406963",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1b361ac7a051c903"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_fad3a9e23450e4fd",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_25e425fa00eb6e14",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_10d3ee0095598892"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_e8ed0bda024ee77d",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_96fbba355f1c7087",
+        "validity_period": "2021"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6f4f8049488e3905",
+          "clm_d5ce3ddc9a875c02"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_4aa8919602a1ef77",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_7d79bfab4f6f5801",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_588171be91db3cba",
+          "clm_ef170a3919ea22ac"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_9ba0fcd677b7471f",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_dc5793cd858069fd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_cc965df90017de10"
+        ],
+        "relation_type": "COMPLIES_WITH",
+        "relationship_id": "rel_25e7148faf378c45",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_09d20f919e32bb2b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e6031103947b8191"
+        ],
+        "relation_type": "COMPLIES_WITH",
+        "relationship_id": "rel_48c80e166c6a4df1",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_2b591795c269f044",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f88308b2a459d0d0"
+        ],
+        "relation_type": "COMPLIES_WITH",
+        "relationship_id": "rel_5acf62663b102ddb",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_bc5a51ee13c96272",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_28d90be6100137a1"
+        ],
+        "relation_type": "HAS_SUBSIDIARY",
+        "relationship_id": "rel_e827d6a250396aa6",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_bbcb9890f9b012e1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_549d1fdeac0c12d1"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_0b0e46bce9986056",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_20e37193329acf94",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ee00e7954fcb00b4"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_ea0f3085eb6ce420",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_96660fa5a2878c5a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_89a6f79099d088e9"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_07da296df8a9afeb",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_e5c2143cf7d04bd3",
+        "validity_period": "2021"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1bbcaab0cea45464"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_be8e0fb24c3cf257",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_eed1a031e81494e1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1a98e9680ab57f9f"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_4dab6d8f2ebdd495",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_ffb5e9348c9d8d3a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9142c8bf827c97e0"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_2338bfebe0d77561",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_50c38a2571d195ad"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_fd13d897467f554f",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_df95ab0119f07b5c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_4a1f3ce1f7dd08b4"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_e4b487404be5b295",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_955212a689efcb5d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_405c3ef5e38f4f5f"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_f28ce4b026cbe399",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_b7d340d4290a6816",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a1d088da20b1ebe6"
+        ],
+        "relation_type": "PUBLISHES_DOCUMENT_FORMAT",
+        "relationship_id": "rel_a6bdf67b9be8d28e",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_3a8a3c638e6b7623",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1b1cf1e5964ae7f7"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_b413c53bf04f3d6a",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_320e0fd9b30ddc1f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6957aeee69234b78"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_6f3f0f98485f17f2",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_9269af4ba0d5cb46",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1fd2e09ad272fba4"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_d179309efa003a51",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_1fde51b2b0b45f17",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_84f3a64c06dcb0c8"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_ba82e89a39f2c260",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_860c96a64881f9d2",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_923f2092b95d401c"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_82b8f09bc6634b35",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_2cb6f0a5206d3f9e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b04d2b8fade77b39"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_3553ba32537c954c",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_3297e4725708f096",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2a55f7211176421e"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_daec6a94495352b4",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_436aa73e66e661bc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f32e0bc1ae0d9ade"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_1b9288a4f4786742",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_8ced39c524217452",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2f806ea19c5384bd"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_97e2c1f15504829a",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_b4391be0d779f644",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6f267ea3f7a7a9fb"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_3a93bba716d47aab",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_d0a9f371acb17c0b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_dfe79cb1d288d168"
+        ],
+        "relation_type": "SUPPORTS_WORKFLOW",
+        "relationship_id": "rel_45beb167790425d4",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_16fb6aadd197c560",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_bde200ec58430a54"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_7c1a397ff978aa1c",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_446c4c7aeeacf427"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_6660bc517582b981",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_7c037cfb720729b1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0501f7d0dbc7e805"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_670387848868decc",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_a1e804d7128beedb",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_dcb29b44e43e63f1"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_38b900779cf41ddb",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_bd12ad64cbea7c77",
+        "validity_period": "2022"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_72aa05c45f080100"
+        ],
+        "relation_type": "USES_BUSINESS_MODEL",
+        "relationship_id": "rel_82f87b1394c2cd20",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_7b46fda8e5bb080d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_93de8eb3cd9d8944"
+        ],
+        "relation_type": "USES_BUSINESS_MODEL",
+        "relationship_id": "rel_761a663bc98509d1",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_d087001f82c82053",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ffcb17af2aa4b0e8"
+        ],
+        "relation_type": "USES_BUSINESS_MODEL",
+        "relationship_id": "rel_714c920fe4c6054e",
+        "source_entity_id": "ent_b4c00984c65e194b",
+        "target_entity_id": "ent_f198887b5e240dac",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "28a63f42d64fc9f3da2df234ba436acb7cd00c8bd36d121517b776e92202b2d0",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "existing_ai_capabilities"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "energy transition advisory",
+    "decarbonisation advisory",
+    "classification and certification",
+    "technical advisory",
+    "Statutory compliance"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "reg01_lr_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "developers_engineering",
+    "government_regulators",
+    "logistics_shippers",
+    "maritime_shipowners_operators"
+  ],
+  "tenant_id": "live_regression_6_v2",
+  "value_propositions": [
+    "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+    "help shipowners navigate the growing complexity of retrofit projects",
+    "help you improve vessel performance, reduce operational risk and navigate fleet renewal with confidence",
+    "help shipowners navigate the growing complexity of retrofit projects"
+  ],
+  "verification_status": "not_independently_verified"
+}

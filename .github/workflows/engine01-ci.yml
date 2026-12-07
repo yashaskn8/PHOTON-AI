@@ -35,6 +35,11 @@ jobs:
           sha256sum -c evidence/iteration6_contract.sha256
           PYTHONPATH=. ../../../.venv/bin/python -m unittest discover -s tests -v
 
+      - name: Verify ALL frozen ground-truth SHA-256 digests
+        run: |
+          set -euo pipefail
+          sha256sum -c benchmarks/ground_truth/*.sha256
+
       - name: Verify runtime compliance (zero LLMs, verified pure-JSON model weights)
         run: |
           set -euo pipefail
@@ -48,7 +53,7 @@ jobs:
           .venv/bin/python qualification/generate_sbom.py
           .venv/bin/pip-licenses --format=markdown --with-urls
 
-      - name: Run offline unit, property-based & security test suites
+      - name: Run offline unit, evaluator-integrity, performance-optimization & security suites
         run: |
           set -euo pipefail
           .venv/bin/pytest tests/unit tests/security -v
@@ -91,7 +96,27 @@ jobs:
           set -euo pipefail
           .venv/bin/pytest tests/unit tests/security tests/integration tests/end_to_end -v --cov=photon.engine01 --cov-report=term-missing
 
-      - name: Run synthetic accuracy and 50-page performance benchmarks
+      - name: Run synthetic accuracy, 50-page performance & OS RSS multi-track benchmarks
+        env:
+          PHOTON_PG_MIGRATOR_DSN: postgresql://photon_migrator:migrator_ci_pw@127.0.0.1:5432/photon_bue_ci
+          PHOTON_PG_APP_DSN: postgresql://photon_app:app_ci_pw@127.0.0.1:5432/photon_bue_ci
         run: |
           set -euo pipefail
           .venv/bin/python benchmarks/evaluation/run_benchmarks.py
+          .venv/bin/python benchmarks/evaluation/run_performance_suite.py
+          sha256sum \
+            benchmarks/reports/synthetic_accuracy_report.json \
+            benchmarks/reports/performance_50page_report.json \
+            benchmarks/reports/performance_profile_v2.json \
+            > benchmarks/reports/ci_artifacts.sha256
+
+      - name: Upload hashed CI qualification artifacts
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: engine01-ci-qualification-artifacts
+          retention-days: 14
+          path: |
+            benchmarks/reports/synthetic_accuracy_report.json
+            benchmarks/reports/performance_50page_report.json
+            benchmarks/reports/performance_profile_v2.json
+            benchmarks/reports/ci_artifacts.sha256

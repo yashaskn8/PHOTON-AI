@@ -47,6 +47,16 @@ _THIRD_PARTY_CERT_CONTEXT_RE = re.compile(
     r"\b(?:certification\s+awarded\s+to|approval\s+in\s+principle|\baip\b|certified\s+for|independent\s+assurance|third[- ]party\s+verification)\b",
     re.I,
 )
+_HYPOTHETICAL_OR_FUTURE_AI_RE = re.compile(
+    r"\b(?:exploring\s+(?:the\s+use\s+of\s+)?ai|future\s+(?:ai\s+)?roadmap|plans?\s+to\s+(?:adopt|use|launch)\s+ai|"
+    r"research(?:ing)?\s+(?:into\s+)?ai|evaluating\s+ai|ai\s+partnership\s+with|joint\s+ai\s+research)\b",
+    re.I,
+)
+_SELF_COMPLIANCE_RE = re.compile(
+    r"\b(?:we\s+are\s+|is\s+|certified\s+to\s+|compliant\s+with\s+|maintains?\s+)"
+    r"(?:HIPAA|GDPR|CCPA|SOC\s*2(?:\s+Type\s+(?:I|II))?|PCI[- ]DSS|FERPA|ISO\s*27001|ISO\s*9001|ISO\s*14001|ISO\s*45001)\b",
+    re.I,
+)
 _TECHNICAL_AI_RE = re.compile(
     r"\b(?:(?:anomaly\s+detection|fraud\s+scoring|demand\s+forecasting|predictive\s+(?:maintenance|analytics)|"
     r"computer\s+vision|optical\s+character\s+recognition|ocr|natural\s+language\s+processing|"
@@ -210,6 +220,30 @@ class A09ExistingAICapabilityAgent(ProductionAgent):
                             inference_rule_id="a09-third-party-ai-assurance-v1",
                         )
                     )
+
+            # 2c. Hypothetical / future / R&D AI statements (never promoted to implemented AI!)
+            hyp = _HYPOTHETICAL_OR_FUTURE_AI_RE.search(text)
+            if hyp:
+                val = hyp.group(0).strip()
+                if f"future:{val.lower()}" not in seen_caps:
+                    seen_caps.add(f"future:{val.lower()}")
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="ai_research_or_future",
+                            object_value={"statement": val, "implemented": False},
+                            start=hyp.start(),
+                            end=hyp.end(),
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.DOCUMENTED,
+                            verification_status=ClaimStatus.INFERRED,
+                            calibrated_confidence=0.85,
+                            inference_rule_id="a09-hypothetical-ai-v1",
+                        )
+                    )
+                continue
 
             # 3. Documented technical AI capabilities (skip third-party certification/AiP awards; deduplicate by family)
             has_technical = False
@@ -439,7 +473,17 @@ class A11DataReadinessAgent(ProductionAgent):
             ):
                 for m in pattern.finditer(text):
                     val = m.group(0).strip()
-                    key = (pred, val.lower())
+                    # Distinguish public brochure PDFs from internal structured operational data formats
+                    effective_pred = pred
+                    if pred == "data_format" and val.upper() == "PDF" and rec.section.origin not in (
+                        SourceOrigin.OFFICIAL_DOCS,
+                        SourceOrigin.AUTHORIZED_DOCUMENT,
+                    ):
+                        effective_pred = "public_document_artifact"
+                    # Distinguish self-compliance vs referenced client regulatory standards
+                    if pred == "regulatory_constraint" and _SELF_COMPLIANCE_RE.search(text):
+                        effective_pred = "entity_compliance_posture"
+                    key = (effective_pred, val.lower())
                     if key in seen:
                         continue
                     seen.add(key)
@@ -447,7 +491,7 @@ class A11DataReadinessAgent(ProductionAgent):
                         build_claim(
                             rec,
                             subject_entity=ctx.business_input.business_name,
-                            predicate=pred,
+                            predicate=effective_pred,
                             object_value=val,
                             start=m.start(),
                             end=m.end(),

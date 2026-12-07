@@ -195,6 +195,7 @@ def extract_html_document(
                 section_type=sec_type,
                 heading_path=tuple(h for _, h in heading_stack),
                 metadata=extra_meta,
+                raw_document_sha256=raw_sha,
             )
         )
 
@@ -359,6 +360,7 @@ def extract_plain_document(
                 text=normed,
                 section_type="narrative",
                 heading_path=tuple(heading_path),
+                raw_document_sha256=raw_sha,
             )
         )
 

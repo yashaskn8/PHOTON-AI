@@ -142,6 +142,9 @@ class A13ProfileVerificationAgent(ProductionAgent):
                 "overall_status": outcome.overall_status.value,
                 "downgraded_count": outcome.downgraded_count,
                 "evidence_coverage": outcome.evidence_coverage,
+                "evidence_backed_coverage": outcome.evidence_backed_coverage,
+                "inferred_coverage": outcome.inferred_coverage,
+                "contradicted_coverage": outcome.contradicted_coverage,
                 "independent_source_counts": outcome.independent_source_counts,
             },
         )

@@ -1,0 +1,1844 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "global_logistics_execution"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": [
+        "Pac Bridge"
+      ]
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": "1979",
+    "official_domains": [
+      "expeditors.com",
+      "info.expeditors.com",
+      "investor.expeditors.com",
+      "web.expeditors.com"
+    ],
+    "requested_name": "Expeditors",
+    "resolved_identities": [
+      "Expeditors"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.7819,
+    "scored_claim_count": 25
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_114b02d6aeff050c",
+        "end_offset": 120,
+        "quote": "Meta description: Expeditors is a Fortune 500 global logistics company headquartered in Bellevue, Washington. Visit our ",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_114b02d6aeff050c_s0001",
+        "section_sha256": "e235868d649949459cf5b4d45ed1dcf1bf755a27b59bfa451c439c550e07aa99",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_5d48c09150d56f60",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:41.469626+00:00",
+      "document_hash": "e235868d649949459cf5b4d45ed1dcf1bf755a27b59bfa451c439c550e07aa99",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "expeditors.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_6ce42f1229adb3b0",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_114b02d6aeff050c_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/about-us",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_114b02d6aeff050c_s0001"
+      ],
+      "supporting_quote": "Meta description: Expeditors is a Fortune 500 global logistics company headquartered in Bellevue, Washington. Visit our ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_114b02d6aeff050c",
+        "end_offset": 28,
+        "quote": "Expeditors",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_114b02d6aeff050c_s0001",
+        "section_sha256": "e235868d649949459cf5b4d45ed1dcf1bf755a27b59bfa451c439c550e07aa99",
+        "start_offset": 18,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_ce0f7f6298bd4bf3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:41.469626+00:00",
+      "document_hash": "e235868d649949459cf5b4d45ed1dcf1bf755a27b59bfa451c439c550e07aa99",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "Expeditors",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_6ce42f1229adb3b0",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_114b02d6aeff050c_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/about-us",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_114b02d6aeff050c_s0001"
+      ],
+      "supporting_quote": "Expeditors",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_114b02d6aeff050c",
+        "end_offset": 30,
+        "quote": "founded in 1979",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_114b02d6aeff050c_s0015",
+        "section_sha256": "d9827dfb0f18aacbaf3721ec6e2d5b95b74966c84f4e7b6b85ba47b43081aba9",
+        "start_offset": 15,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_20a1ceaa75c13ed2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:41.469626+00:00",
+      "document_hash": "d9827dfb0f18aacbaf3721ec6e2d5b95b74966c84f4e7b6b85ba47b43081aba9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-founded-year-v1",
+      "object_value": "1979",
+      "predicate": "founded_year",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_32d6dccb39f9dc6c",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_114b02d6aeff050c_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/about-us",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_114b02d6aeff050c_s0015"
+      ],
+      "supporting_quote": "founded in 1979",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_92494a0a3e9c83b4",
+        "end_offset": 70,
+        "quote": "acquisition of Pac Bridge,",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_92494a0a3e9c83b4_s0016",
+        "section_sha256": "818f6469e964333d1c7b18c25209a4c466fc9400b41f56172461a96106c30af4",
+        "start_offset": 44,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_c555e581f3db75e2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:42.005924+00:00",
+      "document_hash": "818f6469e964333d1c7b18c25209a4c466fc9400b41f56172461a96106c30af4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-subsidiary-v1",
+      "object_value": "Pac Bridge",
+      "predicate": "subsidiary_or_acquisition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_a6d02d42204b1519",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_92494a0a3e9c83b4_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/about-us/history",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_92494a0a3e9c83b4_s0016"
+      ],
+      "supporting_quote": "acquisition of Pac Bridge,",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_114b02d6aeff050c",
+        "end_offset": 144,
+        "quote": "500 service-based logistics company with headquarters in Bellevue, Washington, USA. At Expeditors, we generate highly op",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_114b02d6aeff050c_s0004",
+        "section_sha256": "a1ac7982d8a25419e03bcd7874d1ed2077c7b0c6502f14080469572386a477a3",
+        "start_offset": 24,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.334046,
+      "claim_id": "clm_efa3578e2f8ab72a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:41.469626+00:00",
+      "document_hash": "a1ac7982d8a25419e03bcd7874d1ed2077c7b0c6502f14080469572386a477a3",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_732df57b3bcf75ba",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_114b02d6aeff050c_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/about-us",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_114b02d6aeff050c_s0004"
+      ],
+      "supporting_quote": "500 service-based logistics company with headquarters in Bellevue, Washington, USA. At Expeditors, we generate highly op",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_4d2595b35dd16d62",
+        "end_offset": 243,
+        "quote": "payroll-related tasks; to obtain information technology support (e.g., software maintenance and data hosting) and to pro",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_4d2595b35dd16d62_s0079",
+        "section_sha256": "52b051d1e7d562553dbe8792994273e53c550aee5dae9eb531f4795d21bf30bf",
+        "start_offset": 123,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.1527,
+      "claim_id": "clm_5562edbc7bce666a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:53.036647+00:00",
+      "document_hash": "52b051d1e7d562553dbe8792994273e53c550aee5dae9eb531f4795d21bf30bf",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "b2b_saas",
+        "label": "Enterprise Software & Digital Engineering Platforms",
+        "naics_code": "513210"
+      },
+      "predicate": "secondary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_dbf2582e15c360b3",
+      "source_family": "web.expeditors.com",
+      "source_lineage": [
+        "doc_4d2595b35dd16d62_s0079"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://web.expeditors.com/legal/index.html",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_4d2595b35dd16d62_s0079"
+      ],
+      "supporting_quote": "payroll-related tasks; to obtain information technology support (e.g., software maintenance and data hosting) and to pro",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_92494a0a3e9c83b4",
+        "end_offset": 180,
+        "quote": "ocean freight, customs brokerage, vendor consolidation, cargo insurance, time-definite transportation services, order ma",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_92494a0a3e9c83b4_s0005",
+        "section_sha256": "9e70a0f8f32c227502bdbe72e5941a7c72d5c6000c0a36d152f15cca3cfbab31",
+        "start_offset": 60,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.2095,
+      "claim_id": "clm_0d6b11051e065ab6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:42.005924+00:00",
+      "document_hash": "9e70a0f8f32c227502bdbe72e5941a7c72d5c6000c0a36d152f15cca3cfbab31",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "logistics",
+        "label": "Logistics, Freight & Supply Chain",
+        "naics_code": "488510"
+      },
+      "predicate": "secondary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_28bc861c00d2596f",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_92494a0a3e9c83b4_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/about-us/history",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_92494a0a3e9c83b4_s0005"
+      ],
+      "supporting_quote": "ocean freight, customs brokerage, vendor consolidation, cargo insurance, time-definite transportation services, order ma",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_92494a0a3e9c83b4",
+        "end_offset": 204,
+        "quote": "certification. A total of 27 offices are ISO9001 certified as five more offices achieve the accreditation in Asia and Eu",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_92494a0a3e9c83b4_s0030",
+        "section_sha256": "a87718b9074a6b602fb01089d399d7d36d4efebc2cbc2e7b81754ddd5d822ebf",
+        "start_offset": 84,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.3307,
+      "claim_id": "clm_dee7345e8041bdb4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:42.005924+00:00",
+      "document_hash": "a87718b9074a6b602fb01089d399d7d36d4efebc2cbc2e7b81754ddd5d822ebf",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "testing_inspection_certification",
+        "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "parent_industry": "professional_services"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f12700b35ea77208",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_92494a0a3e9c83b4_s0030"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/about-us/history",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_92494a0a3e9c83b4_s0030"
+      ],
+      "supporting_quote": "certification. A total of 27 offices are ISO9001 certified as five more offices achieve the accreditation in Asia and Eu",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_92494a0a3e9c83b4",
+        "end_offset": 73,
+        "quote": "ocean freight",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_92494a0a3e9c83b4_s0005",
+        "section_sha256": "9e70a0f8f32c227502bdbe72e5941a7c72d5c6000c0a36d152f15cca3cfbab31",
+        "start_offset": 60,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_decf6bba4365f44d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:42.005924+00:00",
+      "document_hash": "9e70a0f8f32c227502bdbe72e5941a7c72d5c6000c0a36d152f15cca3cfbab31",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "global_logistics_execution",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_28bc861c00d2596f",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_92494a0a3e9c83b4_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/about-us/history",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_92494a0a3e9c83b4_s0005"
+      ],
+      "supporting_quote": "ocean freight",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5b207e7854d0c4a0",
+        "end_offset": 14,
+        "quote": "Transportation",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_5b207e7854d0c4a0_s0009",
+        "section_sha256": "e5ffd6e65424dd6439e5ef2c7e4ddcbc1ed610c242fb0c1cd9da85cd382c22f4",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_1c604d46942a4e6e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:42.364149+00:00",
+      "document_hash": "e5ffd6e65424dd6439e5ef2c7e4ddcbc1ed610c242fb0c1cd9da85cd382c22f4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Transportation",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Transportation"
+      },
+      "snapshot_id": "snap_cae0d1748334aa09",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_5b207e7854d0c4a0_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/services",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_5b207e7854d0c4a0_s0009"
+      ],
+      "supporting_quote": "Transportation",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5b207e7854d0c4a0",
+        "end_offset": 20,
+        "quote": "Customs & Compliance",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_5b207e7854d0c4a0_s0011",
+        "section_sha256": "a69d67f11708e386d86a35ad50b3e90f72ad56678a68161ccece69cac5bf76ce",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_eb3f870f14b8f82b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:42.364149+00:00",
+      "document_hash": "a69d67f11708e386d86a35ad50b3e90f72ad56678a68161ccece69cac5bf76ce",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Customs & Compliance",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Customs & Compliance"
+      },
+      "snapshot_id": "snap_625c7ae45e7e424b",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_5b207e7854d0c4a0_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/services",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_5b207e7854d0c4a0_s0011"
+      ],
+      "supporting_quote": "Customs & Compliance",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5b207e7854d0c4a0",
+        "end_offset": 24,
+        "quote": "Supply Chain Performance",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_5b207e7854d0c4a0_s0007",
+        "section_sha256": "b788063888e251cb006eb06d0d31f0dd02bf1b7c7f1efa20d4f6c792b170ec28",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_e2a6b8c4b6600a5f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:42.364149+00:00",
+      "document_hash": "b788063888e251cb006eb06d0d31f0dd02bf1b7c7f1efa20d4f6c792b170ec28",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Supply Chain Performance",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Supply Chain Performance"
+      },
+      "snapshot_id": "snap_bef3ab9bd7eaf251",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_5b207e7854d0c4a0_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/services",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_5b207e7854d0c4a0_s0007"
+      ],
+      "supporting_quote": "Supply Chain Performance",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5b207e7854d0c4a0",
+        "end_offset": 26,
+        "quote": "Warehousing & Distribution",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_5b207e7854d0c4a0_s0013",
+        "section_sha256": "376f47b457f0bf1108b9cc51d08a96624ed01d74a0b1570990322404dae6d10d",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_6c7255b91173db96",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:42.364149+00:00",
+      "document_hash": "376f47b457f0bf1108b9cc51d08a96624ed01d74a0b1570990322404dae6d10d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Warehousing & Distribution",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Warehousing & Distribution"
+      },
+      "snapshot_id": "snap_59ac3ee511f862a0",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_5b207e7854d0c4a0_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/services",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_5b207e7854d0c4a0_s0013"
+      ],
+      "supporting_quote": "Warehousing & Distribution",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_99f41d6f2d8c22cf",
+        "end_offset": 24,
+        "quote": "Customs Brokerage",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_99f41d6f2d8c22cf_s0015",
+        "section_sha256": "5ff474baaae50febdbd194a6fd0ddda83ff7ff1acb7d222ab020d0f995dc31f4",
+        "start_offset": 7,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_bf4849d994f86527",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:41.168885+00:00",
+      "document_hash": "5ff474baaae50febdbd194a6fd0ddda83ff7ff1acb7d222ab020d0f995dc31f4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Customs Brokerage",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Customs Brokerage"
+      },
+      "snapshot_id": "snap_6dae9b3231b1649a",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_99f41d6f2d8c22cf_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_99f41d6f2d8c22cf_s0015"
+      ],
+      "supporting_quote": "Customs Brokerage",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_99f41d6f2d8c22cf",
+        "end_offset": 74,
+        "quote": "supply chain management",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_99f41d6f2d8c22cf_s0009",
+        "section_sha256": "22ed0931247f51990b08150708ba5c469d7e3bfe0161965cc98766c6f19b5313",
+        "start_offset": 51,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_3a3807b2056ea477",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:41.168885+00:00",
+      "document_hash": "22ed0931247f51990b08150708ba5c469d7e3bfe0161965cc98766c6f19b5313",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "supply chain management",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "supply chain management"
+      },
+      "snapshot_id": "snap_3ab4d92c03b43fd8",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_99f41d6f2d8c22cf_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_99f41d6f2d8c22cf_s0009"
+      ],
+      "supporting_quote": "supply chain management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_114b02d6aeff050c",
+        "end_offset": 45,
+        "quote": "Fortune 500",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_114b02d6aeff050c_s0001",
+        "section_sha256": "e235868d649949459cf5b4d45ed1dcf1bf755a27b59bfa451c439c550e07aa99",
+        "start_offset": 34,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_c0bf6697351eb75b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:41.469626+00:00",
+      "document_hash": "e235868d649949459cf5b4d45ed1dcf1bf755a27b59bfa451c439c550e07aa99",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_6ce42f1229adb3b0",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_114b02d6aeff050c_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/about-us",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_114b02d6aeff050c_s0001"
+      ],
+      "supporting_quote": "Fortune 500",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_4d2595b35dd16d62",
+        "end_offset": 1134,
+        "quote": "manufacturer",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_4d2595b35dd16d62_s0074",
+        "section_sha256": "1f5932b10f9236a18cec2ff2dd28a82a149b72cf9a0e40cb58215e7df5b9effe",
+        "start_offset": 1122,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_e9fe72cec3f3ef6e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:53.036647+00:00",
+      "document_hash": "1f5932b10f9236a18cec2ff2dd28a82a149b72cf9a0e40cb58215e7df5b9effe",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_d523ac8d32bed1e6",
+      "source_family": "web.expeditors.com",
+      "source_lineage": [
+        "doc_4d2595b35dd16d62_s0074"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://web.expeditors.com/legal/index.html",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_4d2595b35dd16d62_s0074"
+      ],
+      "supporting_quote": "manufacturer",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_4d2595b35dd16d62",
+        "end_offset": 60,
+        "quote": "shipper",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_4d2595b35dd16d62_s0022",
+        "section_sha256": "ab5cc1eb297486960e734cadc6047ba2ba24d8b2e4fdf6657165100337862b7e",
+        "start_offset": 53,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_e2bd4f14f7da0ba5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:53.036647+00:00",
+      "document_hash": "ab5cc1eb297486960e734cadc6047ba2ba24d8b2e4fdf6657165100337862b7e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "logistics_shippers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "logistics_shippers"
+      },
+      "snapshot_id": "snap_f6e5c01cf9943daf",
+      "source_family": "web.expeditors.com",
+      "source_lineage": [
+        "doc_4d2595b35dd16d62_s0022"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://web.expeditors.com/legal/index.html",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_4d2595b35dd16d62_s0022"
+      ],
+      "supporting_quote": "shipper",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_4d2595b35dd16d62",
+        "end_offset": 79,
+        "quote": "regulators",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_4d2595b35dd16d62_s0081",
+        "section_sha256": "d7aab411c60810b93f63f7745032d4c55c1920d4e341027f1aa0a199ea1aaa1c",
+        "start_offset": 69,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_ffce8a1084bc1847",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:53.036647+00:00",
+      "document_hash": "d7aab411c60810b93f63f7745032d4c55c1920d4e341027f1aa0a199ea1aaa1c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_bdbf5d0db0964b18",
+      "source_family": "web.expeditors.com",
+      "source_lineage": [
+        "doc_4d2595b35dd16d62_s0081"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://web.expeditors.com/legal/index.html",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_4d2595b35dd16d62_s0081"
+      ],
+      "supporting_quote": "regulators",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_92494a0a3e9c83b4",
+        "end_offset": 260,
+        "quote": "Customs Clearance",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_92494a0a3e9c83b4_s0036",
+        "section_sha256": "8d9a3adcb8ce805708dd930506cb6f8a7d3cc058a7f81d653497323e9a8c91bf",
+        "start_offset": 243,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_10b56eab9a2e023e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:42.005924+00:00",
+      "document_hash": "8d9a3adcb8ce805708dd930506cb6f8a7d3cc058a7f81d653497323e9a8c91bf",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-enterprise-workflow-v1",
+      "object_value": "Customs Clearance",
+      "predicate": "customer_workflow",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5f98fea80af8c4f9",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_92494a0a3e9c83b4_s0036"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/about-us/history",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_92494a0a3e9c83b4_s0036"
+      ],
+      "supporting_quote": "Customs Clearance",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_cb0ee71a5dd02e76",
+        "end_offset": 66,
+        "quote": "supply chain risk",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_cb0ee71a5dd02e76_s0008",
+        "section_sha256": "0d025ae1e6422557af85eb2d4cb668b5aa67e6add53856ae8e531b0ef66299d9",
+        "start_offset": 49,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_9e1e74b81e36248d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:42.350500+00:00",
+      "document_hash": "0d025ae1e6422557af85eb2d4cb668b5aa67e6add53856ae8e531b0ef66299d9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "supply_chain_disruption",
+        "summary": "supply chain risk"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9e4e4a0f0a05a771",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_cb0ee71a5dd02e76_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/capabilities/consultancy-managed-services",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_cb0ee71a5dd02e76_s0008"
+      ],
+      "supporting_quote": "supply chain risk",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_cb0ee71a5dd02e76",
+        "end_offset": 32,
+        "quote": "Machine Learning in Supply Chain",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_cb0ee71a5dd02e76_s0020",
+        "section_sha256": "da1d7b2129de0597e8a7b9399336a21f0ea7bd3eb08534288cc7c6f10b61b04e",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_cbc1d4d922882559",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:42.350500+00:00",
+      "document_hash": "da1d7b2129de0597e8a7b9399336a21f0ea7bd3eb08534288cc7c6f10b61b04e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Machine Learning in Supply Chain",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_cfa755935a413d3e",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_cb0ee71a5dd02e76_s0020"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/capabilities/consultancy-managed-services",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_cb0ee71a5dd02e76_s0020"
+      ],
+      "supporting_quote": "Machine Learning in Supply Chain",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_4d2595b35dd16d62",
+        "end_offset": 229,
+        "quote": "CCPA",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_4d2595b35dd16d62_s0099",
+        "section_sha256": "f5f8fec91ddab293a0ca83ae35f6b8bb6eeb43a47d09c0cce8aa91cccd969fe8",
+        "start_offset": 225,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_4267663f4d143b2b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:53.036647+00:00",
+      "document_hash": "f5f8fec91ddab293a0ca83ae35f6b8bb6eeb43a47d09c0cce8aa91cccd969fe8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "CCPA",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_fdbf9f1645b84587",
+      "source_family": "web.expeditors.com",
+      "source_lineage": [
+        "doc_4d2595b35dd16d62_s0099"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://web.expeditors.com/legal/index.html",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_4d2595b35dd16d62_s0099"
+      ],
+      "supporting_quote": "CCPA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_92494a0a3e9c83b4",
+        "end_offset": 83,
+        "quote": "ISO9001",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_92494a0a3e9c83b4_s0030",
+        "section_sha256": "a87718b9074a6b602fb01089d399d7d36d4efebc2cbc2e7b81754ddd5d822ebf",
+        "start_offset": 76,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_523a4fc56a9976d4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:42.005924+00:00",
+      "document_hash": "a87718b9074a6b602fb01089d399d7d36d4efebc2cbc2e7b81754ddd5d822ebf",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO9001",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f12700b35ea77208",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_92494a0a3e9c83b4_s0030"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/about-us/history",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_92494a0a3e9c83b4_s0030"
+      ],
+      "supporting_quote": "ISO9001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_99f41d6f2d8c22cf",
+        "end_offset": 55,
+        "quote": "IoT sensors",
+        "run_id": "u20_13_expeditors_v2",
+        "section_id": "doc_99f41d6f2d8c22cf_s0020",
+        "section_sha256": "755be2249fa851e75baba96b72b6218902b5562fbc9a48053022dabf4cbd6a61",
+        "start_offset": 44,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_d31e01737e833464",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:41.168885+00:00",
+      "document_hash": "755be2249fa851e75baba96b72b6218902b5562fbc9a48053022dabf4cbd6a61",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "IoT sensors",
+      "predicate": "data_source",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f9fa0e64c07dc744",
+      "source_family": "expeditors.com",
+      "source_lineage": [
+        "doc_99f41d6f2d8c22cf_s0020"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.expeditors.com/",
+      "subject_entity": "Expeditors",
+      "supporting_evidence_ids": [
+        "doc_99f41d6f2d8c22cf_s0020"
+      ],
+      "supporting_quote": "IoT sensors",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "supply_chain_disruption",
+      "status": "inferred",
+      "summary": "supply chain risk"
+    }
+  ],
+  "customer_workflows": [
+    "Customs Clearance"
+  ],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [
+      "CCPA"
+    ],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [
+      "ISO9001"
+    ],
+    "sources": [
+      "IoT sensors"
+    ],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_volume",
+      "labeling_availability"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://info.expeditors.com/hubfs/UK%20Modern%20Slavery%20Act%20Transparency%20Statement%202025.pdf",
+        "https://www.expeditors.com/media/1459/uk-modern-slavery-act-statement.pdf",
+        "https://www.expeditors.com/media/2310/2021-modern-slavery-statement.pdf",
+        "https://www.expeditors.com/media/dbvjv2zk/tradeflow-trade-reference-center-case-study.pdf",
+        "https://www.expeditors.com/media/gxnhtwyt/uk-modern-slavery-statement-2026.pdf"
+      ],
+      "discovered_links_count": 217,
+      "fetched_urls": [
+        "https://www.expeditors.com/",
+        "https://www.expeditors.com/about-us",
+        "https://www.expeditors.com/about-us/company",
+        "https://www.expeditors.com/about-us/culture",
+        "https://www.expeditors.com/about-us/history",
+        "https://www.expeditors.com/capabilities",
+        "https://www.expeditors.com/capabilities/consultancy-managed-services",
+        "https://www.expeditors.com/capabilities/industries",
+        "https://www.expeditors.com/services",
+        "https://www.expeditors.com/technology/artificial-intelligence",
+        "https://info.expeditors.com/newsflash",
+        "https://www.expeditors.com/technology/insights",
+        "https://web.expeditors.com/legal/",
+        "https://investor.expeditors.com/",
+        "https://web.expeditors.com/legal/index.html"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 0,
+      "skipped_or_failed_count": 10,
+      "telemetry": {
+        "bytes_downloaded": 896821,
+        "deadline_reached": false,
+        "dns_cache_hits": 33,
+        "dns_lookups": 6,
+        "elapsed_seconds": 14.093,
+        "failure_counts": {
+          "dns_failure": 1,
+          "http_404_not_found": 9
+        },
+        "requests_attempted": 25,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "http://info.expeditors.com": "http_200_parsed",
+          "http://web.expeditors.com": "http_404_unavailable_allow",
+          "https://info.expeditors.com": "http_200_parsed",
+          "https://investor.expeditors.com": "http_404_unavailable_allow",
+          "https://web.expeditors.com": "http_404_unavailable_allow",
+          "https://www.expeditors.com": "http_200_parsed",
+          "https://www.investor.expeditors.com": "unreachable_SSRFBlockedError"
+        },
+        "sitemaps_parsed": 0,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.5455,
+    "independent_source_counts": {
+      "ai_capability": 1,
+      "business_activity": 1,
+      "business_identity": 1,
+      "customer_pain_point": 1,
+      "customer_workflow": 1,
+      "data_source": 1,
+      "founded_year": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "privacy_restriction": 1,
+      "product_offering": 6,
+      "regulatory_constraint": 1,
+      "secondary_industry": 2,
+      "subindustry": 1,
+      "subsidiary_or_acquisition": 1,
+      "target_customer_segment": 4
+    },
+    "inferred_coverage": 0.1818,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 21,
+      "manifest_sha256": "b49bf6387f136c9852edb18f0a8dc12365daed29366587b8728a04abffddd5d1",
+      "registered_sections": 609,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 25
+    },
+    "registered_sections": 609
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "advertised",
+        "capability": "Machine Learning in Supply Chain",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_about",
+      "priority": 40,
+      "reason": "missing evidence for required dimension: business_objectives",
+      "requesting_agent": "A13",
+      "target_agent": "A10",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.334046,
+    "model_metadata": {
+      "margin": 0.124517,
+      "matched_terms": [
+        "10",
+        "12",
+        "500",
+        "access",
+        "accounts",
+        "ad",
+        "administration",
+        "administration and",
+        "advance",
+        "advisory",
+        "aerospace",
+        "air",
+        "alerts",
+        "analytics",
+        "and"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.152739,
+        "consumer_apps": 0.065374,
+        "ecommerce": 0.019289,
+        "education": 0.027622,
+        "fintech": 0.0513,
+        "healthcare": 0.042532,
+        "logistics": 0.20953,
+        "manufacturing": 0.050222,
+        "marketplace": 0.047346,
+        "professional_services": 0.334046
+      }
+    },
+    "primary": {
+      "code": "professional_services",
+      "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+      "naics_code": "541611"
+    },
+    "secondary": [
+      {
+        "code": "b2b_saas",
+        "label": "Enterprise Software & Digital Engineering Platforms",
+        "naics_code": "513210"
+      },
+      {
+        "code": "logistics",
+        "label": "Logistics, Freight & Supply Chain",
+        "naics_code": "488510"
+      }
+    ],
+    "subindustry": {
+      "code": "testing_inspection_certification",
+      "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+      "parent_industry": "professional_services"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Transportation",
+        "entity_id": "ent_0708ca074356fafc",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Enterprise Software & Digital Engineering Platforms",
+        "entity_id": "ent_19df8b12ca9ed917",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "supply_chain_disruption",
+        "entity_id": "ent_25e425fa00eb6e14",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Pac Bridge",
+        "entity_id": "ent_2f958a5c62342945",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "supply chain management",
+        "entity_id": "ent_406212e0d16bee90",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Warehousing & Distribution",
+        "entity_id": "ent_5440a407f53e3485",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Logistics, Freight & Supply Chain",
+        "entity_id": "ent_5f6159ef9dc41eca",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Machine Learning in Supply Chain",
+        "entity_id": "ent_7736e28897560128",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "logistics_shippers",
+        "entity_id": "ent_7c037cfb720729b1",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Customs Clearance",
+        "entity_id": "ent_90dacf6097984a94",
+        "entity_type": "workflow"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "IoT sensors",
+        "entity_id": "ent_975edd41d65a753e",
+        "entity_type": "data_source"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Customs & Compliance",
+        "entity_id": "ent_9a7dfcae0e523bd0",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Supply Chain Performance",
+        "entity_id": "ent_a11c2725751a98fb",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "CCPA",
+        "entity_id": "ent_a166265209103d82",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Expeditors",
+        "entity_id": "ent_d5e6a7bd37a12d14",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO9001",
+        "entity_id": "ent_d7ce9878259f9c53",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "global_logistics_execution",
+        "entity_id": "ent_d9c72bc62d963476",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "entity_id": "ent_df95ab0119f07b5c",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Customs Brokerage",
+        "entity_id": "ent_fffdfe8a6255a3d4",
+        "entity_type": "product"
+      }
+    ],
+    "entity_count": 23,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 22,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9e1e74b81e36248d"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_4c3343230198ac57",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_25e425fa00eb6e14",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_cbc1d4d922882559"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_566966d6829335fb",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_7736e28897560128",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c555e581f3db75e2"
+        ],
+        "relation_type": "HAS_SUBSIDIARY",
+        "relationship_id": "rel_c560def2db03c594",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_2f958a5c62342945",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1c604d46942a4e6e"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_88d77782e73b9f5a",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_0708ca074356fafc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3a3807b2056ea477"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_4aab6d178db70cf0",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_406212e0d16bee90",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6c7255b91173db96"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_54c9288a38b7a5ba",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_5440a407f53e3485",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_eb3f870f14b8f82b"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_c1841af9d518f443",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_9a7dfcae0e523bd0",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e2a6b8c4b6600a5f"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_6f435d9b8d18b19e",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_a11c2725751a98fb",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_bf4849d994f86527"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_95000bd50f42d5c7",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_fffdfe8a6255a3d4",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_efa3578e2f8ab72a"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_13d47dfec6476829",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5562edbc7bce666a"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_807ebd050f92858f",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_19df8b12ca9ed917",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0d6b11051e065ab6"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_1fa269b7e53cebeb",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_5f6159ef9dc41eca",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_dee7345e8041bdb4"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_990a11e65eeb4177",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_df95ab0119f07b5c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_decf6bba4365f44d"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_7fc966f4c90aba9e",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_d9c72bc62d963476",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_4267663f4d143b2b"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_9b298132d128d66f",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_a166265209103d82",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_523a4fc56a9976d4"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_48282bc2713c2586",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_d7ce9878259f9c53",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_10b56eab9a2e023e"
+        ],
+        "relation_type": "SUPPORTS_WORKFLOW",
+        "relationship_id": "rel_b83eed983ecea017",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_90dacf6097984a94",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ffce8a1084bc1847"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_7dd2b82a26e20042",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e2bd4f14f7da0ba5"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_a888b67938c24325",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_7c037cfb720729b1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e9fe72cec3f3ef6e"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_ea07d93cbcb2029d",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c0bf6697351eb75b"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_0fb9eae0bcfb702f",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d31e01737e833464"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_9771b3b6d9938397",
+        "source_entity_id": "ent_d5e6a7bd37a12d14",
+        "target_entity_id": "ent_975edd41d65a753e",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "b49bf6387f136c9852edb18f0a8dc12365daed29366587b8728a04abffddd5d1",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "business_objectives"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "Transportation",
+    "Customs & Compliance",
+    "Supply Chain Performance",
+    "Warehousing & Distribution",
+    "Customs Brokerage",
+    "supply chain management"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_13_expeditors_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "enterprise",
+    "industrial_manufacturers",
+    "logistics_shippers",
+    "government_regulators"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [],
+  "verification_status": "not_independently_verified"
+}

@@ -1,0 +1,3134 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "enterprise_software_delivery"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "official_docs",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "aveva.com"
+    ],
+    "requested_name": "AVEVA",
+    "resolved_identities": [
+      "AVEVA"
+    ]
+  },
+  "business_models": [
+    "enterprise_licensing",
+    "b2b_subscription_saas"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "We are committed to using AI responsibly and transparently",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8094,
+    "scored_claim_count": 44
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_011d3dc516eb59d7",
+        "end_offset": 120,
+        "quote": "Meta description: Our industrial software solutions drive value and sustainability by applying technologies and expertis",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_011d3dc516eb59d7_s0001",
+        "section_sha256": "f001cbfefade29ab016a3e1741e7734595d4803789d9063f386bd1ccb55bfd80",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_a5ab663917f42ee6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.237462+00:00",
+      "document_hash": "f001cbfefade29ab016a3e1741e7734595d4803789d9063f386bd1ccb55bfd80",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "aveva.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c8131fff859c7dcc",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_011d3dc516eb59d7_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/solutions/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_011d3dc516eb59d7_s0001"
+      ],
+      "supporting_quote": "Meta description: Our industrial software solutions drive value and sustainability by applying technologies and expertis",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_011d3dc516eb59d7",
+        "end_offset": 25,
+        "quote": "AVEVA",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_011d3dc516eb59d7_s0004",
+        "section_sha256": "e2615ebc082f3fb19fdb0404876a4b635c462e2112f7f7a1573894c0bfc2e605",
+        "start_offset": 20,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_d6540cd669e50eb6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.237462+00:00",
+      "document_hash": "e2615ebc082f3fb19fdb0404876a4b635c462e2112f7f7a1573894c0bfc2e605",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "AVEVA",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_6b7880cbf7aa53f1",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_011d3dc516eb59d7_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/solutions/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_011d3dc516eb59d7_s0004"
+      ],
+      "supporting_quote": "AVEVA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_4e065a88168bd715",
+        "end_offset": 242,
+        "quote": "and access operational data from existing equipment without replacing the underlying assets or control systems. By deplo",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_4e065a88168bd715_s0027",
+        "section_sha256": "9b89ee8f85a8b879c34d35c0ba77aaf1c12613b36fc30c2bac2a86dd670e3c9c",
+        "start_offset": 122,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.542943,
+      "claim_id": "clm_e0e2a4bfeb674436",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.361520+00:00",
+      "document_hash": "9b89ee8f85a8b879c34d35c0ba77aaf1c12613b36fc30c2bac2a86dd670e3c9c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "b2b_saas",
+        "label": "Enterprise Software & Digital Engineering Platforms",
+        "naics_code": "513210"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_02fea416325212ef",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_4e065a88168bd715_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/aveva-edge-data-store/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_4e065a88168bd715_s0027"
+      ],
+      "supporting_quote": "and access operational data from existing equipment without replacing the underlying assets or control systems. By deplo",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_4e065a88168bd715",
+        "end_offset": 584,
+        "quote": "transportation systems, water infrastructure, mining operations, and other distributed assets without relying on a const",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_4e065a88168bd715_s0030",
+        "section_sha256": "73605dcc8446dcaa85d3f99d780fd58e0537fe2d5109f834ab20d60f56357b46",
+        "start_offset": 464,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.2321,
+      "claim_id": "clm_8c7fd4eb80b6863e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.361520+00:00",
+      "document_hash": "73605dcc8446dcaa85d3f99d780fd58e0537fe2d5109f834ab20d60f56357b46",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "secondary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2d2e049ccaf1ce3d",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_4e065a88168bd715_s0030"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/aveva-edge-data-store/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_4e065a88168bd715_s0030"
+      ],
+      "supporting_quote": "transportation systems, water infrastructure, mining operations, and other distributed assets without relying on a const",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_575fb528e05193ff",
+        "end_offset": 234,
+        "quote": "PI SystemTM, a high-resolution historian tool that stores and analyzes operational data. Simulation Sciences introduces ",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_575fb528e05193ff_s0012",
+        "section_sha256": "ce7dd37c07f6dfe602a8b363493701bd2a3a04453c132606f9259c25ce99a0e1",
+        "start_offset": 114,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.5375,
+      "claim_id": "clm_bc7a24b4c438bf76",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:22.739398+00:00",
+      "document_hash": "ce7dd37c07f6dfe602a8b363493701bd2a3a04453c132606f9259c25ce99a0e1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "industrial_engineering_software",
+        "label": "Industrial Engineering, CAD/PLM, OT & Digital Twin Software",
+        "parent_industry": "b2b_saas"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_6610d296b49f9858",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_575fb528e05193ff_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/about/about-aveva/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_575fb528e05193ff_s0012"
+      ],
+      "supporting_quote": "PI SystemTM, a high-resolution historian tool that stores and analyzes operational data. Simulation Sciences introduces ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_011d3dc516eb59d7",
+        "end_offset": 41,
+        "quote": "industrial software",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_011d3dc516eb59d7_s0001",
+        "section_sha256": "f001cbfefade29ab016a3e1741e7734595d4803789d9063f386bd1ccb55bfd80",
+        "start_offset": 22,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_c593e8df8a84dbed",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.237462+00:00",
+      "document_hash": "f001cbfefade29ab016a3e1741e7734595d4803789d9063f386bd1ccb55bfd80",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "enterprise_software_delivery",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c8131fff859c7dcc",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_011d3dc516eb59d7_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/solutions/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_011d3dc516eb59d7_s0001"
+      ],
+      "supporting_quote": "industrial software",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_011d3dc516eb59d7",
+        "end_offset": 41,
+        "quote": "industrial software",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_011d3dc516eb59d7_s0001",
+        "section_sha256": "f001cbfefade29ab016a3e1741e7734595d4803789d9063f386bd1ccb55bfd80",
+        "start_offset": 22,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8,
+      "claim_id": "clm_1f342db56d80cda8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.237462+00:00",
+      "document_hash": "f001cbfefade29ab016a3e1741e7734595d4803789d9063f386bd1ccb55bfd80",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-bm-from-activity-v1",
+      "object_value": "enterprise_licensing",
+      "predicate": "business_model",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c8131fff859c7dcc",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_011d3dc516eb59d7_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/solutions/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_011d3dc516eb59d7_s0001"
+      ],
+      "supporting_quote": "industrial software",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_011d3dc516eb59d7",
+        "end_offset": 41,
+        "quote": "industrial software",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_011d3dc516eb59d7_s0001",
+        "section_sha256": "f001cbfefade29ab016a3e1741e7734595d4803789d9063f386bd1ccb55bfd80",
+        "start_offset": 22,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8,
+      "claim_id": "clm_ce0f0f6ed27a3fbd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.237462+00:00",
+      "document_hash": "f001cbfefade29ab016a3e1741e7734595d4803789d9063f386bd1ccb55bfd80",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-bm-from-activity-v1",
+      "object_value": "b2b_subscription_saas",
+      "predicate": "business_model",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c8131fff859c7dcc",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_011d3dc516eb59d7_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/solutions/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_011d3dc516eb59d7_s0001"
+      ],
+      "supporting_quote": "industrial software",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_011d3dc516eb59d7",
+        "end_offset": 29,
+        "quote": "Industrial software solutions",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_011d3dc516eb59d7_s0002",
+        "section_sha256": "c5bb90a874584179165d48f8e90ff7d9b02ed5b4488f28b78426fba2b551bace",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_736e1049e3c64305",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.237462+00:00",
+      "document_hash": "c5bb90a874584179165d48f8e90ff7d9b02ed5b4488f28b78426fba2b551bace",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Industrial software solutions",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Industrial software solutions"
+      },
+      "snapshot_id": "snap_118ccf53b3f0b093",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_011d3dc516eb59d7_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/solutions/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_011d3dc516eb59d7_s0002"
+      ],
+      "supporting_quote": "Industrial software solutions",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_011d3dc516eb59d7",
+        "end_offset": 35,
+        "quote": "Embrace your digital transformation",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_011d3dc516eb59d7_s0012",
+        "section_sha256": "f1450bbb33982cb291c0cd1ddcdb9fc282f7477c969dbdac535179beff437a2e",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_78a96e1b210dd445",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.237462+00:00",
+      "document_hash": "f1450bbb33982cb291c0cd1ddcdb9fc282f7477c969dbdac535179beff437a2e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Embrace your digital transformation",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Embrace your digital transformation"
+      },
+      "snapshot_id": "snap_813e44e61c72e077",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_011d3dc516eb59d7_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/solutions/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_011d3dc516eb59d7_s0012"
+      ],
+      "supporting_quote": "Embrace your digital transformation",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_2c24459e732c1cab",
+        "end_offset": 138,
+        "quote": "Digital Twin",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_2c24459e732c1cab_s0005",
+        "section_sha256": "eb69d6434e3f7a8e247cabd597ab39b0b161e941141608c2372697272a61fc9e",
+        "start_offset": 126,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_adf4c5852d93b27a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.432696+00:00",
+      "document_hash": "eb69d6434e3f7a8e247cabd597ab39b0b161e941141608c2372697272a61fc9e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Digital Twin",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Digital Twin"
+      },
+      "snapshot_id": "snap_96b1c52174bda241",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_2c24459e732c1cab_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_2c24459e732c1cab_s0005"
+      ],
+      "supporting_quote": "Digital Twin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_2c24459e732c1cab",
+        "end_offset": 17,
+        "quote": "Featured partners",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_2c24459e732c1cab_s0004",
+        "section_sha256": "d6022e293781dd9d0602e8abfa64fb69d5ff3893cef9326cf60922a1ca6c65aa",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_c79193b25ed34bbb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.432696+00:00",
+      "document_hash": "d6022e293781dd9d0602e8abfa64fb69d5ff3893cef9326cf60922a1ca6c65aa",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Featured partners",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Featured partners"
+      },
+      "snapshot_id": "snap_7ac6ec4eb4f3e563",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_2c24459e732c1cab_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_2c24459e732c1cab_s0004"
+      ],
+      "supporting_quote": "Featured partners",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_2c24459e732c1cab",
+        "end_offset": 20,
+        "quote": "AVEVA Product Search",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_2c24459e732c1cab_s0002",
+        "section_sha256": "d5b260298e7bc9a0927b14fdc3cfcded7318bb3d9c8fab93a64e88689056051f",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_69dd7e8887cb2119",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.432696+00:00",
+      "document_hash": "d5b260298e7bc9a0927b14fdc3cfcded7318bb3d9c8fab93a64e88689056051f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "AVEVA Product Search",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AVEVA Product Search"
+      },
+      "snapshot_id": "snap_6823f82723147ef1",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_2c24459e732c1cab_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_2c24459e732c1cab_s0002"
+      ],
+      "supporting_quote": "AVEVA Product Search",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_4e065a88168bd715",
+        "end_offset": 30,
+        "quote": "Data collection, rain or shine",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_4e065a88168bd715_s0033",
+        "section_sha256": "929b591281296a8ce634b60bfb44f54289325991136c10f68a406651508e76ec",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_3bea8b08b0e3c8c3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.361520+00:00",
+      "document_hash": "929b591281296a8ce634b60bfb44f54289325991136c10f68a406651508e76ec",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Data collection, rain or shine",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Data collection, rain or shine"
+      },
+      "snapshot_id": "snap_1e1abf505b1fb02e",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_4e065a88168bd715_s0033"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/aveva-edge-data-store/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_4e065a88168bd715_s0033"
+      ],
+      "supporting_quote": "Data collection, rain or shine",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_4e065a88168bd715",
+        "end_offset": 31,
+        "quote": "AVEVA\u2122 Edge Data Store software",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_4e065a88168bd715_s0003",
+        "section_sha256": "7974fe0159e4bc2333c3d256c0a1bfb16f77365df4622e1585f8940811f6c356",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_26dbe92351c86330",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.361520+00:00",
+      "document_hash": "7974fe0159e4bc2333c3d256c0a1bfb16f77365df4622e1585f8940811f6c356",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "AVEVA\u2122 Edge Data Store software",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AVEVA\u2122 Edge Data Store software"
+      },
+      "snapshot_id": "snap_3181661519d8685a",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_4e065a88168bd715_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/aveva-edge-data-store/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_4e065a88168bd715_s0003"
+      ],
+      "supporting_quote": "AVEVA\u2122 Edge Data Store software",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_4e065a88168bd715",
+        "end_offset": 36,
+        "quote": "Assess your operations data maturity",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_4e065a88168bd715_s0005",
+        "section_sha256": "f34c5db1696db2202d232552240805f3c132a9c8b4da7e867040e025c96656f5",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_9bfb55213b1c6bd2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.361520+00:00",
+      "document_hash": "f34c5db1696db2202d232552240805f3c132a9c8b4da7e867040e025c96656f5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Assess your operations data maturity",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Assess your operations data maturity"
+      },
+      "snapshot_id": "snap_8a911b1158ac8c4a",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_4e065a88168bd715_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/aveva-edge-data-store/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_4e065a88168bd715_s0005"
+      ],
+      "supporting_quote": "Assess your operations data maturity",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_4e065a88168bd715",
+        "end_offset": 4,
+        "quote": "FAQs",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_4e065a88168bd715_s0023",
+        "section_sha256": "9856b7433f842da2093b956811286d51860e05ae3904dc40b36dc709ea298884",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_62ba64bb500f2339",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.361520+00:00",
+      "document_hash": "9856b7433f842da2093b956811286d51860e05ae3904dc40b36dc709ea298884",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "FAQs",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "FAQs"
+      },
+      "snapshot_id": "snap_874624ecccfc1439",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_4e065a88168bd715_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/aveva-edge-data-store/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_4e065a88168bd715_s0023"
+      ],
+      "supporting_quote": "FAQs",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_4e065a88168bd715",
+        "end_offset": 8,
+        "quote": "Benefits",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_4e065a88168bd715_s0011",
+        "section_sha256": "d5b67bc930cd33c0c62c478cb250387d18e05304ba7d0e02fd1acea699044d20",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_dcf101d0848fdbe5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.361520+00:00",
+      "document_hash": "d5b67bc930cd33c0c62c478cb250387d18e05304ba7d0e02fd1acea699044d20",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Benefits",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Benefits"
+      },
+      "snapshot_id": "snap_7ed5c7882372d7c2",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_4e065a88168bd715_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/aveva-edge-data-store/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_4e065a88168bd715_s0011"
+      ],
+      "supporting_quote": "Benefits",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_4e065a88168bd715",
+        "end_offset": 8,
+        "quote": "Features",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_4e065a88168bd715_s0018",
+        "section_sha256": "5697d03daef4de9cf8db7cb11755f71358a32b4acca94909a9d449f71040d2dd",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_69138b2335569438",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.361520+00:00",
+      "document_hash": "5697d03daef4de9cf8db7cb11755f71358a32b4acca94909a9d449f71040d2dd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Features",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Features"
+      },
+      "snapshot_id": "snap_209b2a4c82da5cfa",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_4e065a88168bd715_s0018"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/aveva-edge-data-store/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_4e065a88168bd715_s0018"
+      ],
+      "supporting_quote": "Features",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_4e065a88168bd715",
+        "end_offset": 881,
+        "quote": "helps organizations improve remote visibility, operational awareness, and decision-making in environments where communications are unrelia",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_4e065a88168bd715_s0030",
+        "section_sha256": "73605dcc8446dcaa85d3f99d780fd58e0537fe2d5109f834ab20d60f56357b46",
+        "start_offset": 743,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_1f8809dcd2b10cb1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.361520+00:00",
+      "document_hash": "73605dcc8446dcaa85d3f99d780fd58e0537fe2d5109f834ab20d60f56357b46",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "helps organizations improve remote visibility, operational awareness, and decision-making in environments where communications are unrelia",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2d2e049ccaf1ce3d",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_4e065a88168bd715_s0030"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/aveva-edge-data-store/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_4e065a88168bd715_s0030"
+      ],
+      "supporting_quote": "helps organizations improve remote visibility, operational awareness, and decision-making in environments where communications are unrelia",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_ae41af20bf8df3fd",
+        "end_offset": 23,
+        "quote": "Data quality assessment",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_ae41af20bf8df3fd_s0027",
+        "section_sha256": "8fb742ea3f72c786cfa2baea24d5ae1c77cc6975af9e97ac46e069e6fb80cb46",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_ac79eb9bb4aa7240",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.827742+00:00",
+      "document_hash": "8fb742ea3f72c786cfa2baea24d5ae1c77cc6975af9e97ac46e069e6fb80cb46",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Data quality assessment",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Data quality assessment"
+      },
+      "snapshot_id": "snap_520e898e74c93b51",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_ae41af20bf8df3fd_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/asset-information-management/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_ae41af20bf8df3fd_s0027"
+      ],
+      "supporting_quote": "Data quality assessment",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_ae41af20bf8df3fd",
+        "end_offset": 28,
+        "quote": "Powerful visualization tools",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_ae41af20bf8df3fd_s0029",
+        "section_sha256": "1f7435954a88e4fdb163659f717ebd3564919e7334c4dc6beb1548cb9db87aec",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_66bf59e62f2d6b95",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.827742+00:00",
+      "document_hash": "1f7435954a88e4fdb163659f717ebd3564919e7334c4dc6beb1548cb9db87aec",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Powerful visualization tools",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Powerful visualization tools"
+      },
+      "snapshot_id": "snap_a5af0d9be1526558",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_ae41af20bf8df3fd_s0029"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/asset-information-management/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_ae41af20bf8df3fd_s0029"
+      ],
+      "supporting_quote": "Powerful visualization tools",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_ae41af20bf8df3fd",
+        "end_offset": 44,
+        "quote": "AVEVA\u2122 Asset Information Management software",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_ae41af20bf8df3fd_s0003",
+        "section_sha256": "d19404ead52308944507085c524783586458e1926423f75f80da9645ac144de6",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_196ac1584218e7c9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.827742+00:00",
+      "document_hash": "d19404ead52308944507085c524783586458e1926423f75f80da9645ac144de6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "AVEVA\u2122 Asset Information Management software",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AVEVA\u2122 Asset Information Management software"
+      },
+      "snapshot_id": "snap_d0319da26826eaef",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_ae41af20bf8df3fd_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/asset-information-management/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_ae41af20bf8df3fd_s0003"
+      ],
+      "supporting_quote": "AVEVA\u2122 Asset Information Management software",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_ae41af20bf8df3fd",
+        "end_offset": 48,
+        "quote": "Ensure data governance, quality and completeness",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_ae41af20bf8df3fd_s0018",
+        "section_sha256": "c92d71299f6d2d5ecf9934c6d66c2cc68d4a45bea89eab64e9020cfc6adf672d",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_6a44d223ddccf344",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.827742+00:00",
+      "document_hash": "c92d71299f6d2d5ecf9934c6d66c2cc68d4a45bea89eab64e9020cfc6adf672d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Ensure data governance, quality and completeness",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Ensure data governance, quality and completeness"
+      },
+      "snapshot_id": "snap_83a7a960123346ef",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_ae41af20bf8df3fd_s0018"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/asset-information-management/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_ae41af20bf8df3fd_s0018"
+      ],
+      "supporting_quote": "Ensure data governance, quality and completeness",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_ae41af20bf8df3fd",
+        "end_offset": 7,
+        "quote": "Results",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_ae41af20bf8df3fd_s0006",
+        "section_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_5b92041fd6fdb9b3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.827742+00:00",
+      "document_hash": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Results",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Results"
+      },
+      "snapshot_id": "snap_586ee8c3975fbf6c",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_ae41af20bf8df3fd_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/asset-information-management/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_ae41af20bf8df3fd_s0006"
+      ],
+      "supporting_quote": "Results",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_011d3dc516eb59d7",
+        "end_offset": 85,
+        "quote": "enterprise",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_011d3dc516eb59d7_s0008",
+        "section_sha256": "a765f1f7677d32255d39b8419cbe958d1e720caf89722b68d34e7e6281f3aabd",
+        "start_offset": 75,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_7fed237d9b1e5c89",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.237462+00:00",
+      "document_hash": "a765f1f7677d32255d39b8419cbe958d1e720caf89722b68d34e7e6281f3aabd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_f206e405b09cfe43",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_011d3dc516eb59d7_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/solutions/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_011d3dc516eb59d7_s0008"
+      ],
+      "supporting_quote": "enterprise",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_11c33fe5cfeda2d8",
+        "end_offset": 19,
+        "quote": "Utilities",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_11c33fe5cfeda2d8_s0012",
+        "section_sha256": "2828537231c78c6fa0f27fc72a781dffe1eefeee89eee21979ff6ad7781a300d",
+        "start_offset": 10,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_b53aa3d5883104fd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:24.402315+00:00",
+      "document_hash": "2828537231c78c6fa0f27fc72a781dffe1eefeee89eee21979ff6ad7781a300d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "energy_utilities",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "energy_utilities"
+      },
+      "snapshot_id": "snap_b823d5e874713403",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_11c33fe5cfeda2d8_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/industries/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_11c33fe5cfeda2d8_s0012"
+      ],
+      "supporting_quote": "Utilities",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_8e388efe4fbf575d",
+        "end_offset": 570,
+        "quote": "regulators",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_8e388efe4fbf575d_s0069",
+        "section_sha256": "3a028b55ea7bf81ed7877d2f8a776e1bf01234be44a19f8f1aa6e10579229b43",
+        "start_offset": 560,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_f513654e41c02283",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:25.137965+00:00",
+      "document_hash": "3a028b55ea7bf81ed7877d2f8a776e1bf01234be44a19f8f1aa6e10579229b43",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_f6cc5a34ea01d51a",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_8e388efe4fbf575d_s0069"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/legal/privacy-policy/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_8e388efe4fbf575d_s0069"
+      ],
+      "supporting_quote": "regulators",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_a4f87c741d61df1a",
+        "end_offset": 213,
+        "quote": "manufacturers",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_a4f87c741d61df1a_s0043",
+        "section_sha256": "4c1d013b499568fab7dd5810c57291ac3deee7dc3c6e04a946370fcb4134142c",
+        "start_offset": 200,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_b81bf7ae70dc5820",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:24.446186+00:00",
+      "document_hash": "4c1d013b499568fab7dd5810c57291ac3deee7dc3c6e04a946370fcb4134142c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_52d460ec27d43f01",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_a4f87c741d61df1a_s0043"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/industries/chemicals/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_a4f87c741d61df1a_s0043"
+      ],
+      "supporting_quote": "manufacturers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_4e065a88168bd715",
+        "end_offset": 213,
+        "quote": "downtime and disruptions",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_4e065a88168bd715_s0015",
+        "section_sha256": "7655a4e3f202a8821a2151c02ff20bf708194dd513936302295f440dd1823180",
+        "start_offset": 189,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_9d601575d3873e7a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.361520+00:00",
+      "document_hash": "7655a4e3f202a8821a2151c02ff20bf708194dd513936302295f440dd1823180",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "latency_scalability",
+        "summary": "downtime and disruptions"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_748993d97178f9d1",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_4e065a88168bd715_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/aveva-edge-data-store/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_4e065a88168bd715_s0015"
+      ],
+      "supporting_quote": "downtime and disruptions",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_a4f87c741d61df1a",
+        "end_offset": 105,
+        "quote": "supply chain disruption",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_a4f87c741d61df1a_s0007",
+        "section_sha256": "0cce5cfffbd988ebe0c457cbfe9d39f8ae17a26531a4fa33dac8b3e63213bf7d",
+        "start_offset": 82,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_69c10ef2b37e3aa2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:24.446186+00:00",
+      "document_hash": "0cce5cfffbd988ebe0c457cbfe9d39f8ae17a26531a4fa33dac8b3e63213bf7d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "supply_chain_disruption",
+        "summary": "supply chain disruption"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f2bd9c4b90c4a61d",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_a4f87c741d61df1a_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/industries/chemicals/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_a4f87c741d61df1a_s0007"
+      ],
+      "supporting_quote": "supply chain disruption",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_ab536198b1b8e8f7",
+        "end_offset": 17,
+        "quote": "data silos",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_ab536198b1b8e8f7_s0012",
+        "section_sha256": "66ebf3c70db7c201ce268f5321dc7aca67e6eae28674fca49c3e11478279e299",
+        "start_offset": 7,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_92eda3d9833c0735",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:24.405826+00:00",
+      "document_hash": "66ebf3c70db7c201ce268f5321dc7aca67e6eae28674fca49c3e11478279e299",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "data_silos",
+        "summary": "data silos"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_16fa73ee2766fa40",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_ab536198b1b8e8f7_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/industries/infrastructure/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_ab536198b1b8e8f7_s0012"
+      ],
+      "supporting_quote": "data silos",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_2c24459e732c1cab",
+        "end_offset": 218,
+        "quote": "Digital Twin Solution Your access to the digital copy of your facility for everyone involved",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_2c24459e732c1cab_s0005",
+        "section_sha256": "eb69d6434e3f7a8e247cabd597ab39b0b161e941141608c2372697272a61fc9e",
+        "start_offset": 126,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_39c176ca8e6ee8ce",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.432696+00:00",
+      "document_hash": "eb69d6434e3f7a8e247cabd597ab39b0b161e941141608c2372697272a61fc9e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Digital Twin Solution Your access to the digital copy of your facility for everyone involved",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_96b1c52174bda241",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_2c24459e732c1cab_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_2c24459e732c1cab_s0005"
+      ],
+      "supporting_quote": "Digital Twin Solution Your access to the digital copy of your facility for everyone involved",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_a4f87c741d61df1a",
+        "end_offset": 55,
+        "quote": "predictive analytics",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_a4f87c741d61df1a_s0027",
+        "section_sha256": "8084695bdcd0cf44ca29e85766f24e7cbfe5dec8a3f568cf8d71a13f98058427",
+        "start_offset": 35,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_bbb5dc4c1b6b32d2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:24.446186+00:00",
+      "document_hash": "8084695bdcd0cf44ca29e85766f24e7cbfe5dec8a3f568cf8d71a13f98058427",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "predictive analytics",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e246353cf1a9da4f",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_a4f87c741d61df1a_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/industries/chemicals/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_a4f87c741d61df1a_s0027"
+      ],
+      "supporting_quote": "predictive analytics",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_ae41af20bf8df3fd",
+        "end_offset": 212,
+        "quote": "digital twin\u2014which adds data-rich value to brownfield, greenfield and maintenance projects",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_ae41af20bf8df3fd_s0074",
+        "section_sha256": "44507925f684154810ea6f559d5672d8e13a776a8c4e5504bc46e794b6ac2087",
+        "start_offset": 122,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_49433f810128888b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.827742+00:00",
+      "document_hash": "44507925f684154810ea6f559d5672d8e13a776a8c4e5504bc46e794b6ac2087",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twin\u2014which adds data-rich value to brownfield, greenfield and maintenance projects",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9451b9e3e081a81e",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_ae41af20bf8df3fd_s0074"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/asset-information-management/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_ae41af20bf8df3fd_s0074"
+      ],
+      "supporting_quote": "digital twin\u2014which adds data-rich value to brownfield, greenfield and maintenance projects",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_ae41af20bf8df3fd",
+        "end_offset": 268,
+        "quote": "Digital twins for engineering information management solutions Watch the webinar on demand",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_ae41af20bf8df3fd_s0080",
+        "section_sha256": "6c83197f2756d3582e3df989129d5c7302070b515a58bf47d27affb76f01dcbd",
+        "start_offset": 178,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_421fc7cff263b325",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.827742+00:00",
+      "document_hash": "6c83197f2756d3582e3df989129d5c7302070b515a58bf47d27affb76f01dcbd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Digital twins for engineering information management solutions Watch the webinar on demand",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2dd73a92a25a443a",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_ae41af20bf8df3fd_s0080"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/asset-information-management/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_ae41af20bf8df3fd_s0080"
+      ],
+      "supporting_quote": "Digital twins for engineering information management solutions Watch the webinar on demand",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_ae41af20bf8df3fd",
+        "end_offset": 395,
+        "quote": "predictive maintenance",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_ae41af20bf8df3fd_s0071",
+        "section_sha256": "47abce35ff7e87c1cc800956ad8eb98055a6230ec31e275a618b416cafea1bd5",
+        "start_offset": 373,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_4ba00703a8e6c712",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.827742+00:00",
+      "document_hash": "47abce35ff7e87c1cc800956ad8eb98055a6230ec31e275a618b416cafea1bd5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "predictive maintenance",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5a554c870d74f6e4",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_ae41af20bf8df3fd_s0071"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/asset-information-management/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_ae41af20bf8df3fd_s0071"
+      ],
+      "supporting_quote": "predictive maintenance",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_ae41af20bf8df3fd",
+        "end_offset": 629,
+        "quote": "digital twin, improve decision-making, and optimize maintenance",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_ae41af20bf8df3fd_s0054",
+        "section_sha256": "aff48bfa32174b1c33662effa17b6aa34d541884bf7a5f7d87ceba1e8be16409",
+        "start_offset": 566,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_aade7709ed0b8027",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.827742+00:00",
+      "document_hash": "aff48bfa32174b1c33662effa17b6aa34d541884bf7a5f7d87ceba1e8be16409",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twin, improve decision-making, and optimize maintenance",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5d93bfb7c699a526",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_ae41af20bf8df3fd_s0054"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/asset-information-management/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_ae41af20bf8df3fd_s0054"
+      ],
+      "supporting_quote": "digital twin, improve decision-making, and optimize maintenance",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_f8a4ad8dce78a6ea",
+        "end_offset": 128,
+        "quote": "machine learning",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_f8a4ad8dce78a6ea_s0009",
+        "section_sha256": "df19caf5485054163107fe26b13cc967ac95b3a7c61d42c0a4bc481f7149deb4",
+        "start_offset": 112,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_8f7256b7518db03f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:22.647256+00:00",
+      "document_hash": "df19caf5485054163107fe26b13cc967ac95b3a7c61d42c0a4bc481f7149deb4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "machine learning",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ca9d049475065427",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_f8a4ad8dce78a6ea_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/about/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_f8a4ad8dce78a6ea_s0009"
+      ],
+      "supporting_quote": "machine learning",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_8e388efe4fbf575d",
+        "end_offset": 267,
+        "quote": "We are committed to using AI responsibly and transparently",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_8e388efe4fbf575d_s0087",
+        "section_sha256": "e8bacf57348d515f8c6da8a69215a38191e6b2584825de840b799d3bc5edd10c",
+        "start_offset": 209,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_ad81a71e03a1f289",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:25.137965+00:00",
+      "document_hash": "e8bacf57348d515f8c6da8a69215a38191e6b2584825de840b799d3bc5edd10c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "We are committed to using AI responsibly and transparently"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_99377a474f4553b7",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_8e388efe4fbf575d_s0087"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/legal/privacy-policy/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_8e388efe4fbf575d_s0087"
+      ],
+      "supporting_quote": "We are committed to using AI responsibly and transparently",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_2c24459e732c1cab",
+        "end_offset": 138,
+        "quote": "Digital Twin",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_2c24459e732c1cab_s0005",
+        "section_sha256": "eb69d6434e3f7a8e247cabd597ab39b0b161e941141608c2372697272a61fc9e",
+        "start_offset": 126,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_62fb72a81b172fd7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.432696+00:00",
+      "document_hash": "eb69d6434e3f7a8e247cabd597ab39b0b161e941141608c2372697272a61fc9e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "Digital Twin",
+      "predicate": "data_source",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_96b1c52174bda241",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_2c24459e732c1cab_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_2c24459e732c1cab_s0005"
+      ],
+      "supporting_quote": "Digital Twin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_4e065a88168bd715",
+        "end_offset": 166,
+        "quote": "intermittent connectivity",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_4e065a88168bd715_s0019",
+        "section_sha256": "beff31293172fa79a3f858974aa15124e843e89b7b4597eae97bca3fe0ad1346",
+        "start_offset": 141,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.92,
+      "claim_id": "clm_519c5cba824792bb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:23.361520+00:00",
+      "document_hash": "beff31293172fa79a3f858974aa15124e843e89b7b4597eae97bca3fe0ad1346",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-constraint-v1",
+      "object_value": "intermittent connectivity",
+      "predicate": "data_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_fcb727a952055b9a",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_4e065a88168bd715_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/products/aveva-edge-data-store/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_4e065a88168bd715_s0019"
+      ],
+      "supporting_quote": "intermittent connectivity",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_8e388efe4fbf575d",
+        "end_offset": 169,
+        "quote": "GDPR",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_8e388efe4fbf575d_s0167",
+        "section_sha256": "0713274eacc825f8e43d62b2b6192d24660dbbd6ba70c1f456999f18addc7de1",
+        "start_offset": 165,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_9b8318691f4de0d7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:25.137965+00:00",
+      "document_hash": "0713274eacc825f8e43d62b2b6192d24660dbbd6ba70c1f456999f18addc7de1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "GDPR",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_6b2e5341c8d75fa7",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_8e388efe4fbf575d_s0167"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/legal/privacy-policy/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_8e388efe4fbf575d_s0167"
+      ],
+      "supporting_quote": "GDPR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_8e388efe4fbf575d",
+        "end_offset": 75,
+        "quote": "CCPA",
+        "run_id": "reg05_aveva_v2",
+        "section_id": "doc_8e388efe4fbf575d_s0198",
+        "section_sha256": "735c8b9826410862782f8531cc41dd09ee848d4987273446f97050d668bb2b9f",
+        "start_offset": 71,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_c0a0aa26946b6613",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:25.137965+00:00",
+      "document_hash": "735c8b9826410862782f8531cc41dd09ee848d4987273446f97050d668bb2b9f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "CCPA",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_dda0491b935766be",
+      "source_family": "aveva.com",
+      "source_lineage": [
+        "doc_8e388efe4fbf575d_s0198"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.aveva.com/en/legal/privacy-policy/",
+      "subject_entity": "AVEVA",
+      "supporting_evidence_ids": [
+        "doc_8e388efe4fbf575d_s0198"
+      ],
+      "supporting_quote": "CCPA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "latency_scalability",
+      "status": "inferred",
+      "summary": "downtime and disruptions"
+    },
+    {
+      "assertion_origin": "documented",
+      "category": "supply_chain_disruption",
+      "status": "supported",
+      "summary": "supply chain disruption"
+    },
+    {
+      "assertion_origin": "documented",
+      "category": "data_silos",
+      "status": "supported",
+      "summary": "data silos"
+    }
+  ],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [
+      "intermittent connectivity"
+    ],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [
+      "GDPR",
+      "CCPA"
+    ],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [],
+    "sources": [
+      "Digital Twin"
+    ],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_volume",
+      "labeling_availability"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://www.aveva.com/content/dam/aveva/documents/archive/AVEVA-SDG-Alignment-Infographic.pdf.coredownload.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-Customer-Data-Processing-Addendum_19-March-2026-01042026.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-EU-SCCs-C2C-2026_01042026.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-EU-SCCs-C2P-2026_01042026.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-Software-Schedule-Aras-Innovator-v1-5-June-2026.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-Software-Schedule-Development-Packages-and-Technologies-v1-4-June-2026.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-Software-Schedule-ETAP-Products-v1-2-Aug-2026.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-Software-Schedule-Engineering-Including-SimSci-and-Process-Optimization-v5-4-June-2026.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-Software-Schedule-PI-System-v1-5-June-2026.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-Software-Schedule-PO-APM-MC-Excluding-Process-Optimization-and-Unified-Supply-Chain-v6-1-Oct-2026.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-Software-Schedule-Teamwork-v1-1-June-2026.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-Software-Schedule-Unified-Supply-Chain-v3-3-June-2026.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-Technical-and-Organisational-Measures-MG-08242023.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-UK-Addendum-to-EU-SCCs-2026_01042026.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/Aviso-de-Privacidad-Mexico-SPA.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/Code_of_Conduct.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/Norwegian-Transparency-Act-2023_For-Distribution.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/Politica-tratamiento-datos-AVEVA-SOFTWARE-COLOMBIA-SAS-doble-columna-FINAL.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/Privacy-Policy-2025.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/legal/policies/Tax-Policy-AVEVA-Group-Ltd.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/perspectives/brochures/Brochure_AssetInformationManagement.pdf.coredownload.inline.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/perspectives/datasheets/Datasheet_EDSProductBrief.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/perspectives/datasheets/Datasheet_EDSProductBrief.pdf.coredownload.inline.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/perspectives/infographics/Infographic_CloudCybersecurity.pdf.coredownload.inline.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/perspectives/infographics/Infographic_TOF_NoCTA_EPC_HowCanEPCsTurnAI-EnabledProjectsIntoCompoundingValue.pdf.coredownload.inline.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/perspectives/listicles/Listicle_6ways_EPC_without_CTA.pdf.coredownload.inline.pdf",
+        "https://www.aveva.com/content/dam/aveva/documents/support/UserGuide_CustomerFIRSTProgram.pdf"
+      ],
+      "discovered_links_count": 529,
+      "fetched_urls": [
+        "https://www.aveva.com/",
+        "https://www.aveva.com/en/",
+        "https://www.aveva.com/en/about/",
+        "https://www.aveva.com/en/about/about-aveva/",
+        "https://www.aveva.com/en/products/",
+        "https://www.aveva.com/en/solutions/",
+        "https://www.aveva.com/en/products/asset-information-management/",
+        "https://www.aveva.com/en/products/aveva-edge-data-store/",
+        "https://www.aveva.com/en/industries/",
+        "https://www.aveva.com/en/industries/chemicals/",
+        "https://www.aveva.com/en/industries/epc/",
+        "https://www.aveva.com/en/industries/infrastructure/",
+        "https://www.aveva.com/en/legal/privacy-policy/",
+        "https://www.aveva.com/en/legal/trust/",
+        "https://www.aveva.com/en/legal/"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 300,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 4233484,
+        "deadline_reached": false,
+        "dns_cache_hits": 33,
+        "dns_lookups": 1,
+        "elapsed_seconds": 3.813,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://www.aveva.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.8182,
+    "evidence_backed_coverage": 0.7273,
+    "independent_source_counts": {
+      "ai_capability": 7,
+      "business_activity": 1,
+      "business_identity": 1,
+      "business_model": 1,
+      "business_objective": 1,
+      "customer_pain_point": 3,
+      "data_constraint": 1,
+      "data_source": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "privacy_restriction": 2,
+      "product_offering": 16,
+      "secondary_industry": 1,
+      "subindustry": 1,
+      "target_customer_segment": 4,
+      "value_proposition": 1
+    },
+    "inferred_coverage": 0.0909,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 38,
+      "manifest_sha256": "2dd52b1530b82cfef779b00836f2b40bbc97fda96d885ad410157bebfb2ac19a",
+      "registered_sections": 795,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 44
+    },
+    "registered_sections": 795
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "advertised",
+        "capability": "Digital Twin Solution Your access to the digital copy of your facility for everyone involved",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "predictive analytics",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twin\u2014which adds data-rich value to brownfield, greenfield and maintenance projects",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "Digital twins for engineering information management solutions Watch the webinar on demand",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "predictive maintenance",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twin, improve decision-making, and optimize maintenance",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "machine learning",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 1,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.542943,
+    "model_metadata": {
+      "margin": 0.310865,
+      "matched_terms": [
+        "10",
+        "12",
+        "3d",
+        "500",
+        "access",
+        "accounting",
+        "accounts",
+        "ad",
+        "adaptive",
+        "administration",
+        "administration and",
+        "ads",
+        "aggregation",
+        "analytics",
+        "and"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.542943,
+        "consumer_apps": 0.021476,
+        "ecommerce": 0.01122,
+        "education": 0.016349,
+        "fintech": 0.027314,
+        "healthcare": 0.049083,
+        "logistics": 0.020308,
+        "manufacturing": 0.059062,
+        "marketplace": 0.020165,
+        "professional_services": 0.232078
+      }
+    },
+    "primary": {
+      "code": "b2b_saas",
+      "label": "Enterprise Software & Digital Engineering Platforms",
+      "naics_code": "513210"
+    },
+    "secondary": [
+      {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      }
+    ],
+    "subindustry": {
+      "code": "industrial_engineering_software",
+      "label": "Industrial Engineering, CAD/PLM, OT & Digital Twin Software",
+      "parent_industry": "b2b_saas"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital twins for engineering information management solutions Watch the webinar on demand",
+        "entity_id": "ent_0e2b1920081ce102",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Enterprise Software & Digital Engineering Platforms",
+        "entity_id": "ent_19df8b12ca9ed917",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "GDPR",
+        "entity_id": "ent_1fde51b2b0b45f17",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "supply_chain_disruption",
+        "entity_id": "ent_25e425fa00eb6e14",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "AVEVA\u2122 Edge Data Store software",
+        "entity_id": "ent_28d6906d5e7150da",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=We are committed to using AI responsibly and transparently",
+        "entity_id": "ent_2c0b3e0cac83255c",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Features",
+        "entity_id": "ent_3d130d8031c6ca19",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twin\u2014which adds data-rich value to brownfield, greenfield and maintenance projects",
+        "entity_id": "ent_435aa9622ac7248c",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Featured partners",
+        "entity_id": "ent_500530c9a3b528e4",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "AVEVA\u2122 Asset Information Management software",
+        "entity_id": "ent_567444838c329ed8",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital Twin Solution Your access to the digital copy of your facility for everyone involved",
+        "entity_id": "ent_6611fcd8b49fdd17",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "predictive maintenance",
+        "entity_id": "ent_67e03fff98718f0b",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twin, improve decision-making, and optimize maintenance",
+        "entity_id": "ent_73c90df02e56fd80",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "b2b_subscription_saas",
+        "entity_id": "ent_7b46fda8e5bb080d",
+        "entity_type": "business_model"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "data_silos",
+        "entity_id": "ent_80d38d3147904b2f",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Powerful visualization tools",
+        "entity_id": "ent_87a9c305231ffae7",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Industrial software solutions",
+        "entity_id": "ent_8848a50a897e6e1b",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Results",
+        "entity_id": "ent_888228191b49671b",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Data collection, rain or shine",
+        "entity_id": "ent_89e67245e41fa292",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital Twin",
+        "entity_id": "ent_91b8286534adf8c6",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise_software_delivery",
+        "entity_id": "ent_955212a689efcb5d",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "latency_scalability",
+        "entity_id": "ent_9e8ef6892b344551",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "intermittent connectivity",
+        "entity_id": "ent_a096abb784b7e953",
+        "entity_type": "data_constraint"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "CCPA",
+        "entity_id": "ent_a166265209103d82",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "energy_utilities",
+        "entity_id": "ent_a917bf9621b59c20",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Embrace your digital transformation",
+        "entity_id": "ent_b7f0dbcb28e28670",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Data quality assessment",
+        "entity_id": "ent_ba4e3aa0aa06d558",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "predictive analytics",
+        "entity_id": "ent_be7d768ad45377ab",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "AVEVA Product Search",
+        "entity_id": "ent_c395c02f8262fd39",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Assess your operations data maturity",
+        "entity_id": "ent_c46d62bb9e3b4aab",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Industrial Engineering, CAD/PLM, OT & Digital Twin Software",
+        "entity_id": "ent_de67590f63729734",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [
+          "AVEVA Group Limited",
+          "This website is operated by AVEVA Group Limited"
+        ],
+        "attributes": {},
+        "canonical_name": "AVEVA",
+        "entity_id": "ent_deefa793b2b8c993",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Benefits",
+        "entity_id": "ent_df8cef561351a557",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Ensure data governance, quality and completeness",
+        "entity_id": "ent_e82234f42ad33574",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "helps organizations improve remote visibility, operational awareness, and decision-making in environments where communications are unrelia",
+        "entity_id": "ent_ebd718fe7b406570",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise_licensing",
+        "entity_id": "ent_f198887b5e240dac",
+        "entity_type": "business_model"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "machine learning",
+        "entity_id": "ent_f3818ead3ddd83bd",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital Twin",
+        "entity_id": "ent_f9c4dab101256e64",
+        "entity_type": "data_source"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "FAQs",
+        "entity_id": "ent_fb58abaa21156724",
+        "entity_type": "product"
+      }
+    ],
+    "entity_count": 43,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 42,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_69c10ef2b37e3aa2"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_9591d3c5d6d88aae",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_25e425fa00eb6e14",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_92eda3d9833c0735"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_4e56581fd8566471",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_80d38d3147904b2f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9d601575d3873e7a"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_d691290188a4bf52",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_9e8ef6892b344551",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1f8809dcd2b10cb1"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_863dea166335c58a",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_ebd718fe7b406570",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_421fc7cff263b325"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_418006c1773f7b25",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_0e2b1920081ce102",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_49433f810128888b"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_12ba0b941432acc5",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_435aa9622ac7248c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_39c176ca8e6ee8ce"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_2453ab6f04a48893",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_6611fcd8b49fdd17",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_4ba00703a8e6c712"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_3c1aef06b6e55614",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_67e03fff98718f0b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_aade7709ed0b8027"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_8b2e125cca649bd5",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_73c90df02e56fd80",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_bbb5dc4c1b6b32d2"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_07f5651124346fc3",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_be7d768ad45377ab",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8f7256b7518db03f"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_67ad7b648b57fd02",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_f3818ead3ddd83bd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_519c5cba824792bb"
+        ],
+        "relation_type": "HAS_DATA_CONSTRAINT",
+        "relationship_id": "rel_4152b1322f0fcafb",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_a096abb784b7e953",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_26dbe92351c86330"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_d4bb7a61f0babc2e",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_28d6906d5e7150da",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_69138b2335569438"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_3188b1897c232ac0",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_3d130d8031c6ca19",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c79193b25ed34bbb"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_652fcb135c7fb0b9",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_500530c9a3b528e4",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_196ac1584218e7c9"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_8bc1e0c5d2caae2f",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_567444838c329ed8",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_66bf59e62f2d6b95"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_07632f00e81d9324",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_87a9c305231ffae7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_736e1049e3c64305"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_f40008972aba6b10",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_8848a50a897e6e1b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5b92041fd6fdb9b3"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_4b186769ede3db62",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_888228191b49671b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3bea8b08b0e3c8c3"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_bd8c1fa79c44a325",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_89e67245e41fa292",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_adf4c5852d93b27a"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_5008d8691e25b9d9",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_91b8286534adf8c6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_78a96e1b210dd445"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_58c57e734bf032f5",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_b7f0dbcb28e28670",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ac79eb9bb4aa7240"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_44f9d98001226d50",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_ba4e3aa0aa06d558",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_69dd7e8887cb2119"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_b111ed5a47373c29",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_c395c02f8262fd39",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9bfb55213b1c6bd2"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_8c4eb2707c8d7d90",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_c46d62bb9e3b4aab",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_dcf101d0848fdbe5"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_55a1c1e540305bc2",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_df8cef561351a557",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6a44d223ddccf344"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_9f47783001f7dbfa",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_e82234f42ad33574",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_62ba64bb500f2339"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_3277b6ae21f918fc",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_fb58abaa21156724",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e0e2a4bfeb674436"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_f3bb55382827dee0",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_19df8b12ca9ed917",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8c7fd4eb80b6863e"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_c900c64a40fbdd55",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_bc7a24b4c438bf76"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_478d9ba4df160ecf",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_de67590f63729734",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c593e8df8a84dbed"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_2b8ba300f59e2f4a",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_955212a689efcb5d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ad81a71e03a1f289"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_8ccbd12c91aa5b74",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_2c0b3e0cac83255c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9b8318691f4de0d7"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_4735c189b5df4f2f",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_1fde51b2b0b45f17",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c0a0aa26946b6613"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_67ff3f37ee9a98e8",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_a166265209103d82",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f513654e41c02283"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_7d85a6baebf47f19",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b53aa3d5883104fd"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_b694015fd81d8513",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_a917bf9621b59c20",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b81bf7ae70dc5820"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_551268339521f0a1",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7fed237d9b1e5c89"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_00da398147fee03c",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ce0f0f6ed27a3fbd"
+        ],
+        "relation_type": "USES_BUSINESS_MODEL",
+        "relationship_id": "rel_7e69e93bfdc2239c",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_7b46fda8e5bb080d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1f342db56d80cda8"
+        ],
+        "relation_type": "USES_BUSINESS_MODEL",
+        "relationship_id": "rel_bd79803f0e8f9ab3",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_f198887b5e240dac",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_62fb72a81b172fd7"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_6fdd570b9b0866db",
+        "source_entity_id": "ent_deefa793b2b8c993",
+        "target_entity_id": "ent_f9c4dab101256e64",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "2dd52b1530b82cfef779b00836f2b40bbc97fda96d885ad410157bebfb2ac19a",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "Industrial software solutions",
+    "Embrace your digital transformation",
+    "Digital Twin",
+    "Featured partners",
+    "AVEVA Product Search",
+    "Data collection, rain or shine",
+    "AVEVA\u2122 Edge Data Store software",
+    "Assess your operations data maturity",
+    "FAQs",
+    "Benefits",
+    "Features",
+    "Data quality assessment",
+    "Powerful visualization tools",
+    "AVEVA\u2122 Asset Information Management software",
+    "Ensure data governance, quality and completeness",
+    "Results"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "reg05_aveva_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "enterprise",
+    "energy_utilities",
+    "government_regulators",
+    "industrial_manufacturers"
+  ],
+  "tenant_id": "live_regression_6_v2",
+  "value_propositions": [
+    "helps organizations improve remote visibility, operational awareness, and decision-making in environments where communications are unrelia"
+  ],
+  "verification_status": "not_independently_verified"
+}

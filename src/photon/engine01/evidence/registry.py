@@ -185,15 +185,36 @@ def build_claim(
     )
 
 
+def _word_shingles(text: str, k: int = 4) -> frozenset[str]:
+    tokens = re.findall(r"[a-z0-9]+", text.lower())
+    if len(tokens) < k:
+        return frozenset({" ".join(tokens)}) if tokens else frozenset()
+    return frozenset(" ".join(tokens[i : i + k]) for i in range(len(tokens) - k + 1))
+
+
+def _jaccard(a: frozenset[str], b: frozenset[str]) -> float:
+    if not a or not b:
+        return 0.0
+    return len(a & b) / len(a | b)
+
+
 def count_independent_sources(claims: list[EvidenceClaim] | tuple[EvidenceClaim, ...]) -> int:
-    """Count truly independent source families, collapsing duplicated quotes and same-family echoes."""
+    """Count truly independent source families, collapsing exact & near-duplicate syndicated quotes."""
     independent_keys: set[tuple[str, str]] = set()
     seen_quote_hashes: set[str] = set()
+    seen_shingles: list[frozenset[str]] = []
+
     for c in claims:
-        quote_sig = sha256_text(re.sub(r"\s+", " ", c.supporting_quote.lower()).strip())
+        norm_quote = re.sub(r"\s+", " ", c.supporting_quote.lower()).strip()
+        quote_sig = sha256_text(norm_quote)
         if quote_sig in seen_quote_hashes:
             continue
+        shingles = _word_shingles(norm_quote)
+        if shingles and any(_jaccard(shingles, prev) >= 0.75 for prev in seen_shingles):
+            continue
         seen_quote_hashes.add(quote_sig)
+        if shingles:
+            seen_shingles.append(shingles)
         root_lineage = c.source_lineage[0] if c.source_lineage else c.source_family
         independent_keys.add((c.source_family.lower().strip(), root_lineage))
     return len(independent_keys)

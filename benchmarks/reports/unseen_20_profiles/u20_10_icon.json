@@ -1,0 +1,2736 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "professional_advisory_and_assurance"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [
+        "LEO Pharma"
+      ],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "official_docs",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": "1990",
+    "official_domains": [
+      "careers.iconplc.com",
+      "iconplc.com",
+      "investor.iconplc.com"
+    ],
+    "requested_name": "ICON",
+    "resolved_identities": [
+      "ICON"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "We are committed to exceeding expected quality standards demanded by our clients, patients and regulatory authorities",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "Our mission is to help clients accelerate the development of drugs and devices that save lives and improve quality of life",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "we are committed to delivering faster, smarter, and more reliable outcomes that benefit sponsors, patients, and healthcare providers for a healthier world",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "our goal to become an even better company to work with and work for \u2013 one that brings better options to patients faster with a customer experience that",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8327,
+    "scored_claim_count": 39
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_077bfaec4c6b3f78",
+        "end_offset": 10,
+        "quote": "ICON",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_077bfaec4c6b3f78_s0003",
+        "section_sha256": "50527f2b9f1e47af35a3702e7fe9eb3b1e87b68974b2ae23bde9998cb3b8da93",
+        "start_offset": 6,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_ff6b0eb97aadc9bc",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:37.208984+00:00",
+      "document_hash": "50527f2b9f1e47af35a3702e7fe9eb3b1e87b68974b2ae23bde9998cb3b8da93",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "ICON",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_19d347e469fe3539",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_077bfaec4c6b3f78_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/about",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_077bfaec4c6b3f78_s0003"
+      ],
+      "supporting_quote": "ICON",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_077bfaec4c6b3f78",
+        "end_offset": 120,
+        "quote": "Meta description: Our mission is to help clients accelerate the development of drugs and devices that save lives and imp",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_077bfaec4c6b3f78_s0001",
+        "section_sha256": "42d8cff20229a08da54e68520bfa38906c4e354be78f03319dbbe17d7d8914a5",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_ab946f1623aa3850",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:37.208984+00:00",
+      "document_hash": "42d8cff20229a08da54e68520bfa38906c4e354be78f03319dbbe17d7d8914a5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "iconplc.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e8d81242be2ad780",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_077bfaec4c6b3f78_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/about",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_077bfaec4c6b3f78_s0001"
+      ],
+      "supporting_quote": "Meta description: Our mission is to help clients accelerate the development of drugs and devices that save lives and imp",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_5e09ca5a25f99347",
+        "end_offset": 207,
+        "quote": "strategic partnership with LEO Pharma to",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5e09ca5a25f99347_s0017",
+        "section_sha256": "d4b5475e3fadd35d9690f722b460937958f284283a852962d924dbfca06d1a65",
+        "start_offset": 167,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_0d19da7ad3627e5b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:37.401986+00:00",
+      "document_hash": "d4b5475e3fadd35d9690f722b460937958f284283a852962d924dbfca06d1a65",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-partner-org-v1",
+      "object_value": "LEO Pharma",
+      "predicate": "partner_organization",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_aa7e407f37524414",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5e09ca5a25f99347_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/about/icon-glance",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5e09ca5a25f99347_s0017"
+      ],
+      "supporting_quote": "strategic partnership with LEO Pharma to",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_e96719f19b6fe885",
+        "end_offset": 15,
+        "quote": "Founded in 1990",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_e96719f19b6fe885_s0013",
+        "section_sha256": "de351728e28ffd6a45f5df014524a3ab7e214b2bfd2d1a06ad043309c5424796",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_70132aa34b7d8be8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:37.205501+00:00",
+      "document_hash": "de351728e28ffd6a45f5df014524a3ab7e214b2bfd2d1a06ad043309c5424796",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-founded-year-v1",
+      "object_value": "1990",
+      "predicate": "founded_year",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e87b6aad518383a4",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_e96719f19b6fe885_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/about/company-history",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_e96719f19b6fe885_s0013"
+      ],
+      "supporting_quote": "Founded in 1990",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 224,
+        "quote": "cross the clinical trial lifecycle ICON's multi-year collaboration with Anthropic will bring Claude's AI capabilities to",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0055",
+        "section_sha256": "f9e3b9dc5134db8cdb963994521df0f262f663a2489ebcc7d569cea8b2684c79",
+        "start_offset": 104,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.605,
+      "claim_id": "clm_274a0ab941ee8b20",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "f9e3b9dc5134db8cdb963994521df0f262f663a2489ebcc7d569cea8b2684c79",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "clinical_research_cro",
+        "label": "Clinical Research Organization (CRO) & Trial Services (NAICS 541714)",
+        "parent_industry": "healthcare"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e1b3f46e1d8c3475",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0055"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0055"
+      ],
+      "supporting_quote": "cross the clinical trial lifecycle ICON's multi-year collaboration with Anthropic will bring Claude's AI capabilities to",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 335,
+        "quote": "testing, development and impactful solutions. Award-winning solutions Multi-award winning innovative and pragmatic solut",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0016",
+        "section_sha256": "0927be01c31b7890909bf5b963a9a3d58164a2461579c862963cb1547dc44a8c",
+        "start_offset": 215,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.2497,
+      "claim_id": "clm_2462644ff76d338f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "0927be01c31b7890909bf5b963a9a3d58164a2461579c862963cb1547dc44a8c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "secondary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_0566cbd44954a460",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0016"
+      ],
+      "supporting_quote": "testing, development and impactful solutions. Award-winning solutions Multi-award winning innovative and pragmatic solut",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_e81a0b8be88c6305",
+        "end_offset": 157,
+        "quote": "Agency registration and regulation procedures and gain access to a potential patient pool of 500 million people.",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_e81a0b8be88c6305_s0049",
+        "section_sha256": "95a874818ef69494eb7a5c1ed60dff9d15f8ab49ae6c4006151512636596698c",
+        "start_offset": 45,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.611109,
+      "claim_id": "clm_aafe65aaed2ca9a0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.162665+00:00",
+      "document_hash": "95a874818ef69494eb7a5c1ed60dff9d15f8ab49ae6c4006151512636596698c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "healthcare",
+        "label": "Healthcare, Clinical Research & Life Sciences",
+        "naics_code": "621111"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5ca44f7523a2483d",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_e81a0b8be88c6305_s0049"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/sectors/biotech",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_e81a0b8be88c6305_s0049"
+      ],
+      "supporting_quote": "Agency registration and regulation procedures and gain access to a potential patient pool of 500 million people.",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_077bfaec4c6b3f78",
+        "end_offset": 33,
+        "quote": "clinical research",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_077bfaec4c6b3f78_s0004",
+        "section_sha256": "9395ab867774e75da04e459f576e70770d376d137c306db3de40d181af1a0463",
+        "start_offset": 16,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_5fea9e977d9f6d02",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:37.208984+00:00",
+      "document_hash": "9395ab867774e75da04e459f576e70770d376d137c306db3de40d181af1a0463",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "professional_advisory_and_assurance",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_003a0e3a984ef1b3",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_077bfaec4c6b3f78_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/about",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_077bfaec4c6b3f78_s0004"
+      ],
+      "supporting_quote": "clinical research",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_22fee244614212f1",
+        "end_offset": 20,
+        "quote": "For more information",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_22fee244614212f1_s0038",
+        "section_sha256": "eac148d36977041d5ee4205d623e1b4cf9cddb4001af1043336da3f1079cf506",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_73c235fd73ac39ed",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:36.455846+00:00",
+      "document_hash": "eac148d36977041d5ee4205d623e1b4cf9cddb4001af1043336da3f1079cf506",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "For more information",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "For more information"
+      },
+      "snapshot_id": "snap_6edc364962eb9377",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_22fee244614212f1_s0038"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/all-case-studies/blended-solution-gives-emerging-pharma-greater-control-expert-support",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_22fee244614212f1_s0038"
+      ],
+      "supporting_quote": "For more information",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_22fee244614212f1",
+        "end_offset": 20,
+        "quote": "Related information:",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_22fee244614212f1_s0039",
+        "section_sha256": "e6afd45be6d002edb93db59f78eb8ca5725be21f251e4f117c3b9fa4ded04727",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_0099e99415d8afd0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:36.455846+00:00",
+      "document_hash": "e6afd45be6d002edb93db59f78eb8ca5725be21f251e4f117c3b9fa4ded04727",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Related information:",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Related information:"
+      },
+      "snapshot_id": "snap_b3b2266b7c5e9dac",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_22fee244614212f1_s0039"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/all-case-studies/blended-solution-gives-emerging-pharma-greater-control-expert-support",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_22fee244614212f1_s0039"
+      ],
+      "supporting_quote": "Related information:",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_22fee244614212f1",
+        "end_offset": 257,
+        "quote": "clinical trial management",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_22fee244614212f1_s0020",
+        "section_sha256": "1b0cabec4185914d5e22231376bb7d706f70c2549280bc5161d157a7b583b639",
+        "start_offset": 232,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_304e4c2b8c6748a3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:36.455846+00:00",
+      "document_hash": "1b0cabec4185914d5e22231376bb7d706f70c2549280bc5161d157a7b583b639",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "clinical trial management",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "clinical trial management"
+      },
+      "snapshot_id": "snap_eef442d4984e1303",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_22fee244614212f1_s0020"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/all-case-studies/blended-solution-gives-emerging-pharma-greater-control-expert-support",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_22fee244614212f1_s0020"
+      ],
+      "supporting_quote": "clinical trial management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_22fee244614212f1",
+        "end_offset": 7,
+        "quote": "Outcome",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_22fee244614212f1_s0027",
+        "section_sha256": "4e80abb5b14656d4eed8fd93705fd4c774d7653b05162763770bd23f1755db1a",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_284c98edf130c5e7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:36.455846+00:00",
+      "document_hash": "4e80abb5b14656d4eed8fd93705fd4c774d7653b05162763770bd23f1755db1a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Outcome",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Outcome"
+      },
+      "snapshot_id": "snap_30c09f8cb6eb7636",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_22fee244614212f1_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/all-case-studies/blended-solution-gives-emerging-pharma-greater-control-expert-support",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_22fee244614212f1_s0027"
+      ],
+      "supporting_quote": "Outcome",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_22fee244614212f1",
+        "end_offset": 8,
+        "quote": "Solution",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_22fee244614212f1_s0021",
+        "section_sha256": "22927695994eab589c7601a6b15df4d9dc67c5aceb9a74cdb965444b9b8362a6",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_cef9e197ad06e3e4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:36.455846+00:00",
+      "document_hash": "22927695994eab589c7601a6b15df4d9dc67c5aceb9a74cdb965444b9b8362a6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Solution",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Solution"
+      },
+      "snapshot_id": "snap_a2e66f4843d47445",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_22fee244614212f1_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/all-case-studies/blended-solution-gives-emerging-pharma-greater-control-expert-support",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_22fee244614212f1_s0021"
+      ],
+      "supporting_quote": "Solution",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_22fee244614212f1",
+        "end_offset": 9,
+        "quote": "Challenge",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_22fee244614212f1_s0015",
+        "section_sha256": "27cf1792f7bb4da955117bb4a15cb33f4e4705984cacfac9055a2884b061e4e1",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_7420b0bbf2f01dcc",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:36.455846+00:00",
+      "document_hash": "27cf1792f7bb4da955117bb4a15cb33f4e4705984cacfac9055a2884b061e4e1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Challenge",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Challenge"
+      },
+      "snapshot_id": "snap_9d19aafbc2637fcf",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_22fee244614212f1_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/all-case-studies/blended-solution-gives-emerging-pharma-greater-control-expert-support",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_22fee244614212f1_s0015"
+      ],
+      "supporting_quote": "Challenge",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 10,
+        "quote": "One Search",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0021",
+        "section_sha256": "f449641df4b40207ff04fc9396efba7c7f928950936624598eedafa5a2a1095e",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_1700e0756c22fd44",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "f449641df4b40207ff04fc9396efba7c7f928950936624598eedafa5a2a1095e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "One Search",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "One Search"
+      },
+      "snapshot_id": "snap_e73e8be0c63d311e",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0021"
+      ],
+      "supporting_quote": "One Search",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 10,
+        "quote": "SmartDraft",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0035",
+        "section_sha256": "273b43da4b5dea786a946d5d50bf47560e2d39618f8804d27b3bae246b252c8a",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_91d6d8655453aa87",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "273b43da4b5dea786a946d5d50bf47560e2d39618f8804d27b3bae246b252c8a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "SmartDraft",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "SmartDraft"
+      },
+      "snapshot_id": "snap_12fd84607f8f0dee",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0035"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0035"
+      ],
+      "supporting_quote": "SmartDraft",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 16,
+        "quote": "Our AI solutions",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0017",
+        "section_sha256": "ce02377e365d60b2b5dafae79997d6357f87bd57ba2894a081e3e8efa8171ec1",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_cf5c1c7f63d69028",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "ce02377e365d60b2b5dafae79997d6357f87bd57ba2894a081e3e8efa8171ec1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Our AI solutions",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Our AI solutions"
+      },
+      "snapshot_id": "snap_4fd2a7600c7390bf",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0017"
+      ],
+      "supporting_quote": "Our AI solutions",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 28,
+        "quote": "Accelerating trial execution",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0019",
+        "section_sha256": "3e365b6dd9f35bc84b93d29743686ccc16b2d7e710295aa05be46f4b0bd5c037",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_50ea134ff2fe89bd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "3e365b6dd9f35bc84b93d29743686ccc16b2d7e710295aa05be46f4b0bd5c037",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Accelerating trial execution",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Accelerating trial execution"
+      },
+      "snapshot_id": "snap_ac7894dcd35c7dbb",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0019"
+      ],
+      "supporting_quote": "Accelerating trial execution",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 309,
+        "quote": "help pharmaceutical development teams navigate complex workflows, connect fragmented information and work more efficiently, while keeping scientific judgemen",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0049",
+        "section_sha256": "e303e4d3f5676f7f5a21f3caf68db8fab11b77e9a0a5170590d4800c8b4a7f61",
+        "start_offset": 152,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_fa22c55ba79f8301",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "e303e4d3f5676f7f5a21f3caf68db8fab11b77e9a0a5170590d4800c8b4a7f61",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help pharmaceutical development teams navigate complex workflows, connect fragmented information and work more efficiently, while keeping scientific judgemen",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_7dee4c2c0575d191",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0049"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0049"
+      ],
+      "supporting_quote": "help pharmaceutical development teams navigate complex workflows, connect fragmented information and work more efficiently, while keeping scientific judgemen",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 33,
+        "quote": "Optimising operational efficiency",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0033",
+        "section_sha256": "4c3b0bb9cc1031bae3da7826da06d98367fe75969e59a847eeedf7e4580a7306",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_4c64d08def9d0d84",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "4c3b0bb9cc1031bae3da7826da06d98367fe75969e59a847eeedf7e4580a7306",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Optimising operational efficiency",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Optimising operational efficiency"
+      },
+      "snapshot_id": "snap_37311e0fc8096048",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0033"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0033"
+      ],
+      "supporting_quote": "Optimising operational efficiency",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 38,
+        "quote": "Enhancing data and resource management",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0027",
+        "section_sha256": "883f4b3a12aa11436e1640891ccf136e8b46965f2ba60c24946e09c526af67e7",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_4e458209d46ea5bb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "883f4b3a12aa11436e1640891ccf136e8b46965f2ba60c24946e09c526af67e7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Enhancing data and resource management",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Enhancing data and resource management"
+      },
+      "snapshot_id": "snap_34b98e4ea157747b",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0027"
+      ],
+      "supporting_quote": "Enhancing data and resource management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 6,
+        "quote": "ICONex",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0023",
+        "section_sha256": "d597e17ed6c0e09af5e199165be302bc5e82f5f300d227173887a1bb2b57488b",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_25cdb64ea20260a2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "d597e17ed6c0e09af5e199165be302bc5e82f5f300d227173887a1bb2b57488b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "ICONex",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "ICONex"
+      },
+      "snapshot_id": "snap_78eecf91d287e3d6",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0023"
+      ],
+      "supporting_quote": "ICONex",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 7,
+        "quote": "MRT COA",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0031",
+        "section_sha256": "f4d132e9f822b1b7544544c9380ea6a209228b6c83d8b170c9fe5a9e8b40ac41",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_ff51b2c0ade55843",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "f4d132e9f822b1b7544544c9380ea6a209228b6c83d8b170c9fe5a9e8b40ac41",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "MRT COA",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "MRT COA"
+      },
+      "snapshot_id": "snap_5e3d87c7c0b53f16",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0031"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0031"
+      ],
+      "supporting_quote": "MRT COA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 7,
+        "quote": "iSubmit",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0029",
+        "section_sha256": "4e00bda1845082f5bd4508e502507d8544f0101972b3a62a8af30b6195b43280",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_caabee3959660509",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "4e00bda1845082f5bd4508e502507d8544f0101972b3a62a8af30b6195b43280",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "iSubmit",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "iSubmit"
+      },
+      "snapshot_id": "snap_419e48cf5a77d92a",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0029"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0029"
+      ],
+      "supporting_quote": "iSubmit",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 9,
+        "quote": "Cassandra",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0025",
+        "section_sha256": "e3297e400dff12fe3f696f70a6c42c1104e870c7b22410af512d7a504270131b",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_b2224f11e9b089f5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "e3297e400dff12fe3f696f70a6c42c1104e870c7b22410af512d7a504270131b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Cassandra",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Cassandra"
+      },
+      "snapshot_id": "snap_4ac0f551a8ce7731",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0025"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0025"
+      ],
+      "supporting_quote": "Cassandra",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_52baf37687919def",
+        "end_offset": 353,
+        "quote": "help develop new medicines and medical devices that improve patients\u2019 lives worldwide",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_52baf37687919def_s0010",
+        "section_sha256": "aaf2b46f697b43d8925752b6eaef05977bbb68ecedd53e4aad21b6d611de3410",
+        "start_offset": 268,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_dabc5658655797f4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:40.362433+00:00",
+      "document_hash": "aaf2b46f697b43d8925752b6eaef05977bbb68ecedd53e4aad21b6d611de3410",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help develop new medicines and medical devices that improve patients\u2019 lives worldwide",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9b0abd00a5928fbf",
+      "source_family": "careers.iconplc.com",
+      "source_lineage": [
+        "doc_52baf37687919def_s0010"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://careers.iconplc.com/",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_52baf37687919def_s0010"
+      ],
+      "supporting_quote": "help develop new medicines and medical devices that improve patients\u2019 lives worldwide",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_e26f55701973abc4",
+        "end_offset": 184,
+        "quote": "help our clients to accelerate the development of drugs and devices that save lives and improve quality of life",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_e26f55701973abc4_s0017",
+        "section_sha256": "e71809659a894180abee25ebea937117a081c99f538e2c78671326e17c296f01",
+        "start_offset": 73,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_20d7c18c5b82a44b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:40.633940+00:00",
+      "document_hash": "e71809659a894180abee25ebea937117a081c99f538e2c78671326e17c296f01",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help our clients to accelerate the development of drugs and devices that save lives and improve quality of life",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ae3b8cfde0cd3661",
+      "source_family": "investor.iconplc.com",
+      "source_lineage": [
+        "doc_e26f55701973abc4_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://investor.iconplc.com/",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_e26f55701973abc4_s0017"
+      ],
+      "supporting_quote": "help our clients to accelerate the development of drugs and devices that save lives and improve quality of life",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_077bfaec4c6b3f78",
+        "end_offset": 175,
+        "quote": "manufacturers",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_077bfaec4c6b3f78_s0041",
+        "section_sha256": "f25fa6cb15dd8be0746ca6e4a657905bc57ab6976845a31a39d622c701bf7d11",
+        "start_offset": 162,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_d03f5e99e010c2cd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:37.208984+00:00",
+      "document_hash": "f25fa6cb15dd8be0746ca6e4a657905bc57ab6976845a31a39d622c701bf7d11",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_cd1d782600b1cbc4",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_077bfaec4c6b3f78_s0041"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/about",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_077bfaec4c6b3f78_s0041"
+      ],
+      "supporting_quote": "manufacturers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_1017c518b1f4c692",
+        "end_offset": 245,
+        "quote": "healthcare providers",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_1017c518b1f4c692_s0039",
+        "section_sha256": "5d3632e624511518ff6d0ceb18d91fac5342cdffcf934e437258bd5fa3f51c20",
+        "start_offset": 225,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_d769d592e11d55d0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:39.143664+00:00",
+      "document_hash": "5d3632e624511518ff6d0ceb18d91fac5342cdffcf934e437258bd5fa3f51c20",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "healthcare_providers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "healthcare_providers"
+      },
+      "snapshot_id": "snap_dcae8c0eb45b3549",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_1017c518b1f4c692_s0039"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/sectors/government-and-public-health",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_1017c518b1f4c692_s0039"
+      ],
+      "supporting_quote": "healthcare providers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_1017c518b1f4c692",
+        "end_offset": 29,
+        "quote": "Enterprise",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_1017c518b1f4c692_s0030",
+        "section_sha256": "35ed10274a918cfbeb5d32bcf139dd052607d7451e63abfdfbfedb62f2559cfb",
+        "start_offset": 19,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_79daa00e0b0cf670",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:39.143664+00:00",
+      "document_hash": "35ed10274a918cfbeb5d32bcf139dd052607d7451e63abfdfbfedb62f2559cfb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_333a8576f6b6774d",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_1017c518b1f4c692_s0030"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/sectors/government-and-public-health",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_1017c518b1f4c692_s0030"
+      ],
+      "supporting_quote": "Enterprise",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_1017c518b1f4c692",
+        "end_offset": 348,
+        "quote": "developers",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_1017c518b1f4c692_s0039",
+        "section_sha256": "5d3632e624511518ff6d0ceb18d91fac5342cdffcf934e437258bd5fa3f51c20",
+        "start_offset": 338,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_1a3a0265180bf469",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:39.143664+00:00",
+      "document_hash": "5d3632e624511518ff6d0ceb18d91fac5342cdffcf934e437258bd5fa3f51c20",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "developers_engineering",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "developers_engineering"
+      },
+      "snapshot_id": "snap_dcae8c0eb45b3549",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_1017c518b1f4c692_s0039"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/sectors/government-and-public-health",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_1017c518b1f4c692_s0039"
+      ],
+      "supporting_quote": "developers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_1017c518b1f4c692",
+        "end_offset": 92,
+        "quote": "government agencies",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_1017c518b1f4c692_s0018",
+        "section_sha256": "f981ccec5c7968b26c035d7961fcacc81e4276347e25a9fc846abe4a75ef014b",
+        "start_offset": 73,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_cfdb69474a09dcee",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:39.143664+00:00",
+      "document_hash": "f981ccec5c7968b26c035d7961fcacc81e4276347e25a9fc846abe4a75ef014b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_318b0768ff90b2ac",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_1017c518b1f4c692_s0018"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/sectors/government-and-public-health",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_1017c518b1f4c692_s0018"
+      ],
+      "supporting_quote": "government agencies",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_077bfaec4c6b3f78",
+        "end_offset": 81,
+        "quote": "bottlenecks",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_077bfaec4c6b3f78_s0042",
+        "section_sha256": "77e421b08edb03e48e9269ca0d5c9842754f23048dd0500ab418cb416cc160ca",
+        "start_offset": 70,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_eb16ca466f6c5dcc",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:37.208984+00:00",
+      "document_hash": "77e421b08edb03e48e9269ca0d5c9842754f23048dd0500ab418cb416cc160ca",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "latency_scalability",
+        "summary": "bottlenecks"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b6970e35e1b45e4c",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_077bfaec4c6b3f78_s0042"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/about",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_077bfaec4c6b3f78_s0042"
+      ],
+      "supporting_quote": "bottlenecks",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_077bfaec4c6b3f78",
+        "end_offset": 125,
+        "quote": "We are committed to exceeding expected quality standards demanded by our clients, patients and regulatory authorities",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_077bfaec4c6b3f78_s0017",
+        "section_sha256": "25da9ca6db7048ba752b52fbc4ba970a90a906aac7d331d7a4c8fff2f082ede4",
+        "start_offset": 8,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_acc712cea378c9c9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:37.208984+00:00",
+      "document_hash": "25da9ca6db7048ba752b52fbc4ba970a90a906aac7d331d7a4c8fff2f082ede4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "We are committed to exceeding expected quality standards demanded by our clients, patients and regulatory authorities"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5df3d1ae880bfa78",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_077bfaec4c6b3f78_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/about",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_077bfaec4c6b3f78_s0017"
+      ],
+      "supporting_quote": "We are committed to exceeding expected quality standards demanded by our clients, patients and regulatory authorities",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_077bfaec4c6b3f78",
+        "end_offset": 140,
+        "quote": "Our mission is to help clients accelerate the development of drugs and devices that save lives and improve quality of life",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_077bfaec4c6b3f78_s0001",
+        "section_sha256": "42d8cff20229a08da54e68520bfa38906c4e354be78f03319dbbe17d7d8914a5",
+        "start_offset": 18,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_7bc68018ff95875b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:37.208984+00:00",
+      "document_hash": "42d8cff20229a08da54e68520bfa38906c4e354be78f03319dbbe17d7d8914a5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "Our mission is to help clients accelerate the development of drugs and devices that save lives and improve quality of life"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e8d81242be2ad780",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_077bfaec4c6b3f78_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/about",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_077bfaec4c6b3f78_s0001"
+      ],
+      "supporting_quote": "Our mission is to help clients accelerate the development of drugs and devices that save lives and improve quality of life",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_5208ebbb0d84f80b",
+        "end_offset": 372,
+        "quote": "we are committed to delivering faster, smarter, and more reliable outcomes that benefit sponsors, patients, and healthcare providers for a healthier world",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_5208ebbb0d84f80b_s0015",
+        "section_sha256": "82eef0e25720269604ff7b3552aa519b378f552324ed4564ce0ab58de0dd117d",
+        "start_offset": 218,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_68b3f3efb1e49cfa",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:38.587216+00:00",
+      "document_hash": "82eef0e25720269604ff7b3552aa519b378f552324ed4564ce0ab58de0dd117d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "we are committed to delivering faster, smarter, and more reliable outcomes that benefit sponsors, patients, and healthcare providers for a healthier world"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_74ab3d609324d2b7",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_5208ebbb0d84f80b_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/solutions/technologies/ai",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_5208ebbb0d84f80b_s0015"
+      ],
+      "supporting_quote": "we are committed to delivering faster, smarter, and more reliable outcomes that benefit sponsors, patients, and healthcare providers for a healthier world",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_67f24137aec24b61",
+        "end_offset": 175,
+        "quote": "our goal to become an even better company to work with and work for \u2013 one that brings better options to patients faster with a customer experience that ",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_67f24137aec24b61_s0028",
+        "section_sha256": "2985079f0368067893bb99557d14d5b1fa062a460f300e39e72d7e547b84d129",
+        "start_offset": 23,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_495430aee44df256",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:37.350720+00:00",
+      "document_hash": "2985079f0368067893bb99557d14d5b1fa062a460f300e39e72d7e547b84d129",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "our goal to become an even better company to work with and work for \u2013 one that brings better options to patients faster with a customer experience that"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_cbebbc4737151dce",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_67f24137aec24b61_s0028"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/about/environmental-social-and-governance",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_67f24137aec24b61_s0028"
+      ],
+      "supporting_quote": "our goal to become an even better company to work with and work for \u2013 one that brings better options to patients faster with a customer experience that ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_1017c518b1f4c692",
+        "end_offset": 33,
+        "quote": "FDA",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_1017c518b1f4c692_s0021",
+        "section_sha256": "b6841754a4fbbc174a2360745c4861532271367800498a50ac1ce9648b815da2",
+        "start_offset": 30,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_ee42203c246af694",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:39.143664+00:00",
+      "document_hash": "b6841754a4fbbc174a2360745c4861532271367800498a50ac1ce9648b815da2",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "FDA",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_d5c5badfc63a4890",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_1017c518b1f4c692_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/sectors/government-and-public-health",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_1017c518b1f4c692_s0021"
+      ],
+      "supporting_quote": "FDA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_67f24137aec24b61",
+        "end_offset": 211,
+        "quote": "CSRD",
+        "run_id": "u20_10_icon_v2",
+        "section_id": "doc_67f24137aec24b61_s0025",
+        "section_sha256": "f7fc77f6a010b46dcfd14842207fe73166cd8137893b20fa0330427da02423c8",
+        "start_offset": 207,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_c4878cd475485df0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:37.350720+00:00",
+      "document_hash": "f7fc77f6a010b46dcfd14842207fe73166cd8137893b20fa0330427da02423c8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "CSRD",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f6a230b1e56d5b6c",
+      "source_family": "iconplc.com",
+      "source_lineage": [
+        "doc_67f24137aec24b61_s0025"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iconplc.com/about/environmental-social-and-governance",
+      "subject_entity": "ICON",
+      "supporting_evidence_ids": [
+        "doc_67f24137aec24b61_s0025"
+      ],
+      "supporting_quote": "CSRD",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "latency_scalability",
+      "status": "inferred",
+      "summary": "bottlenecks"
+    }
+  ],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [
+      "FDA",
+      "CSRD"
+    ],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_sources",
+      "data_volume",
+      "labeling_availability",
+      "privacy_governance"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [],
+      "discovered_links_count": 630,
+      "fetched_urls": [
+        "https://www.iconplc.com/",
+        "https://www.iconplc.com/solutions/all-case-studies/accelerating-car-t-study-start-ups",
+        "https://www.iconplc.com/solutions/all-case-studies/als-trial-best-practices-ensure-success-amid-recruitment-challenges",
+        "https://www.iconplc.com/solutions/all-case-studies/blended-solution-gives-emerging-pharma-greater-control-expert-support",
+        "https://www.iconplc.com/about",
+        "https://www.iconplc.com/about/company-history",
+        "https://www.iconplc.com/about/environmental-social-and-governance",
+        "https://www.iconplc.com/about/icon-glance",
+        "https://www.iconplc.com/solutions/technologies/ai",
+        "https://www.iconplc.com/sectors/government-and-public-health",
+        "https://www.iconplc.com/sectors",
+        "https://www.iconplc.com/sectors/biotech",
+        "https://www.iconplc.com/privacy",
+        "https://investor.iconplc.com/",
+        "https://careers.iconplc.com/"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 300,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 2057290,
+        "deadline_reached": false,
+        "dns_cache_hits": 22,
+        "dns_lookups": 4,
+        "elapsed_seconds": 5.422,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "http://investor.iconplc.com": "http_200_parsed",
+          "https://careers.iconplc.com": "http_200_parsed",
+          "https://iconplc.com": "http_200_parsed",
+          "https://investor.iconplc.com": "http_200_parsed",
+          "https://www.iconplc.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.6364,
+    "independent_source_counts": {
+      "business_activity": 1,
+      "business_identity": 1,
+      "business_objective": 4,
+      "customer_pain_point": 1,
+      "founded_year": 1,
+      "official_domain": 1,
+      "partner_organization": 1,
+      "primary_industry": 1,
+      "product_offering": 16,
+      "regulatory_constraint": 2,
+      "secondary_industry": 1,
+      "subindustry": 1,
+      "target_customer_segment": 4,
+      "value_proposition": 3
+    },
+    "inferred_coverage": 0.0909,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 37,
+      "manifest_sha256": "016837d27582a7c1598ec10d5ec4309372dd3e02bd69df7abb726d12f9000a0e",
+      "registered_sections": 750,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 39
+    },
+    "registered_sections": 750
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 3,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_docs",
+      "priority": 25,
+      "reason": "missing evidence for required dimension: existing_ai_capabilities",
+      "requesting_agent": "A13",
+      "target_agent": "A09",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.611109,
+    "model_metadata": {
+      "margin": 0.361432,
+      "matched_terms": [
+        "10",
+        "12",
+        "500",
+        "access",
+        "accounting",
+        "adaptive",
+        "administration",
+        "advance",
+        "advisory",
+        "agency",
+        "alerts",
+        "allowing",
+        "analytics",
+        "and",
+        "and asset"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.056253,
+        "consumer_apps": 0.010272,
+        "ecommerce": 0.004691,
+        "education": 0.015894,
+        "fintech": 0.012759,
+        "healthcare": 0.611109,
+        "logistics": 0.009808,
+        "manufacturing": 0.017664,
+        "marketplace": 0.011874,
+        "professional_services": 0.249677
+      }
+    },
+    "primary": {
+      "code": "healthcare",
+      "label": "Healthcare, Clinical Research & Life Sciences",
+      "naics_code": "621111"
+    },
+    "secondary": [
+      {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      }
+    ],
+    "subindustry": {
+      "code": "clinical_research_cro",
+      "label": "Clinical Research Organization (CRO) & Trial Services (NAICS 541714)",
+      "parent_industry": "healthcare"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help develop new medicines and medical devices that improve patients\u2019 lives worldwide",
+        "entity_id": "ent_030da74622d9dc9a",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ICONex",
+        "entity_id": "ent_0798c319aa0ebc44",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=we are committed to delivering faster, smarter, and more reliable outcomes that benefit sponsors, patients, and healthcare providers for a healthier world",
+        "entity_id": "ent_0a8776241171494f",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help pharmaceutical development teams navigate complex workflows, connect fragmented information and work more efficiently, while keeping scientific judgemen",
+        "entity_id": "ent_17bf55b4ca045e62",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Clinical Research Organization (CRO) & Trial Services (NAICS 541714)",
+        "entity_id": "ent_1a9e6f8f52806425",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "healthcare_providers",
+        "entity_id": "ent_2167e9078e631a70",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Enhancing data and resource management",
+        "entity_id": "ent_2dfa73ebe4c48bc3",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=our goal to become an even better company to work with and work for \u2013 one that brings better options to patients faster with a customer experience that",
+        "entity_id": "ent_3f585934e0a6fdac",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "iSubmit",
+        "entity_id": "ent_482b1341a2227222",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Our AI solutions",
+        "entity_id": "ent_66eb0a0b68c440b7",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "CSRD",
+        "entity_id": "ent_6d0e7dfae794b44c",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "One Search",
+        "entity_id": "ent_75c139af4d94c122",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Solution",
+        "entity_id": "ent_78ba0d5501874545",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "FDA",
+        "entity_id": "ent_8ced39c524217452",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Outcome",
+        "entity_id": "ent_9d9c6e7a52355b99",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "latency_scalability",
+        "entity_id": "ent_9e8ef6892b344551",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Related information:",
+        "entity_id": "ent_9fd1fff02a7199c1",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Optimising operational efficiency",
+        "entity_id": "ent_a5594f86e37b3487",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Cassandra",
+        "entity_id": "ent_a911dfb40765ed16",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Challenge",
+        "entity_id": "ent_ac4bb3575bdc9121",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help our clients to accelerate the development of drugs and devices that save lives and improve quality of life",
+        "entity_id": "ent_b1f516d7c0ce0054",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_advisory_and_assurance",
+        "entity_id": "ent_b7d340d4290a6816",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Accelerating trial execution",
+        "entity_id": "ent_baa13492f00aed37",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "developers_engineering",
+        "entity_id": "ent_bd12ad64cbea7c77",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "For more information",
+        "entity_id": "ent_c3fbca3c1acd3207",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "MRT COA",
+        "entity_id": "ent_c946aedda61e7466",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "clinical trial management",
+        "entity_id": "ent_d3df94e339a84823",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=Our mission is to help clients accelerate the development of drugs and devices that save lives and improve quality of life",
+        "entity_id": "ent_d81c5697d2de7935",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "SmartDraft",
+        "entity_id": "ent_e717c6cb9fdea220",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ICON",
+        "entity_id": "ent_e9b64504b63c0cb0",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "LEO Pharma",
+        "entity_id": "ent_efe59eb8c5236b53",
+        "entity_type": "partner_organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=We are committed to exceeding expected quality standards demanded by our clients, patients and regulatory authorities",
+        "entity_id": "ent_f622172683be8faf",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Healthcare, Clinical Research & Life Sciences",
+        "entity_id": "ent_f978d6ac75716378",
+        "entity_type": "industry"
+      }
+    ],
+    "entity_count": 37,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 36,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_eb16ca466f6c5dcc"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_e43d37c080f8a386",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_9e8ef6892b344551",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_dabc5658655797f4"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_8068cc6f60ed935f",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_030da74622d9dc9a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_fa22c55ba79f8301"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_f377deb0330f2794",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_17bf55b4ca045e62",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_20d7c18c5b82a44b"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_95946d4986d65cc1",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_b1f516d7c0ce0054",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_25cdb64ea20260a2"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_f21e195c913a89ab",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_0798c319aa0ebc44",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_4e458209d46ea5bb"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_1c3e38bad9759116",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_2dfa73ebe4c48bc3",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_caabee3959660509"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_32613ea06f9aaca6",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_482b1341a2227222",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_cf5c1c7f63d69028"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_e8f7cf9d4d51f4c1",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_66eb0a0b68c440b7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1700e0756c22fd44"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_dab08c41b1ec2ac5",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_75c139af4d94c122",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_cef9e197ad06e3e4"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_639e7fb4a57e4f19",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_78ba0d5501874545",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_284c98edf130c5e7"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_c412a8fa6c892b1c",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_9d9c6e7a52355b99",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0099e99415d8afd0"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_de9991dfe8bbaf01",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_9fd1fff02a7199c1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_4c64d08def9d0d84"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_2c2f4f8401c00521",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_a5594f86e37b3487",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b2224f11e9b089f5"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_2cd6126f273d456d",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_a911dfb40765ed16",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7420b0bbf2f01dcc"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_59b989dcb30caaf5",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_ac4bb3575bdc9121",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_50ea134ff2fe89bd"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_4c8b951cd8f37996",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_baa13492f00aed37",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_73c235fd73ac39ed"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_ba0b3268fbf1027c",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_c3fbca3c1acd3207",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ff51b2c0ade55843"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_ba2cec005af0091c",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_c946aedda61e7466",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_304e4c2b8c6748a3"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_dd26e962ac4279f8",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_d3df94e339a84823",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_91d6d8655453aa87"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_e84d24eb3257ab6b",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_e717c6cb9fdea220",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_aafe65aaed2ca9a0"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_8bd72e31f2453d98",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_f978d6ac75716378",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2462644ff76d338f"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_fd2dba76ade6c353",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_274a0ab941ee8b20"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_f081c3f524c729f5",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_1a9e6f8f52806425",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0d19da7ad3627e5b"
+        ],
+        "relation_type": "PARTNERS_WITH",
+        "relationship_id": "rel_e75499c919679499",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_efe59eb8c5236b53",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5fea9e977d9f6d02"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_5c293f951ec15943",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_b7d340d4290a6816",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_68b3f3efb1e49cfa"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_22e37a94e7673678",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_0a8776241171494f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_495430aee44df256"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_ce82d79e7dd571bb",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_3f585934e0a6fdac",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7bc68018ff95875b"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_14e199a5c38dab1d",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_d81c5697d2de7935",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_acc712cea378c9c9"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_7a1ffb64249b1914",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_f622172683be8faf",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c4878cd475485df0"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_0611d50529aa0882",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_6d0e7dfae794b44c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ee42203c246af694"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_f6925a8597ffe6e7",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_8ced39c524217452",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d769d592e11d55d0"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_0974f1f5aa768448",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_2167e9078e631a70",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_cfdb69474a09dcee"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_f003aedf7c9b3acc",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1a3a0265180bf469"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_881970485271f2dd",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_bd12ad64cbea7c77",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d03f5e99e010c2cd"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_2efd927fab150a25",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_79daa00e0b0cf670"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_47791da414744980",
+        "source_entity_id": "ent_e9b64504b63c0cb0",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "016837d27582a7c1598ec10d5ec4309372dd3e02bd69df7abb726d12f9000a0e",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "existing_ai_capabilities"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "For more information",
+    "Related information:",
+    "clinical trial management",
+    "Outcome",
+    "Solution",
+    "Challenge",
+    "One Search",
+    "SmartDraft",
+    "Our AI solutions",
+    "Accelerating trial execution",
+    "Optimising operational efficiency",
+    "Enhancing data and resource management",
+    "ICONex",
+    "MRT COA",
+    "iSubmit",
+    "Cassandra"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_10_icon_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "industrial_manufacturers",
+    "healthcare_providers",
+    "enterprise",
+    "developers_engineering",
+    "government_regulators"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [
+    "help pharmaceutical development teams navigate complex workflows, connect fragmented information and work more efficiently, while keeping scientific judgemen",
+    "help develop new medicines and medical devices that improve patients\u2019 lives worldwide",
+    "help our clients to accelerate the development of drugs and devices that save lives and improve quality of life"
+  ],
+  "verification_status": "not_independently_verified"
+}

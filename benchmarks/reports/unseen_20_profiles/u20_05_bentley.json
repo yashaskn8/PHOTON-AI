@@ -1,0 +1,183 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "no_evidence_inaccessible",
+  "business_activities": [],
+  "business_identity": {
+    "ambiguous": true,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "no_registered_evidence"
+    ],
+    "evidence_corroborated_identity": false,
+    "founded_year": null,
+    "official_domains": [],
+    "requested_name": "Bentley Systems",
+    "resolved_identities": [
+      "unknown"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [],
+  "calibrated_confidence": {
+    "mean_claim_confidence": null,
+    "scored_claim_count": 0
+  },
+  "claims": [],
+  "contradictions": [],
+  "customer_pain_points": [],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_sources",
+      "data_formats",
+      "data_quality",
+      "data_volume",
+      "access_governance"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [],
+      "discovered_links_count": 0,
+      "fetched_urls": [],
+      "followup_passes_executed": 0,
+      "pages_fetched": 0,
+      "robots_loaded": false,
+      "sitemap_urls_discovered": 0,
+      "skipped_or_failed_count": 1,
+      "telemetry": {
+        "bytes_downloaded": 5503,
+        "deadline_reached": false,
+        "dns_cache_hits": 2,
+        "dns_lookups": 1,
+        "elapsed_seconds": 0.5,
+        "failure_counts": {
+          "http_403_denied": 1
+        },
+        "requests_attempted": 1,
+        "requests_succeeded": 0,
+        "robots_policies": {
+          "https://www.bentley.com": "http_403_unavailable_allow"
+        },
+        "sitemaps_parsed": 0,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.0,
+    "evidence_backed_coverage": 0.0,
+    "independent_source_counts": {},
+    "inferred_coverage": 0.0,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {},
+    "registered_sections": 0
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [],
+  "industry": {
+    "abstained": true,
+    "calibrated_confidence": null,
+    "model_metadata": {
+      "abstained": true,
+      "margin": 0.0,
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.1,
+        "consumer_apps": 0.1,
+        "ecommerce": 0.1,
+        "education": 0.1,
+        "fintech": 0.1,
+        "healthcare": 0.1,
+        "logistics": 0.1,
+        "manufacturing": 0.1,
+        "marketplace": 0.1,
+        "professional_services": 0.1
+      }
+    },
+    "primary": "unknown",
+    "secondary": [],
+    "subindustry": "unknown"
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Bentley Systems",
+        "entity_id": "ent_49ff77bc74eaeddb",
+        "entity_type": "organization"
+      }
+    ],
+    "entity_count": 1,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 0,
+    "relationships": []
+  },
+  "manifest_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "missing_information": [
+    "profile_verification"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "unknown"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_05_bentley_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "unknown"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [],
+  "verification_status": "insufficient_evidence"
+}

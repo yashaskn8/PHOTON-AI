@@ -55,8 +55,15 @@ class PostgresStore:
                     "description": business_input.description,
                     "objectives": list(business_input.objectives),
                     "authorized_domains": list(business_input.authorized_domains),
+                    "authorized_subsidiary_domains": list(
+                        business_input.authorized_subsidiary_domains
+                    ),
                 }
             )
+        )
+        all_auth_domains = sorted(
+            set(business_input.authorized_domains)
+            | set(business_input.authorized_subsidiary_domains)
         )
         async with self._pool.tenant_transaction(business_input.tenant_id) as conn:
             await conn.execute(
@@ -73,7 +80,7 @@ class PostgresStore:
                 business_id,
                 business_input.business_name,
                 business_input.official_website,
-                list(business_input.authorized_domains),
+                all_auth_domains,
             )
             await conn.execute(
                 """
@@ -234,19 +241,17 @@ class PostgresStore:
         manifest_sha256: str,
         registered_by: str,
     ) -> None:
-        async with self._pool.tenant_transaction(tenant_id) as conn:
-            for rec in records:
-                rec.check()
-                s = rec.section
-                source_id = stable_id("src", rec.source_url, rec.source_family)
-                snapshot_id = stable_id("snap", s.document_id, s.sha256)
-                await conn.execute(
-                    """
-                    INSERT INTO evidence.sources
-                        (tenant_id, run_id, source_id, source_url, source_type, source_family, origin, reliability)
-                    VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
-                    ON CONFLICT (tenant_id, run_id, source_id) DO NOTHING
-                    """,
+        source_rows: list[tuple[Any, ...]] = []
+        doc_rows: list[tuple[Any, ...]] = []
+        snap_rows: list[tuple[Any, ...]] = []
+        sec_rows: list[tuple[Any, ...]] = []
+        for rec in records:
+            rec.check()
+            s = rec.section
+            source_id = stable_id("src", rec.source_url, rec.source_family)
+            snapshot_id = stable_id("snap", s.document_id, s.sha256)
+            source_rows.append(
+                (
                     tenant_id,
                     run_id,
                     source_id,
@@ -256,41 +261,21 @@ class PostgresStore:
                     s.origin.value,
                     "high" if s.origin.value.startswith("official_") else "medium",
                 )
-                await conn.execute(
-                    """
-                    INSERT INTO evidence.documents
-                        (tenant_id, run_id, document_id, source_id, content_type)
-                    VALUES ($1, $2, $3, $4, 'text/plain')
-                    ON CONFLICT (tenant_id, run_id, document_id) DO NOTHING
-                    """,
-                    tenant_id,
-                    run_id,
-                    s.document_id,
-                    source_id,
-                )
-                await conn.execute(
-                    """
-                    INSERT INTO evidence.evidence_snapshots
-                        (tenant_id, run_id, snapshot_id, document_id, raw_sha256, byte_length, raw_content)
-                    VALUES ($1, $2, $3, $4, $5, $6, $7)
-                    ON CONFLICT (tenant_id, run_id, snapshot_id) DO NOTHING
-                    """,
+            )
+            doc_rows.append((tenant_id, run_id, s.document_id, source_id))
+            snap_rows.append(
+                (
                     tenant_id,
                     run_id,
                     snapshot_id,
                     s.document_id,
-                    s.sha256,
+                    s.raw_document_sha256 or s.sha256,
                     len(s.text.encode("utf-8")),
                     s.text,
                 )
-                await conn.execute(
-                    """
-                    INSERT INTO evidence.document_sections
-                        (tenant_id, run_id, section_id, document_id, origin, section_type,
-                         heading_path, body, sha256, subject, validity_period, source_family, source_url)
-                    VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13)
-                    ON CONFLICT (tenant_id, run_id, section_id) DO NOTHING
-                    """,
+            )
+            sec_rows.append(
+                (
                     tenant_id,
                     run_id,
                     s.section_id,
@@ -304,6 +289,47 @@ class PostgresStore:
                     rec.validity_period,
                     rec.source_family,
                     rec.source_url,
+                )
+            )
+
+        async with self._pool.tenant_transaction(tenant_id) as conn:
+            if source_rows:
+                await conn.executemany(
+                    """
+                    INSERT INTO evidence.sources
+                        (tenant_id, run_id, source_id, source_url, source_type, source_family, origin, reliability)
+                    VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
+                    ON CONFLICT (tenant_id, run_id, source_id) DO NOTHING
+                    """,
+                    source_rows,
+                )
+                await conn.executemany(
+                    """
+                    INSERT INTO evidence.documents
+                        (tenant_id, run_id, document_id, source_id, content_type)
+                    VALUES ($1, $2, $3, $4, 'text/plain')
+                    ON CONFLICT (tenant_id, run_id, document_id) DO NOTHING
+                    """,
+                    doc_rows,
+                )
+                await conn.executemany(
+                    """
+                    INSERT INTO evidence.evidence_snapshots
+                        (tenant_id, run_id, snapshot_id, document_id, raw_sha256, byte_length, raw_content)
+                    VALUES ($1, $2, $3, $4, $5, $6, $7)
+                    ON CONFLICT (tenant_id, run_id, snapshot_id) DO NOTHING
+                    """,
+                    snap_rows,
+                )
+                await conn.executemany(
+                    """
+                    INSERT INTO evidence.document_sections
+                        (tenant_id, run_id, section_id, document_id, origin, section_type,
+                         heading_path, body, sha256, subject, validity_period, source_family, source_url)
+                    VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13)
+                    ON CONFLICT (tenant_id, run_id, section_id) DO NOTHING
+                    """,
+                    sec_rows,
                 )
 
             await conn.execute(
@@ -337,18 +363,15 @@ class PostgresStore:
     ) -> str:
         profile_json = canonical_json(profile)
         profile_sha = sha256_text(profile_json)
-        async with self._pool.tenant_transaction(tenant_id) as conn:
-            for c in claims:
-                anchor_id = stable_id(
-                    "anc", c.anchor.section_id, c.anchor.start_offset, c.anchor.end_offset
-                )
-                await conn.execute(
-                    """
-                    INSERT INTO evidence.evidence_anchors
-                        (tenant_id, run_id, anchor_id, section_id, section_sha256, start_offset, end_offset, quote)
-                    VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
-                    ON CONFLICT (tenant_id, run_id, anchor_id) DO NOTHING
-                    """,
+        anchor_rows: list[tuple[Any, ...]] = []
+        claim_rows: list[tuple[Any, ...]] = []
+        link_rows: list[tuple[Any, ...]] = []
+        for c in claims:
+            anchor_id = stable_id(
+                "anc", c.anchor.section_id, c.anchor.start_offset, c.anchor.end_offset
+            )
+            anchor_rows.append(
+                (
                     tenant_id,
                     run_id,
                     anchor_id,
@@ -358,22 +381,9 @@ class PostgresStore:
                     c.anchor.end_offset,
                     c.anchor.quote,
                 )
-                await conn.execute(
-                    """
-                    INSERT INTO intelligence.candidate_claims
-                        (tenant_id, run_id, claim_id, subject_entity, predicate, object_value, scope,
-                         units, currency, validity_period, assertion_origin, source_url, supporting_quote,
-                         snapshot_id, document_hash, source_type, source_family, source_reliability,
-                         calibrated_confidence, verification_status, extractor_version, inference_rule_id,
-                         agent_id, functional_verified)
-                    VALUES (
-                        $1,$2,$3,$4,$5,$6::jsonb,$7::jsonb,$8,$9,$10,$11,$12,
-                        $13,$14,$15,$16,$17,$18,$19,$20,$21,$22,$23,$24
-                    )
-                    ON CONFLICT (tenant_id, run_id, claim_id) DO UPDATE
-                    SET verification_status = EXCLUDED.verification_status,
-                        calibrated_confidence = EXCLUDED.calibrated_confidence
-                    """,
+            )
+            claim_rows.append(
+                (
                     tenant_id,
                     run_id,
                     c.claim_id,
@@ -399,49 +409,107 @@ class PostgresStore:
                     c.agent_id or "A12",
                     c.functional_verified,
                 )
-                await conn.execute(
+            )
+            link_rows.append((tenant_id, run_id, c.claim_id, anchor_id))
+
+        entity_rows = [
+            (tenant_id, run_id, e.entity_id, e.entity_type, e.canonical_name, canonical_json(e.attributes))
+            for e in entities
+        ]
+        alias_rows = [
+            (tenant_id, run_id, e.entity_id, alias)
+            for e in entities
+            for alias in e.aliases
+        ]
+        rel_rows = [
+            (
+                tenant_id,
+                run_id,
+                rel.relationship_id,
+                rel.source_entity_id,
+                rel.relation_type,
+                rel.target_entity_id,
+                list(rel.evidence_claim_ids),
+                rel.validity_period,
+                rel.conflicting,
+            )
+            for rel in relationships
+        ]
+        ctr_rows = [
+            (
+                tenant_id,
+                run_id,
+                ctr.contradiction_id,
+                ctr.subject_entity,
+                ctr.predicate,
+                canonical_json(ctr.scope),
+                ctr.validity_period,
+                list(ctr.claim_ids),
+                ctr.reason,
+            )
+            for ctr in contradictions
+        ]
+
+        async with self._pool.tenant_transaction(tenant_id) as conn:
+            if anchor_rows:
+                await conn.executemany(
+                    """
+                    INSERT INTO evidence.evidence_anchors
+                        (tenant_id, run_id, anchor_id, section_id, section_sha256, start_offset, end_offset, quote)
+                    VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
+                    ON CONFLICT (tenant_id, run_id, anchor_id) DO NOTHING
+                    """,
+                    anchor_rows,
+                )
+                await conn.executemany(
+                    """
+                    INSERT INTO intelligence.candidate_claims
+                        (tenant_id, run_id, claim_id, subject_entity, predicate, object_value, scope,
+                         units, currency, validity_period, assertion_origin, source_url, supporting_quote,
+                         snapshot_id, document_hash, source_type, source_family, source_reliability,
+                         calibrated_confidence, verification_status, extractor_version, inference_rule_id,
+                         agent_id, functional_verified)
+                    VALUES (
+                        $1,$2,$3,$4,$5,$6::jsonb,$7::jsonb,$8,$9,$10,$11,$12,
+                        $13,$14,$15,$16,$17,$18,$19,$20,$21,$22,$23,$24
+                    )
+                    ON CONFLICT (tenant_id, run_id, claim_id) DO UPDATE
+                    SET verification_status = EXCLUDED.verification_status,
+                        calibrated_confidence = EXCLUDED.calibrated_confidence
+                    """,
+                    claim_rows,
+                )
+                await conn.executemany(
                     """
                     INSERT INTO intelligence.claim_evidence_links
                         (tenant_id, run_id, claim_id, anchor_id, stance)
                     VALUES ($1, $2, $3, $4, 'supporting')
                     ON CONFLICT DO NOTHING
                     """,
-                    tenant_id,
-                    run_id,
-                    c.claim_id,
-                    anchor_id,
+                    link_rows,
                 )
 
-            for e in entities:
-                await conn.execute(
+            if entity_rows:
+                await conn.executemany(
                     """
                     INSERT INTO intelligence.entities
                     (tenant_id, run_id, entity_id, entity_type, canonical_name, attributes)
                     VALUES ($1, $2, $3, $4, $5, $6::jsonb)
                     ON CONFLICT (tenant_id, run_id, entity_id) DO NOTHING
                     """,
-                    tenant_id,
-                    run_id,
-                    e.entity_id,
-                    e.entity_type,
-                    e.canonical_name,
-                    canonical_json(e.attributes),
+                    entity_rows,
                 )
-                for alias in e.aliases:
-                    await conn.execute(
-                        """
-                        INSERT INTO intelligence.entity_aliases (tenant_id, run_id, entity_id, alias)
-                        VALUES ($1, $2, $3, $4)
-                        ON CONFLICT DO NOTHING
-                        """,
-                        tenant_id,
-                        run_id,
-                        e.entity_id,
-                        alias,
-                    )
-
-            for rel in relationships:
-                await conn.execute(
+            if alias_rows:
+                await conn.executemany(
+                    """
+                    INSERT INTO intelligence.entity_aliases (tenant_id, run_id, entity_id, alias)
+                    VALUES ($1, $2, $3, $4)
+                    ON CONFLICT DO NOTHING
+                    """,
+                    alias_rows,
+                )
+            if rel_rows:
+                await conn.executemany(
                     """
                     INSERT INTO intelligence.kg_relationships
                         (tenant_id, run_id, relationship_id, source_entity_id, relation_type,
@@ -449,19 +517,10 @@ class PostgresStore:
                     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9)
                     ON CONFLICT (tenant_id, run_id, relationship_id) DO NOTHING
                     """,
-                    tenant_id,
-                    run_id,
-                    rel.relationship_id,
-                    rel.source_entity_id,
-                    rel.relation_type,
-                    rel.target_entity_id,
-                    list(rel.evidence_claim_ids),
-                    rel.validity_period,
-                    rel.conflicting,
+                    rel_rows,
                 )
-
-            for ctr in contradictions:
-                await conn.execute(
+            if ctr_rows:
+                await conn.executemany(
                     """
                     INSERT INTO verification.contradictions
                         (tenant_id, run_id, contradiction_id, subject_entity, predicate,
@@ -469,15 +528,7 @@ class PostgresStore:
                     VALUES ($1, $2, $3, $4, $5, $6::jsonb, $7, $8, $9)
                     ON CONFLICT (tenant_id, run_id, contradiction_id) DO NOTHING
                     """,
-                    tenant_id,
-                    run_id,
-                    ctr.contradiction_id,
-                    ctr.subject_entity,
-                    ctr.predicate,
-                    canonical_json(ctr.scope),
-                    ctr.validity_period,
-                    list(ctr.claim_ids),
-                    ctr.reason,
+                    ctr_rows,
                 )
 
             ver_id = stable_id("ver", tenant_id, run_id, profile_sha)

@@ -1,0 +1,2651 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "3ds.com",
+      "events.3ds.com",
+      "infrastructors.3ds.com"
+    ],
+    "requested_name": "Dassault Systemes",
+    "resolved_identities": [
+      "Dassault Systemes"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "Key Performance Indicators (KPIs)",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "our mission to harmonize product, nature and life",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "to invent the virtual twin of the human body to advance precision medicine",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "to provide business and people with 3DEXPERIENCE universes to imagine sustainable innovations capable of harmonizing product, nature and life",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8101,
+    "scored_claim_count": 37
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_0d38ad31264284ee",
+        "end_offset": 42,
+        "quote": "@type: WebSite | url: https://www.3ds.com/",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0d38ad31264284ee_s0001",
+        "section_sha256": "1130c8759271df6fae347e768bc8d6b2b1ebc8bdfe2643b2a004b6df9b597bf6",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_43115498d577e03d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.029434+00:00",
+      "document_hash": "1130c8759271df6fae347e768bc8d6b2b1ebc8bdfe2643b2a004b6df9b597bf6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "3ds.com",
+      "predicate": "official_domain",
+      "published_at": "2026/11/16 07:11:19",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_553206468a35d37b",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0d38ad31264284ee_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/ai-devops-engineer-548441",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0d38ad31264284ee_s0001"
+      ],
+      "supporting_quote": "@type: WebSite | url: https://www.3ds.com/",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_72e8a1a948aa13ab",
+        "end_offset": 376,
+        "quote": "Dassault Systemes",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_72e8a1a948aa13ab_s0009",
+        "section_sha256": "75a79d86ba8ec934a75e99e5d3963fdbed7ad80cc9351c463c8bc6526480520c",
+        "start_offset": 359,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_22a1241a5e72b042",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.129839+00:00",
+      "document_hash": "75a79d86ba8ec934a75e99e5d3963fdbed7ad80cc9351c463c8bc6526480520c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "Dassault Systemes",
+      "predicate": "business_identity",
+      "published_at": "2021-03-15T08:09:56+0000",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_84dbe0f9ddd91aaf",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_72e8a1a948aa13ab_s0009"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/sustainability",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_72e8a1a948aa13ab_s0009"
+      ],
+      "supporting_quote": "Dassault Systemes",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 218,
+        "quote": "clinical trials. Celebrating over 25 years of ground-breaking technological innovation across more than 38,000 trials an",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0011",
+        "section_sha256": "c4e1c049cc9490124b947979f1af35dd012da1c9744795b0cc8ddee037a3449b",
+        "start_offset": 98,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.1837,
+      "claim_id": "clm_82d064f3e6aad388",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "c4e1c049cc9490124b947979f1af35dd012da1c9744795b0cc8ddee037a3449b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "healthcare",
+        "label": "Healthcare, Clinical Research & Life Sciences",
+        "naics_code": "621111"
+      },
+      "predicate": "secondary_industry",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_8222857cc0689922",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0011"
+      ],
+      "supporting_quote": "clinical trials. Celebrating over 25 years of ground-breaking technological innovation across more than 38,000 trials an",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_38eaf013c274732a",
+        "end_offset": 255,
+        "quote": "tical take-off and landing air taxi. Joby benefits from the platform as a single digital thread for all its activities a",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_38eaf013c274732a_s0043",
+        "section_sha256": "436def6d5065b18377a978b6ce70697f9a8dc119a77878105fe8d26106b5e780",
+        "start_offset": 135,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.2518,
+      "claim_id": "clm_5b187d59794d4f95",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.196940+00:00",
+      "document_hash": "436def6d5065b18377a978b6ce70697f9a8dc119a77878105fe8d26106b5e780",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "secondary_industry",
+      "published_at": "2022-04-28T11:26:32+0000",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_47efe8b91331836c",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_38eaf013c274732a_s0043"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_38eaf013c274732a_s0043"
+      ],
+      "supporting_quote": "tical take-off and landing air taxi. Joby benefits from the platform as a single digital thread for all its activities a",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_78950de76a6f89a6",
+        "end_offset": 57,
+        "quote": "Dashboards in Power BI, Grafana or Azure DevOps Analytics",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_78950de76a6f89a6_s0029",
+        "section_sha256": "37dfef441953ae6b53b66fba26aa85e1f0a90ad675317c2d4343b99a682871af",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.3917,
+      "claim_id": "clm_f8d3ec956ee43e35",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.087779+00:00",
+      "document_hash": "37dfef441953ae6b53b66fba26aa85e1f0a90ad675317c2d4343b99a682871af",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "analytics_bi",
+        "label": "Data Analytics & Business Intelligence",
+        "parent_industry": "b2b_saas"
+      },
+      "predicate": "subindustry",
+      "published_at": "2026/11/23 11:11:26",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_6c2043065241077f",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_78950de76a6f89a6_s0029"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/ai-engineer-550977",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_78950de76a6f89a6_s0029"
+      ],
+      "supporting_quote": "Dashboards in Power BI, Grafana or Azure DevOps Analytics",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_f8e942d21b34f357",
+        "end_offset": 408,
+        "quote": "3DEXPERIENCE platform, attendees can expect to hear key technology updates and demonstrations from SIMULIA R&D on our ke",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_f8e942d21b34f357_s0023",
+        "section_sha256": "f7b170436dd19004d6d628df35c8ed1dadc7d16b31469363184e626ea093bc63",
+        "start_offset": 288,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.395654,
+      "claim_id": "clm_f2e5c604bfb5f9e2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:57.011245+00:00",
+      "document_hash": "f7b170436dd19004d6d628df35c8ed1dadc7d16b31469363184e626ea093bc63",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "b2b_saas",
+        "label": "Enterprise Software & Digital Engineering Platforms",
+        "naics_code": "513210"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_750fa756282c99bb",
+      "source_family": "events.3ds.com",
+      "source_lineage": [
+        "doc_f8e942d21b34f357_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://events.3ds.com/",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_f8e942d21b34f357_s0023"
+      ],
+      "supporting_quote": "3DEXPERIENCE platform, attendees can expect to hear key technology updates and demonstrations from SIMULIA R&D on our ke",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0d38ad31264284ee",
+        "end_offset": 53,
+        "quote": "login",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0d38ad31264284ee_s0003",
+        "section_sha256": "97f0d062c678385a34f86eaa3a0e4d2c0255a607033a701b0387161abd191845",
+        "start_offset": 48,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_2ae33ffe1d060d1b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.029434+00:00",
+      "document_hash": "97f0d062c678385a34f86eaa3a0e4d2c0255a607033a701b0387161abd191845",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "login",
+      "predicate": "product_offering",
+      "published_at": "2026/11/16 07:11:19",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "login"
+      },
+      "snapshot_id": "snap_fa46ae016eb625f7",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0d38ad31264284ee_s0003"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/ai-devops-engineer-548441",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0d38ad31264284ee_s0003"
+      ],
+      "supporting_quote": "login",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0d38ad31264284ee",
+        "end_offset": 55,
+        "quote": "logout",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0d38ad31264284ee_s0004",
+        "section_sha256": "174c0f9b48d2514c5d56a63710f425dd007f0a380bebb27d5e37691bcc1156dc",
+        "start_offset": 49,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_9bb8c59d9f36930f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.029434+00:00",
+      "document_hash": "174c0f9b48d2514c5d56a63710f425dd007f0a380bebb27d5e37691bcc1156dc",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "logout",
+      "predicate": "product_offering",
+      "published_at": "2026/11/16 07:11:19",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "logout"
+      },
+      "snapshot_id": "snap_735b4907c62a7e9c",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0d38ad31264284ee_s0004"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/ai-devops-engineer-548441",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0d38ad31264284ee_s0004"
+      ],
+      "supporting_quote": "logout",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0d38ad31264284ee",
+        "end_offset": 60,
+        "quote": "profile",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0d38ad31264284ee_s0005",
+        "section_sha256": "70336cbe0895a766908d7b7163907b729ea37cc02b71399c8a9293dc0ff18795",
+        "start_offset": 53,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_8a0ff4218ee01c2a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.029434+00:00",
+      "document_hash": "70336cbe0895a766908d7b7163907b729ea37cc02b71399c8a9293dc0ff18795",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "profile",
+      "predicate": "product_offering",
+      "published_at": "2026/11/16 07:11:19",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "profile"
+      },
+      "snapshot_id": "snap_f875d410126beabb",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0d38ad31264284ee_s0005"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/ai-devops-engineer-548441",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0d38ad31264284ee_s0005"
+      ],
+      "supporting_quote": "profile",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0d38ad31264284ee",
+        "end_offset": 64,
+        "quote": "user",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0d38ad31264284ee_s0002",
+        "section_sha256": "8cfde343df904a4d091100078d5b95e596939a7cf199fae8e17af3df651bae96",
+        "start_offset": 60,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_8f0122e86a0e55dc",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.029434+00:00",
+      "document_hash": "8cfde343df904a4d091100078d5b95e596939a7cf199fae8e17af3df651bae96",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "user",
+      "predicate": "product_offering",
+      "published_at": "2026/11/16 07:11:19",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "user"
+      },
+      "snapshot_id": "snap_d678ddbecd0830ee",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0d38ad31264284ee_s0002"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/ai-devops-engineer-548441",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0d38ad31264284ee_s0002"
+      ],
+      "supporting_quote": "user",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 19,
+        "quote": "Inclusion statement",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0045",
+        "section_sha256": "7a1ba1356bbc823bcf076f060440175e4f7998fa40c7caa1603e8e03b025ab9f",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_326ce804afdd5906",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "7a1ba1356bbc823bcf076f060440175e4f7998fa40c7caa1603e8e03b025ab9f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Inclusion statement",
+      "predicate": "product_offering",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Inclusion statement"
+      },
+      "snapshot_id": "snap_d6e29965fd9e091c",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0045"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0045"
+      ],
+      "supporting_quote": "Inclusion statement",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 20,
+        "quote": "Our Culture & Values",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0049",
+        "section_sha256": "c85b48ecf18f2afbd702027ea26c62495eb12977ccf6690749fa6e072fcad5aa",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_fa1643e006e566af",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "c85b48ecf18f2afbd702027ea26c62495eb12977ccf6690749fa6e072fcad5aa",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Our Culture & Values",
+      "predicate": "product_offering",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Our Culture & Values"
+      },
+      "snapshot_id": "snap_f739fca1fe2a67c9",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0049"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0049"
+      ],
+      "supporting_quote": "Our Culture & Values",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 20,
+        "quote": "Students & Graduates",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0053",
+        "section_sha256": "735e1517d5c5560dc65e2fec166a4e33058ddd016b621b3df8780cd8bf987e29",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_f21f4face973de28",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "735e1517d5c5560dc65e2fec166a4e33058ddd016b621b3df8780cd8bf987e29",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Students & Graduates",
+      "predicate": "product_offering",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Students & Graduates"
+      },
+      "snapshot_id": "snap_19842edb16620f68",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0053"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0053"
+      ],
+      "supporting_quote": "Students & Graduates",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 24,
+        "quote": "Your Recruitment Journey",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0051",
+        "section_sha256": "92e413dbd3d26ba6a2388f822f9207252ab58d5cd6755ea910a6312df816a8fc",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_f4a635911fc94524",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "92e413dbd3d26ba6a2388f822f9207252ab58d5cd6755ea910a6312df816a8fc",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Your Recruitment Journey",
+      "predicate": "product_offering",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Your Recruitment Journey"
+      },
+      "snapshot_id": "snap_fa6f4aa27dbe18e4",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0051"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0051"
+      ],
+      "supporting_quote": "Your Recruitment Journey",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 29,
+        "quote": "Deep Product & Domain Fluency",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0027",
+        "section_sha256": "29b03678efa0bc96149f274e461ec1bc681d14c9c038ce63281cc6b2694f6454",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_ea0d8ec2ff7880f2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "29b03678efa0bc96149f274e461ec1bc681d14c9c038ce63281cc6b2694f6454",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Deep Product & Domain Fluency",
+      "predicate": "product_offering",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Deep Product & Domain Fluency"
+      },
+      "snapshot_id": "snap_e8c1109dcbcfc338",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0027"
+      ],
+      "supporting_quote": "Deep Product & Domain Fluency",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 32,
+        "quote": "Platform-Level Delivery Paradigm",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0020",
+        "section_sha256": "32ef84a466eb699054ad9ad59b0bd9859723ecbd0cb8f62a12e282a145e52eba",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_9d4191e062fd2793",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "32ef84a466eb699054ad9ad59b0bd9859723ecbd0cb8f62a12e282a145e52eba",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Platform-Level Delivery Paradigm",
+      "predicate": "product_offering",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Platform-Level Delivery Paradigm"
+      },
+      "snapshot_id": "snap_d62f5fbd02362241",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0020"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0020"
+      ],
+      "supporting_quote": "Platform-Level Delivery Paradigm",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 38,
+        "quote": "Driving the COE & Implementation Teams",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0023",
+        "section_sha256": "cc61727a9776c4b71e96f944c7c2df8dc85d9530825c19df8bc6a23231e500f9",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_ff3fe617abcf9547",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "cc61727a9776c4b71e96f944c7c2df8dc85d9530825c19df8bc6a23231e500f9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Driving the COE & Implementation Teams",
+      "predicate": "product_offering",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Driving the COE & Implementation Teams"
+      },
+      "snapshot_id": "snap_4a18bd72ea278bbf",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0023"
+      ],
+      "supporting_quote": "Driving the COE & Implementation Teams",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 43,
+        "quote": "Platform Delivery, Senior Director (Remote)",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0009",
+        "section_sha256": "227a5dfe75868a673dd0c6c79541f532465d887a2afe8024a876bf7a5b0262d7",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_be964b09ea3b7679",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "227a5dfe75868a673dd0c6c79541f532465d887a2afe8024a876bf7a5b0262d7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Platform Delivery, Senior Director (Remote)",
+      "predicate": "product_offering",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Platform Delivery, Senior Director (Remote)"
+      },
+      "snapshot_id": "snap_1c7cdc41e92d2cbd",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0009"
+      ],
+      "supporting_quote": "Platform Delivery, Senior Director (Remote)",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 44,
+        "quote": "Holistic Customer Ownership (Services Level)",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0016",
+        "section_sha256": "69ab762fbcd225fc2506b0e82cc4732dcfe019422ed2d7f143e607678a3a69fc",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_b6486b77cc8dfd37",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "69ab762fbcd225fc2506b0e82cc4732dcfe019422ed2d7f143e607678a3a69fc",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Holistic Customer Ownership (Services Level)",
+      "predicate": "product_offering",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Holistic Customer Ownership (Services Level)"
+      },
+      "snapshot_id": "snap_2651bacb5e7146bb",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0016"
+      ],
+      "supporting_quote": "Holistic Customer Ownership (Services Level)",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_38eaf013c274732a",
+        "end_offset": 59,
+        "quote": "Help You Improve Real Life",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_38eaf013c274732a_s0014",
+        "section_sha256": "2282bc3b935a60ecba2cad2a806818bdcc23e46126dce6582a0f31cc2739e9fb",
+        "start_offset": 33,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_22f90a73cd078666",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.196940+00:00",
+      "document_hash": "2282bc3b935a60ecba2cad2a806818bdcc23e46126dce6582a0f31cc2739e9fb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "Help You Improve Real Life",
+      "predicate": "value_proposition",
+      "published_at": "2022-04-28T11:26:32+0000",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2f530e6c8ab802c0",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_38eaf013c274732a_s0014"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_38eaf013c274732a_s0014"
+      ],
+      "supporting_quote": "Help You Improve Real Life",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_4ed1f57d93362ce4",
+        "end_offset": 83,
+        "quote": "digital twin",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_4ed1f57d93362ce4_s0027",
+        "section_sha256": "5f5ee798e3a6914e7225bca523d5301bbb865949d81e895d703e9a884b33f152",
+        "start_offset": 71,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_f96805d5694dffca",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:58.153931+00:00",
+      "document_hash": "5f5ee798e3a6914e7225bca523d5301bbb865949d81e895d703e9a884b33f152",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "digital twin",
+      "predicate": "product_offering",
+      "published_at": "2025-06-20T14:23:08+0000",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "digital twin"
+      },
+      "snapshot_id": "snap_14ff1a22fa3b6a8e",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_4ed1f57d93362ce4_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/3dexperiencelab",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_4ed1f57d93362ce4_s0027"
+      ],
+      "supporting_quote": "digital twin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_72e8a1a948aa13ab",
+        "end_offset": 158,
+        "quote": "helps companies achieve their carbon neutral goals by not only measuring their current environmental impact, but also the impact of fu",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_72e8a1a948aa13ab_s0034",
+        "section_sha256": "8769a7d2ae2857b40a5482dfdccab987e16179c21dd9d35f575ac8d7e3b0922f",
+        "start_offset": 24,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_69f477f8e43f5c50",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.129839+00:00",
+      "document_hash": "8769a7d2ae2857b40a5482dfdccab987e16179c21dd9d35f575ac8d7e3b0922f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "helps companies achieve their carbon neutral goals by not only measuring their current environmental impact, but also the impact of fu",
+      "predicate": "value_proposition",
+      "published_at": "2021-03-15T08:09:56+0000",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_0b2f66ffd752b032",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_72e8a1a948aa13ab_s0034"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/sustainability",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_72e8a1a948aa13ab_s0034"
+      ],
+      "supporting_quote": "helps companies achieve their carbon neutral goals by not only measuring their current environmental impact, but also the impact of fu",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_0d38ad31264284ee",
+        "end_offset": 61,
+        "quote": "Developers",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0d38ad31264284ee_s0017",
+        "section_sha256": "274a23f5a480114fb23a779a670f5f71566c0c29fc69f68f33356ef7af8ba8cd",
+        "start_offset": 51,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_c6c493957e251bb7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.029434+00:00",
+      "document_hash": "274a23f5a480114fb23a779a670f5f71566c0c29fc69f68f33356ef7af8ba8cd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "developers_engineering",
+      "predicate": "target_customer_segment",
+      "published_at": "2026/11/16 07:11:19",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "developers_engineering"
+      },
+      "snapshot_id": "snap_2ff5caa7cf438bc8",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0d38ad31264284ee_s0017"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/ai-devops-engineer-548441",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0d38ad31264284ee_s0017"
+      ],
+      "supporting_quote": "Developers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 56,
+        "quote": "Enterprise",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0014",
+        "section_sha256": "e35a907a4547a2ac3bcdc0038349b25c78865064bc00ec915c4df44ad167c6dc",
+        "start_offset": 46,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_8720f41c400188f9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "e35a907a4547a2ac3bcdc0038349b25c78865064bc00ec915c4df44ad167c6dc",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_afc5dc4fe6663887",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0014"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0014"
+      ],
+      "supporting_quote": "Enterprise",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_4c85f320b1be4ae7",
+        "end_offset": 419,
+        "quote": "manufacturers",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_4c85f320b1be4ae7_s0008",
+        "section_sha256": "d3ee57859dad3e7120a9003d96bd3fdcbf2371b6b9e4eaa0c0da172f15686ec9",
+        "start_offset": 406,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_30c75dc0857343b2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:55.508143+00:00",
+      "document_hash": "d3ee57859dad3e7120a9003d96bd3fdcbf2371b6b9e4eaa0c0da172f15686ec9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": "2022-11-23T08:43:02+0000",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_0a7fa61a57a78e79",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_4c85f320b1be4ae7_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_4c85f320b1be4ae7_s0008"
+      ],
+      "supporting_quote": "manufacturers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_72e8a1a948aa13ab",
+        "end_offset": 129,
+        "quote": "energy companies",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_72e8a1a948aa13ab_s0021",
+        "section_sha256": "035a017f5c976f1cf739977b31899b8c3e8bdffefbc59e23a61e88c466baed35",
+        "start_offset": 113,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_a500fce5e88cfcc7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.129839+00:00",
+      "document_hash": "035a017f5c976f1cf739977b31899b8c3e8bdffefbc59e23a61e88c466baed35",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "energy_utilities",
+      "predicate": "target_customer_segment",
+      "published_at": "2021-03-15T08:09:56+0000",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "energy_utilities"
+      },
+      "snapshot_id": "snap_d60a2f97ffbb6337",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_72e8a1a948aa13ab_s0021"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/sustainability",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_72e8a1a948aa13ab_s0021"
+      ],
+      "supporting_quote": "energy companies",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_72e8a1a948aa13ab",
+        "end_offset": 17,
+        "quote": "Hospital",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_72e8a1a948aa13ab_s0045",
+        "section_sha256": "68403a6439545193fd61a40a41ffeb3f50217de20859df8e9fc0ee92293d5cbb",
+        "start_offset": 9,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_1c265d8f3a9d30c9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.129839+00:00",
+      "document_hash": "68403a6439545193fd61a40a41ffeb3f50217de20859df8e9fc0ee92293d5cbb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "healthcare_providers",
+      "predicate": "target_customer_segment",
+      "published_at": "2021-03-15T08:09:56+0000",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "healthcare_providers"
+      },
+      "snapshot_id": "snap_4027d5587332d8b0",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_72e8a1a948aa13ab_s0045"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/sustainability",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_72e8a1a948aa13ab_s0045"
+      ],
+      "supporting_quote": "Hospital",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_9665dc990f09bff9",
+        "end_offset": 136,
+        "quote": "regulatory pressures, as well as climate-related issues",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_9665dc990f09bff9_s0027",
+        "section_sha256": "6a345a14b6fcef5bb47025b2339d8480fb60ce3ce5e2a1c45c5b127b0b2af932",
+        "start_offset": 81,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_a314c3a4c1390fab",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:55.371369+00:00",
+      "document_hash": "6a345a14b6fcef5bb47025b2339d8480fb60ce3ce5e2a1c45c5b127b0b2af932",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "compliance_risk",
+        "summary": "regulatory pressures, as well as climate-related issues"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": "2023-03-09T09:08:34+0000",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_3d4a78c6268c7a71",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_9665dc990f09bff9_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_9665dc990f09bff9_s0027"
+      ],
+      "supporting_quote": "regulatory pressures, as well as climate-related issues",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_4c85f320b1be4ae7",
+        "end_offset": 69,
+        "quote": "digital twins of the real world",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_4c85f320b1be4ae7_s0034",
+        "section_sha256": "6f9f597c430ec80e068b0769a1c08ec48b93414c6fa738e62bedf37075ffbc2e",
+        "start_offset": 38,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_3d7c88445fee49cb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:55.508143+00:00",
+      "document_hash": "6f9f597c430ec80e068b0769a1c08ec48b93414c6fa738e62bedf37075ffbc2e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twins of the real world",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": "2022-11-23T08:43:02+0000",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_6539078e4e7677ff",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_4c85f320b1be4ae7_s0034"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_4c85f320b1be4ae7_s0034"
+      ],
+      "supporting_quote": "digital twins of the real world",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_4ed1f57d93362ce4",
+        "end_offset": 163,
+        "quote": "digital twin and expert system, CAN WE accelerate precision medicine and transform women\u2019s h",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_4ed1f57d93362ce4_s0027",
+        "section_sha256": "5f5ee798e3a6914e7225bca523d5301bbb865949d81e895d703e9a884b33f152",
+        "start_offset": 71,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_3a5c23463fbd5d8b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:58.153931+00:00",
+      "document_hash": "5f5ee798e3a6914e7225bca523d5301bbb865949d81e895d703e9a884b33f152",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twin and expert system, CAN WE accelerate precision medicine and transform women\u2019s h",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": "2025-06-20T14:23:08+0000",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_14ff1a22fa3b6a8e",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_4ed1f57d93362ce4_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/3dexperiencelab",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_4ed1f57d93362ce4_s0027"
+      ],
+      "supporting_quote": "digital twin and expert system, CAN WE accelerate precision medicine and transform women\u2019s h",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_c1b8a8a5ecf05bfb",
+        "end_offset": 243,
+        "quote": "machine learning, virtual twins, Model-Based Systems Engineering and the 3DEXPERIENCE Platform",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_c1b8a8a5ecf05bfb_s0012",
+        "section_sha256": "063c7a972a45b31846af3a79db24bc2e956a8b01baac5153b093a14df445d1c5",
+        "start_offset": 149,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_71c5d503c3788e50",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.039940+00:00",
+      "document_hash": "063c7a972a45b31846af3a79db24bc2e956a8b01baac5153b093a14df445d1c5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "machine learning, virtual twins, Model-Based Systems Engineering and the 3DEXPERIENCE Platform",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": "2026/10/24 03:10:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_08e7d3399e7bfd8a",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_c1b8a8a5ecf05bfb_s0012"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/ai-infrastructure-industry-expert-548651",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_c1b8a8a5ecf05bfb_s0012"
+      ],
+      "supporting_quote": "machine learning, virtual twins, Model-Based Systems Engineering and the 3DEXPERIENCE Platform",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 44,
+        "quote": "Objective: Key Performance Indicators (KPIs)",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0031",
+        "section_sha256": "66b4c4bdb366472a7d31b6b449a2e67b3077bc2a6b09942a6f243de692c1c9f8",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_07a4e34b7aeec102",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "66b4c4bdb366472a7d31b6b449a2e67b3077bc2a6b09942a6f243de692c1c9f8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "Key Performance Indicators (KPIs)"
+      },
+      "predicate": "business_objective",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_0c62fc1102b07af9",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0031"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0031"
+      ],
+      "supporting_quote": "Objective: Key Performance Indicators (KPIs)",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_3be1899679cfec81",
+        "end_offset": 392,
+        "quote": "our mission to harmonize product, nature and life",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_3be1899679cfec81_s0021",
+        "section_sha256": "29bd7ad91150cd63c93690d4395e177cc327f176f5c0a15bca475c8652e33182",
+        "start_offset": 343,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_f3a99f801120526e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:55.648466+00:00",
+      "document_hash": "29bd7ad91150cd63c93690d4395e177cc327f176f5c0a15bca475c8652e33182",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "our mission to harmonize product, nature and life"
+      },
+      "predicate": "business_objective",
+      "published_at": "2023-02-14T09:24:11+0000",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5e6046a8445bfe31",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_3be1899679cfec81_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/about/company/contact-information",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_3be1899679cfec81_s0021"
+      ],
+      "supporting_quote": "our mission to harmonize product, nature and life",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_4c85f320b1be4ae7",
+        "end_offset": 187,
+        "quote": "mission: to invent the virtual twin of the human body to advance precision medicine",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_4c85f320b1be4ae7_s0076",
+        "section_sha256": "cfa2cfce19e61cce8b9caa632a9424b819dd0fdba115ed697e5f4960649a0041",
+        "start_offset": 104,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_104fb73a4aff2fcf",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:55.508143+00:00",
+      "document_hash": "cfa2cfce19e61cce8b9caa632a9424b819dd0fdba115ed697e5f4960649a0041",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "to invent the virtual twin of the human body to advance precision medicine"
+      },
+      "predicate": "business_objective",
+      "published_at": "2022-11-23T08:43:02+0000",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_39feb740036165de",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_4c85f320b1be4ae7_s0076"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_4c85f320b1be4ae7_s0076"
+      ],
+      "supporting_quote": "mission: to invent the virtual twin of the human body to advance precision medicine",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_72e8a1a948aa13ab",
+        "end_offset": 213,
+        "quote": "Purpose: to provide business and people with 3DEXPERIENCE universes to imagine sustainable innovations capable of harmonizing product, nature and life",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_72e8a1a948aa13ab_s0084",
+        "section_sha256": "8e98455ef40545a65783b391da07d6c97542acb04734466425bddbb8894cd9c6",
+        "start_offset": 63,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_4144cbb11b3a2b38",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:56.129839+00:00",
+      "document_hash": "8e98455ef40545a65783b391da07d6c97542acb04734466425bddbb8894cd9c6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "to provide business and people with 3DEXPERIENCE universes to imagine sustainable innovations capable of harmonizing product, nature and life"
+      },
+      "predicate": "business_objective",
+      "published_at": "2021-03-15T08:09:56+0000",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_4d4789638f85ed23",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_72e8a1a948aa13ab_s0084"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/sustainability",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_72e8a1a948aa13ab_s0084"
+      ],
+      "supporting_quote": "Purpose: to provide business and people with 3DEXPERIENCE universes to imagine sustainable innovations capable of harmonizing product, nature and life",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_0f282d2226bab8f9",
+        "end_offset": 240,
+        "quote": "FDA",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_0f282d2226bab8f9_s0029",
+        "section_sha256": "81c79402e03869969febaa0112ccc964e23af4d7b9e82af52845e636742b9e14",
+        "start_offset": 237,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_2bc3b44889efc72b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:54.971656+00:00",
+      "document_hash": "81c79402e03869969febaa0112ccc964e23af4d7b9e82af52845e636742b9e14",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "FDA",
+      "predicate": "regulatory_constraint",
+      "published_at": "2026/10/22 07:10:47",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_df15146c00360366",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_0f282d2226bab8f9_s0029"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_0f282d2226bab8f9_s0029"
+      ],
+      "supporting_quote": "FDA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_4ed1f57d93362ce4",
+        "end_offset": 83,
+        "quote": "digital twin",
+        "run_id": "u20_06_dassault_v2",
+        "section_id": "doc_4ed1f57d93362ce4_s0027",
+        "section_sha256": "5f5ee798e3a6914e7225bca523d5301bbb865949d81e895d703e9a884b33f152",
+        "start_offset": 71,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_257f67c1b2f1f173",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:58.153931+00:00",
+      "document_hash": "5f5ee798e3a6914e7225bca523d5301bbb865949d81e895d703e9a884b33f152",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "digital twin",
+      "predicate": "data_source",
+      "published_at": "2025-06-20T14:23:08+0000",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_14ff1a22fa3b6a8e",
+      "source_family": "3ds.com",
+      "source_lineage": [
+        "doc_4ed1f57d93362ce4_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.3ds.com/3dexperiencelab",
+      "subject_entity": "Dassault Systemes",
+      "supporting_evidence_ids": [
+        "doc_4ed1f57d93362ce4_s0027"
+      ],
+      "supporting_quote": "digital twin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "compliance_risk",
+      "status": "inferred",
+      "summary": "regulatory pressures, as well as climate-related issues"
+    }
+  ],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [
+      "FDA"
+    ],
+    "sources": [
+      "digital twin"
+    ],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_volume",
+      "labeling_availability",
+      "privacy_governance"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://www.3ds.com/sites/default/files/2021-11/3dexperience-ebook-final.pdf"
+      ],
+      "discovered_links_count": 930,
+      "fetched_urls": [
+        "https://www.3ds.com/",
+        "https://www.3ds.com/careers/jobs/pricing-advisor-remote-550913",
+        "https://www.3ds.com/careers/jobs/digital-performance-marketing-manager-m-w-d-551017",
+        "https://www.3ds.com/careers/jobs/platform-delivery-senior-director-remote-550556",
+        "https://www.3ds.com/about/company/contact-information",
+        "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+        "https://www.3ds.com/about/company/what-is-dassault-systemes",
+        "https://www.3ds.com/industries",
+        "https://www.3ds.com/sustainability",
+        "https://www.3ds.com/careers/jobs/ai-devops-engineer-548441",
+        "https://www.3ds.com/careers/jobs/ai-engineer-550977",
+        "https://www.3ds.com/careers/jobs/ai-infrastructure-industry-expert-548651",
+        "https://www.3ds.com/3dexperiencelab",
+        "https://events.3ds.com/",
+        "https://infrastructors.3ds.com/"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 302,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 3961048,
+        "deadline_reached": false,
+        "dns_cache_hits": 22,
+        "dns_lookups": 4,
+        "elapsed_seconds": 6.531,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://3dexperiencelab.3ds.com": "http_200_parsed",
+          "https://events.3ds.com": "http_200_parsed",
+          "https://infrastructors.3ds.com": "http_404_unavailable_allow",
+          "https://www.3ds.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.6364,
+    "independent_source_counts": {
+      "ai_capability": 3,
+      "business_identity": 1,
+      "business_objective": 4,
+      "customer_pain_point": 1,
+      "data_source": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "product_offering": 14,
+      "regulatory_constraint": 1,
+      "secondary_industry": 2,
+      "subindustry": 1,
+      "target_customer_segment": 5,
+      "value_proposition": 2
+    },
+    "inferred_coverage": 0.0909,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 35,
+      "manifest_sha256": "a0d8a7beca03b2cd51e1e31ab104bd865e5226318a7569af4fdb5148ee3669ca",
+      "registered_sections": 757,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 37
+    },
+    "registered_sections": 757
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twins of the real world",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twin and expert system, CAN WE accelerate precision medicine and transform women\u2019s h",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "machine learning, virtual twins, Model-Based Systems Engineering and the 3DEXPERIENCE Platform",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 1,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.395654,
+    "model_metadata": {
+      "margin": 0.143809,
+      "matched_terms": [
+        "10",
+        "12",
+        "3d",
+        "500",
+        "access",
+        "accounts",
+        "ad",
+        "additive",
+        "additive manufacturing",
+        "ads",
+        "advance",
+        "aerospace",
+        "air",
+        "allowing",
+        "analytics"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.395654,
+        "consumer_apps": 0.019551,
+        "ecommerce": 0.012124,
+        "education": 0.022221,
+        "fintech": 0.019977,
+        "healthcare": 0.183741,
+        "logistics": 0.017469,
+        "manufacturing": 0.04481,
+        "marketplace": 0.032607,
+        "professional_services": 0.251845
+      }
+    },
+    "primary": {
+      "code": "b2b_saas",
+      "label": "Enterprise Software & Digital Engineering Platforms",
+      "naics_code": "513210"
+    },
+    "secondary": [
+      {
+        "code": "healthcare",
+        "label": "Healthcare, Clinical Research & Life Sciences",
+        "naics_code": "621111"
+      },
+      {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      }
+    ],
+    "subindustry": {
+      "code": "analytics_bi",
+      "label": "Data Analytics & Business Intelligence",
+      "parent_industry": "b2b_saas"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "logout",
+        "entity_id": "ent_1453c16742eb3433",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=Key Performance Indicators (KPIs)",
+        "entity_id": "ent_18f3c15bc73f84af",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Enterprise Software & Digital Engineering Platforms",
+        "entity_id": "ent_19df8b12ca9ed917",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "compliance_risk",
+        "entity_id": "ent_1aa7b77d0566e3f6",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "healthcare_providers",
+        "entity_id": "ent_2167e9078e631a70",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "login",
+        "entity_id": "ent_334b81ffafc4b80c",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "helps companies achieve their carbon neutral goals by not only measuring their current environmental impact, but also the impact of fu",
+        "entity_id": "ent_417b573dc3d07609",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Holistic Customer Ownership (Services Level)",
+        "entity_id": "ent_461fa1f97c8142c7",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Your Recruitment Journey",
+        "entity_id": "ent_47f78a603b397410",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twin and expert system, CAN WE accelerate precision medicine and transform women\u2019s h",
+        "entity_id": "ent_6aa294d6be88298b",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Platform-Level Delivery Paradigm",
+        "entity_id": "ent_7912ede036bfb2fe",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "user",
+        "entity_id": "ent_8336de9e6cb06057",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "profile",
+        "entity_id": "ent_8a755097d45fe956",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "FDA",
+        "entity_id": "ent_8ced39c524217452",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twin",
+        "entity_id": "ent_91b8286534adf8c6",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twins of the real world",
+        "entity_id": "ent_a0ff1fc1788b742e",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Our Culture & Values",
+        "entity_id": "ent_a4245c38c542b6af",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Platform Delivery, Senior Director (Remote)",
+        "entity_id": "ent_a8b09154c9cb8ac2",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "energy_utilities",
+        "entity_id": "ent_a917bf9621b59c20",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Data Analytics & Business Intelligence",
+        "entity_id": "ent_ac7f15add984585b",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "developers_engineering",
+        "entity_id": "ent_bd12ad64cbea7c77",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Dassault Systemes",
+        "entity_id": "ent_c9b30bc0ef678184",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Help You Improve Real Life",
+        "entity_id": "ent_cfc8e2e6cd809e03",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=our mission to harmonize product, nature and life",
+        "entity_id": "ent_d797218b14fed2ce",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Inclusion statement",
+        "entity_id": "ent_e0d94b369b39d20d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Students & Graduates",
+        "entity_id": "ent_e1c62d90d80f6bd0",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Driving the COE & Implementation Teams",
+        "entity_id": "ent_e53358b4d52b8f58",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=to invent the virtual twin of the human body to advance precision medicine",
+        "entity_id": "ent_e92c21c5ee8b37ba",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "machine learning, virtual twins, Model-Based Systems Engineering and the 3DEXPERIENCE Platform",
+        "entity_id": "ent_f81871f98317bca4",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Healthcare, Clinical Research & Life Sciences",
+        "entity_id": "ent_f978d6ac75716378",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twin",
+        "entity_id": "ent_f9c4dab101256e64",
+        "entity_type": "data_source"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Deep Product & Domain Fluency",
+        "entity_id": "ent_fdc984cf2118986c",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=to provide business and people with 3DEXPERIENCE universes to imagine sustainable innovations capable of harmonizing product, nature and life",
+        "entity_id": "ent_ff0c07724dc6c67f",
+        "entity_type": "objective"
+      }
+    ],
+    "entity_count": 36,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 35,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a314c3a4c1390fab"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_1d76f78da7f0c8c7",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_1aa7b77d0566e3f6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_69f477f8e43f5c50"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_cdacb4bfe83155fc",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_417b573dc3d07609",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_22f90a73cd078666"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_650d51d961cdff88",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_cfc8e2e6cd809e03",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3a5c23463fbd5d8b"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_432fd73504858702",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_6aa294d6be88298b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3d7c88445fee49cb"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_68c9568e51b237b3",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_a0ff1fc1788b742e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_71c5d503c3788e50"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_56a6de616c6ed026",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_f81871f98317bca4",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9bb8c59d9f36930f"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_bf3b93e469c10326",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_1453c16742eb3433",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2ae33ffe1d060d1b"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_6bb707eef5fca2ff",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_334b81ffafc4b80c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b6486b77cc8dfd37"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_29c2d70cd656da98",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_461fa1f97c8142c7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f4a635911fc94524"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_a796cdc40a8f8028",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_47f78a603b397410",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9d4191e062fd2793"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_454241438ac734f0",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_7912ede036bfb2fe",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8f0122e86a0e55dc"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_75d0366c4ece16e5",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_8336de9e6cb06057",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8a0ff4218ee01c2a"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_6e9beaf110d7d38e",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_8a755097d45fe956",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f96805d5694dffca"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_d1c6ab000ed79ec5",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_91b8286534adf8c6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_fa1643e006e566af"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_b3fa94142712c6d6",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_a4245c38c542b6af",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_be964b09ea3b7679"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_4fca2f4d5644fc66",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_a8b09154c9cb8ac2",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_326ce804afdd5906"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_833563221329fb83",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_e0d94b369b39d20d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f21f4face973de28"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_42a3f0263ef0461c",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_e1c62d90d80f6bd0",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ff3fe617abcf9547"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_fdc565d92d530158",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_e53358b4d52b8f58",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ea0d8ec2ff7880f2"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_a38eeae2334be85d",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_fdc984cf2118986c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f2e5c604bfb5f9e2"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_063442c35a1e4c03",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_19df8b12ca9ed917",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5b187d59794d4f95"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_b93b5307ab11b74f",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_82d064f3e6aad388"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_fc678a9cd066a2df",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_f978d6ac75716378",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f8d3ec956ee43e35"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_b247969fea5f1637",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_ac7f15add984585b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_07a4e34b7aeec102"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_bd7c73e2ee6f2762",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_18f3c15bc73f84af",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f3a99f801120526e"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_beacedbd90df77fd",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_d797218b14fed2ce",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_104fb73a4aff2fcf"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_b10bd186adceb877",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_e92c21c5ee8b37ba",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_4144cbb11b3a2b38"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_0ed7b20f74740c9c",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_ff0c07724dc6c67f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2bc3b44889efc72b"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_2e59e42dc0d20481",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_8ced39c524217452",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1c265d8f3a9d30c9"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_159d5a51e75580ac",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_2167e9078e631a70",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a500fce5e88cfcc7"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_37578a9d17b289f7",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_a917bf9621b59c20",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c6c493957e251bb7"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_ced3f514db50d772",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_bd12ad64cbea7c77",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_30c75dc0857343b2"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_b200d4e256c07629",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8720f41c400188f9"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_4001e9ebee1061d5",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_257f67c1b2f1f173"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_847bf777d58a7319",
+        "source_entity_id": "ent_c9b30bc0ef678184",
+        "target_entity_id": "ent_f9c4dab101256e64",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "a0d8a7beca03b2cd51e1e31ab104bd865e5226318a7569af4fdb5148ee3669ca",
+  "missing_information": [
+    "business_model",
+    "revenue_model",
+    "pricing_structure"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "login",
+    "logout",
+    "profile",
+    "user",
+    "Inclusion statement",
+    "Our Culture & Values",
+    "Students & Graduates",
+    "Your Recruitment Journey",
+    "Deep Product & Domain Fluency",
+    "Platform-Level Delivery Paradigm",
+    "Driving the COE & Implementation Teams",
+    "Platform Delivery, Senior Director (Remote)",
+    "Holistic Customer Ownership (Services Level)",
+    "digital twin"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_06_dassault_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "developers_engineering",
+    "enterprise",
+    "industrial_manufacturers",
+    "energy_utilities",
+    "healthcare_providers"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [
+    "Help You Improve Real Life",
+    "helps companies achieve their carbon neutral goals by not only measuring their current environmental impact, but also the impact of fu"
+  ],
+  "verification_status": "not_independently_verified"
+}

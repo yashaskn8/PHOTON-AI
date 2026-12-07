@@ -23,11 +23,15 @@ _LEGAL_SUFFIX_RE = re.compile(
 _PREDICATE_EDGE_SPEC: dict[str, tuple[str, str]] = {
     "parent_organization": ("OWNED_BY", "organization"),
     "subsidiary_or_acquisition": ("HAS_SUBSIDIARY", "organization"),
+    "former_subsidiary": ("FORMER_SUBSIDIARY", "former_organization"),
     "divested_entity": ("DIVESTED_ENTITY", "divested_organization"),
+    "joint_venture": ("HAS_JOINT_VENTURE", "joint_venture"),
+    "partner_organization": ("PARTNERS_WITH", "partner_organization"),
     "primary_industry": ("OPERATES_IN_INDUSTRY", "industry"),
     "secondary_industry": ("OPERATES_IN_SECONDARY_INDUSTRY", "industry"),
     "subindustry": ("OPERATES_IN_SUBINDUSTRY", "subindustry"),
     "business_model": ("USES_BUSINESS_MODEL", "business_model"),
+    "business_activity": ("PERFORMS_ACTIVITY", "business_activity"),
     "revenue_model": ("USES_REVENUE_MODEL", "revenue_model"),
     "product_offering": ("OFFERS_PRODUCT", "product"),
     "product_feature": ("PROVIDES_FEATURE", "feature"),
@@ -39,15 +43,18 @@ _PREDICATE_EDGE_SPEC: dict[str, tuple[str, str]] = {
     "customer_workflow": ("SUPPORTS_WORKFLOW", "workflow"),
     "customer_pain_point": ("ADDRESSES_PAIN_POINT", "pain_point"),
     "ai_capability": ("HAS_AI_CAPABILITY", "ai_capability"),
+    "ai_research_or_future": ("EXPLORES_FUTURE_AI", "ai_research"),
     "third_party_ai_assurance": ("OFFERS_AI_ASSURANCE_SERVICE", "ai_assurance_service"),
     "deterministic_automation": ("USES_AUTOMATION", "automation"),
     "business_objective": ("PURSUES_OBJECTIVE", "objective"),
     "strategic_priority": ("PRIORITIZES", "strategic_priority"),
     "data_source": ("USES_DATA_SOURCE", "data_source"),
     "data_format": ("SUPPORTS_DATA_FORMAT", "data_format"),
+    "public_document_artifact": ("PUBLISHES_DOCUMENT_FORMAT", "document_artifact"),
     "data_constraint": ("HAS_DATA_CONSTRAINT", "data_constraint"),
     "privacy_restriction": ("SUBJECT_TO_PRIVACY_RULE", "privacy_restriction"),
     "regulatory_constraint": ("SUBJECT_TO_REGULATION", "regulatory_standard"),
+    "entity_compliance_posture": ("COMPLIES_WITH", "compliance_standard"),
 }
 
 
@@ -119,12 +126,12 @@ def build_knowledge_graph(
     valid_claim_ids = {c.claim_id for c in claims}
 
     for c in claims:
-        if c.predicate not in _PREDICATE_EDGE_SPEC:
-            continue
-        rel_type, target_type = _PREDICATE_EDGE_SPEC[c.predicate]
         if c.predicate == "business_identity":
             _upsert_entity("organization", _value_to_label(c.object_value))
             continue
+        if c.predicate not in _PREDICATE_EDGE_SPEC:
+            continue
+        rel_type, target_type = _PREDICATE_EDGE_SPEC[c.predicate]
 
         # Attach subject to organization or product entity
         if normalize_entity_key(c.subject_entity) == normalize_entity_key(business_name):

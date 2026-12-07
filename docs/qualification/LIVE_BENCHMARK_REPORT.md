@@ -83,3 +83,67 @@
 1. **Non-browser crawl reachability (`80%` on unseen 5):** Enterprise sites behind aggressive WAFs or JS-only SPA shells return 0 HTML sections to `httpx` without an isolated, qualified browser worker (and Engine 01 strictly refuses to bypass anti-bot/CAPTCHA challenges).
 2. **Corporate ownership & deep product catalog recall:** Ownership chains (e.g., `Lloyd's Register Foundation`, `Stiftelsen Det Norske Veritas`, `Schneider Electric -> AVEVA`) and deep software sub-brands frequently reside on investor-relations PDFs, separate subsidiary domains, or public corporate registries rather than the top 10–15 marketing HTML pages.
 3. **Independent Qualification (`BLOCKED`):** All ground truth and evaluations were authored in-session; production verdict remains **`NO-GO`** until an independent third-party 600-business real-world benchmark and fresh-context external audit are completed.
+
+---
+
+## 6. Post-Hardening Live Qualification (v2/v3 — Atomic Evaluator, 6 Regression + 20 Unseen Difficult B2B Enterprises)
+
+All historical v1/v2 baseline files (`lr_baseline_v1.json`, `lr_post_fix_v2.json`, `unseen_5_generalization_report.json`) remain untouched. All new evaluations ran autonomously against **native PostgreSQL 17.11** (`photon_app` `NOBYPASSRLS`, `require_postgres=True`), supplying **ONLY** `(business_name, official_website)`, and were graded with `benchmarks/evaluation/atomic_evaluator.py` (`evaluator_version = "atomic-v2"`).
+
+### 6.1 Forensic Root Cause of Prior `Kuehne+Nagel` Failure & Concurrency Deadlock Caught Live
+
+1. **Original v1 failure (`0` pages, `201` failed attempts, `19.83s`):** Forensic reproduction proved `home.kuehne-nagel.com` was **NOT** WAF-blocked — it issued a `301/302` redirect to sibling subdomain `www.kuehne-nagel.com`, which was rejected by `normalize_domain` allowlisting. Fixing `registrable_domain()` (while keeping shared hosts like `github.io`/`azurewebsites.net` strictly isolated) resolved the redirect authorization.
+2. **Real concurrency deadlock caught during live v2 run:** On the first v2 run of `Kuehne+Nagel`, cross-origin redirect handling called `_ensure_robots_for_origin()` -> `fetch_url()` while holding `self._semaphore`, creating a re-entrant `asyncio.Semaphore` deadlock. Fixed with non-reentrant `_holds_semaphore` handling, post-stream redirect execution, and hard `asyncio.wait_for` bounds, verified by `test_cross_origin_redirect_never_deadlocks_single_slot_semaphore`.
+3. **Post-fix `Kuehne+Nagel` result:** **`15` pages fetched in `5.90s`** (`19` requests), strict identity exact match, primary industry = `logistics`, subindustry = `freight_shipping`, `analytical_status = "complete"`.
+
+### 6.2 Track A — 6-Enterprise Live Regression Before vs After (`regression_6_v2.json` & `regression_6_v3.json`)
+
+| Metric (Strict `atomic-v2`, All 6 Enterprises End-to-End) | Pre-Hardening (`unseen_5` + LR v2) | Post-Hardening `v2` (Pre-A05 BM Fix) | Post-Hardening `v3` (Post-A05 BM Fix) |
+| --- | ---: | ---: | ---: |
+| Reachability (`pages_fetched > 0`) | 5 / 6 (`83.3%`, KN=0 pages/201 fail) | **6 / 6 (`100.0%`)** | **6 / 6 (`100.0%`)** |
+| Strict Exact Identity Accuracy (no first-word shortcut) | N/A (first-word heuristic) | **6 / 6 (`100.0%`)** | **6 / 6 (`100.0%`)** |
+| Strict Single Primary Industry Accuracy / Macro-F1 | N/A (3-label acceptable set) | **6 / 6 (`100.0%`) / `1.000`** | **6 / 6 (`100.0%`) / `1.000`** |
+| Hierarchical Subindustry Accuracy / Macro-F1 | Unscored | **5 / 6 (`83.3%`) / `0.714`** | **5 / 6 (`83.3%`) / `0.714`** |
+| Business Model Micro-F1 (P / R) | Precision-only | `0.000` (`0.000` / `0.000`) | **`0.909`** (`0.833` / `1.000`) |
+| Revenue-Model False Positives | Overinferred from activities | `2` (homographs) | **`0`** |
+| Pricing Honesty / Hallucinated Prices | `0` hallucinations | **100% / `0`** | **100% / `0`** |
+| Atomic Claim Attribution (ALL Statuses) | Verified-only checked | **182 / 182 (`100.0%`)** | **191 / 191 (`100.0%`)** |
+| Knowledge Graph Integrity | 100% | **6 / 6 (`100.0%`)** | **6 / 6 (`100.0%`)** |
+| Correct Answerable-Field Coverage | Unmeasured | `0.7667` | **`0.9000`** |
+
+### 6.3 Track B — 20 Genuinely Unseen Difficult B2B Enterprises (Zero-Shot, Frozen GT `ac5785dc`)
+
+Saved untouched at `benchmarks/reports/unseen_20_generalization_report.json` (plus all 20 full JSON profiles in `benchmarks/reports/unseen_20_profiles/`).
+
+| Metric | All 20 End-to-End (Zero Survivorship Bias) | Conditional on Reachable (`17 / 20 = 85.0%`) |
+| --- | ---: | ---: |
+| Website Reachability | **17 / 20 (`85.0%`)** | 17 / 17 (`100.0%`) |
+| Strict Exact Identity Accuracy | **16 / 20 (`80.0%`)** | **16 / 17 (`94.12%`)** |
+| Strict Single Primary Industry Accuracy | **15 / 20 (`75.0%`)** | **15 / 17 (`88.24%`)** |
+| Hierarchical Subindustry Accuracy | **12 / 20 (`60.0%`)** | **12 / 17 (`70.59%`)** |
+| Business Model Micro-F1 *(zero-shot pre-A05 fix)* | `0.000` *(surfaced A05 gap)* | `0.000` *(surfaced A05 gap)* |
+| Pricing Honesty / Hallucinated Unit Prices | **100.0% / `0`** | **100.0% / `0`** |
+| Atomic Claim Attribution (ALL 559 Claims, ALL Statuses) | **559 / 559 (`100.0%`)** | **559 / 559 (`100.0%`)** |
+| Unauthorized `VERIFIED` Claims | **`0`** | **`0`** |
+| Knowledge Graph Integrity | **20 / 20 (`100.0%`)** | **17 / 17 (`100.0%`)** |
+| Calibration ECE / Brier Score (`N = 17 >= 10`) | `0.2830` / `0.1542` *(under-confident)* | `0.2830` / `0.1542` *(under-confident)* |
+
+**Inaccessible Sites (3/20 — all halted cleanly with 0 hallucinations and 1 request each):**
+- `Bentley Systems` (`www.bentley.com`): `http_403_denied` (1 req, `0.73s`)
+- `ERM` (`www.erm.com`): `http_403_denied` (1 req, `0.61s`)
+- `C.H. Robinson` (`www.chrobinson.com`): `robots_disallowed` (1 req, `0.67s`, RFC 9309 honored)
+
+**Honest Primary Industry Misses on Reachable Subset (2/17):**
+- `Expeditors`: predicted `professional_services` (customs/compliance emphasis) vs expected `logistics`.
+- `SLB`: predicted `b2b_saas` (digital energy software emphasis) vs expected `manufacturing`.
+
+### 6.4 Track C — Multi-Track Performance, Optimization Speedups & Complete OS Process RSS (`performance_profile_v2.json`)
+
+| Track / Optimization | Measured Result | Target / Baseline Delta |
+| --- | --- | --- |
+| HTTP Pooling (24 pages, local HTTP server) | `0.7735s` -> **`0.2085s`** | **`3.71x` speedup (`73.05%` latency reduction)** |
+| Pure-JSON Model Caching (25 loads) | `746.44 ms` -> **`9.45 ms`** | **`79.0x` speedup** |
+| Offline 50-Page Scaling (20 reps) | p50 `0.4121s`, p95 **`0.4365s`**, `121.3 pages/s` | Target p95 `<= 120s` (PASS) |
+| Native PostgreSQL 17.11 50-Page Batched (`executemany`) | p50 `0.6565s`, p95 **`0.6793s`** | Target p95 `<= 120s` (PASS) |
+| Complete OS Peak Process RSS (Windows `psapi.GetProcessMemoryInfo`) | **`62.51 MiB`** (perf suite) / **`98.51 MiB`** (26 live firms) | Target `<= 1024 MiB` (PASS) |
+

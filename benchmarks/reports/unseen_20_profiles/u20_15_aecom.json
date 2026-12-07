@@ -1,0 +1,2612 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "professional_advisory_and_assurance"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": "1944",
+    "official_domains": [
+      "aecom.com"
+    ],
+    "requested_name": "AECOM",
+    "resolved_identities": [
+      "AECOM"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "We are committed to integrity and ethical business practices as we continue to earn our clients\u2019 trust by delivering outstanding customer service and acting",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "Affiliates and subsidiariesService providers and vendorsAdvisors and agentsData analytics providersAdvertising networksSocial networksOthers as requir",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "Affiliates and subsidiariesService providers and vendorsAdvisors and agentsOthers as required by law",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "Affiliates and subsidiariesService providers and vendorsAdvisors and agentsData analytics providersAdvertising networksSocial networksOther clients, c",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "Affiliates and subsidiariesService providers and vendorsAdvisors and agentsOther clients, customers, or website usersOthers as required by law",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.879,
+    "scored_claim_count": 37
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_1711d72591ff18e0",
+        "end_offset": 33,
+        "quote": "AECOM",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_1711d72591ff18e0_s0001",
+        "section_sha256": "81c161c4e8694a72396b0fce7d2f67c37f7b7b5bae6cf2c85c6f2d72060dcfb4",
+        "start_offset": 28,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_27ba48eb63bb2737",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:08.980205+00:00",
+      "document_hash": "81c161c4e8694a72396b0fce7d2f67c37f7b7b5bae6cf2c85c6f2d72060dcfb4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "AECOM",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_923961cab5f6dbec",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_1711d72591ff18e0_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/city/abudhai/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_1711d72591ff18e0_s0001"
+      ],
+      "supporting_quote": "AECOM",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_1711d72591ff18e0",
+        "end_offset": 59,
+        "quote": "@type: Organization | name: AECOM | url: https://aecom.com/",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_1711d72591ff18e0_s0001",
+        "section_sha256": "81c161c4e8694a72396b0fce7d2f67c37f7b7b5bae6cf2c85c6f2d72060dcfb4",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_97ecef8457861089",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:08.980205+00:00",
+      "document_hash": "81c161c4e8694a72396b0fce7d2f67c37f7b7b5bae6cf2c85c6f2d72060dcfb4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "aecom.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_923961cab5f6dbec",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_1711d72591ff18e0_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/city/abudhai/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_1711d72591ff18e0_s0001"
+      ],
+      "supporting_quote": "@type: Organization | name: AECOM | url: https://aecom.com/",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_4479db518b0dd6d3",
+        "end_offset": 15,
+        "quote": "Founded in 1944",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_4479db518b0dd6d3_s0020",
+        "section_sha256": "92cfaeba90b2c618d4c6c8149031604e5e1e8dd3c3a3c714467254667141dc64",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_3628a434d829df14",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.333858+00:00",
+      "document_hash": "92cfaeba90b2c618d4c6c8149031604e5e1e8dd3c3a3c714467254667141dc64",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-founded-year-v1",
+      "object_value": "1944",
+      "predicate": "founded_year",
+      "published_at": "2015-08-10T19:15:18+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_237e742739eda17e",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_4479db518b0dd6d3_s0020"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/about-us/brands/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_4479db518b0dd6d3_s0020"
+      ],
+      "supporting_quote": "Founded in 1944",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_1711d72591ff18e0",
+        "end_offset": 149,
+        "quote": "infrastructure consulting firm We partner with our clients to deliver a better world Download factsheet .megamenu-msp-co",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_1711d72591ff18e0_s0006",
+        "section_sha256": "5c6dae5af927fe7c8530973ff82b21aa82701b676d1ca94fa71d09b333d9bc5c",
+        "start_offset": 29,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8576,
+      "claim_id": "clm_612eabd871955d6e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:08.980205+00:00",
+      "document_hash": "5c6dae5af927fe7c8530973ff82b21aa82701b676d1ca94fa71d09b333d9bc5c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "infrastructure_environmental_engineering",
+        "label": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)",
+        "parent_industry": "professional_services"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_20dc922deff4602f",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_1711d72591ff18e0_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/city/abudhai/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_1711d72591ff18e0_s0006"
+      ],
+      "supporting_quote": "infrastructure consulting firm We partner with our clients to deliver a better world Download factsheet .megamenu-msp-co",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_f31f6bf1a0e77b26",
+        "end_offset": 373,
+        "quote": "and biometric data (i.e., fingerprint scan) where applicable.Emergency contacts, such as full name, address, and telepho",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_f31f6bf1a0e77b26_s0070",
+        "section_sha256": "a2f0139afc869ee37c1bb29c3aaa27a8df76d839d97f8afa1e4308f6e139c2e0",
+        "start_offset": 253,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.866248,
+      "claim_id": "clm_0afccfb74a313e3a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.459452+00:00",
+      "document_hash": "a2f0139afc869ee37c1bb29c3aaa27a8df76d839d97f8afa1e4308f6e139c2e0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "primary_industry",
+      "published_at": "2015-10-05T02:48:41+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_a5dd97d6749f0b11",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_f31f6bf1a0e77b26_s0070"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/privacy-policy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_f31f6bf1a0e77b26_s0070"
+      ],
+      "supporting_quote": "and biometric data (i.e., fingerprint scan) where applicable.Emergency contacts, such as full name, address, and telepho",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_5dd9f9051ddd1c21",
+        "end_offset": 17,
+        "quote": "Advisory services",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_5dd9f9051ddd1c21_s0042",
+        "section_sha256": "44c05cf72e6d6c07e150ff1be32dd03043568a6b7d268426f7e1a1a680dd9648",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_2c8ebcd21a0ceed2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.585603+00:00",
+      "document_hash": "44c05cf72e6d6c07e150ff1be32dd03043568a6b7d268426f7e1a1a680dd9648",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "professional_advisory_and_assurance",
+      "predicate": "business_activity",
+      "published_at": "2020-06-01T17:13:52+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_a4d15f16df10c292",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_5dd9f9051ddd1c21_s0042"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/markets/energy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_5dd9f9051ddd1c21_s0042"
+      ],
+      "supporting_quote": "Advisory services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1711d72591ff18e0",
+        "end_offset": 382,
+        "quote": "Program Management",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_1711d72591ff18e0_s0006",
+        "section_sha256": "5c6dae5af927fe7c8530973ff82b21aa82701b676d1ca94fa71d09b333d9bc5c",
+        "start_offset": 364,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_425198216ff64680",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:08.980205+00:00",
+      "document_hash": "5c6dae5af927fe7c8530973ff82b21aa82701b676d1ca94fa71d09b333d9bc5c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Program Management",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Program Management"
+      },
+      "snapshot_id": "snap_20dc922deff4602f",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_1711d72591ff18e0_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/city/abudhai/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_1711d72591ff18e0_s0006"
+      ],
+      "supporting_quote": "Program Management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_7fd4f0704ace4eda",
+        "end_offset": 20,
+        "quote": "Select by services :",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_7fd4f0704ace4eda_s0007",
+        "section_sha256": "a63d160a735d9ed56f5c861dd342cb88010e04628c672508e194a23f7c460edd",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_809186923e9f1856",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.714624+00:00",
+      "document_hash": "a63d160a735d9ed56f5c861dd342cb88010e04628c672508e194a23f7c460edd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Select by services :",
+      "predicate": "product_offering",
+      "published_at": "2020-12-22T20:39:08+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Select by services :"
+      },
+      "snapshot_id": "snap_cadf06489a8a9c76",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_7fd4f0704ace4eda_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/construction-management/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_7fd4f0704ace4eda_s0007"
+      ],
+      "supporting_quote": "Select by services :",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_7fd4f0704ace4eda",
+        "end_offset": 23,
+        "quote": "Construction Management",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_7fd4f0704ace4eda_s0006",
+        "section_sha256": "e1b1c97b41869e5ce2db948a07e4a1d337df60352ec940585ab818c480c5cea7",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_9f1e61ce6d72ea6b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.714624+00:00",
+      "document_hash": "e1b1c97b41869e5ce2db948a07e4a1d337df60352ec940585ab818c480c5cea7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Construction Management",
+      "predicate": "product_offering",
+      "published_at": "2020-12-22T20:39:08+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Construction Management"
+      },
+      "snapshot_id": "snap_b548d8f0900dcc7f",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_7fd4f0704ace4eda_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/construction-management/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_7fd4f0704ace4eda_s0006"
+      ],
+      "supporting_quote": "Construction Management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_7fd4f0704ace4eda",
+        "end_offset": 53,
+        "quote": "AECOM Construction Management National Rankings (ENR)",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_7fd4f0704ace4eda_s0041",
+        "section_sha256": "02294ebd9b266c72a32dc92910fc25f221bd80824ba9b9111f990533a9665dac",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_02036e9015e6f208",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.714624+00:00",
+      "document_hash": "02294ebd9b266c72a32dc92910fc25f221bd80824ba9b9111f990533a9665dac",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "AECOM Construction Management National Rankings (ENR)",
+      "predicate": "product_offering",
+      "published_at": "2020-12-22T20:39:08+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AECOM Construction Management National Rankings (ENR)"
+      },
+      "snapshot_id": "snap_e53284daca98d45c",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_7fd4f0704ace4eda_s0041"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/construction-management/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_7fd4f0704ace4eda_s0041"
+      ],
+      "supporting_quote": "AECOM Construction Management National Rankings (ENR)",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_7fd4f0704ace4eda",
+        "end_offset": 7,
+        "quote": "Service",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_7fd4f0704ace4eda_s0008",
+        "section_sha256": "d677190e0a9990e7d5fa9e4c1bbde44271fb8959c4acb6d43e02ed991128b4bf",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_2bb4d164e978f5c7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.714624+00:00",
+      "document_hash": "d677190e0a9990e7d5fa9e4c1bbde44271fb8959c4acb6d43e02ed991128b4bf",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Service",
+      "predicate": "product_offering",
+      "published_at": "2020-12-22T20:39:08+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Service"
+      },
+      "snapshot_id": "snap_41e76f344e938267",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_7fd4f0704ace4eda_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/construction-management/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_7fd4f0704ace4eda_s0008"
+      ],
+      "supporting_quote": "Service",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_af43d0eef53e8e17",
+        "end_offset": 20,
+        "quote": "Technical innovation",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_af43d0eef53e8e17_s0042",
+        "section_sha256": "3c53d951ece4a14793aceff9b862dcf62e08a547c5989f39f62b77a25de5559a",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_761a4109ca971920",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.657020+00:00",
+      "document_hash": "3c53d951ece4a14793aceff9b862dcf62e08a547c5989f39f62b77a25de5559a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Technical innovation",
+      "predicate": "product_offering",
+      "published_at": "2015-09-17T14:09:13+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Technical innovation"
+      },
+      "snapshot_id": "snap_e97bf5767a870ec0",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_af43d0eef53e8e17_s0042"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/environmental-services/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_af43d0eef53e8e17_s0042"
+      ],
+      "supporting_quote": "Technical innovation",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_af43d0eef53e8e17",
+        "end_offset": 22,
+        "quote": "Environmental Services",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_af43d0eef53e8e17_s0006",
+        "section_sha256": "f8d458c9d754750debe68de9eaa08e1cac43f0c86d4eec9173abd4b398e12307",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_46be4762a73ccd38",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.657020+00:00",
+      "document_hash": "f8d458c9d754750debe68de9eaa08e1cac43f0c86d4eec9173abd4b398e12307",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Environmental Services",
+      "predicate": "product_offering",
+      "published_at": "2015-09-17T14:09:13+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Environmental Services"
+      },
+      "snapshot_id": "snap_05323e05028dadb4",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_af43d0eef53e8e17_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/environmental-services/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_af43d0eef53e8e17_s0006"
+      ],
+      "supporting_quote": "Environmental Services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_af43d0eef53e8e17",
+        "end_offset": 24,
+        "quote": "A single source provider",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_af43d0eef53e8e17_s0048",
+        "section_sha256": "48ce9bbef7a24324b3378dddfdb1f41c5c68756c551344a5a5d83358526eaab2",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_8a995431af2602e4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.657020+00:00",
+      "document_hash": "48ce9bbef7a24324b3378dddfdb1f41c5c68756c551344a5a5d83358526eaab2",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "A single source provider",
+      "predicate": "product_offering",
+      "published_at": "2015-09-17T14:09:13+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "A single source provider"
+      },
+      "snapshot_id": "snap_236f4a9802a2ae39",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_af43d0eef53e8e17_s0048"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/environmental-services/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_af43d0eef53e8e17_s0048"
+      ],
+      "supporting_quote": "A single source provider",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_af43d0eef53e8e17",
+        "end_offset": 24,
+        "quote": "Representative Services:",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_af43d0eef53e8e17_s0051",
+        "section_sha256": "f01a57e526006aec300ac544d70aa28dda0c79c7566ac1af0a63b455d97fff18",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_ffe5d3457cdc835d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.657020+00:00",
+      "document_hash": "f01a57e526006aec300ac544d70aa28dda0c79c7566ac1af0a63b455d97fff18",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Representative Services:",
+      "predicate": "product_offering",
+      "published_at": "2015-09-17T14:09:13+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Representative Services:"
+      },
+      "snapshot_id": "snap_d40627b185672e20",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_af43d0eef53e8e17_s0051"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/environmental-services/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_af43d0eef53e8e17_s0051"
+      ],
+      "supporting_quote": "Representative Services:",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_af43d0eef53e8e17",
+        "end_offset": 8,
+        "quote": "Delivery",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_af43d0eef53e8e17_s0040",
+        "section_sha256": "52bfe584a5fc450539e2aa651b990fa2415060492a243816ab2994292089c6fd",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_fa7cbdeaef26af33",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.657020+00:00",
+      "document_hash": "52bfe584a5fc450539e2aa651b990fa2415060492a243816ab2994292089c6fd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Delivery",
+      "predicate": "product_offering",
+      "published_at": "2015-09-17T14:09:13+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Delivery"
+      },
+      "snapshot_id": "snap_c841c4b1bc62f8e6",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_af43d0eef53e8e17_s0040"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/environmental-services/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_af43d0eef53e8e17_s0040"
+      ],
+      "supporting_quote": "Delivery",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b7da4c1800b1aaa3",
+        "end_offset": 11,
+        "quote": "Engineering",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_b7da4c1800b1aaa3_s0039",
+        "section_sha256": "729bb48d0f86a9e240a9839bf8c50f62f7ed973338514432666cf53c5d30c9ca",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_c743bcbfbbbc5628",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.947642+00:00",
+      "document_hash": "729bb48d0f86a9e240a9839bf8c50f62f7ed973338514432666cf53c5d30c9ca",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Engineering",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Engineering"
+      },
+      "snapshot_id": "snap_dcc1f844077d93a9",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_b7da4c1800b1aaa3_s0039"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_b7da4c1800b1aaa3_s0039"
+      ],
+      "supporting_quote": "Engineering",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b7da4c1800b1aaa3",
+        "end_offset": 18,
+        "quote": "Select a service :",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_b7da4c1800b1aaa3_s0007",
+        "section_sha256": "b7c4a399987b6fb67ba3d04cb23d0e1a0278905b82c58639c22c105fa2182684",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_3678029db577513e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.947642+00:00",
+      "document_hash": "b7c4a399987b6fb67ba3d04cb23d0e1a0278905b82c58639c22c105fa2182684",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Select a service :",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Select a service :"
+      },
+      "snapshot_id": "snap_a6bad6a64ff7bb7f",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_b7da4c1800b1aaa3_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_b7da4c1800b1aaa3_s0007"
+      ],
+      "supporting_quote": "Select a service :",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b7da4c1800b1aaa3",
+        "end_offset": 23,
+        "quote": "Architecture and Design",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_b7da4c1800b1aaa3_s0038",
+        "section_sha256": "76440c64f2488808312c1b014bfc0aaae2f6cdb7a6182d4eeffec4f9cbdd56c1",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_a3bd7b47aad419d8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.947642+00:00",
+      "document_hash": "76440c64f2488808312c1b014bfc0aaae2f6cdb7a6182d4eeffec4f9cbdd56c1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Architecture and Design",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Architecture and Design"
+      },
+      "snapshot_id": "snap_3144a0748644f8e4",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_b7da4c1800b1aaa3_s0038"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_b7da4c1800b1aaa3_s0038"
+      ],
+      "supporting_quote": "Architecture and Design",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b7da4c1800b1aaa3",
+        "end_offset": 23,
+        "quote": "Planning and Consulting",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_b7da4c1800b1aaa3_s0041",
+        "section_sha256": "7e7921b5b63f778d1aaf4aaf67cf0da29df110dc5f15078b2725817bab6ffc59",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_28720534935b293e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.947642+00:00",
+      "document_hash": "7e7921b5b63f778d1aaf4aaf67cf0da29df110dc5f15078b2725817bab6ffc59",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Planning and Consulting",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Planning and Consulting"
+      },
+      "snapshot_id": "snap_8ecc4c7d6f4549a0",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_b7da4c1800b1aaa3_s0041"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_b7da4c1800b1aaa3_s0041"
+      ],
+      "supporting_quote": "Planning and Consulting",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_c2889b572aafdfa4",
+        "end_offset": 36,
+        "quote": "Representative Engineering Services:",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_c2889b572aafdfa4_s0042",
+        "section_sha256": "bfbc116b255ad719c979dd328a856b5301dfb70429b4e27605fccc07bd32954e",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_5edb6e2414010919",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.095420+00:00",
+      "document_hash": "bfbc116b255ad719c979dd328a856b5301dfb70429b4e27605fccc07bd32954e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Representative Engineering Services:",
+      "predicate": "product_offering",
+      "published_at": "2015-09-17T14:08:49+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Representative Engineering Services:"
+      },
+      "snapshot_id": "snap_46334cb7f54e47ce",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_c2889b572aafdfa4_s0042"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/Engineering/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_c2889b572aafdfa4_s0042"
+      ],
+      "supporting_quote": "Representative Engineering Services:",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_4479db518b0dd6d3",
+        "end_offset": 296,
+        "quote": "hospitals",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_4479db518b0dd6d3_s0021",
+        "section_sha256": "bbe61a2d23dede63595334b568ec846fdf10f4d2792ad96756b1dfdcd5b29412",
+        "start_offset": 287,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_909638558b1f56d9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.333858+00:00",
+      "document_hash": "bbe61a2d23dede63595334b568ec846fdf10f4d2792ad96756b1dfdcd5b29412",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "healthcare_providers",
+      "predicate": "target_customer_segment",
+      "published_at": "2015-08-10T19:15:18+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "healthcare_providers"
+      },
+      "snapshot_id": "snap_2a786e13b61988e2",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_4479db518b0dd6d3_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/about-us/brands/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_4479db518b0dd6d3_s0021"
+      ],
+      "supporting_quote": "hospitals",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_5dd9f9051ddd1c21",
+        "end_offset": 33,
+        "quote": "Universities",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_5dd9f9051ddd1c21_s0013",
+        "section_sha256": "4738063e354349c5c6ab19e39fc36608d49dd1ea74260df1fc737e5d71f0e8ec",
+        "start_offset": 21,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_6e854a2e648512f9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.585603+00:00",
+      "document_hash": "4738063e354349c5c6ab19e39fc36608d49dd1ea74260df1fc737e5d71f0e8ec",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "education_institutions",
+      "predicate": "target_customer_segment",
+      "published_at": "2020-06-01T17:13:52+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "education_institutions"
+      },
+      "snapshot_id": "snap_e13e2662004ecc86",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_5dd9f9051ddd1c21_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/markets/energy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_5dd9f9051ddd1c21_s0013"
+      ],
+      "supporting_quote": "Universities",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_5dd9f9051ddd1c21",
+        "end_offset": 479,
+        "quote": "utilities",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_5dd9f9051ddd1c21_s0028",
+        "section_sha256": "6c97e7248202840978afc212ed71afc9a2560108e51ed966fbc37537ff9ca01e",
+        "start_offset": 470,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_1b63006ae27575cf",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.585603+00:00",
+      "document_hash": "6c97e7248202840978afc212ed71afc9a2560108e51ed966fbc37537ff9ca01e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "energy_utilities",
+      "predicate": "target_customer_segment",
+      "published_at": "2020-06-01T17:13:52+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "energy_utilities"
+      },
+      "snapshot_id": "snap_8d87328da4a5f7df",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_5dd9f9051ddd1c21_s0028"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/markets/energy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_5dd9f9051ddd1c21_s0028"
+      ],
+      "supporting_quote": "utilities",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_5dd9f9051ddd1c21",
+        "end_offset": 491,
+        "quote": "developers",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_5dd9f9051ddd1c21_s0028",
+        "section_sha256": "6c97e7248202840978afc212ed71afc9a2560108e51ed966fbc37537ff9ca01e",
+        "start_offset": 481,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_619857fa07ea97f7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.585603+00:00",
+      "document_hash": "6c97e7248202840978afc212ed71afc9a2560108e51ed966fbc37537ff9ca01e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "developers_engineering",
+      "predicate": "target_customer_segment",
+      "published_at": "2020-06-01T17:13:52+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "developers_engineering"
+      },
+      "snapshot_id": "snap_8d87328da4a5f7df",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_5dd9f9051ddd1c21_s0028"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/markets/energy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_5dd9f9051ddd1c21_s0028"
+      ],
+      "supporting_quote": "developers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_6020de712e9c419a",
+        "end_offset": 33,
+        "quote": "Fortune 500",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_6020de712e9c419a_s0034",
+        "section_sha256": "06a9d8bb190057fae244e44c1a74db036a1ed165b39e1ec289ef92a8a5bbaaee",
+        "start_offset": 22,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_4f0e3614b3cb1bec",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.454267+00:00",
+      "document_hash": "06a9d8bb190057fae244e44c1a74db036a1ed165b39e1ec289ef92a8a5bbaaee",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": "2015-07-07T20:45:58+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_de8cb2b9167ec60b",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_6020de712e9c419a_s0034"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/about-us/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_6020de712e9c419a_s0034"
+      ],
+      "supporting_quote": "Fortune 500",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_af43d0eef53e8e17",
+        "end_offset": 103,
+        "quote": "public sector",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_af43d0eef53e8e17_s0004",
+        "section_sha256": "f81c7c0ee1f7e86304185a5d6ed53a4bdc102f4e4fcc932a8ccb82f2672d54cb",
+        "start_offset": 90,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_a065a66cd7594bfa",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.657020+00:00",
+      "document_hash": "f81c7c0ee1f7e86304185a5d6ed53a4bdc102f4e4fcc932a8ccb82f2672d54cb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": "2015-09-17T14:09:13+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_9d4ec978fc66b5b1",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_af43d0eef53e8e17_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/services/environmental-services/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_af43d0eef53e8e17_s0004"
+      ],
+      "supporting_quote": "public sector",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_f31f6bf1a0e77b26",
+        "end_offset": 1347,
+        "quote": "banks",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_f31f6bf1a0e77b26_s0067",
+        "section_sha256": "b12e0a8d9d062459611ae4bc9b7904a2a4cf0c25c09d066c177e146499e64142",
+        "start_offset": 1342,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_72730c2c7f3e5fd2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.459452+00:00",
+      "document_hash": "b12e0a8d9d062459611ae4bc9b7904a2a4cf0c25c09d066c177e146499e64142",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "financial_institutions",
+      "predicate": "target_customer_segment",
+      "published_at": "2015-10-05T02:48:41+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "financial_institutions"
+      },
+      "snapshot_id": "snap_ef16b4f43882cc5f",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_f31f6bf1a0e77b26_s0067"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/privacy-policy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_f31f6bf1a0e77b26_s0067"
+      ],
+      "supporting_quote": "banks",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_386d1060b08cb145",
+        "end_offset": 157,
+        "quote": "We are committed to integrity and ethical business practices as we continue to earn our clients\u2019 trust by delivering outstanding customer service and acting ",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_386d1060b08cb145_s0019",
+        "section_sha256": "f31a3f00844f368ed310f8d3c133b22ce123c60a9dc3e739805bdab63348cce5",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_924feb651d6306b5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.482818+00:00",
+      "document_hash": "f31a3f00844f368ed310f8d3c133b22ce123c60a9dc3e739805bdab63348cce5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "We are committed to integrity and ethical business practices as we continue to earn our clients\u2019 trust by delivering outstanding customer service and acting"
+      },
+      "predicate": "business_objective",
+      "published_at": "2015-08-10T14:55:24+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_1afa7a68b2a8139e",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_386d1060b08cb145_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/about-us/ethics/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_386d1060b08cb145_s0019"
+      ],
+      "supporting_quote": "We are committed to integrity and ethical business practices as we continue to earn our clients\u2019 trust by delivering outstanding customer service and acting ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_f31f6bf1a0e77b26",
+        "end_offset": 429,
+        "quote": "Purpose: Affiliates and subsidiariesService providers and vendorsAdvisors and agentsData analytics providersAdvertising networksSocial networksOthers as requir",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_f31f6bf1a0e77b26_s0118",
+        "section_sha256": "2f3c98b89b1111a54fbfd16f7113e81530e888bc890d3c129e5e4baadb34b46c",
+        "start_offset": 270,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_e32669154161bd41",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.459452+00:00",
+      "document_hash": "2f3c98b89b1111a54fbfd16f7113e81530e888bc890d3c129e5e4baadb34b46c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "Affiliates and subsidiariesService providers and vendorsAdvisors and agentsData analytics providersAdvertising networksSocial networksOthers as requir"
+      },
+      "predicate": "business_objective",
+      "published_at": "2015-10-05T02:48:41+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e25b8b7d28beb4b2",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_f31f6bf1a0e77b26_s0118"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/privacy-policy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_f31f6bf1a0e77b26_s0118"
+      ],
+      "supporting_quote": "Purpose: Affiliates and subsidiariesService providers and vendorsAdvisors and agentsData analytics providersAdvertising networksSocial networksOthers as requir",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_f31f6bf1a0e77b26",
+        "end_offset": 444,
+        "quote": "Purpose: Affiliates and subsidiariesService providers and vendorsAdvisors and agentsOthers as required by law",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_f31f6bf1a0e77b26_s0116",
+        "section_sha256": "2d0f76c3643f02130d3f219a652397553c0db95164532733f413e7fe74b6552d",
+        "start_offset": 335,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_d7faae2464c9d768",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.459452+00:00",
+      "document_hash": "2d0f76c3643f02130d3f219a652397553c0db95164532733f413e7fe74b6552d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "Affiliates and subsidiariesService providers and vendorsAdvisors and agentsOthers as required by law"
+      },
+      "predicate": "business_objective",
+      "published_at": "2015-10-05T02:48:41+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_937ddb7372869b5e",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_f31f6bf1a0e77b26_s0116"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/privacy-policy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_f31f6bf1a0e77b26_s0116"
+      ],
+      "supporting_quote": "Purpose: Affiliates and subsidiariesService providers and vendorsAdvisors and agentsOthers as required by law",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_f31f6bf1a0e77b26",
+        "end_offset": 494,
+        "quote": "Purpose: Affiliates and subsidiariesService providers and vendorsAdvisors and agentsData analytics providersAdvertising networksSocial networksOther clients, c",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_f31f6bf1a0e77b26_s0115",
+        "section_sha256": "da91080111a67e0cb7b10fea1178c4889917d4c62ee11ebd8d34eff97a80e229",
+        "start_offset": 335,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_dfa71d6a9402c93d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.459452+00:00",
+      "document_hash": "da91080111a67e0cb7b10fea1178c4889917d4c62ee11ebd8d34eff97a80e229",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "Affiliates and subsidiariesService providers and vendorsAdvisors and agentsData analytics providersAdvertising networksSocial networksOther clients, c"
+      },
+      "predicate": "business_objective",
+      "published_at": "2015-10-05T02:48:41+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2ee5e2fa114e6c13",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_f31f6bf1a0e77b26_s0115"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/privacy-policy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_f31f6bf1a0e77b26_s0115"
+      ],
+      "supporting_quote": "Purpose: Affiliates and subsidiariesService providers and vendorsAdvisors and agentsData analytics providersAdvertising networksSocial networksOther clients, c",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_f31f6bf1a0e77b26",
+        "end_offset": 588,
+        "quote": "Purpose: Affiliates and subsidiariesService providers and vendorsAdvisors and agentsOther clients, customers, or website usersOthers as required by law",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_f31f6bf1a0e77b26_s0121",
+        "section_sha256": "a6bd8ec88218bbea26ed4a84c53911dd986edf947a9abfa8812c2fadf6194b91",
+        "start_offset": 437,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_f42930204b908c85",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.459452+00:00",
+      "document_hash": "a6bd8ec88218bbea26ed4a84c53911dd986edf947a9abfa8812c2fadf6194b91",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "Affiliates and subsidiariesService providers and vendorsAdvisors and agentsOther clients, customers, or website usersOthers as required by law"
+      },
+      "predicate": "business_objective",
+      "published_at": "2015-10-05T02:48:41+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_94223135c9ce7469",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_f31f6bf1a0e77b26_s0121"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/privacy-policy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_f31f6bf1a0e77b26_s0121"
+      ],
+      "supporting_quote": "Purpose: Affiliates and subsidiariesService providers and vendorsAdvisors and agentsOther clients, customers, or website usersOthers as required by law",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_4479db518b0dd6d3",
+        "end_offset": 29,
+        "quote": "PDF",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_4479db518b0dd6d3_s0022",
+        "section_sha256": "daf57783db410a0539c49f54925b7af38ccf0d38ed253462889044e324ca25aa",
+        "start_offset": 26,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_e140bd60cbf390b2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:09.333858+00:00",
+      "document_hash": "daf57783db410a0539c49f54925b7af38ccf0d38ed253462889044e324ca25aa",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-format-v1",
+      "object_value": "PDF",
+      "predicate": "public_document_artifact",
+      "published_at": "2015-08-10T19:15:18+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_017ac9d67b003f06",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_4479db518b0dd6d3_s0022"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/about-us/brands/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_4479db518b0dd6d3_s0022"
+      ],
+      "supporting_quote": "PDF",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_f31f6bf1a0e77b26",
+        "end_offset": 128,
+        "quote": "GDPR",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_f31f6bf1a0e77b26_s0022",
+        "section_sha256": "9154645123447d591ce1276bf44a8731b3df10a9f4e2b227463ef40598899b20",
+        "start_offset": 124,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_10b15901bce3d176",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.459452+00:00",
+      "document_hash": "9154645123447d591ce1276bf44a8731b3df10a9f4e2b227463ef40598899b20",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "GDPR",
+      "predicate": "privacy_restriction",
+      "published_at": "2015-10-05T02:48:41+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_94414da0b1d8c063",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_f31f6bf1a0e77b26_s0022"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/privacy-policy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_f31f6bf1a0e77b26_s0022"
+      ],
+      "supporting_quote": "GDPR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_f31f6bf1a0e77b26",
+        "end_offset": 1664,
+        "quote": "ISO 9001",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_f31f6bf1a0e77b26_s0070",
+        "section_sha256": "a2f0139afc869ee37c1bb29c3aaa27a8df76d839d97f8afa1e4308f6e139c2e0",
+        "start_offset": 1656,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_be33efdbe0b6ebef",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.459452+00:00",
+      "document_hash": "a2f0139afc869ee37c1bb29c3aaa27a8df76d839d97f8afa1e4308f6e139c2e0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 9001",
+      "predicate": "regulatory_constraint",
+      "published_at": "2015-10-05T02:48:41+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_a5dd97d6749f0b11",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_f31f6bf1a0e77b26_s0070"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/privacy-policy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_f31f6bf1a0e77b26_s0070"
+      ],
+      "supporting_quote": "ISO 9001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_f31f6bf1a0e77b26",
+        "end_offset": 228,
+        "quote": "CCPA",
+        "run_id": "u20_15_aecom_v2",
+        "section_id": "doc_f31f6bf1a0e77b26_s0113",
+        "section_sha256": "442062f99b4da6ccf5ee41e4dca1939fea0edd562cb0329719406e286de6ca00",
+        "start_offset": 224,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_ee7f5e0ff8fe083e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:10.459452+00:00",
+      "document_hash": "442062f99b4da6ccf5ee41e4dca1939fea0edd562cb0329719406e286de6ca00",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "CCPA",
+      "predicate": "privacy_restriction",
+      "published_at": "2015-10-05T02:48:41+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_03fdbb5e03b8cdf0",
+      "source_family": "aecom.com",
+      "source_lineage": [
+        "doc_f31f6bf1a0e77b26_s0113"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://aecom.com/privacy-policy/",
+      "subject_entity": "AECOM",
+      "supporting_evidence_ids": [
+        "doc_f31f6bf1a0e77b26_s0113"
+      ],
+      "supporting_quote": "CCPA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [
+      "GDPR",
+      "CCPA"
+    ],
+    "public_document_artifacts": [
+      "PDF"
+    ],
+    "regulatory_constraints": [
+      "ISO 9001"
+    ],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_sources",
+      "data_volume",
+      "labeling_availability"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://aecom.com/wp-content/uploads/documents/factsheet/AECOM-Press-Fact-Sheet.pdf",
+        "https://aecom.com/wp-content/uploads/documents/policies/AECOM-Code-of-Conduct.pdf",
+        "https://aecom.com/wp-content/uploads/documents/policies/AECOM-Modern-Slavery-Act-Policy.pdf",
+        "https://aecom.com/wp-content/uploads/documents/policies/AECOM-Modern-Slavery-Act-Statement.pdf",
+        "https://aecom.com/wp-content/uploads/documents/policies/AECOM_Human_Rights_Statement.pdf",
+        "https://aecom.com/wp-content/uploads/documents/policies/POPIA-PAIA-MANUAL-south-africa.pdf",
+        "https://aecom.com/wp-content/uploads/documents/privacy/Global_Privacy_Notice_AECOM_Global_L1_007_PL5_AR.pdf",
+        "https://aecom.com/wp-content/uploads/documents/privacy/Global_Privacy_Notice_AECOM_Global_L1_007_PL5_CN_S.pdf",
+        "https://aecom.com/wp-content/uploads/documents/privacy/Global_Privacy_Notice_AECOM_Global_L1_007_PL5_DE.pdf",
+        "https://aecom.com/wp-content/uploads/documents/privacy/Global_Privacy_Notice_AECOM_Global_L1_007_PL5_ES.pdf",
+        "https://aecom.com/wp-content/uploads/documents/privacy/Global_Privacy_Notice_AECOM_Global_L1_007_PL5_FR.pdf",
+        "https://aecom.com/wp-content/uploads/documents/privacy/Global_Privacy_Notice_AECOM_Global_L1_007_PL5_PL.pdf",
+        "https://aecom.com/wp-content/uploads/documents/privacy/Global_Privacy_Notice_AECOM_Global_L1_007_PL5_PT_BR.pdf",
+        "https://aecom.com/wp-content/uploads/documents/privacy/Third_Party_Privacy_Notice_Asia_Mainland_China_CN.pdf",
+        "https://aecom.com/wp-content/uploads/documents/privacy/Third_Party_Privacy_Notice_Asia_Mainland_China_EN.pdf",
+        "https://aecom.com/wp-content/uploads/documents/reports/2026/AECOM_2026_Sustainability_Report.pdf"
+      ],
+      "discovered_links_count": 647,
+      "fetched_urls": [
+        "https://aecom.com/",
+        "https://aecom.com/city/abbot-point/",
+        "https://aecom.com/city/abu-dhabi/",
+        "https://aecom.com/city/abudhai/",
+        "https://aecom.com/about-us/",
+        "https://aecom.com/about-us/brands/",
+        "https://aecom.com/about-us/ethics/",
+        "https://aecom.com/about-us/government-relations/",
+        "https://aecom.com/services/",
+        "https://aecom.com/services/Engineering/",
+        "https://aecom.com/services/construction-management/",
+        "https://aecom.com/services/environmental-services/",
+        "https://aecom.com/sustainability-report-2026/",
+        "https://aecom.com/markets/energy/",
+        "https://aecom.com/privacy-policy/"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 302,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 3379682,
+        "deadline_reached": false,
+        "dns_cache_hits": 34,
+        "dns_lookups": 1,
+        "elapsed_seconds": 16.093,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://aecom.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.6364,
+    "evidence_backed_coverage": 0.6364,
+    "independent_source_counts": {
+      "business_activity": 1,
+      "business_identity": 1,
+      "business_objective": 5,
+      "founded_year": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "privacy_restriction": 2,
+      "product_offering": 15,
+      "public_document_artifact": 1,
+      "regulatory_constraint": 1,
+      "subindustry": 1,
+      "target_customer_segment": 6
+    },
+    "inferred_coverage": 0.0,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 33,
+      "manifest_sha256": "2bfaa7fa92e776e5474bc2c2a4c971185b56d6e4845d5dff644875d941905ed4",
+      "registered_sections": 660,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 37
+    },
+    "registered_sections": 660
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_docs",
+      "priority": 25,
+      "reason": "missing evidence for required dimension: existing_ai_capabilities",
+      "requesting_agent": "A13",
+      "target_agent": "A09",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.866248,
+    "model_metadata": {
+      "margin": 0.829448,
+      "matched_terms": [
+        "10",
+        "12",
+        "500",
+        "9001",
+        "access",
+        "accounting",
+        "administration",
+        "advisory",
+        "agency",
+        "air",
+        "air cargo",
+        "analytics",
+        "and",
+        "and access",
+        "and compliance"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.0368,
+        "consumer_apps": 0.007968,
+        "ecommerce": 0.005119,
+        "education": 0.00866,
+        "fintech": 0.012003,
+        "healthcare": 0.019015,
+        "logistics": 0.013417,
+        "manufacturing": 0.018189,
+        "marketplace": 0.01258,
+        "professional_services": 0.866248
+      }
+    },
+    "primary": {
+      "code": "professional_services",
+      "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+      "naics_code": "541611"
+    },
+    "secondary": [],
+    "subindustry": {
+      "code": "infrastructure_environmental_engineering",
+      "label": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)",
+      "parent_industry": "professional_services"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Planning and Consulting",
+        "entity_id": "ent_04ee165a3734f9f7",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=Affiliates and subsidiariesService providers and vendorsAdvisors and agentsOther clients, customers, or website usersOthers as required by law",
+        "entity_id": "ent_18040f550a8f7b7d",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=Affiliates and subsidiariesService providers and vendorsAdvisors and agentsData analytics providersAdvertising networksSocial networksOther clients, c",
+        "entity_id": "ent_1b27ce04da5b8836",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "GDPR",
+        "entity_id": "ent_1fde51b2b0b45f17",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "healthcare_providers",
+        "entity_id": "ent_2167e9078e631a70",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Technical innovation",
+        "entity_id": "ent_22a0d2a4fc2f0bd4",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "A single source provider",
+        "entity_id": "ent_283d77333a4f268f",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=We are committed to integrity and ethical business practices as we continue to earn our clients\u2019 trust by delivering outstanding customer service and acting",
+        "entity_id": "ent_2e98631169d8a904",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "PDF",
+        "entity_id": "ent_3a8a3c638e6b7623",
+        "entity_type": "document_artifact"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Representative Engineering Services:",
+        "entity_id": "ent_3b71b10238e6ced4",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Architecture and Design",
+        "entity_id": "ent_3d356f432b086955",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=Affiliates and subsidiariesService providers and vendorsAdvisors and agentsData analytics providersAdvertising networksSocial networksOthers as requir",
+        "entity_id": "ent_416e9500baa4ba58",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Engineering",
+        "entity_id": "ent_471549c93d12c729",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Program Management",
+        "entity_id": "ent_532f153746cfb13a",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "education_institutions",
+        "entity_id": "ent_6cf8169f2e056fab",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "AECOM Construction Management National Rankings (ENR)",
+        "entity_id": "ent_742d6609e86d47b9",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Select a service :",
+        "entity_id": "ent_92322b34c8f95c0d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)",
+        "entity_id": "ent_9bdbacaded06bddd",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "CCPA",
+        "entity_id": "ent_a166265209103d82",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "energy_utilities",
+        "entity_id": "ent_a917bf9621b59c20",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "financial_institutions",
+        "entity_id": "ent_a9ee8e45939b1cbc",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Select by services :",
+        "entity_id": "ent_b1a63ada5cb7d6ae",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_advisory_and_assurance",
+        "entity_id": "ent_b7d340d4290a6816",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "developers_engineering",
+        "entity_id": "ent_bd12ad64cbea7c77",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Representative Services:",
+        "entity_id": "ent_cf1f672e33dabc1b",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=Affiliates and subsidiariesService providers and vendorsAdvisors and agentsOthers as required by law",
+        "entity_id": "ent_cfa6a5bb2f6b39db",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 9001",
+        "entity_id": "ent_d0a9f371acb17c0b",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "AECOM",
+        "entity_id": "ent_d6fde97f64064c09",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Service",
+        "entity_id": "ent_db9f5ab7a594b6e4",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Environmental Services",
+        "entity_id": "ent_ee4c11e8517c77ea",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Delivery",
+        "entity_id": "ent_f188a7a42d94d34e",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Construction Management",
+        "entity_id": "ent_fb02f908cb045380",
+        "entity_type": "product"
+      }
+    ],
+    "entity_count": 35,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 34,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_28720534935b293e"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_0678eda25e337b7c",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_04ee165a3734f9f7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_761a4109ca971920"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_85732258b256ff21",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_22a0d2a4fc2f0bd4",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8a995431af2602e4"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_6942723e71bf2c8e",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_283d77333a4f268f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5edb6e2414010919"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_c01c8cfecdcc8955",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_3b71b10238e6ced4",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a3bd7b47aad419d8"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_e5e3b50c5774bb25",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_3d356f432b086955",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c743bcbfbbbc5628"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_f32825aa2b484f09",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_471549c93d12c729",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_425198216ff64680"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_0acc3555b3fb8d10",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_532f153746cfb13a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_02036e9015e6f208"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_a633522a335b1423",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_742d6609e86d47b9",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3678029db577513e"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_2ad2a7e630bac4ea",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_92322b34c8f95c0d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_809186923e9f1856"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_6ba0c30b822630b7",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_b1a63ada5cb7d6ae",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ffe5d3457cdc835d"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_011cebfee4724536",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_cf1f672e33dabc1b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2bb4d164e978f5c7"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_6aafa81691c566d8",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_db9f5ab7a594b6e4",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_46be4762a73ccd38"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_132b0ecb23891118",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_ee4c11e8517c77ea",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_fa7cbdeaef26af33"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_01997844e8bb99b2",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_f188a7a42d94d34e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9f1e61ce6d72ea6b"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_23391932447c85e6",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_fb02f908cb045380",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0afccfb74a313e3a"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_44ec8398745ef771",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_612eabd871955d6e"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_622438b9d2afcbe7",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_9bdbacaded06bddd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2c8ebcd21a0ceed2"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_d1718555f788bed8",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_b7d340d4290a6816",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e140bd60cbf390b2"
+        ],
+        "relation_type": "PUBLISHES_DOCUMENT_FORMAT",
+        "relationship_id": "rel_62fdf89d30912b28",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_3a8a3c638e6b7623",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f42930204b908c85"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_93e7fba10f0d1dc7",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_18040f550a8f7b7d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_dfa71d6a9402c93d"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_3d8842690eca55dc",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_1b27ce04da5b8836",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_924feb651d6306b5"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_116d63ac9bda1ed7",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_2e98631169d8a904",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e32669154161bd41"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_8d2317ed40141aa7",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_416e9500baa4ba58",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d7faae2464c9d768"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_b2d7a497f47dd03a",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_cfa6a5bb2f6b39db",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_10b15901bce3d176"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_7748d5f8ff6da17c",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_1fde51b2b0b45f17",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ee7f5e0ff8fe083e"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_dbb262b9f5421102",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_a166265209103d82",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_be33efdbe0b6ebef"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_93bf9b37b795e76d",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_d0a9f371acb17c0b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_909638558b1f56d9"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_88976b2fb6fa825a",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_2167e9078e631a70",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a065a66cd7594bfa"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_73fce67a6e53fa10",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6e854a2e648512f9"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_f7ca91e793a68d1f",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_6cf8169f2e056fab",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1b63006ae27575cf"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_c6bbfe045461f091",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_a917bf9621b59c20",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_72730c2c7f3e5fd2"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_f0893196a054cf83",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_a9ee8e45939b1cbc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_619857fa07ea97f7"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_5354627d4a774905",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_bd12ad64cbea7c77",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_4f0e3614b3cb1bec"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_a8d1a64ed9f91d6d",
+        "source_entity_id": "ent_d6fde97f64064c09",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "2bfaa7fa92e776e5474bc2c2a4c971185b56d6e4845d5dff644875d941905ed4",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "customer_pain_points",
+    "existing_ai_capabilities"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "Program Management",
+    "Select by services :",
+    "Construction Management",
+    "AECOM Construction Management National Rankings (ENR)",
+    "Service",
+    "Technical innovation",
+    "Environmental Services",
+    "A single source provider",
+    "Representative Services:",
+    "Delivery",
+    "Engineering",
+    "Select a service :",
+    "Architecture and Design",
+    "Planning and Consulting",
+    "Representative Engineering Services:"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_15_aecom_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "healthcare_providers",
+    "education_institutions",
+    "energy_utilities",
+    "developers_engineering",
+    "enterprise",
+    "government_regulators",
+    "financial_institutions"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [],
+  "verification_status": "not_independently_verified"
+}

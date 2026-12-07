@@ -12,6 +12,7 @@ from typing import Any
 from photon.engine01.contracts import canonical_json, sha256_text
 
 _TOKEN_RE = re.compile(r"(?u)\b\w\w+\b")
+_MODEL_CACHE: dict[tuple[str, int], PureJsonLinearClassifier] = {}
 
 
 def load_taxonomy(resources_dir: Path) -> dict[str, Any]:
@@ -103,6 +104,18 @@ class PureJsonLinearClassifier:
         artifact = json.loads(path.read_text(encoding="utf-8"))
         return cls(artifact)
 
+    @classmethod
+    def load_cached(cls, path: Path) -> PureJsonLinearClassifier:
+        """Process-level cache keyed by resolved path + mtime_ns (avoids repeated JSON/SHA overhead)."""
+        resolved = path.resolve()
+        stat_key = (str(resolved), resolved.stat().st_mtime_ns)
+        cached = _MODEL_CACHE.get(stat_key)
+        if cached is not None:
+            return cached
+        model = cls.load(resolved)
+        _MODEL_CACHE[stat_key] = model
+        return model
+
     def vectorize(self, text: str) -> tuple[dict[int, float], list[str]]:
         """Compute L2-normalized TF-IDF sparse vector identical to sklearn TfidfVectorizer."""
         counts: dict[int, int] = {}
@@ -189,6 +202,51 @@ class PureJsonLinearClassifier:
             if prob >= cutoff
         ]
         return hits
+
+
+def brier_score(confidences: list[float], correctness: list[int]) -> float:
+    """Compute Brier score (mean squared error of probabilistic confidence)."""
+    if not confidences or len(confidences) != len(correctness):
+        raise ValueError("confidences and correctness must be non-empty and equal length")
+    return round(
+        sum((c - y) ** 2 for c, y in zip(confidences, correctness, strict=True)) / len(confidences),
+        6,
+    )
+
+
+def reliability_bins(
+    confidences: list[float],
+    correctness: list[int],
+    *,
+    n_bins: int = 10,
+) -> list[dict[str, float | int]]:
+    """Return populated reliability-diagram bins with count, mean confidence, accuracy, and gap."""
+    if not confidences or len(confidences) != len(correctness):
+        return []
+    bins: list[dict[str, float | int]] = []
+    for b in range(n_bins):
+        lo = b / n_bins
+        hi = (b + 1) / n_bins
+        indices = [
+            i
+            for i, c in enumerate(confidences)
+            if (lo <= c <= hi if b == n_bins - 1 else lo <= c < hi)
+        ]
+        if not indices:
+            continue
+        avg_conf = sum(confidences[i] for i in indices) / len(indices)
+        avg_acc = sum(correctness[i] for i in indices) / len(indices)
+        bins.append(
+            {
+                "bin_low": round(lo, 2),
+                "bin_high": round(hi, 2),
+                "count": len(indices),
+                "avg_confidence": round(avg_conf, 4),
+                "avg_accuracy": round(avg_acc, 4),
+                "abs_gap": round(abs(avg_acc - avg_conf), 4),
+            }
+        )
+    return bins
 
 
 def expected_calibration_error(

@@ -1,0 +1,2156 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "atkinsrealis.com"
+    ],
+    "requested_name": "AtkinsRealis",
+    "resolved_identities": [
+      "AtkinsRealis"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "We are committed to it on multiple fronts",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "our purpose to engineer a better future for our planet and its people, we are committed to maximizing our impact through sustainable development efforts",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "both want a successful project to be delivered that helps Defence ensure its people, processes and data keep pace with best practice",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8573,
+    "scored_claim_count": 32
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_0b942ce3a2e87d42",
+        "end_offset": 177,
+        "quote": "atkinsrealis",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_0b942ce3a2e87d42_s0003",
+        "section_sha256": "46bdc00a57f235e7aec3e8d33e9b91c46817a0950f59348eb85533039ddaba0a",
+        "start_offset": 165,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_90ab877670f12489",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:23.551202+00:00",
+      "document_hash": "46bdc00a57f235e7aec3e8d33e9b91c46817a0950f59348eb85533039ddaba0a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "AtkinsRealis",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_4ad02ceb47b73b60",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_0b942ce3a2e87d42_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/energy-moonshot-for-uk-to-become-ai-superpower",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_0b942ce3a2e87d42_s0003"
+      ],
+      "supporting_quote": "atkinsrealis",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_0b942ce3a2e87d42",
+        "end_offset": 35,
+        "quote": "@type: WebSite | name: AtkinsR\u00e9alis",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_0b942ce3a2e87d42_s0001",
+        "section_sha256": "51689f8a6a95690d1d253db95a8680d360c0ecc488269bd9738659f8c7bd5993",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_e45e53ce2081c917",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:23.551202+00:00",
+      "document_hash": "51689f8a6a95690d1d253db95a8680d360c0ecc488269bd9738659f8c7bd5993",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "atkinsrealis.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_54fe414b3ab1a933",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_0b942ce3a2e87d42_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/energy-moonshot-for-uk-to-become-ai-superpower",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_0b942ce3a2e87d42_s0001"
+      ],
+      "supporting_quote": "@type: WebSite | name: AtkinsR\u00e9alis",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_0b942ce3a2e87d42",
+        "end_offset": 255,
+        "quote": "and infrastructure onto the grid stretch out into the 2030s. Revising queue management arrangements for grid connections",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_0b942ce3a2e87d42_s0014",
+        "section_sha256": "99d7bf990669c6b03d33809b14e264baa9f9faa7ab1644284f0202c2d1141e8a",
+        "start_offset": 135,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.524799,
+      "claim_id": "clm_693e77a13c01931e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:23.551202+00:00",
+      "document_hash": "99d7bf990669c6b03d33809b14e264baa9f9faa7ab1644284f0202c2d1141e8a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_7fbd017bf0d26051",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_0b942ce3a2e87d42_s0014"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/energy-moonshot-for-uk-to-become-ai-superpower",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_0b942ce3a2e87d42_s0014"
+      ],
+      "supporting_quote": "and infrastructure onto the grid stretch out into the 2030s. Revising queue management arrangements for grid connections",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_204a5c6e28be30cd",
+        "end_offset": 128,
+        "quote": "cades of false starts on cross-country energy infrastructure, Canadian leaders have woken up and chosen action. PM Carne",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_204a5c6e28be30cd_s0016",
+        "section_sha256": "285431b3c8f093590da492a894d2043a1febcc24d8e4e42110d946fa8d7924f0",
+        "start_offset": 8,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.2102,
+      "claim_id": "clm_114f2ccad92fdb2e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:22.818157+00:00",
+      "document_hash": "285431b3c8f093590da492a894d2043a1febcc24d8e4e42110d946fa8d7924f0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "b2b_saas",
+        "label": "Enterprise Software & Digital Engineering Platforms",
+        "naics_code": "513210"
+      },
+      "predicate": "secondary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_cf1a2fcde90c3cfb",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_204a5c6e28be30cd_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/energy-corridors",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_204a5c6e28be30cd_s0016"
+      ],
+      "supporting_quote": "cades of false starts on cross-country energy infrastructure, Canadian leaders have woken up and chosen action. PM Carne",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_f8c8ab35f33ad8ee",
+        "end_offset": 225,
+        "quote": "buildings and equipment. Ensuring they are used efficiently and being able to make informed decisions to limit risk and ",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_f8c8ab35f33ad8ee_s0025",
+        "section_sha256": "cbdc968467f1bc262f36bbb486f111a2da2a47c7f28c29b755ec1a564a733af9",
+        "start_offset": 105,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.5196,
+      "claim_id": "clm_a01c0850a71a2191",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:18.665732+00:00",
+      "document_hash": "cbdc968467f1bc262f36bbb486f111a2da2a47c7f28c29b755ec1a564a733af9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "infrastructure_environmental_engineering",
+        "label": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)",
+        "parent_industry": "professional_services"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_6fedd9fbd56bf5ce",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_f8c8ab35f33ad8ee_s0025"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/digital",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_f8c8ab35f33ad8ee_s0025"
+      ],
+      "supporting_quote": "buildings and equipment. Ensuring they are used efficiently and being able to make informed decisions to limit risk and ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_2eb40c427d931b32",
+        "end_offset": 309,
+        "quote": "limited to any rights under any applicable data protection statute",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_2eb40c427d931b32_s0042",
+        "section_sha256": "001361542e3c4849f301c2cadef304a258ed11e6793e9e17a849d7f67ebf741c",
+        "start_offset": 243,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_63d9209cbccab369",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:26.561071+00:00",
+      "document_hash": "001361542e3c4849f301c2cadef304a258ed11e6793e9e17a849d7f67ebf741c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-limitation-v1",
+      "object_value": "limited to any rights under any applicable data protection statute",
+      "predicate": "product_limitation",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AtkinsRealis"
+      },
+      "snapshot_id": "snap_1b810622ceb2ae33",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_2eb40c427d931b32_s0042"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-wont-lay-your-foundation",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_2eb40c427d931b32_s0042"
+      ],
+      "supporting_quote": "limited to any rights under any applicable data protection statute",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_2eb40c427d931b32",
+        "end_offset": 427,
+        "quote": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_2eb40c427d931b32_s0041",
+        "section_sha256": "0f5a8805834650ae258dc391ed67db1ad1a674c244a84da35b671b482bbfbfb9",
+        "start_offset": 316,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_0584ff1e139d5f3c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:26.561071+00:00",
+      "document_hash": "0f5a8805834650ae258dc391ed67db1ad1a674c244a84da35b671b482bbfbfb9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-limitation-v1",
+      "object_value": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+      "predicate": "product_limitation",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AtkinsRealis"
+      },
+      "snapshot_id": "snap_896b2232f532b729",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_2eb40c427d931b32_s0041"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-wont-lay-your-foundation",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_2eb40c427d931b32_s0041"
+      ],
+      "supporting_quote": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_363a146114b5afc4",
+        "end_offset": 309,
+        "quote": "limited to any rights under any applicable data protection statute",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_363a146114b5afc4_s0025",
+        "section_sha256": "001361542e3c4849f301c2cadef304a258ed11e6793e9e17a849d7f67ebf741c",
+        "start_offset": 243,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_a69ca51da55744b7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:19.970287+00:00",
+      "document_hash": "001361542e3c4849f301c2cadef304a258ed11e6793e9e17a849d7f67ebf741c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-limitation-v1",
+      "object_value": "limited to any rights under any applicable data protection statute",
+      "predicate": "product_limitation",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AtkinsRealis"
+      },
+      "snapshot_id": "snap_7554009d3073c741",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_363a146114b5afc4_s0025"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/sustainability",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_363a146114b5afc4_s0025"
+      ],
+      "supporting_quote": "limited to any rights under any applicable data protection statute",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_363a146114b5afc4",
+        "end_offset": 427,
+        "quote": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_363a146114b5afc4_s0024",
+        "section_sha256": "0f5a8805834650ae258dc391ed67db1ad1a674c244a84da35b671b482bbfbfb9",
+        "start_offset": 316,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_79a2967e0692353b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:19.970287+00:00",
+      "document_hash": "0f5a8805834650ae258dc391ed67db1ad1a674c244a84da35b671b482bbfbfb9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-limitation-v1",
+      "object_value": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+      "predicate": "product_limitation",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AtkinsRealis"
+      },
+      "snapshot_id": "snap_54bbda0df72a87e2",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_363a146114b5afc4_s0024"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/sustainability",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_363a146114b5afc4_s0024"
+      ],
+      "supporting_quote": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_7d82a8658190fbd1",
+        "end_offset": 309,
+        "quote": "limited to any rights under any applicable data protection statute",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_7d82a8658190fbd1_s0033",
+        "section_sha256": "001361542e3c4849f301c2cadef304a258ed11e6793e9e17a849d7f67ebf741c",
+        "start_offset": 243,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_a008a2804161fa23",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:25.779084+00:00",
+      "document_hash": "001361542e3c4849f301c2cadef304a258ed11e6793e9e17a849d7f67ebf741c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-limitation-v1",
+      "object_value": "limited to any rights under any applicable data protection statute",
+      "predicate": "product_limitation",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AtkinsRealis"
+      },
+      "snapshot_id": "snap_03c2daeccb6a94f4",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_7d82a8658190fbd1_s0033"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/artificial-intelligence-a-strategy-for-success",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_7d82a8658190fbd1_s0033"
+      ],
+      "supporting_quote": "limited to any rights under any applicable data protection statute",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_7d82a8658190fbd1",
+        "end_offset": 427,
+        "quote": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_7d82a8658190fbd1_s0032",
+        "section_sha256": "0f5a8805834650ae258dc391ed67db1ad1a674c244a84da35b671b482bbfbfb9",
+        "start_offset": 316,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_2a2ad913908bcf2a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:25.779084+00:00",
+      "document_hash": "0f5a8805834650ae258dc391ed67db1ad1a674c244a84da35b671b482bbfbfb9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-limitation-v1",
+      "object_value": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+      "predicate": "product_limitation",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AtkinsRealis"
+      },
+      "snapshot_id": "snap_1fc988a18acedeea",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_7d82a8658190fbd1_s0032"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/artificial-intelligence-a-strategy-for-success",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_7d82a8658190fbd1_s0032"
+      ],
+      "supporting_quote": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_9e47f7532b5d9c6b",
+        "end_offset": 309,
+        "quote": "limited to any rights under any applicable data protection statute",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_9e47f7532b5d9c6b_s0021",
+        "section_sha256": "001361542e3c4849f301c2cadef304a258ed11e6793e9e17a849d7f67ebf741c",
+        "start_offset": 243,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_89c6417e06364bc3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:25.041688+00:00",
+      "document_hash": "001361542e3c4849f301c2cadef304a258ed11e6793e9e17a849d7f67ebf741c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-limitation-v1",
+      "object_value": "limited to any rights under any applicable data protection statute",
+      "predicate": "product_limitation",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AtkinsRealis"
+      },
+      "snapshot_id": "snap_67e952a2176aabb2",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_9e47f7532b5d9c6b_s0021"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-the-future-of-floodplain-and-flood-risk-management",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_9e47f7532b5d9c6b_s0021"
+      ],
+      "supporting_quote": "limited to any rights under any applicable data protection statute",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_9e47f7532b5d9c6b",
+        "end_offset": 427,
+        "quote": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_9e47f7532b5d9c6b_s0020",
+        "section_sha256": "0f5a8805834650ae258dc391ed67db1ad1a674c244a84da35b671b482bbfbfb9",
+        "start_offset": 316,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_94b2be2728a27c75",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:25.041688+00:00",
+      "document_hash": "0f5a8805834650ae258dc391ed67db1ad1a674c244a84da35b671b482bbfbfb9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-limitation-v1",
+      "object_value": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+      "predicate": "product_limitation",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AtkinsRealis"
+      },
+      "snapshot_id": "snap_384f625d61f486b2",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_9e47f7532b5d9c6b_s0020"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-the-future-of-floodplain-and-flood-risk-management",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_9e47f7532b5d9c6b_s0020"
+      ],
+      "supporting_quote": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b840f8b7ac712679",
+        "end_offset": 309,
+        "quote": "limited to any rights under any applicable data protection statute",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_b840f8b7ac712679_s0036",
+        "section_sha256": "001361542e3c4849f301c2cadef304a258ed11e6793e9e17a849d7f67ebf741c",
+        "start_offset": 243,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_b7c54ed785596d57",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:24.423384+00:00",
+      "document_hash": "001361542e3c4849f301c2cadef304a258ed11e6793e9e17a849d7f67ebf741c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-limitation-v1",
+      "object_value": "limited to any rights under any applicable data protection statute",
+      "predicate": "product_limitation",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AtkinsRealis"
+      },
+      "snapshot_id": "snap_d6653af6a6bc2543",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_b840f8b7ac712679_s0036"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-in-the-arabian-gulf",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_b840f8b7ac712679_s0036"
+      ],
+      "supporting_quote": "limited to any rights under any applicable data protection statute",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b840f8b7ac712679",
+        "end_offset": 427,
+        "quote": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_b840f8b7ac712679_s0035",
+        "section_sha256": "0f5a8805834650ae258dc391ed67db1ad1a674c244a84da35b671b482bbfbfb9",
+        "start_offset": 316,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_c30e8a5d3ed0f7e1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:24.423384+00:00",
+      "document_hash": "0f5a8805834650ae258dc391ed67db1ad1a674c244a84da35b671b482bbfbfb9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-limitation-v1",
+      "object_value": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+      "predicate": "product_limitation",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "AtkinsRealis"
+      },
+      "snapshot_id": "snap_9bb1ed383d57ece7",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_b840f8b7ac712679_s0035"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-in-the-arabian-gulf",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_b840f8b7ac712679_s0035"
+      ],
+      "supporting_quote": "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b840f8b7ac712679",
+        "end_offset": 58,
+        "quote": "program management",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_b840f8b7ac712679_s0012",
+        "section_sha256": "68d0d51ec73a0e261e175810600e54160fb63f49661b6bc56e8fe8f90b0fff3b",
+        "start_offset": 40,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_2380bddda6d615ca",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:24.423384+00:00",
+      "document_hash": "68d0d51ec73a0e261e175810600e54160fb63f49661b6bc56e8fe8f90b0fff3b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "program management",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "program management"
+      },
+      "snapshot_id": "snap_b048354ce3229955",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_b840f8b7ac712679_s0012"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-in-the-arabian-gulf",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_b840f8b7ac712679_s0012"
+      ],
+      "supporting_quote": "program management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_ba6d5d760b6f1ee5",
+        "end_offset": 12,
+        "quote": "Digital twin",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_ba6d5d760b6f1ee5_s0091",
+        "section_sha256": "341cfbb0c22ee163115b61da9b28d3dcd4fc83a3dfe039b1e2ea15dcdacdf883",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_44f683446e78dce6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:17.531563+00:00",
+      "document_hash": "341cfbb0c22ee163115b61da9b28d3dcd4fc83a3dfe039b1e2ea15dcdacdf883",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Digital twin",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Digital twin"
+      },
+      "snapshot_id": "snap_383b3939f574363d",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_ba6d5d760b6f1ee5_s0091"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_ba6d5d760b6f1ee5_s0091"
+      ],
+      "supporting_quote": "Digital twin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_204a5c6e28be30cd",
+        "end_offset": 124,
+        "quote": "utilities",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_204a5c6e28be30cd_s0014",
+        "section_sha256": "6ad4323b44957b2eed6855d2576caf4e9007f8f0e368d4e343fad73bc2b36a27",
+        "start_offset": 115,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_414ff20a89250103",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:22.818157+00:00",
+      "document_hash": "6ad4323b44957b2eed6855d2576caf4e9007f8f0e368d4e343fad73bc2b36a27",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "energy_utilities",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "energy_utilities"
+      },
+      "snapshot_id": "snap_4c8b61d6501a82c3",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_204a5c6e28be30cd_s0014"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/energy-corridors",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_204a5c6e28be30cd_s0014"
+      ],
+      "supporting_quote": "utilities",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_2eb40c427d931b32",
+        "end_offset": 341,
+        "quote": "regulators",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_2eb40c427d931b32_s0021",
+        "section_sha256": "964bfc3fa8035d4bd52efee723b79a7a1d255186eaf658fcf9e7d9337698e34b",
+        "start_offset": 331,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_6bf336f441d2c5d7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:26.561071+00:00",
+      "document_hash": "964bfc3fa8035d4bd52efee723b79a7a1d255186eaf658fcf9e7d9337698e34b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_7579b69b4ab83c82",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_2eb40c427d931b32_s0021"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-wont-lay-your-foundation",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_2eb40c427d931b32_s0021"
+      ],
+      "supporting_quote": "regulators",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_b4c741b1f54ec55e",
+        "end_offset": 179,
+        "quote": "manufacturer",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_b4c741b1f54ec55e_s0019",
+        "section_sha256": "9658689ce21a1575e43c38cc595a11c90fb32b0a5ef2ce1b29f64c1337e2427f",
+        "start_offset": 167,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_bf9d410ba16e622d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:20.631502+00:00",
+      "document_hash": "9658689ce21a1575e43c38cc595a11c90fb32b0a5ef2ce1b29f64c1337e2427f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_6cf7eaf398ffbcd2",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_b4c741b1f54ec55e_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/digital-defence-delivering-military-advantage-through-agile-procurement",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_b4c741b1f54ec55e_s0019"
+      ],
+      "supporting_quote": "manufacturer",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_b4c741b1f54ec55e",
+        "end_offset": 415,
+        "quote": "enterprises",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_b4c741b1f54ec55e_s0022",
+        "section_sha256": "bda29aec7134e9e7424b1e28c758284932ca56808613235b2e4255659a112f8a",
+        "start_offset": 404,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_5e7144da81f173c1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:20.631502+00:00",
+      "document_hash": "bda29aec7134e9e7424b1e28c758284932ca56808613235b2e4255659a112f8a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_2c4c4eaf449dfe4a",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_b4c741b1f54ec55e_s0022"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/digital-defence-delivering-military-advantage-through-agile-procurement",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_b4c741b1f54ec55e_s0022"
+      ],
+      "supporting_quote": "enterprises",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_0b942ce3a2e87d42",
+        "end_offset": 836,
+        "quote": "Bottlenecks",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_0b942ce3a2e87d42_s0013",
+        "section_sha256": "9d747cce9b29b51ddc07bae98857e73ea20ff06e1690a149afabae117b22a48d",
+        "start_offset": 825,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_061352e55644b078",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:23.551202+00:00",
+      "document_hash": "9d747cce9b29b51ddc07bae98857e73ea20ff06e1690a149afabae117b22a48d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "latency_scalability",
+        "summary": "Bottlenecks"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_4bbdec4c5e25eaf3",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_0b942ce3a2e87d42_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/energy-moonshot-for-uk-to-become-ai-superpower",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_0b942ce3a2e87d42_s0013"
+      ],
+      "supporting_quote": "Bottlenecks",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_7d82a8658190fbd1",
+        "end_offset": 589,
+        "quote": "predictive analytics on exercises in Estonia, and the British Navy defeating missile attacks at sea",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_7d82a8658190fbd1_s0014",
+        "section_sha256": "9d5a69102f6354ac757f68b8e9877e3ef54c7d9bbb955532d034f50f2decd2d9",
+        "start_offset": 490,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_53d8938487dbc198",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:25.779084+00:00",
+      "document_hash": "9d5a69102f6354ac757f68b8e9877e3ef54c7d9bbb955532d034f50f2decd2d9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "predictive analytics on exercises in Estonia, and the British Navy defeating missile attacks at sea",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b47e0261637c42eb",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_7d82a8658190fbd1_s0014"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/artificial-intelligence-a-strategy-for-success",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_7d82a8658190fbd1_s0014"
+      ],
+      "supporting_quote": "predictive analytics on exercises in Estonia, and the British Navy defeating missile attacks at sea",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_9e47f7532b5d9c6b",
+        "end_offset": 177,
+        "quote": "digital twins allow communities to see the potential impact of future severe weather events a",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_9e47f7532b5d9c6b_s0014",
+        "section_sha256": "6a2cebab67faaeb5e515dd652b4b4cf2bcb3259ff2b8872af0cc4ed6dbbba175",
+        "start_offset": 84,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_864d34f69070c9b0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:25.041688+00:00",
+      "document_hash": "6a2cebab67faaeb5e515dd652b4b4cf2bcb3259ff2b8872af0cc4ed6dbbba175",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twins allow communities to see the potential impact of future severe weather events a",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2650e3df3bcff44b",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_9e47f7532b5d9c6b_s0014"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-the-future-of-floodplain-and-flood-risk-management",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_9e47f7532b5d9c6b_s0014"
+      ],
+      "supporting_quote": "digital twins allow communities to see the potential impact of future severe weather events a",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_9e47f7532b5d9c6b",
+        "end_offset": 457,
+        "quote": "Machine Learning (ML) can help",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_9e47f7532b5d9c6b_s0011",
+        "section_sha256": "f474f0ac67f3e6d590e4c6cfc2af98286d5770530d814c75a51651177b015ebc",
+        "start_offset": 427,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_08ba13cdb6cd83a3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:25.041688+00:00",
+      "document_hash": "f474f0ac67f3e6d590e4c6cfc2af98286d5770530d814c75a51651177b015ebc",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Machine Learning (ML) can help",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b48a9210d21d07d7",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_9e47f7532b5d9c6b_s0011"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-the-future-of-floodplain-and-flood-risk-management",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_9e47f7532b5d9c6b_s0011"
+      ],
+      "supporting_quote": "Machine Learning (ML) can help",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_ba6d5d760b6f1ee5",
+        "end_offset": 12,
+        "quote": "Digital twin",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_ba6d5d760b6f1ee5_s0091",
+        "section_sha256": "341cfbb0c22ee163115b61da9b28d3dcd4fc83a3dfe039b1e2ea15dcdacdf883",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_1365f4bf1adba2f1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:17.531563+00:00",
+      "document_hash": "341cfbb0c22ee163115b61da9b28d3dcd4fc83a3dfe039b1e2ea15dcdacdf883",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Digital twin",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_383b3939f574363d",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_ba6d5d760b6f1ee5_s0091"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_ba6d5d760b6f1ee5_s0091"
+      ],
+      "supporting_quote": "Digital twin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_363a146114b5afc4",
+        "end_offset": 136,
+        "quote": "We are committed to it on multiple fronts",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_363a146114b5afc4_s0040",
+        "section_sha256": "33f78081fc4faccd863de8b9a0b15c37a1f9790784cd51011e1c37baec584870",
+        "start_offset": 95,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_3bee9c8d8a978df6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:19.970287+00:00",
+      "document_hash": "33f78081fc4faccd863de8b9a0b15c37a1f9790784cd51011e1c37baec584870",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "We are committed to it on multiple fronts"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_8bbe66ccfcafca1f",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_363a146114b5afc4_s0040"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/sustainability",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_363a146114b5afc4_s0040"
+      ],
+      "supporting_quote": "We are committed to it on multiple fronts",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_363a146114b5afc4",
+        "end_offset": 248,
+        "quote": "our purpose to engineer a better future for our planet and its people, we are committed to maximizing our impact through sustainable development efforts ",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_363a146114b5afc4_s0034",
+        "section_sha256": "c6efa31e766eda992e373da3f168a0020505987a492e487d9351cdc2e1cdffd8",
+        "start_offset": 95,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_93f7b07633c11964",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:19.970287+00:00",
+      "document_hash": "c6efa31e766eda992e373da3f168a0020505987a492e487d9351cdc2e1cdffd8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "our purpose to engineer a better future for our planet and its people, we are committed to maximizing our impact through sustainable development efforts"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_498cf13f6aed0012",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_363a146114b5afc4_s0034"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/sustainability",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_363a146114b5afc4_s0034"
+      ],
+      "supporting_quote": "our purpose to engineer a better future for our planet and its people, we are committed to maximizing our impact through sustainable development efforts ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_b4c741b1f54ec55e",
+        "end_offset": 914,
+        "quote": "goal: both want a successful project to be delivered that helps Defence ensure its people, processes and data keep pace with best practice",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_b4c741b1f54ec55e_s0023",
+        "section_sha256": "131dc12cbef1cc1ae83dfa35f88b44b04d28667dae00cc2789c38d4d7693fea2",
+        "start_offset": 776,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_ef09d9136435a6ad",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:20.631502+00:00",
+      "document_hash": "131dc12cbef1cc1ae83dfa35f88b44b04d28667dae00cc2789c38d4d7693fea2",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "both want a successful project to be delivered that helps Defence ensure its people, processes and data keep pace with best practice"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_43c61b791a81d4b3",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_b4c741b1f54ec55e_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/digital-defence-delivering-military-advantage-through-agile-procurement",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_b4c741b1f54ec55e_s0023"
+      ],
+      "supporting_quote": "goal: both want a successful project to be delivered that helps Defence ensure its people, processes and data keep pace with best practice",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_363a146114b5afc4",
+        "end_offset": 112,
+        "quote": "pdf",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_363a146114b5afc4_s0039",
+        "section_sha256": "ee22cbec7bdd069e12049cc6b111b3042c2c41bc4f9f4b41b0708a9740b6defb",
+        "start_offset": 109,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_3e0e1481a1bdfa89",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:19.970287+00:00",
+      "document_hash": "ee22cbec7bdd069e12049cc6b111b3042c2c41bc4f9f4b41b0708a9740b6defb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-format-v1",
+      "object_value": "pdf",
+      "predicate": "data_format",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_83fa34202437edcb",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_363a146114b5afc4_s0039"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/sustainability",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_363a146114b5afc4_s0039"
+      ],
+      "supporting_quote": "pdf",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_ba6d5d760b6f1ee5",
+        "end_offset": 12,
+        "quote": "Digital twin",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_ba6d5d760b6f1ee5_s0091",
+        "section_sha256": "341cfbb0c22ee163115b61da9b28d3dcd4fc83a3dfe039b1e2ea15dcdacdf883",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_089e6167e86d46f7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:17.531563+00:00",
+      "document_hash": "341cfbb0c22ee163115b61da9b28d3dcd4fc83a3dfe039b1e2ea15dcdacdf883",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "Digital twin",
+      "predicate": "data_source",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_383b3939f574363d",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_ba6d5d760b6f1ee5_s0091"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_ba6d5d760b6f1ee5_s0091"
+      ],
+      "supporting_quote": "Digital twin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_f597601cee775111",
+        "end_offset": 111,
+        "quote": "pdf",
+        "run_id": "u20_16_atkinsrealis_v2",
+        "section_id": "doc_f597601cee775111_s0031",
+        "section_sha256": "2888c197c0cd9808a765da29740970d46b1c62e9a35631b969e3b975a9633cf8",
+        "start_offset": 108,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_41c760995364155e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:19.516402+00:00",
+      "document_hash": "2888c197c0cd9808a765da29740970d46b1c62e9a35631b969e3b975a9633cf8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-format-v1",
+      "object_value": "pdf",
+      "predicate": "public_document_artifact",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5578de4411c18a80",
+      "source_family": "atkinsrealis.com",
+      "source_lineage": [
+        "doc_f597601cee775111_s0031"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/digital-in-nuclear-our-vision-for-2035",
+      "subject_entity": "AtkinsRealis",
+      "supporting_evidence_ids": [
+        "doc_f597601cee775111_s0031"
+      ],
+      "supporting_quote": "pdf",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "documented",
+      "category": "latency_scalability",
+      "status": "supported",
+      "summary": "Bottlenecks"
+    }
+  ],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [
+      "pdf"
+    ],
+    "privacy_restrictions": [],
+    "public_document_artifacts": [
+      "pdf"
+    ],
+    "regulatory_constraints": [],
+    "sources": [
+      "Digital twin"
+    ],
+    "unknown_dimensions": [
+      "data_quality_constraints",
+      "data_volume",
+      "labeling_availability",
+      "privacy_governance"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://www.atkinsrealis.com/~/media/Files/A/atkinsrealis/download-centre/en/brochure/supporting-tolls-clients-brochure.pdf",
+        "https://www.atkinsrealis.com/~/media/Files/A/atkinsrealis/download-centre/en/report/annual-integrated-report-2025.pdf",
+        "https://www.atkinsrealis.com/~/media/Files/A/atkinsrealis/download-centre/en/report/digital-in-nuclear-our-vision-for-2035-report.pdf",
+        "https://www.atkinsrealis.com/~/media/Files/A/atkinsrealis/download-centre/en/report/edp-annual-review-2023.pdf",
+        "https://www.atkinsrealis.com/~/media/Files/A/atkinsrealis/download-centre/en/report/greenhouse-gas-emissions-calculation-methodology.pdf",
+        "https://www.atkinsrealis.com/~/media/Files/A/atkinsrealis/download-centre/en/supporting-document/sustainability-our-focus-areas-en.pdf",
+        "https://www.atkinsrealis.com/~/media/Files/A/atkinsrealis/investor-briefcase/en/2026/e_mda-q326.pdf",
+        "https://www.atkinsrealis.com/~/media/Files/A/atkinsrealis/investor-briefcase/en/2026/q3-2026-conference-call-presentation.pdf",
+        "https://www.atkinsrealis.com/~/media/Files/A/atkinsrealis/investor-briefcase/en/2026/q3-2026-e_finst.pdf"
+      ],
+      "discovered_links_count": 898,
+      "fetched_urls": [
+        "https://www.atkinsrealis.com/",
+        "https://www.atkinsrealis.com/en",
+        "https://www.atkinsrealis.com/en/about",
+        "https://www.atkinsrealis.com/en/investors",
+        "https://www.atkinsrealis.com/en/engineering-better-future/digital",
+        "https://www.atkinsrealis.com/en/sustainability",
+        "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/digital-defence-delivering-military-advantage-through-agile-procurement",
+        "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/digital-in-nuclear-our-vision-for-2035",
+        "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/energy-corridors",
+        "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/energy-moonshot-for-uk-to-become-ai-superpower",
+        "https://www.atkinsrealis.com/en/media",
+        "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-in-the-arabian-gulf",
+        "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-the-future-of-floodplain-and-flood-risk-management",
+        "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/ai-wont-lay-your-foundation",
+        "https://www.atkinsrealis.com/en/engineering-better-future/beyond-engineering/artificial-intelligence-a-strategy-for-success"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 299,
+      "skipped_or_failed_count": 1,
+      "telemetry": {
+        "bytes_downloaded": 6957465,
+        "deadline_reached": false,
+        "dns_cache_hits": 17,
+        "dns_lookups": 2,
+        "elapsed_seconds": 15.125,
+        "failure_counts": {
+          "robots_disallowed": 1
+        },
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://brand.atkinsrealis.com": "http_200_parsed",
+          "https://www.atkinsrealis.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.7273,
+    "independent_source_counts": {
+      "ai_capability": 4,
+      "business_identity": 1,
+      "business_objective": 3,
+      "customer_pain_point": 1,
+      "data_format": 1,
+      "data_source": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "product_limitation": 2,
+      "product_offering": 2,
+      "public_document_artifact": 1,
+      "secondary_industry": 1,
+      "subindustry": 1,
+      "target_customer_segment": 4
+    },
+    "inferred_coverage": 0.0,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 21,
+      "manifest_sha256": "53791fff84a724c00838395cbec5dfa2b4438f75b6aa901547d934c402f26efb",
+      "registered_sections": 716,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 32
+    },
+    "registered_sections": 716
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "documented",
+        "capability": "predictive analytics on exercises in Estonia, and the British Navy defeating missile attacks at sea",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "digital twins allow communities to see the potential impact of future severe weather events a",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "Machine Learning (ML) can help",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "Digital twin",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 7,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.524799,
+    "model_metadata": {
+      "margin": 0.314583,
+      "matched_terms": [
+        "10",
+        "12",
+        "academy",
+        "access",
+        "adaptive",
+        "ads",
+        "advance",
+        "advisory",
+        "agency",
+        "air",
+        "allowing",
+        "analytics",
+        "and",
+        "and compliance",
+        "and environmental"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.210216,
+        "consumer_apps": 0.025162,
+        "ecommerce": 0.012821,
+        "education": 0.025144,
+        "fintech": 0.021887,
+        "healthcare": 0.05611,
+        "logistics": 0.034176,
+        "manufacturing": 0.070163,
+        "marketplace": 0.019524,
+        "professional_services": 0.524799
+      }
+    },
+    "primary": {
+      "code": "professional_services",
+      "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+      "naics_code": "541611"
+    },
+    "secondary": [
+      {
+        "code": "b2b_saas",
+        "label": "Enterprise Software & Digital Engineering Platforms",
+        "naics_code": "513210"
+      }
+    ],
+    "subindustry": {
+      "code": "infrastructure_environmental_engineering",
+      "label": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)",
+      "parent_industry": "professional_services"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Enterprise Software & Digital Engineering Platforms",
+        "entity_id": "ent_19df8b12ca9ed917",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital twin",
+        "entity_id": "ent_29cb8024dcc7d0d1",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "AtkinsRealis",
+        "entity_id": "ent_2c19bcd73326df90",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=We are committed to it on multiple fronts",
+        "entity_id": "ent_2f953a19741fa34e",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "pdf",
+        "entity_id": "ent_37ee2b7be4e749d4",
+        "entity_type": "data_format"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "pdf",
+        "entity_id": "ent_3a8a3c638e6b7623",
+        "entity_type": "document_artifact"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twins allow communities to see the potential impact of future severe weather events a",
+        "entity_id": "ent_3b89e4e4fc6b7aca",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "predictive analytics on exercises in Estonia, and the British Navy defeating missile attacks at sea",
+        "entity_id": "ent_4b27ff49f0c9a7b7",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "program management",
+        "entity_id": "ent_532f153746cfb13a",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=both want a successful project to be delivered that helps Defence ensure its people, processes and data keep pace with best practice",
+        "entity_id": "ent_699049dda08d1ba7",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Machine Learning (ML) can help",
+        "entity_id": "ent_6af085ca39ea0b67",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital twin",
+        "entity_id": "ent_91b8286534adf8c6",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)",
+        "entity_id": "ent_9bdbacaded06bddd",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "latency_scalability",
+        "entity_id": "ent_9e8ef6892b344551",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "energy_utilities",
+        "entity_id": "ent_a917bf9621b59c20",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=our purpose to engineer a better future for our planet and its people, we are committed to maximizing our impact through sustainable development efforts",
+        "entity_id": "ent_ced7b845f7cee8fc",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital twin",
+        "entity_id": "ent_f9c4dab101256e64",
+        "entity_type": "data_source"
+      }
+    ],
+    "entity_count": 21,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 20,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_061352e55644b078"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_7d7c16147a93965b",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_9e8ef6892b344551",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1365f4bf1adba2f1"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_804464a2b6e6c1c1",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_29cb8024dcc7d0d1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_864d34f69070c9b0"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_39eb3da1e127364b",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_3b89e4e4fc6b7aca",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_53d8938487dbc198"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_794cff73e60ba44d",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_4b27ff49f0c9a7b7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_08ba13cdb6cd83a3"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_40bed1c2b4d6567d",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_6af085ca39ea0b67",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2380bddda6d615ca"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_9001a5027852e180",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_532f153746cfb13a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_44f683446e78dce6"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_41087df771cf01f2",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_91b8286534adf8c6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_693e77a13c01931e"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_816a9e33a80cc4df",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_114f2ccad92fdb2e"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_10527231474e65a5",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_19df8b12ca9ed917",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a01c0850a71a2191"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_c6da5402858ff188",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_9bdbacaded06bddd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_41c760995364155e"
+        ],
+        "relation_type": "PUBLISHES_DOCUMENT_FORMAT",
+        "relationship_id": "rel_e20e04c2243fa66a",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_3a8a3c638e6b7623",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3bee9c8d8a978df6"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_cd2e11b0cc0e03a5",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_2f953a19741fa34e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ef09d9136435a6ad"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_8935fa4e0d6204ef",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_699049dda08d1ba7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_93f7b07633c11964"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_518d24cfb26bc106",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_ced7b845f7cee8fc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3e0e1481a1bdfa89"
+        ],
+        "relation_type": "SUPPORTS_DATA_FORMAT",
+        "relationship_id": "rel_617c0ca0f3290a4b",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_37ee2b7be4e749d4",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6bf336f441d2c5d7"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_e09cb977a72c758e",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_414ff20a89250103"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_9be891b6e82a14f0",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_a917bf9621b59c20",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_bf9d410ba16e622d"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_fd67b77c1212aaf4",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5e7144da81f173c1"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_e04822e96051da37",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_089e6167e86d46f7"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_6e6f0cc0f5715c3c",
+        "source_entity_id": "ent_2c19bcd73326df90",
+        "target_entity_id": "ent_f9c4dab101256e64",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "53791fff84a724c00838395cbec5dfa2b4438f75b6aa901547d934c402f26efb",
+  "missing_information": [
+    "business_model",
+    "revenue_model",
+    "pricing_structure"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [
+    "limited to any rights under any applicable data protection statute",
+    "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+    "limited to any rights under any applicable data protection statute",
+    "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+    "limited to any rights under any applicable data protection statute",
+    "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+    "limited to any rights under any applicable data protection statute",
+    "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR",
+    "limited to any rights under any applicable data protection statute",
+    "LIMITED TO LIABILITY FOR LOSS, DAMAGES, EXPENSES AND COSTS ARISING OUT OF OR IN CONNECTION WITH ENTERING AND/OR"
+  ],
+  "products_and_services": [
+    "program management",
+    "Digital twin"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_16_atkinsrealis_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "energy_utilities",
+    "government_regulators",
+    "industrial_manufacturers",
+    "enterprise"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [],
+  "verification_status": "not_independently_verified"
+}

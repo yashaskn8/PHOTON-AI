@@ -1,0 +1,1068 @@
+{
+  "benchmark_classification": "DEVELOPER_REGRESSION_6_LIVE_POST_HARDENING_NOT_INDEPENDENT",
+  "evaluator_version": "atomic-v2",
+  "os_process_memory_after_track": {
+    "current_rss_mb": 61.043,
+    "method": "windows_psapi_GetProcessMemoryInfo",
+    "peak_rss_mb": 75.82
+  },
+  "per_business": [
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": false
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": true,
+        "expected": [
+          "b2b_subscription_saas",
+          "enterprise_licensing",
+          "professional_services_retainer"
+        ],
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "predicted": [
+          "b2b_subscription_saas",
+          "enterprise_licensing",
+          "professional_services_retainer"
+        ],
+        "recall": 1.0,
+        "tp": 3
+      },
+      "business_name": "Lloyd's Register",
+      "claims": {
+        "by_status": {
+          "inferred": 3,
+          "supported": 39
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 42,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.6364,
+        "inferred": 0.0909
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 2258527,
+        "deadline_reached": false,
+        "dns_cache_hits": 33,
+        "dns_lookups": 1,
+        "elapsed_seconds": 4.813,
+        "failure_counts": {},
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://www.lr.org": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      },
+      "id": "reg01_lr",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "Lloyd's Register"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 38,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 37
+      },
+      "official_website": "https://www.lr.org/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.655411,
+        "expected": "professional_services",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 409,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "b2b_saas",
+          "logistics"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "maritime_engineering_assurance",
+        "hit": false,
+        "predicted": "testing_inspection_certification"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 5.65
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": false
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "enterprise_licensing",
+          "professional_services_retainer"
+        ],
+        "f1": 0.8,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.6667,
+        "predicted": [
+          "b2b_subscription_saas",
+          "enterprise_licensing",
+          "professional_services_retainer"
+        ],
+        "recall": 1.0,
+        "tp": 2
+      },
+      "business_name": "DNV",
+      "claims": {
+        "by_status": {
+          "inferred": 1,
+          "supported": 23
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 24,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.7273,
+        "inferred": 0.0
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 2266937,
+        "deadline_reached": false,
+        "dns_cache_hits": 37,
+        "dns_lookups": 2,
+        "elapsed_seconds": 8.562,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://africa.dnv.com": "http_200_parsed",
+          "https://www.dnv.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      },
+      "id": "reg02_dnv",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "DNV"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 23,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 22
+      },
+      "official_website": "https://www.dnv.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.661192,
+        "expected": "professional_services",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 592,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "b2b_saas",
+          "logistics"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "testing_inspection_certification",
+        "hit": true,
+        "predicted": "testing_inspection_certification"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 9.36
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": false
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": true,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "predicted": [
+          "professional_services_retainer"
+        ],
+        "recall": 1.0,
+        "tp": 1
+      },
+      "business_name": "SGS",
+      "claims": {
+        "by_status": {
+          "supported": 10
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 10,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.5455,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 1.0,
+        "evidence_backed": 0.5455,
+        "inferred": 0.0
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 3353195,
+        "deadline_reached": false,
+        "dns_cache_hits": 23,
+        "dns_lookups": 1,
+        "elapsed_seconds": 11.922,
+        "failure_counts": {},
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://www.sgs.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      },
+      "id": "reg03_sgs",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "SGS"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 9,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 8
+      },
+      "official_website": "https://www.sgs.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.632036,
+        "expected": "professional_services",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 241,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "healthcare",
+          "manufacturing"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "testing_inspection_certification",
+        "hit": true,
+        "predicted": "testing_inspection_certification"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 12.33
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": true,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "predicted": [
+          "professional_services_retainer"
+        ],
+        "recall": 1.0,
+        "tp": 1
+      },
+      "business_name": "Bureau Veritas",
+      "claims": {
+        "by_status": {
+          "supported": 37
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 37,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 1.0,
+        "evidence_backed": 0.7273,
+        "inferred": 0.0
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 1631026,
+        "deadline_reached": false,
+        "dns_cache_hits": 17,
+        "dns_lookups": 1,
+        "elapsed_seconds": 1.969,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://group.bureauveritas.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      },
+      "id": "reg04_bv",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "Bureau Veritas"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 36,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 35
+      },
+      "official_website": "https://group.bureauveritas.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.848204,
+        "expected": "professional_services",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 288,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "logistics",
+          "manufacturing"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "testing_inspection_certification",
+        "hit": true,
+        "predicted": "testing_inspection_certification"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 2.62
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": true,
+        "expected": [
+          "b2b_subscription_saas",
+          "enterprise_licensing"
+        ],
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "predicted": [
+          "b2b_subscription_saas",
+          "enterprise_licensing"
+        ],
+        "recall": 1.0,
+        "tp": 2
+      },
+      "business_name": "AVEVA",
+      "claims": {
+        "by_status": {
+          "inferred": 8,
+          "supported": 36
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 44,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.8182,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 1.0,
+        "evidence_backed": 0.7273,
+        "inferred": 0.0909
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 4233484,
+        "deadline_reached": false,
+        "dns_cache_hits": 33,
+        "dns_lookups": 1,
+        "elapsed_seconds": 3.813,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://www.aveva.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      },
+      "id": "reg05_aveva",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "AVEVA"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 43,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 42
+      },
+      "official_website": "https://www.aveva.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.542943,
+        "expected": "b2b_saas",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "b2b_saas"
+      },
+      "reachable": true,
+      "registered_sections": 795,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "manufacturing"
+        ],
+        "f1": 0.0,
+        "fn": 1,
+        "fp": 1,
+        "precision": 0.0,
+        "predicted": [
+          "professional_services"
+        ],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "industrial_engineering_software",
+        "hit": true,
+        "predicted": "industrial_engineering_software"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 4.9
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": false
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": 0.6667,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.5,
+        "predicted": [
+          "enterprise_licensing",
+          "professional_services_retainer"
+        ],
+        "recall": 1.0,
+        "tp": 1
+      },
+      "business_name": "Kuehne+Nagel",
+      "claims": {
+        "by_status": {
+          "inferred": 1,
+          "supported": 33
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 34,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.6364,
+        "inferred": 0.0909
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 6166761,
+        "deadline_reached": false,
+        "dns_cache_hits": 30,
+        "dns_lookups": 6,
+        "elapsed_seconds": 4.922,
+        "failure_counts": {
+          "http_403_denied": 1,
+          "http_404_not_found": 1,
+          "robots_disallowed": 1
+        },
+        "requests_attempted": 19,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://assets.kuehne-nagel.com": "http_403_unavailable_allow",
+          "https://home.kuehne-nagel.com": "http_200_parsed",
+          "https://mykn.kuehne-nagel.com": "http_200_parsed",
+          "https://newsroom.kuehne-nagel.com": "http_200_parsed",
+          "https://www.kuehne-nagel.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      },
+      "id": "reg06_kn",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "Kuehne+Nagel"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 31,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 30
+      },
+      "official_website": "https://home.kuehne-nagel.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.279937,
+        "expected": "logistics",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "logistics"
+      },
+      "reachable": true,
+      "registered_sections": 533,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "professional_services"
+        ],
+        "f1": 0.6667,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.5,
+        "predicted": [
+          "manufacturing",
+          "professional_services"
+        ],
+        "recall": 1.0,
+        "tp": 1
+      },
+      "subindustry": {
+        "expected": "freight_shipping",
+        "hit": true,
+        "predicted": "freight_shipping"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 5.9
+    }
+  ],
+  "provenance": {
+    "commit_sha": "250ddec367071fb71cc484a176bf30ae2944ab39",
+    "config": {
+      "acquisition_timeout_seconds": 28.0,
+      "max_consecutive_origin_failures": 3,
+      "max_followup_requests": 3,
+      "max_pages": 15,
+      "max_request_attempts": 30,
+      "request_timeout_seconds": 8.0,
+      "require_postgres": true
+    },
+    "config_digest": "a0ee2b6f2717af7bea6b3c9c0f9d8fc3c5d7ceab26db703718c9f6a5f951545f",
+    "gt_sha256": "77996bc0fbf290453269bd8c36ce18594ab5857408705803e5fef25575ce8372",
+    "os_platform": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.13"
+  },
+  "summary_all_businesses_end_to_end": {
+    "business_count": 6,
+    "metrics": {
+      "ai_capability": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "business_model_exact_match": 0.6667,
+      "business_model_macro_f1": 0.8857,
+      "business_model_micro": {
+        "f1": 0.9091,
+        "fn": 0,
+        "fp": 2,
+        "precision": 0.8333,
+        "recall": 1.0,
+        "tp": 10
+      },
+      "calibration": {
+        "brier_score": null,
+        "ece": null,
+        "min_required_samples": 10,
+        "raw_brier_small_sample": 0.186561,
+        "raw_ece_small_sample": 0.396713,
+        "reliability_bins": [
+          {
+            "abs_gap": 0.7201,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.2799,
+            "bin_high": 0.3,
+            "bin_low": 0.2,
+            "count": 1
+          },
+          {
+            "abs_gap": 0.4571,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.5429,
+            "bin_high": 0.6,
+            "bin_low": 0.5,
+            "count": 1
+          },
+          {
+            "abs_gap": 0.3505,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.6495,
+            "bin_high": 0.7,
+            "bin_low": 0.6,
+            "count": 3
+          },
+          {
+            "abs_gap": 0.1518,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.8482,
+            "bin_high": 0.9,
+            "bin_low": 0.8,
+            "count": 1
+          }
+        ],
+        "scored_predictions": 6,
+        "statistically_sufficient": false
+      },
+      "contradiction": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "coverage_attempted_mean": 0.7121,
+      "coverage_contradicted_mean": 0.0,
+      "coverage_correct_answerable_mean": 0.9,
+      "coverage_evidence_backed_mean": 0.6667,
+      "coverage_inferred_mean": 0.0454,
+      "evidence_attribution_accuracy_all_statuses": 1.0,
+      "identity_exact_accuracy": 1.0,
+      "kg_integrity_rate": 1.0,
+      "pricing_hallucination_count": 0,
+      "pricing_honesty_accuracy": 1.0,
+      "primary_industry_accuracy": 1.0,
+      "primary_industry_macro_f1": 1.0,
+      "revenue_model_micro": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "f1": 0.1538,
+        "fn": 9,
+        "fp": 2,
+        "precision": 0.3333,
+        "recall": 0.1,
+        "tp": 1
+      },
+      "subindustry_accuracy": 0.8333,
+      "subindustry_macro_f1": 0.7143,
+      "total_claims_all_statuses": 191,
+      "unauthorized_verified_claims": 0,
+      "unknown_handling_accuracy": null,
+      "unsupported_claim_rate_all_statuses": 0.0,
+      "unsupported_claims_all_statuses": 0
+    },
+    "reachability_rate": 1.0,
+    "reachable_count": 6
+  },
+  "summary_conditional_on_reachable": {
+    "business_count": 6,
+    "metrics": {
+      "ai_capability": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "business_model_exact_match": 0.6667,
+      "business_model_macro_f1": 0.8857,
+      "business_model_micro": {
+        "f1": 0.9091,
+        "fn": 0,
+        "fp": 2,
+        "precision": 0.8333,
+        "recall": 1.0,
+        "tp": 10
+      },
+      "calibration": {
+        "brier_score": null,
+        "ece": null,
+        "min_required_samples": 10,
+        "raw_brier_small_sample": 0.186561,
+        "raw_ece_small_sample": 0.396713,
+        "reliability_bins": [
+          {
+            "abs_gap": 0.7201,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.2799,
+            "bin_high": 0.3,
+            "bin_low": 0.2,
+            "count": 1
+          },
+          {
+            "abs_gap": 0.4571,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.5429,
+            "bin_high": 0.6,
+            "bin_low": 0.5,
+            "count": 1
+          },
+          {
+            "abs_gap": 0.3505,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.6495,
+            "bin_high": 0.7,
+            "bin_low": 0.6,
+            "count": 3
+          },
+          {
+            "abs_gap": 0.1518,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.8482,
+            "bin_high": 0.9,
+            "bin_low": 0.8,
+            "count": 1
+          }
+        ],
+        "scored_predictions": 6,
+        "statistically_sufficient": false
+      },
+      "contradiction": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "coverage_attempted_mean": 0.7121,
+      "coverage_contradicted_mean": 0.0,
+      "coverage_correct_answerable_mean": 0.9,
+      "coverage_evidence_backed_mean": 0.6667,
+      "coverage_inferred_mean": 0.0454,
+      "evidence_attribution_accuracy_all_statuses": 1.0,
+      "identity_exact_accuracy": 1.0,
+      "kg_integrity_rate": 1.0,
+      "pricing_hallucination_count": 0,
+      "pricing_honesty_accuracy": 1.0,
+      "primary_industry_accuracy": 1.0,
+      "primary_industry_macro_f1": 1.0,
+      "revenue_model_micro": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "f1": 0.1538,
+        "fn": 9,
+        "fp": 2,
+        "precision": 0.3333,
+        "recall": 0.1,
+        "tp": 1
+      },
+      "subindustry_accuracy": 0.8333,
+      "subindustry_macro_f1": 0.7143,
+      "total_claims_all_statuses": 191,
+      "unauthorized_verified_claims": 0,
+      "unknown_handling_accuracy": null,
+      "unsupported_claim_rate_all_statuses": 0.0,
+      "unsupported_claims_all_statuses": 0
+    },
+    "reachability_rate": 1.0,
+    "reachable_count": 6
+  },
+  "unreachable_businesses": []
+}

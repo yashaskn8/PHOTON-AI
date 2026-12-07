@@ -1,0 +1,2588 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "professional_advisory_and_assurance"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [
+        "Quiktrak",
+        "Microsoft and its Azure platform"
+      ],
+      "subsidiaries_and_acquisitions": [
+        "Secura in January 2021"
+      ]
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "group.bureauveritas.com"
+    ],
+    "requested_name": "Bureau Veritas",
+    "resolved_identities": [
+      "Bureau Veritas"
+    ]
+  },
+  "business_models": [
+    "professional_services_retainer"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "We are committed to ensuring that your assets meet environmental performance standards and end-user requirements from the design, construction and operation",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8745,
+    "scored_claim_count": 37
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_1b42da2d1d8560ff",
+        "end_offset": 116,
+        "quote": "Meta description: A platform allowing to self-book an audit, and automatically match the right contractor available.",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_1b42da2d1d8560ff_s0001",
+        "section_sha256": "de3b6ec2859025712239d53a36e87cafbdb15fc32fceab7a4f479ccfedf4ed2e",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_6faebda93dd68359",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.974492+00:00",
+      "document_hash": "de3b6ec2859025712239d53a36e87cafbdb15fc32fceab7a4f479ccfedf4ed2e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "group.bureauveritas.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_080dcd0e140dcdf1",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_1b42da2d1d8560ff_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/insight/digital-customer-experience",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_1b42da2d1d8560ff_s0001"
+      ],
+      "supporting_quote": "Meta description: A platform allowing to self-book an audit, and automatically match the right contractor available.",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_1b42da2d1d8560ff",
+        "end_offset": 119,
+        "quote": "partnered with Quiktrak,",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_1b42da2d1d8560ff_s0015",
+        "section_sha256": "e33f598dada61a14f6752a4ea73b8b6bc1f537766f730e3fd5fe58b6869ee558",
+        "start_offset": 95,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_0a60fa2d1ddc20a3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.974492+00:00",
+      "document_hash": "e33f598dada61a14f6752a4ea73b8b6bc1f537766f730e3fd5fe58b6869ee558",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-partner-org-v1",
+      "object_value": "Quiktrak",
+      "predicate": "partner_organization",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_3ec8c86f5b5cd352",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_1b42da2d1d8560ff_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/insight/digital-customer-experience",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_1b42da2d1d8560ff_s0015"
+      ],
+      "supporting_quote": "partnered with Quiktrak,",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_214f1d8cc45de241",
+        "end_offset": 32,
+        "quote": "Bureau Veritas",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_214f1d8cc45de241_s0001",
+        "section_sha256": "3e99c59fa2f9bedc551ef047a75fdf23625caf7bf625aa15928816754d8de6eb",
+        "start_offset": 18,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_a56258f15cb346d2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.962487+00:00",
+      "document_hash": "3e99c59fa2f9bedc551ef047a75fdf23625caf7bf625aa15928816754d8de6eb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "Bureau Veritas",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_dce4a7a6d6f89a11",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_214f1d8cc45de241_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-solutions/agri-food",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_214f1d8cc45de241_s0001"
+      ],
+      "supporting_quote": "Bureau Veritas",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_417078e2f8341e21",
+        "end_offset": 119,
+        "quote": "acquisition of Secura in January 2021",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_417078e2f8341e21_s0016",
+        "section_sha256": "bcf35baa5a62c87302dbeb206b11b3d21aa53dced30bb8da8117c21b4855ec9b",
+        "start_offset": 82,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_010a51daa5f1ff2f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.010850+00:00",
+      "document_hash": "bcf35baa5a62c87302dbeb206b11b3d21aa53dced30bb8da8117c21b4855ec9b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-subsidiary-v1",
+      "object_value": "Secura in January 2021",
+      "predicate": "subsidiary_or_acquisition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b587722f31e65925",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_417078e2f8341e21_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-solution/cybersecurity",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_417078e2f8341e21_s0016"
+      ],
+      "supporting_quote": "acquisition of Secura in January 2021",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_a0ebfe7da90256c7",
+        "end_offset": 383,
+        "quote": "in partnership with Microsoft and its Azure platform,",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_a0ebfe7da90256c7_s0005",
+        "section_sha256": "e961ef77084f9ee3f95e20e740bbddf41673c3d45e98da653e29a8b0062d055f",
+        "start_offset": 330,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_e2d6353c2bb9456d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.269815+00:00",
+      "document_hash": "e961ef77084f9ee3f95e20e740bbddf41673c3d45e98da653e29a8b0062d055f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-partner-org-v1",
+      "object_value": "Microsoft and its Azure platform",
+      "predicate": "partner_organization",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c762ed56bb57d357",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_a0ebfe7da90256c7_s0005"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/artificial-intelligence-enhances-laboratory-testing-launch-bureau-veritass-augmented-labs",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_a0ebfe7da90256c7_s0005"
+      ],
+      "supporting_quote": "in partnership with Microsoft and its Azure platform,",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_97e7b586503e172e",
+        "end_offset": 232,
+        "quote": "Testing, Inspection and Certification (TIC). Today, our clients have new types of risk and performance needs. What\u2019s mor",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_97e7b586503e172e_s0001",
+        "section_sha256": "1a1b3f25fce2105bf4e261cd771f731e2afe0c36b6224587d39cc262279f384c",
+        "start_offset": 112,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8397,
+      "claim_id": "clm_086fe3721dc81bc4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.957980+00:00",
+      "document_hash": "1a1b3f25fce2105bf4e261cd771f731e2afe0c36b6224587d39cc262279f384c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "testing_inspection_certification",
+        "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "parent_industry": "professional_services"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9efe23223db9264a",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_97e7b586503e172e_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-digital-world",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_97e7b586503e172e_s0001"
+      ],
+      "supporting_quote": "Testing, Inspection and Certification (TIC). Today, our clients have new types of risk and performance needs. What\u2019s mor",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_c8b8770997ef3c8c",
+        "end_offset": 213,
+        "quote": "and conform to specifications. Our advisory and inspection services enable you to meet regulatory requirements. And our ",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_c8b8770997ef3c8c_s0009",
+        "section_sha256": "8e458f61310b13c54a0a3e88c2e7763dc97bbfd314c90517e85cc1c24dcaa7c2",
+        "start_offset": 93,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.848204,
+      "claim_id": "clm_8ef26237181b4259",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.786570+00:00",
+      "document_hash": "8e458f61310b13c54a0a3e88c2e7763dc97bbfd314c90517e85cc1c24dcaa7c2",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_77c0eb00b853249b",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_c8b8770997ef3c8c_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/industries/consumer-products-retail",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_c8b8770997ef3c8c_s0009"
+      ],
+      "supporting_quote": "and conform to specifications. Our advisory and inspection services enable you to meet regulatory requirements. And our ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_97e7b586503e172e",
+        "end_offset": 149,
+        "quote": "Testing, Inspection and Certification",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_97e7b586503e172e_s0001",
+        "section_sha256": "1a1b3f25fce2105bf4e261cd771f731e2afe0c36b6224587d39cc262279f384c",
+        "start_offset": 112,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_715eb08d1272e839",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.957980+00:00",
+      "document_hash": "1a1b3f25fce2105bf4e261cd771f731e2afe0c36b6224587d39cc262279f384c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "professional_advisory_and_assurance",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9efe23223db9264a",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_97e7b586503e172e_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-digital-world",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_97e7b586503e172e_s0001"
+      ],
+      "supporting_quote": "Testing, Inspection and Certification",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_97e7b586503e172e",
+        "end_offset": 149,
+        "quote": "Testing, Inspection and Certification",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_97e7b586503e172e_s0001",
+        "section_sha256": "1a1b3f25fce2105bf4e261cd771f731e2afe0c36b6224587d39cc262279f384c",
+        "start_offset": 112,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.8,
+      "claim_id": "clm_1edbf7a10f0a0839",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.957980+00:00",
+      "document_hash": "1a1b3f25fce2105bf4e261cd771f731e2afe0c36b6224587d39cc262279f384c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-bm-from-activity-v1",
+      "object_value": "professional_services_retainer",
+      "predicate": "business_model",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9efe23223db9264a",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_97e7b586503e172e_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-digital-world",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_97e7b586503e172e_s0001"
+      ],
+      "supporting_quote": "Testing, Inspection and Certification",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_214f1d8cc45de241",
+        "end_offset": 9,
+        "quote": "Agri-Food",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_214f1d8cc45de241_s0002",
+        "section_sha256": "f8cf3cef712275fc15dbf1d367dabce66c3aaaec766a06de9d5bdd54291a0724",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_3be8584042882940",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.962487+00:00",
+      "document_hash": "f8cf3cef712275fc15dbf1d367dabce66c3aaaec766a06de9d5bdd54291a0724",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Agri-Food",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Agri-Food"
+      },
+      "snapshot_id": "snap_a11c579c7186e614",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_214f1d8cc45de241_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-solutions/agri-food",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_214f1d8cc45de241_s0002"
+      ],
+      "supporting_quote": "Agri-Food",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_417078e2f8341e21",
+        "end_offset": 29,
+        "quote": "Industrial (OT) Cybersecurity",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_417078e2f8341e21_s0018",
+        "section_sha256": "035ff442dfd527fba33defc7a015fce3d74f21cd78a78b719821337961654746",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_da7543a9ccff94a2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.010850+00:00",
+      "document_hash": "035ff442dfd527fba33defc7a015fce3d74f21cd78a78b719821337961654746",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Industrial (OT) Cybersecurity",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Industrial (OT) Cybersecurity"
+      },
+      "snapshot_id": "snap_7b5e87e8374cd075",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_417078e2f8341e21_s0018"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-solution/cybersecurity",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_417078e2f8341e21_s0018"
+      ],
+      "supporting_quote": "Industrial (OT) Cybersecurity",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_417078e2f8341e21",
+        "end_offset": 31,
+        "quote": "Human Behavior in Cybersecurity",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_417078e2f8341e21_s0021",
+        "section_sha256": "55ebc37c55fec09ec7290abda2289a7d46219844185ceca982483a96ab59fe3c",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_704a29e84fd5af40",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.010850+00:00",
+      "document_hash": "55ebc37c55fec09ec7290abda2289a7d46219844185ceca982483a96ab59fe3c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Human Behavior in Cybersecurity",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Human Behavior in Cybersecurity"
+      },
+      "snapshot_id": "snap_b87afba4210023ba",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_417078e2f8341e21_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-solution/cybersecurity",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_417078e2f8341e21_s0021"
+      ],
+      "supporting_quote": "Human Behavior in Cybersecurity",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_417078e2f8341e21",
+        "end_offset": 38,
+        "quote": "Connected Products (IOT) Cybersecurity",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_417078e2f8341e21_s0019",
+        "section_sha256": "1a182aeb11b9e68516b0b57d16b254ff5b2ffc740efb462e65fcf9018dc7af9b",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_5598b89105850412",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.010850+00:00",
+      "document_hash": "1a182aeb11b9e68516b0b57d16b254ff5b2ffc740efb462e65fcf9018dc7af9b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Connected Products (IOT) Cybersecurity",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Connected Products (IOT) Cybersecurity"
+      },
+      "snapshot_id": "snap_513f855fe6b57877",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_417078e2f8341e21_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-solution/cybersecurity",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_417078e2f8341e21_s0019"
+      ],
+      "supporting_quote": "Connected Products (IOT) Cybersecurity",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_417078e2f8341e21",
+        "end_offset": 41,
+        "quote": "Information Technology (IT) Cybersecurity",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_417078e2f8341e21_s0020",
+        "section_sha256": "5766866c1aeff391ab809ff515130cb66b262c34c2eb98db98ea0d3571474937",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_8acd209bc5c6973a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.010850+00:00",
+      "document_hash": "5766866c1aeff391ab809ff515130cb66b262c34c2eb98db98ea0d3571474937",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Information Technology (IT) Cybersecurity",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Information Technology (IT) Cybersecurity"
+      },
+      "snapshot_id": "snap_4eb2af9911aead62",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_417078e2f8341e21_s0020"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-solution/cybersecurity",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_417078e2f8341e21_s0020"
+      ],
+      "supporting_quote": "Information Technology (IT) Cybersecurity",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_417078e2f8341e21",
+        "end_offset": 746,
+        "quote": "help you improve the security level of your IT systems, processes and technology",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_417078e2f8341e21_s0024",
+        "section_sha256": "5dbb7b0fb1b8968f4c557a70786b81e0df7dfaf15846ffb4b25444071d217186",
+        "start_offset": 666,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_cb4cefbc94d26a73",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.010850+00:00",
+      "document_hash": "5dbb7b0fb1b8968f4c557a70786b81e0df7dfaf15846ffb4b25444071d217186",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you improve the security level of your IT systems, processes and technology",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e9e7cff17ac36c82",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_417078e2f8341e21_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-solution/cybersecurity",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_417078e2f8341e21_s0024"
+      ],
+      "supporting_quote": "help you improve the security level of your IT systems, processes and technology",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_6fbc40eb7a1ac209",
+        "end_offset": 361,
+        "quote": "help companies measure and reduce Scope 3 emissions and other impacts across the entire value chain",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_6fbc40eb7a1ac209_s0003",
+        "section_sha256": "764dc6a1020688eb8ed2b81f04b2bb2d2a71450ffbf3ebcf3fe1793406ceb3d5",
+        "start_offset": 262,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_7f0d90ad49ed2bc4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.267817+00:00",
+      "document_hash": "764dc6a1020688eb8ed2b81f04b2bb2d2a71450ffbf3ebcf3fe1793406ceb3d5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help companies measure and reduce Scope 3 emissions and other impacts across the entire value chain",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_259fa29f7ef6430a",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_6fbc40eb7a1ac209_s0003"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/aitrack",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_6fbc40eb7a1ac209_s0003"
+      ],
+      "supporting_quote": "help companies measure and reduce Scope 3 emissions and other impacts across the entire value chain",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_97e7b586503e172e",
+        "end_offset": 10,
+        "quote": "Smartworld",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_97e7b586503e172e_s0004",
+        "section_sha256": "1c5e5f61988c6d3c4437960eaf82ded005c12b75cdffe07e366521a4f6f5cbef",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_822e9f51b1240000",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.957980+00:00",
+      "document_hash": "1c5e5f61988c6d3c4437960eaf82ded005c12b75cdffe07e366521a4f6f5cbef",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Smartworld",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Smartworld"
+      },
+      "snapshot_id": "snap_18e5faf190538b3a",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_97e7b586503e172e_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-digital-world",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_97e7b586503e172e_s0004"
+      ],
+      "supporting_quote": "Smartworld",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_97e7b586503e172e",
+        "end_offset": 14,
+        "quote": "Conformity 4.0",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_97e7b586503e172e_s0007",
+        "section_sha256": "34b98c57ef57675ef9b517b27f8a7f2e1b94253b3f23c53f14d5515909802736",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_62ce7b8a9ca3eb3d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.957980+00:00",
+      "document_hash": "34b98c57ef57675ef9b517b27f8a7f2e1b94253b3f23c53f14d5515909802736",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Conformity 4.0",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Conformity 4.0"
+      },
+      "snapshot_id": "snap_8aa65f96e09ded34",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_97e7b586503e172e_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-digital-world",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_97e7b586503e172e_s0007"
+      ],
+      "supporting_quote": "Conformity 4.0",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_97e7b586503e172e",
+        "end_offset": 14,
+        "quote": "Veristar AIM3D",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_97e7b586503e172e_s0006",
+        "section_sha256": "96f01296890b37826de685ea717e837810e838ba9c65ee35f98443f4be85b7d1",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_07d11555828e41cc",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.957980+00:00",
+      "document_hash": "96f01296890b37826de685ea717e837810e838ba9c65ee35f98443f4be85b7d1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Veristar AIM3D",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Veristar AIM3D"
+      },
+      "snapshot_id": "snap_5e59a95a5bf3f086",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_97e7b586503e172e_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-digital-world",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_97e7b586503e172e_s0006"
+      ],
+      "supporting_quote": "Veristar AIM3D",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_97e7b586503e172e",
+        "end_offset": 27,
+        "quote": "Digital Customer Experience",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_97e7b586503e172e_s0005",
+        "section_sha256": "cc5b54d9fb72203f5e3333f2644a0a6d6710946fdca37298981772280446c7b9",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_3e28393c580be23d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.957980+00:00",
+      "document_hash": "cc5b54d9fb72203f5e3333f2644a0a6d6710946fdca37298981772280446c7b9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Digital Customer Experience",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Digital Customer Experience"
+      },
+      "snapshot_id": "snap_621e20ab7f7620be",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_97e7b586503e172e_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-digital-world",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_97e7b586503e172e_s0005"
+      ],
+      "supporting_quote": "Digital Customer Experience",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_97e7b586503e172e",
+        "end_offset": 28,
+        "quote": "One strategy, two objectives",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_97e7b586503e172e_s0008",
+        "section_sha256": "922b42aa3b8def71430cd09cb95001a3ed23ff89a56d8336ff714c0bdad114d5",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_d31b42c1247f3bdb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.957980+00:00",
+      "document_hash": "922b42aa3b8def71430cd09cb95001a3ed23ff89a56d8336ff714c0bdad114d5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "One strategy, two objectives",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "One strategy, two objectives"
+      },
+      "snapshot_id": "snap_b1cc48f58071acde",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_97e7b586503e172e_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-digital-world",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_97e7b586503e172e_s0008"
+      ],
+      "supporting_quote": "One strategy, two objectives",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_97e7b586503e172e",
+        "end_offset": 28,
+        "quote": "Services for a digital world",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_97e7b586503e172e_s0002",
+        "section_sha256": "1628e3d902745eae1c371cec43b2e654c131e16c6a02a8e09a39bdf6f89a82a9",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_82e2e5ce506d4811",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.957980+00:00",
+      "document_hash": "1628e3d902745eae1c371cec43b2e654c131e16c6a02a8e09a39bdf6f89a82a9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Services for a digital world",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Services for a digital world"
+      },
+      "snapshot_id": "snap_42453bf8bb9eefce",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_97e7b586503e172e_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-digital-world",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_97e7b586503e172e_s0002"
+      ],
+      "supporting_quote": "Services for a digital world",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_97e7b586503e172e",
+        "end_offset": 35,
+        "quote": "Bureau Veritas: improved efficiency",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_97e7b586503e172e_s0015",
+        "section_sha256": "98ff99f9b81a5f49485a8a47200f48acfb53a29ce4d057f60e6a265f190a5c14",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_720005b9c440c362",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.957980+00:00",
+      "document_hash": "98ff99f9b81a5f49485a8a47200f48acfb53a29ce4d057f60e6a265f190a5c14",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Bureau Veritas: improved efficiency",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Bureau Veritas: improved efficiency"
+      },
+      "snapshot_id": "snap_a1eeb9fb65ad32c8",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_97e7b586503e172e_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-digital-world",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_97e7b586503e172e_s0015"
+      ],
+      "supporting_quote": "Bureau Veritas: improved efficiency",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_a0ebfe7da90256c7",
+        "end_offset": 61,
+        "quote": "laboratory testing",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_a0ebfe7da90256c7_s0001",
+        "section_sha256": "f0387ad080e1826b8e2603d6530606d40c0405c33e76a81b1bbccda4303c2fb6",
+        "start_offset": 43,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_e8ec3a31c245b919",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.269815+00:00",
+      "document_hash": "f0387ad080e1826b8e2603d6530606d40c0405c33e76a81b1bbccda4303c2fb6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "laboratory testing",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "laboratory testing"
+      },
+      "snapshot_id": "snap_666fd57305e41847",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_a0ebfe7da90256c7_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/artificial-intelligence-enhances-laboratory-testing-launch-bureau-veritass-augmented-labs",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_a0ebfe7da90256c7_s0001"
+      ],
+      "supporting_quote": "laboratory testing",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_417078e2f8341e21",
+        "end_offset": 424,
+        "quote": "Utilities",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_417078e2f8341e21_s0022",
+        "section_sha256": "0a170447257e77aba0f0e2d1f164763dd9a5691a2d5665a1b2fda00a2aa7d0c1",
+        "start_offset": 415,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_c5d256bb4a54cf90",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.010850+00:00",
+      "document_hash": "0a170447257e77aba0f0e2d1f164763dd9a5691a2d5665a1b2fda00a2aa7d0c1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "energy_utilities",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "energy_utilities"
+      },
+      "snapshot_id": "snap_dee8af4ae6ba5522",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_417078e2f8341e21_s0022"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-solution/cybersecurity",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_417078e2f8341e21_s0022"
+      ],
+      "supporting_quote": "Utilities",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_6fbc40eb7a1ac209",
+        "end_offset": 10,
+        "quote": "Enterprise",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_6fbc40eb7a1ac209_s0025",
+        "section_sha256": "f40a6a915b60383d78f35457650f8ed44196a3d9499e115187f504a6978cf0e7",
+        "start_offset": 0,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_5839debad0fea2ae",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.267817+00:00",
+      "document_hash": "f40a6a915b60383d78f35457650f8ed44196a3d9499e115187f504a6978cf0e7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_ded260f083b1fd8c",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_6fbc40eb7a1ac209_s0025"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/aitrack",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_6fbc40eb7a1ac209_s0025"
+      ],
+      "supporting_quote": "Enterprise",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_6fbc40eb7a1ac209",
+        "end_offset": 51,
+        "quote": "regulators",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_6fbc40eb7a1ac209_s0003",
+        "section_sha256": "764dc6a1020688eb8ed2b81f04b2bb2d2a71450ffbf3ebcf3fe1793406ceb3d5",
+        "start_offset": 41,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_8dde506098d49783",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.267817+00:00",
+      "document_hash": "764dc6a1020688eb8ed2b81f04b2bb2d2a71450ffbf3ebcf3fe1793406ceb3d5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_259fa29f7ef6430a",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_6fbc40eb7a1ac209_s0003"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/aitrack",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_6fbc40eb7a1ac209_s0003"
+      ],
+      "supporting_quote": "regulators",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_a9a6ad036b85c892",
+        "end_offset": 890,
+        "quote": "bank",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_a9a6ad036b85c892_s0005",
+        "section_sha256": "9cb29f9ec521889a11fffa7b921e0579fb65aec88b89c49e53138322d1547c95",
+        "start_offset": 886,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_0be8045f1dc5268c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:19.715753+00:00",
+      "document_hash": "9cb29f9ec521889a11fffa7b921e0579fb65aec88b89c49e53138322d1547c95",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "financial_institutions",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "financial_institutions"
+      },
+      "snapshot_id": "snap_414cf4c8aabcd14d",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_a9a6ad036b85c892_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/about-us/governance",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_a9a6ad036b85c892_s0005"
+      ],
+      "supporting_quote": "bank",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_c8b8770997ef3c8c",
+        "end_offset": 279,
+        "quote": "manufacturer",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_c8b8770997ef3c8c_s0006",
+        "section_sha256": "66f539462f2546d4d6a27c5584f0b34b2c8c2f54570c67d6a7b922040e55fcd4",
+        "start_offset": 267,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_4f209002c90f33b4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.786570+00:00",
+      "document_hash": "66f539462f2546d4d6a27c5584f0b34b2c8c2f54570c67d6a7b922040e55fcd4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_4ca43e74202d0dde",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_c8b8770997ef3c8c_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/industries/consumer-products-retail",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_c8b8770997ef3c8c_s0006"
+      ],
+      "supporting_quote": "manufacturer",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_a0ebfe7da90256c7",
+        "end_offset": 267,
+        "quote": "machine learning is not rule-based, but factors in correlations and permutations, it retains the",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_a0ebfe7da90256c7_s0007",
+        "section_sha256": "03d92fa36b0a8b0d3fb0a6844d0a13c36f80c87beab88382e893827d0ac76ee6",
+        "start_offset": 171,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_3b4ecb4283044060",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.269815+00:00",
+      "document_hash": "03d92fa36b0a8b0d3fb0a6844d0a13c36f80c87beab88382e893827d0ac76ee6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "machine learning is not rule-based, but factors in correlations and permutations, it retains the",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_03d66b4734e99b2e",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_a0ebfe7da90256c7_s0007"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/artificial-intelligence-enhances-laboratory-testing-launch-bureau-veritass-augmented-labs",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_a0ebfe7da90256c7_s0007"
+      ],
+      "supporting_quote": "machine learning is not rule-based, but factors in correlations and permutations, it retains the",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_c26fa01b604ce588",
+        "end_offset": 444,
+        "quote": "We are committed to ensuring that your assets meet environmental performance standards and end-user requirements from the design, construction and operation ",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_c26fa01b604ce588_s0015",
+        "section_sha256": "282a7c6667a5f6ebdd6286cad8a938fa7d7a7bb24728c57c5d68f3afc39a099d",
+        "start_offset": 287,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_7b5f194ee59c1d52",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.783571+00:00",
+      "document_hash": "282a7c6667a5f6ebdd6286cad8a938fa7d7a7bb24728c57c5d68f3afc39a099d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "We are committed to ensuring that your assets meet environmental performance standards and end-user requirements from the design, construction and operation"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b2c5f449bd0cb150",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_c26fa01b604ce588_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/industries/buildings-infrastructure",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_c26fa01b604ce588_s0015"
+      ],
+      "supporting_quote": "We are committed to ensuring that your assets meet environmental performance standards and end-user requirements from the design, construction and operation ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_417078e2f8341e21",
+        "end_offset": 164,
+        "quote": "IACS",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_417078e2f8341e21_s0022",
+        "section_sha256": "0a170447257e77aba0f0e2d1f164763dd9a5691a2d5665a1b2fda00a2aa7d0c1",
+        "start_offset": 160,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_d52876c8f22625be",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.010850+00:00",
+      "document_hash": "0a170447257e77aba0f0e2d1f164763dd9a5691a2d5665a1b2fda00a2aa7d0c1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "IACS",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_dee8af4ae6ba5522",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_417078e2f8341e21_s0022"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-solution/cybersecurity",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_417078e2f8341e21_s0022"
+      ],
+      "supporting_quote": "IACS",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_417078e2f8341e21",
+        "end_offset": 334,
+        "quote": "GDPR",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_417078e2f8341e21_s0024",
+        "section_sha256": "5dbb7b0fb1b8968f4c557a70786b81e0df7dfaf15846ffb4b25444071d217186",
+        "start_offset": 330,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_6511b004a2bd5311",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.010850+00:00",
+      "document_hash": "5dbb7b0fb1b8968f4c557a70786b81e0df7dfaf15846ffb4b25444071d217186",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "GDPR",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e9e7cff17ac36c82",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_417078e2f8341e21_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/services-solution/cybersecurity",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_417078e2f8341e21_s0024"
+      ],
+      "supporting_quote": "GDPR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_6fbc40eb7a1ac209",
+        "end_offset": 190,
+        "quote": "ISO 27001",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_6fbc40eb7a1ac209_s0025",
+        "section_sha256": "f40a6a915b60383d78f35457650f8ed44196a3d9499e115187f504a6978cf0e7",
+        "start_offset": 181,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_c7f4d8ca3b18c804",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.267817+00:00",
+      "document_hash": "f40a6a915b60383d78f35457650f8ed44196a3d9499e115187f504a6978cf0e7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "ISO 27001",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ded260f083b1fd8c",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_6fbc40eb7a1ac209_s0025"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/aitrack",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_6fbc40eb7a1ac209_s0025"
+      ],
+      "supporting_quote": "ISO 27001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_6fbc40eb7a1ac209",
+        "end_offset": 208,
+        "quote": "SOC 2 Type II",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_6fbc40eb7a1ac209_s0025",
+        "section_sha256": "f40a6a915b60383d78f35457650f8ed44196a3d9499e115187f504a6978cf0e7",
+        "start_offset": 195,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_7861a1aa59b0c4a8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.267817+00:00",
+      "document_hash": "f40a6a915b60383d78f35457650f8ed44196a3d9499e115187f504a6978cf0e7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "SOC 2 Type II",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ded260f083b1fd8c",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_6fbc40eb7a1ac209_s0025"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/aitrack",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_6fbc40eb7a1ac209_s0025"
+      ],
+      "supporting_quote": "SOC 2 Type II",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_6fbc40eb7a1ac209",
+        "end_offset": 233,
+        "quote": "CSRD",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_6fbc40eb7a1ac209_s0010",
+        "section_sha256": "191941d32143e947b2b73fea846bf87df35fe7cc23dcfd8d756ea42022ea0dd8",
+        "start_offset": 229,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_949bcf6cddfe3562",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.267817+00:00",
+      "document_hash": "191941d32143e947b2b73fea846bf87df35fe7cc23dcfd8d756ea42022ea0dd8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "CSRD",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e98d1383c0ffdc54",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_6fbc40eb7a1ac209_s0010"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/aitrack",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_6fbc40eb7a1ac209_s0010"
+      ],
+      "supporting_quote": "CSRD",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_a6b9d2a02cb2ddd7",
+        "end_offset": 202,
+        "quote": "ISO 50001",
+        "run_id": "reg04_bv_v2",
+        "section_id": "doc_a6b9d2a02cb2ddd7_s0016",
+        "section_sha256": "3aa4ec7ee083d45cc2b480f30a1976e1c2972479c70070bf1cefb8f171c0a34a",
+        "start_offset": 193,
+        "tenant_id": "live_regression_6_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_6aad8d2ba800122e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:40:20.304881+00:00",
+      "document_hash": "3aa4ec7ee083d45cc2b480f30a1976e1c2972479c70070bf1cefb8f171c0a34a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 50001",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b0a71382a409c19b",
+      "source_family": "group.bureauveritas.com",
+      "source_lineage": [
+        "doc_a6b9d2a02cb2ddd7_s0016"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://group.bureauveritas.com/sustainability/carbon-climate-measuring-mitigating-monetizing-your-sustainability-impact",
+      "subject_entity": "Bureau Veritas",
+      "supporting_evidence_ids": [
+        "doc_a6b9d2a02cb2ddd7_s0016"
+      ],
+      "supporting_quote": "ISO 50001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [
+      "GDPR",
+      "ISO 27001",
+      "SOC 2 Type II"
+    ],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [
+      "IACS",
+      "CSRD",
+      "ISO 50001"
+    ],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_sources",
+      "data_volume",
+      "labeling_availability"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://cdn3-group.bureauveritas.com/sites/g/files/zypfnx196/files/media/document/Composition-of-Board-specialized-Committees.pdf",
+        "https://cdn3-group.bureauveritas.com/sites/g/files/zypfnx196/files/media/document/Reglement_interieur_CA_19_06_2025.pdf",
+        "https://group.bureauveritas.com/sites/g/files/zypfnx196/files/2021-04/Bureau-Veritas_Cybersecurity_brochure_0.pdf",
+        "https://group.bureauveritas.com/sites/g/files/zypfnx196/files/media/document/Accessibility_Statement_Bureau_Veritas_2023_Desktop_WCAG2.1.pdf",
+        "https://group.bureauveritas.com/sites/g/files/zypfnx196/files/media/document/Bureau-Veritas-Integrated-Report-2025.pdf",
+        "https://group.bureauveritas.com/sites/g/files/zypfnx196/files/media/document/Bureau-Veritas_Trust-In-Your-World_Map_PDF_EN.pdf"
+      ],
+      "discovered_links_count": 497,
+      "fetched_urls": [
+        "https://group.bureauveritas.com/",
+        "https://group.bureauveritas.com/about-us/expertise",
+        "https://group.bureauveritas.com/about-us/global-presence",
+        "https://group.bureauveritas.com/about-us/governance",
+        "https://group.bureauveritas.com/insight/digital-customer-experience",
+        "https://group.bureauveritas.com/services-digital-world",
+        "https://group.bureauveritas.com/services-solution/cybersecurity",
+        "https://group.bureauveritas.com/services-solutions/agri-food",
+        "https://group.bureauveritas.com/aitrack",
+        "https://group.bureauveritas.com/artificial-intelligence-enhances-laboratory-testing-launch-bureau-veritass-augmented-labs",
+        "https://group.bureauveritas.com/investors/socially-responsible-investment/sustainability",
+        "https://group.bureauveritas.com/sustainability/carbon-climate-measuring-mitigating-monetizing-your-sustainability-impact",
+        "https://group.bureauveritas.com/industries/buildings-infrastructure",
+        "https://group.bureauveritas.com/industries/consumer-products-retail",
+        "https://group.bureauveritas.com/industries/marine-offshore"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 300,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 1631026,
+        "deadline_reached": false,
+        "dns_cache_hits": 17,
+        "dns_lookups": 1,
+        "elapsed_seconds": 1.969,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://group.bureauveritas.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.7273,
+    "independent_source_counts": {
+      "ai_capability": 1,
+      "business_activity": 1,
+      "business_identity": 1,
+      "business_model": 1,
+      "business_objective": 1,
+      "official_domain": 1,
+      "partner_organization": 2,
+      "primary_industry": 1,
+      "privacy_restriction": 2,
+      "product_offering": 13,
+      "regulatory_constraint": 3,
+      "subindustry": 1,
+      "subsidiary_or_acquisition": 1,
+      "target_customer_segment": 5,
+      "value_proposition": 2
+    },
+    "inferred_coverage": 0.0,
+    "marketing_logo_sections_ignored_as_stats": 1,
+    "provenance_audit": {
+      "independent_source_families": 30,
+      "manifest_sha256": "fd4decb31acbcd99e6e63d38a00b853fe24ac2873fef50a4bf172187f12ad256",
+      "registered_sections": 288,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 37
+    },
+    "registered_sections": 288
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "documented",
+        "capability": "machine learning is not rule-based, but factors in correlations and permutations, it retains the",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 3,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.848204,
+    "model_metadata": {
+      "margin": 0.795743,
+      "matched_terms": [
+        "10",
+        "12",
+        "27001",
+        "500",
+        "access",
+        "accessories",
+        "accounting",
+        "advisory",
+        "aerospace",
+        "allowing",
+        "analytics",
+        "and",
+        "and access",
+        "and asset",
+        "and certification"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.052461,
+        "consumer_apps": 0.00483,
+        "ecommerce": 0.004413,
+        "education": 0.008325,
+        "fintech": 0.004966,
+        "healthcare": 0.018172,
+        "logistics": 0.006549,
+        "manufacturing": 0.044225,
+        "marketplace": 0.007855,
+        "professional_services": 0.848204
+      }
+    },
+    "primary": {
+      "code": "professional_services",
+      "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+      "naics_code": "541611"
+    },
+    "secondary": [],
+    "subindustry": {
+      "code": "testing_inspection_certification",
+      "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+      "parent_industry": "professional_services"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=We are committed to ensuring that your assets meet environmental performance standards and end-user requirements from the design, construction and operation",
+        "entity_id": "ent_09eca86f0ce3d1f5",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "machine learning is not rule-based, but factors in correlations and permutations, it retains the",
+        "entity_id": "ent_0aaa937fd72e6552",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Smartworld",
+        "entity_id": "ent_0ab42110fca61a6d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 50001",
+        "entity_id": "ent_0e1fbd361321308c",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Quiktrak",
+        "entity_id": "ent_14182c2f0d0c9f9e",
+        "entity_type": "partner_organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "GDPR",
+        "entity_id": "ent_1fde51b2b0b45f17",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "IACS",
+        "entity_id": "ent_3297e4725708f096",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Industrial (OT) Cybersecurity",
+        "entity_id": "ent_4d61c1ba68c1af68",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "One strategy, two objectives",
+        "entity_id": "ent_54ef58fe66da7a96",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Services for a digital world",
+        "entity_id": "ent_67a61a4a71587a25",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Connected Products (IOT) Cybersecurity",
+        "entity_id": "ent_6bef357f89ae3e0f",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "CSRD",
+        "entity_id": "ent_6d0e7dfae794b44c",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital Customer Experience",
+        "entity_id": "ent_7723394747eb3691",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help companies measure and reduce Scope 3 emissions and other impacts across the entire value chain",
+        "entity_id": "ent_808563c23387af4b",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Conformity 4.0",
+        "entity_id": "ent_83d68a7f392a576c",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 27001",
+        "entity_id": "ent_860c96a64881f9d2",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Information Technology (IT) Cybersecurity",
+        "entity_id": "ent_8e1e92348828eba1",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Microsoft and its Azure platform",
+        "entity_id": "ent_a453cc679d63fbc7",
+        "entity_type": "partner_organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Human Behavior in Cybersecurity",
+        "entity_id": "ent_a58b58d9a1929081",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "energy_utilities",
+        "entity_id": "ent_a917bf9621b59c20",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "financial_institutions",
+        "entity_id": "ent_a9ee8e45939b1cbc",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [
+          "Cybersecurity. Our S.A."
+        ],
+        "attributes": {},
+        "canonical_name": "Bureau Veritas",
+        "entity_id": "ent_b1e55156024ea9c5",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_advisory_and_assurance",
+        "entity_id": "ent_b7d340d4290a6816",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Veristar AIM3D",
+        "entity_id": "ent_c22838d130a3596d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_services_retainer",
+        "entity_id": "ent_d087001f82c82053",
+        "entity_type": "business_model"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Secura in January 2021",
+        "entity_id": "ent_d827942f6c1951f5",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "entity_id": "ent_df95ab0119f07b5c",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "SOC 2 Type II",
+        "entity_id": "ent_e3354478bedb187c",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "laboratory testing",
+        "entity_id": "ent_ea00200bd98bd3c2",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Agri-Food",
+        "entity_id": "ent_f1c90c09c8003dc8",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Bureau Veritas: improved efficiency",
+        "entity_id": "ent_f3605602e3a5ce6b",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you improve the security level of your IT systems, processes and technology",
+        "entity_id": "ent_f66aae3d8807e51e",
+        "entity_type": "value_proposition"
+      }
+    ],
+    "entity_count": 36,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 35,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7f0d90ad49ed2bc4"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_8fcd391c25378bc4",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_808563c23387af4b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_cb4cefbc94d26a73"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_121464d3f314ed23",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_f66aae3d8807e51e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3b4ecb4283044060"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_71d4d11cf389aaec",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_0aaa937fd72e6552",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_010a51daa5f1ff2f"
+        ],
+        "relation_type": "HAS_SUBSIDIARY",
+        "relationship_id": "rel_88ae6e7ebdb52105",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_d827942f6c1951f5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_822e9f51b1240000"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_09415f7c25b0c708",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_0ab42110fca61a6d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_da7543a9ccff94a2"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_115a5c37a409a519",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_4d61c1ba68c1af68",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d31b42c1247f3bdb"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_def6f61a04726160",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_54ef58fe66da7a96",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_82e2e5ce506d4811"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_f71beaf70fd2aede",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_67a61a4a71587a25",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5598b89105850412"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_ae5d612b496c46b1",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_6bef357f89ae3e0f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3e28393c580be23d"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_a40da88e4ed8e8a8",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_7723394747eb3691",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_62ce7b8a9ca3eb3d"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_26854da6e5057c17",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_83d68a7f392a576c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8acd209bc5c6973a"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_e17317c3c3b64653",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_8e1e92348828eba1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_704a29e84fd5af40"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_c92d1168631f7bdf",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_a58b58d9a1929081",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_07d11555828e41cc"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_94f1be015bc4d562",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_c22838d130a3596d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e8ec3a31c245b919"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_20f6003e3bd676c0",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_ea00200bd98bd3c2",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3be8584042882940"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_8378131e7cb6c82f",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_f1c90c09c8003dc8",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_720005b9c440c362"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_08aefd627be4de35",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_f3605602e3a5ce6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8ef26237181b4259"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_ede8e0dec4b4e603",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_086fe3721dc81bc4"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_07451e0bfc55aace",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_df95ab0119f07b5c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0a60fa2d1ddc20a3"
+        ],
+        "relation_type": "PARTNERS_WITH",
+        "relationship_id": "rel_c8f7d910c66b44cf",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_14182c2f0d0c9f9e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e2d6353c2bb9456d"
+        ],
+        "relation_type": "PARTNERS_WITH",
+        "relationship_id": "rel_24038b67ef61b423",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_a453cc679d63fbc7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_715eb08d1272e839"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_5db7a1010bcab0a0",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_b7d340d4290a6816",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7b5f194ee59c1d52"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_e0c62841f42f899e",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_09eca86f0ce3d1f5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6511b004a2bd5311"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_87331b341a5be191",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_1fde51b2b0b45f17",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c7f4d8ca3b18c804"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_99e8bfe3cfdc1385",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_860c96a64881f9d2",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7861a1aa59b0c4a8"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_468bb3a06a647cb2",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_e3354478bedb187c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6aad8d2ba800122e"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_4e9a8190789112db",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_0e1fbd361321308c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d52876c8f22625be"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_71577468793d8d63",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_3297e4725708f096",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_949bcf6cddfe3562"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_434f08bc187c4335",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_6d0e7dfae794b44c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8dde506098d49783"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_de6b832a23497ab6",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c5d256bb4a54cf90"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_e31d79ee306e8b05",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_a917bf9621b59c20",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0be8045f1dc5268c"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_fffa90370f9856bf",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_a9ee8e45939b1cbc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_4f209002c90f33b4"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_9cfb49bbdbdc18f1",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5839debad0fea2ae"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_75fbde56452e4b5a",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1edbf7a10f0a0839"
+        ],
+        "relation_type": "USES_BUSINESS_MODEL",
+        "relationship_id": "rel_d65e442ebaea14f6",
+        "source_entity_id": "ent_b1e55156024ea9c5",
+        "target_entity_id": "ent_d087001f82c82053",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "fd4decb31acbcd99e6e63d38a00b853fe24ac2873fef50a4bf172187f12ad256",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "customer_pain_points"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "Agri-Food",
+    "Industrial (OT) Cybersecurity",
+    "Human Behavior in Cybersecurity",
+    "Connected Products (IOT) Cybersecurity",
+    "Information Technology (IT) Cybersecurity",
+    "Smartworld",
+    "Conformity 4.0",
+    "Veristar AIM3D",
+    "Digital Customer Experience",
+    "One strategy, two objectives",
+    "Services for a digital world",
+    "Bureau Veritas: improved efficiency",
+    "laboratory testing"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "reg04_bv_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "energy_utilities",
+    "enterprise",
+    "government_regulators",
+    "financial_institutions",
+    "industrial_manufacturers"
+  ],
+  "tenant_id": "live_regression_6_v2",
+  "value_propositions": [
+    "help you improve the security level of your IT systems, processes and technology",
+    "help companies measure and reduce Scope 3 emissions and other impacts across the entire value chain"
+  ],
+  "verification_status": "not_independently_verified"
+}

@@ -1,0 +1,3703 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "professional_advisory_and_assurance"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "benchmarks.ul.com",
+      "ul.com"
+    ],
+    "requested_name": "UL Solutions",
+    "resolved_identities": [
+      "UL Solutions"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8622,
+    "scored_claim_count": 54
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_0ecd7b7dbc922f29",
+        "end_offset": 31,
+        "quote": "UL Solutions",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_0ecd7b7dbc922f29_s0014",
+        "section_sha256": "d2fade63499443af9cbf6d3b929f2920080e580d9bcd4e6d251fbed6a0df23fb",
+        "start_offset": 19,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_b239fa4f460e6ad7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.303226+00:00",
+      "document_hash": "d2fade63499443af9cbf6d3b929f2920080e580d9bcd4e6d251fbed6a0df23fb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "UL Solutions",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_8c0a878b0b4b3b15",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_0ecd7b7dbc922f29_s0014"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/compliance-guidelines-marking-and-labeling-systems",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_0ecd7b7dbc922f29_s0014"
+      ],
+      "supporting_quote": "UL Solutions",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_0ecd7b7dbc922f29",
+        "end_offset": 52,
+        "quote": "@type: SiteNavigationElement | name: Main navigation",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_0ecd7b7dbc922f29_s0001",
+        "section_sha256": "7d0bd639c51613f876f5c1ba2b153573738e8ce8878efd8d2423c15cc8e45bb1",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_d8de7ce25c6b2134",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.303226+00:00",
+      "document_hash": "7d0bd639c51613f876f5c1ba2b153573738e8ce8878efd8d2423c15cc8e45bb1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "ul.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c1cb6626c792096f",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_0ecd7b7dbc922f29_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/compliance-guidelines-marking-and-labeling-systems",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_0ecd7b7dbc922f29_s0001"
+      ],
+      "supporting_quote": "@type: SiteNavigationElement | name: Main navigation",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_36b55fb65e6d6399",
+        "end_offset": 124,
+        "quote": "advisory services provide personalized guidance and support that help you accelerate product development, effectively ma",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_36b55fb65e6d6399_s0012",
+        "section_sha256": "a23e2ec24738e53f98fc5b04eefde38d45ee64ab7385ca53865d7c692f6f771c",
+        "start_offset": 4,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.792532,
+      "claim_id": "clm_83066abcf5efbeb7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.710401+00:00",
+      "document_hash": "a23e2ec24738e53f98fc5b04eefde38d45ee64ab7385ca53865d7c692f6f771c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ecb57193cc53720a",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_36b55fb65e6d6399_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/advisory",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_36b55fb65e6d6399_s0012"
+      ],
+      "supporting_quote": "advisory services provide personalized guidance and support that help you accelerate product development, effectively ma",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_8586a68564425326",
+        "end_offset": 217,
+        "quote": "certification, testing, inspection, assessment, verification and consulting services. In order to protect and prevent an",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_8586a68564425326_s0127",
+        "section_sha256": "4b3bfbc7aaafbed918b66f37ce2e6ea08b6de156350f0b90b4e787269ed3a3fb",
+        "start_offset": 97,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.7846,
+      "claim_id": "clm_6139f6d93e5ed6a0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:18.076409+00:00",
+      "document_hash": "4b3bfbc7aaafbed918b66f37ce2e6ea08b6de156350f0b90b4e787269ed3a3fb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "testing_inspection_certification",
+        "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "parent_industry": "professional_services"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ae66801c34faae35",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_8586a68564425326_s0127"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/industries/automotive-and-mobility",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_8586a68564425326_s0127"
+      ],
+      "supporting_quote": "certification, testing, inspection, assessment, verification and consulting services. In order to protect and prevent an",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_36b55fb65e6d6399",
+        "end_offset": 21,
+        "quote": "advisory services",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_36b55fb65e6d6399_s0012",
+        "section_sha256": "a23e2ec24738e53f98fc5b04eefde38d45ee64ab7385ca53865d7c692f6f771c",
+        "start_offset": 4,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_857dad5ff133ea83",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.710401+00:00",
+      "document_hash": "a23e2ec24738e53f98fc5b04eefde38d45ee64ab7385ca53865d7c692f6f771c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "professional_advisory_and_assurance",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ecb57193cc53720a",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_36b55fb65e6d6399_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/advisory",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_36b55fb65e6d6399_s0012"
+      ],
+      "supporting_quote": "advisory services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_26f0d6241ae70912",
+        "end_offset": 37,
+        "quote": "Testing and Certification",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_26f0d6241ae70912_s0040",
+        "section_sha256": "895e3df53021c9fd2817b6bba1eb47d2860f59dde08744d900f2a7cdf9ee5aaf",
+        "start_offset": 12,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_e0f527f328e6dd5e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:17.371152+00:00",
+      "document_hash": "895e3df53021c9fd2817b6bba1eb47d2860f59dde08744d900f2a7cdf9ee5aaf",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Testing and Certification",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Testing and Certification"
+      },
+      "snapshot_id": "snap_a8fa4062ba3674c8",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_26f0d6241ae70912_s0040"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/certification-itav-equipment-used-healthcare-space",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_26f0d6241ae70912_s0040"
+      ],
+      "supporting_quote": "Testing and Certification",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_33c7bd5ea2ea32d1",
+        "end_offset": 10,
+        "quote": "3DMark BDP",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_33c7bd5ea2ea32d1_s0026",
+        "section_sha256": "4d8d5ef31e762ce3573e7f54011865ab18e06e8a221ae50e91b66837e2b3a5a6",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_86bbb1abc2ff50ba",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:21.336541+00:00",
+      "document_hash": "4d8d5ef31e762ce3573e7f54011865ab18e06e8a221ae50e91b66837e2b3a5a6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "3DMark BDP",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "3DMark BDP"
+      },
+      "snapshot_id": "snap_95f9f4bf0992c348",
+      "source_family": "benchmarks.ul.com",
+      "source_lineage": [
+        "doc_33c7bd5ea2ea32d1_s0026"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://benchmarks.ul.com/services/benchmark-development-program",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_33c7bd5ea2ea32d1_s0026"
+      ],
+      "supporting_quote": "3DMark BDP",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_33c7bd5ea2ea32d1",
+        "end_offset": 11,
+        "quote": "How to join",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_33c7bd5ea2ea32d1_s0022",
+        "section_sha256": "f56144df1d822829340617e2a5209979016ff8a90f2f7cf571ddfc15ea5f129c",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_aea8a3452381db86",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:21.336541+00:00",
+      "document_hash": "f56144df1d822829340617e2a5209979016ff8a90f2f7cf571ddfc15ea5f129c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "How to join",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "How to join"
+      },
+      "snapshot_id": "snap_57140e6ec49b5959",
+      "source_family": "benchmarks.ul.com",
+      "source_lineage": [
+        "doc_33c7bd5ea2ea32d1_s0022"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://benchmarks.ul.com/services/benchmark-development-program",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_33c7bd5ea2ea32d1_s0022"
+      ],
+      "supporting_quote": "How to join",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_33c7bd5ea2ea32d1",
+        "end_offset": 11,
+        "quote": "Procyon BDP",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_33c7bd5ea2ea32d1_s0030",
+        "section_sha256": "bd84889ca6980cd780038626dc6255d55774d8db0dc0c125634d10fc8074273f",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_f83dcca0e6d07e7e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:21.336541+00:00",
+      "document_hash": "bd84889ca6980cd780038626dc6255d55774d8db0dc0c125634d10fc8074273f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Procyon BDP",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Procyon BDP"
+      },
+      "snapshot_id": "snap_7e7e28f1e4caf6a1",
+      "source_family": "benchmarks.ul.com",
+      "source_lineage": [
+        "doc_33c7bd5ea2ea32d1_s0030"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://benchmarks.ul.com/services/benchmark-development-program",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_33c7bd5ea2ea32d1_s0030"
+      ],
+      "supporting_quote": "Procyon BDP",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_33c7bd5ea2ea32d1",
+        "end_offset": 14,
+        "quote": "Procyon AI BDP",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_33c7bd5ea2ea32d1_s0032",
+        "section_sha256": "c5e7192fbc118dca284bde0b95abaa6bdf3a34b0c2686d80195ca42a831d417d",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_3bc1018ebcf1a1f1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:21.336541+00:00",
+      "document_hash": "c5e7192fbc118dca284bde0b95abaa6bdf3a34b0c2686d80195ca42a831d417d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Procyon AI BDP",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Procyon AI BDP"
+      },
+      "snapshot_id": "snap_3484e4aee6d81fb7",
+      "source_family": "benchmarks.ul.com",
+      "source_lineage": [
+        "doc_33c7bd5ea2ea32d1_s0032"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://benchmarks.ul.com/services/benchmark-development-program",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_33c7bd5ea2ea32d1_s0032"
+      ],
+      "supporting_quote": "Procyon AI BDP",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_33c7bd5ea2ea32d1",
+        "end_offset": 15,
+        "quote": "Active programs",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_33c7bd5ea2ea32d1_s0024",
+        "section_sha256": "9d8c8b10220d5f692ea45cd4f439c33c2435b6e9040edbdbeb10d392427b918a",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_f7c1e195c96f6352",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:21.336541+00:00",
+      "document_hash": "9d8c8b10220d5f692ea45cd4f439c33c2435b6e9040edbdbeb10d392427b918a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Active programs",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Active programs"
+      },
+      "snapshot_id": "snap_8943542cf1cd5fb6",
+      "source_family": "benchmarks.ul.com",
+      "source_lineage": [
+        "doc_33c7bd5ea2ea32d1_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://benchmarks.ul.com/services/benchmark-development-program",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_33c7bd5ea2ea32d1_s0024"
+      ],
+      "supporting_quote": "Active programs",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_33c7bd5ea2ea32d1",
+        "end_offset": 17,
+        "quote": "3DMark Mobile BDP",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_33c7bd5ea2ea32d1_s0028",
+        "section_sha256": "5f6aec4aca680621b9b82372d8482b31087d5e444c78742a430d385c3054e12d",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_9035fe5ef5e8060a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:21.336541+00:00",
+      "document_hash": "5f6aec4aca680621b9b82372d8482b31087d5e444c78742a430d385c3054e12d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "3DMark Mobile BDP",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "3DMark Mobile BDP"
+      },
+      "snapshot_id": "snap_351c59b598bdee7e",
+      "source_family": "benchmarks.ul.com",
+      "source_lineage": [
+        "doc_33c7bd5ea2ea32d1_s0028"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://benchmarks.ul.com/services/benchmark-development-program",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_33c7bd5ea2ea32d1_s0028"
+      ],
+      "supporting_quote": "3DMark Mobile BDP",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_33c7bd5ea2ea32d1",
+        "end_offset": 30,
+        "quote": "Benchmark Development Program\u2122",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_33c7bd5ea2ea32d1_s0002",
+        "section_sha256": "73e577411e2f36b1cfc862e3ce9d7ede93cf111e21d8ae88070262513f04a456",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_ec2263c0a637c552",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:21.336541+00:00",
+      "document_hash": "73e577411e2f36b1cfc862e3ce9d7ede93cf111e21d8ae88070262513f04a456",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Benchmark Development Program\u2122",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Benchmark Development Program\u2122"
+      },
+      "snapshot_id": "snap_4ca996db161b8f9d",
+      "source_family": "benchmarks.ul.com",
+      "source_lineage": [
+        "doc_33c7bd5ea2ea32d1_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://benchmarks.ul.com/services/benchmark-development-program",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_33c7bd5ea2ea32d1_s0002"
+      ],
+      "supporting_quote": "Benchmark Development Program\u2122",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_33c7bd5ea2ea32d1",
+        "end_offset": 38,
+        "quote": "BDP membership drives business success",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_33c7bd5ea2ea32d1_s0013",
+        "section_sha256": "712b18eba701762997f7d7baca5817ad9d30aadb2dd2a7471b423eaea9d8a8fb",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_24360ed8bf0de3d0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:21.336541+00:00",
+      "document_hash": "712b18eba701762997f7d7baca5817ad9d30aadb2dd2a7471b423eaea9d8a8fb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "BDP membership drives business success",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "BDP membership drives business success"
+      },
+      "snapshot_id": "snap_167696f8bfee63e2",
+      "source_family": "benchmarks.ul.com",
+      "source_lineage": [
+        "doc_33c7bd5ea2ea32d1_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://benchmarks.ul.com/services/benchmark-development-program",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_33c7bd5ea2ea32d1_s0013"
+      ],
+      "supporting_quote": "BDP membership drives business success",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_33c7bd5ea2ea32d1",
+        "end_offset": 42,
+        "quote": "An unrivalled recipe for benchmark quality",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_33c7bd5ea2ea32d1_s0004",
+        "section_sha256": "2bce0869d753536755d1e6c9a1d307ce2b79bd869a29e1609f52815edbd27b7c",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_db9c64e1896f45e5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:21.336541+00:00",
+      "document_hash": "2bce0869d753536755d1e6c9a1d307ce2b79bd869a29e1609f52815edbd27b7c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "An unrivalled recipe for benchmark quality",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "An unrivalled recipe for benchmark quality"
+      },
+      "snapshot_id": "snap_1e9018edfbead07c",
+      "source_family": "benchmarks.ul.com",
+      "source_lineage": [
+        "doc_33c7bd5ea2ea32d1_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://benchmarks.ul.com/services/benchmark-development-program",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_33c7bd5ea2ea32d1_s0004"
+      ],
+      "supporting_quote": "An unrivalled recipe for benchmark quality",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_36b55fb65e6d6399",
+        "end_offset": 199,
+        "quote": "help you accelerate product development, effectively manage safety, compliance and regulatory risks, enhance security and sustaina",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_36b55fb65e6d6399_s0012",
+        "section_sha256": "a23e2ec24738e53f98fc5b04eefde38d45ee64ab7385ca53865d7c692f6f771c",
+        "start_offset": 69,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_08d411b016c60085",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.710401+00:00",
+      "document_hash": "a23e2ec24738e53f98fc5b04eefde38d45ee64ab7385ca53865d7c692f6f771c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you accelerate product development, effectively manage safety, compliance and regulatory risks, enhance security and sustaina",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ecb57193cc53720a",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_36b55fb65e6d6399_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/advisory",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_36b55fb65e6d6399_s0012"
+      ],
+      "supporting_quote": "help you accelerate product development, effectively manage safety, compliance and regulatory risks, enhance security and sustaina",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_36b55fb65e6d6399",
+        "end_offset": 204,
+        "quote": "help you navigate the evolving PFAS regulatory landscape, mitigate risks, comply with regulations and advance product safety",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_36b55fb65e6d6399_s0054",
+        "section_sha256": "fdca17cb67eec9af97ce6267be54e999ac9200ea24f76a3b497fab1142f42cf3",
+        "start_offset": 80,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_54822d7c25665597",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.710401+00:00",
+      "document_hash": "fdca17cb67eec9af97ce6267be54e999ac9200ea24f76a3b497fab1142f42cf3",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you navigate the evolving PFAS regulatory landscape, mitigate risks, comply with regulations and advance product safety",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_3b355a13e1acda98",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_36b55fb65e6d6399_s0054"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/advisory",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_36b55fb65e6d6399_s0054"
+      ],
+      "supporting_quote": "help you navigate the evolving PFAS regulatory landscape, mitigate risks, comply with regulations and advance product safety",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_36b55fb65e6d6399",
+        "end_offset": 27,
+        "quote": "Get connected with our team",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_36b55fb65e6d6399_s0006",
+        "section_sha256": "1e8dad2e477c65569600b0017365f84341f56d66e573811b1d7c3cae1a81055d",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_a6c358255088895a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.710401+00:00",
+      "document_hash": "1e8dad2e477c65569600b0017365f84341f56d66e573811b1d7c3cae1a81055d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Get connected with our team",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Get connected with our team"
+      },
+      "snapshot_id": "snap_cad57f351202655e",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_36b55fb65e6d6399_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/advisory",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_36b55fb65e6d6399_s0006"
+      ],
+      "supporting_quote": "Get connected with our team",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_36b55fb65e6d6399",
+        "end_offset": 8,
+        "quote": "Advisory",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_36b55fb65e6d6399_s0005",
+        "section_sha256": "c1dd64b75680d92aaa8326e211d648d1ff8196c651b1eafd03792076e2e91068",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_45e59f26ccdf92db",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.710401+00:00",
+      "document_hash": "c1dd64b75680d92aaa8326e211d648d1ff8196c651b1eafd03792076e2e91068",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Advisory",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Advisory"
+      },
+      "snapshot_id": "snap_115fc8a76c304c7b",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_36b55fb65e6d6399_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/advisory",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_36b55fb65e6d6399_s0005"
+      ],
+      "supporting_quote": "Advisory",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_36b55fb65e6d6399",
+        "end_offset": 9,
+        "quote": "Filter by",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_36b55fb65e6d6399_s0013",
+        "section_sha256": "d00f52454412f75aa75c339978114a91584dfc58c73e585e0d5c49b550f5ce80",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_8aaa100557b1b6ba",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.710401+00:00",
+      "document_hash": "d00f52454412f75aa75c339978114a91584dfc58c73e585e0d5c49b550f5ce80",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Filter by",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Filter by"
+      },
+      "snapshot_id": "snap_d4c92273114ff469",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_36b55fb65e6d6399_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/advisory",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_36b55fb65e6d6399_s0013"
+      ],
+      "supporting_quote": "Filter by",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_6e271492cb4b626a",
+        "end_offset": 30,
+        "quote": "Applied Science and Innovation",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_6e271492cb4b626a_s0005",
+        "section_sha256": "20e91f234ba004fd2eb9f8940357d7bec3afb1dddb0c2b57ab450b1aae60b7af",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_8119b0d229aa646e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.906533+00:00",
+      "document_hash": "20e91f234ba004fd2eb9f8940357d7bec3afb1dddb0c2b57ab450b1aae60b7af",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Applied Science and Innovation",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Applied Science and Innovation"
+      },
+      "snapshot_id": "snap_3759427a74871e44",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_6e271492cb4b626a_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/applied-science-and-innovation",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_6e271492cb4b626a_s0005"
+      ],
+      "supporting_quote": "Applied Science and Innovation",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_6e271492cb4b626a",
+        "end_offset": 31,
+        "quote": "Empower breakthrough innovation",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_6e271492cb4b626a_s0007",
+        "section_sha256": "1ce31a8144a8bbe867c5097882e44551fd4be759505bffb16aa4299c5e3392b9",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_cedf3888e647f54e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.906533+00:00",
+      "document_hash": "1ce31a8144a8bbe867c5097882e44551fd4be759505bffb16aa4299c5e3392b9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Empower breakthrough innovation",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Empower breakthrough innovation"
+      },
+      "snapshot_id": "snap_eaf54dcce560d507",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_6e271492cb4b626a_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/applied-science-and-innovation",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_6e271492cb4b626a_s0007"
+      ],
+      "supporting_quote": "Empower breakthrough innovation",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_6e271492cb4b626a",
+        "end_offset": 321,
+        "quote": "help reduce regulatory ambiguity, accelerate pre-compliance and smooth global market access",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_6e271492cb4b626a_s0061",
+        "section_sha256": "6d8937089fadac5dc6b4a7c023811e806360ae532ef0466f42d989a8c3da4384",
+        "start_offset": 230,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_393a1986a905728f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.906533+00:00",
+      "document_hash": "6d8937089fadac5dc6b4a7c023811e806360ae532ef0466f42d989a8c3da4384",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help reduce regulatory ambiguity, accelerate pre-compliance and smooth global market access",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_4384f2791617bb27",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_6e271492cb4b626a_s0061"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/applied-science-and-innovation",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_6e271492cb4b626a_s0061"
+      ],
+      "supporting_quote": "help reduce regulatory ambiguity, accelerate pre-compliance and smooth global market access",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_6e271492cb4b626a",
+        "end_offset": 334,
+        "quote": "help you streamline international launches by navigating complex regulatory environments, reducing duplication and accelerating ap",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_6e271492cb4b626a_s0067",
+        "section_sha256": "37ff11696b91a31a2a81039abdcfae3fdb68d9fff1b2f307bf8cb3ddd88917b8",
+        "start_offset": 204,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_cbcd802e0c9f47d4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.906533+00:00",
+      "document_hash": "37ff11696b91a31a2a81039abdcfae3fdb68d9fff1b2f307bf8cb3ddd88917b8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you streamline international launches by navigating complex regulatory environments, reducing duplication and accelerating ap",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_13dc46d286372b83",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_6e271492cb4b626a_s0067"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/applied-science-and-innovation",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_6e271492cb4b626a_s0067"
+      ],
+      "supporting_quote": "help you streamline international launches by navigating complex regulatory environments, reducing duplication and accelerating ap",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_6e271492cb4b626a",
+        "end_offset": 373,
+        "quote": "help identify and address risks early to reduce downstream compliance issues and speed overall time to market",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_6e271492cb4b626a_s0065",
+        "section_sha256": "4c02a1d0f8c203d11f52f96df97d5049d20789d56ab9278cadbb1a6f9d466ebe",
+        "start_offset": 264,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_b257b912c61ab390",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.906533+00:00",
+      "document_hash": "4c02a1d0f8c203d11f52f96df97d5049d20789d56ab9278cadbb1a6f9d466ebe",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help identify and address risks early to reduce downstream compliance issues and speed overall time to market",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_dcf87acac99eb992",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_6e271492cb4b626a_s0065"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/applied-science-and-innovation",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_6e271492cb4b626a_s0065"
+      ],
+      "supporting_quote": "help identify and address risks early to reduce downstream compliance issues and speed overall time to market",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_6e271492cb4b626a",
+        "end_offset": 39,
+        "quote": "Leverage on-demand innovation expertise",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_6e271492cb4b626a_s0012",
+        "section_sha256": "14cb31013226cadeb69c34bc2430c90c85fe4d1f06f1e348d281fec4d24c35f1",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_d985ed9a72b7c51c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.906533+00:00",
+      "document_hash": "14cb31013226cadeb69c34bc2430c90c85fe4d1f06f1e348d281fec4d24c35f1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Leverage on-demand innovation expertise",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Leverage on-demand innovation expertise"
+      },
+      "snapshot_id": "snap_3cd9e292ba6d196e",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_6e271492cb4b626a_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/applied-science-and-innovation",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_6e271492cb4b626a_s0012"
+      ],
+      "supporting_quote": "Leverage on-demand innovation expertise",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_6e271492cb4b626a",
+        "end_offset": 65,
+        "quote": "help you achieve a shorter overall timeline",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_6e271492cb4b626a_s0065",
+        "section_sha256": "4c02a1d0f8c203d11f52f96df97d5049d20789d56ab9278cadbb1a6f9d466ebe",
+        "start_offset": 22,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_8fbb4d849e123625",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.906533+00:00",
+      "document_hash": "4c02a1d0f8c203d11f52f96df97d5049d20789d56ab9278cadbb1a6f9d466ebe",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you achieve a shorter overall timeline",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_dcf87acac99eb992",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_6e271492cb4b626a_s0065"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/applied-science-and-innovation",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_6e271492cb4b626a_s0065"
+      ],
+      "supporting_quote": "help you achieve a shorter overall timeline",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_cbdcae980d96753f",
+        "end_offset": 98,
+        "quote": "helps companies achieve compliance and sustainability",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_cbdcae980d96753f_s0080",
+        "section_sha256": "1e4a5f7d0f9e58dd8b2f3309dbebf3710476a5db867b8234c51d4b1eb492f756",
+        "start_offset": 45,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_2ed6b65b4b50b884",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:16.371259+00:00",
+      "document_hash": "1e4a5f7d0f9e58dd8b2f3309dbebf3710476a5db867b8234c51d4b1eb492f756",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "helps companies achieve compliance and sustainability",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_51f55197b83fce54",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_cbdcae980d96753f_s0080"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_cbdcae980d96753f_s0080"
+      ],
+      "supporting_quote": "helps companies achieve compliance and sustainability",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_ff7c10e670561728",
+        "end_offset": 137,
+        "quote": "help organizations navigate this landscape",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_ff7c10e670561728_s0007",
+        "section_sha256": "5d50230455573aee125bd9f29a5dd52fc3a3b57b6be58abc7e65a00042452d84",
+        "start_offset": 95,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_444d79586d83ac02",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.939563+00:00",
+      "document_hash": "5d50230455573aee125bd9f29a5dd52fc3a3b57b6be58abc7e65a00042452d84",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help organizations navigate this landscape",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_34f4ffc4287168be",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_ff7c10e670561728_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/ai-safety-certification-and-stewardship-services",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_ff7c10e670561728_s0007"
+      ],
+      "supporting_quote": "help organizations navigate this landscape",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_ff7c10e670561728",
+        "end_offset": 230,
+        "quote": "help organizations reduce compliance risk and set clear expectations for how AI systems perform",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_ff7c10e670561728_s0011",
+        "section_sha256": "66b7ad94556c3a2dcc022a08ecff956cde40204753ebd260be8d7b119602d4b1",
+        "start_offset": 135,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_26d9336096d9e28b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.939563+00:00",
+      "document_hash": "66b7ad94556c3a2dcc022a08ecff956cde40204753ebd260be8d7b119602d4b1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help organizations reduce compliance risk and set clear expectations for how AI systems perform",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_774eaafb0999979a",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_ff7c10e670561728_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/ai-safety-certification-and-stewardship-services",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_ff7c10e670561728_s0011"
+      ],
+      "supporting_quote": "help organizations reduce compliance risk and set clear expectations for how AI systems perform",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_ff7c10e670561728",
+        "end_offset": 321,
+        "quote": "help them improve efficiency, reduce manual work and create new customer experiences",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_ff7c10e670561728_s0008",
+        "section_sha256": "0f513d65031ce1cd20120ac9e5f39d7f211cca44614a3275a2079510f92074d2",
+        "start_offset": 237,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_2053c2aab11b90ed",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.939563+00:00",
+      "document_hash": "0f513d65031ce1cd20120ac9e5f39d7f211cca44614a3275a2079510f92074d2",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help them improve efficiency, reduce manual work and create new customer experiences",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9ca809dca1a6faf8",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_ff7c10e670561728_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/ai-safety-certification-and-stewardship-services",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_ff7c10e670561728_s0008"
+      ],
+      "supporting_quote": "help them improve efficiency, reduce manual work and create new customer experiences",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_0ecd7b7dbc922f29",
+        "end_offset": 217,
+        "quote": "manufacturers",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_0ecd7b7dbc922f29_s0002",
+        "section_sha256": "d518515d1e2b006658d29a8db64ca6250893065a30cdca0b265e7c3847f8fe60",
+        "start_offset": 204,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_f919817a9ee751a4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.303226+00:00",
+      "document_hash": "d518515d1e2b006658d29a8db64ca6250893065a30cdca0b265e7c3847f8fe60",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_e1167b84f5db53dd",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_0ecd7b7dbc922f29_s0002"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/compliance-guidelines-marking-and-labeling-systems",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_0ecd7b7dbc922f29_s0002"
+      ],
+      "supporting_quote": "manufacturers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_26f0d6241ae70912",
+        "end_offset": 450,
+        "quote": "Regulators",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_26f0d6241ae70912_s0010",
+        "section_sha256": "00837203912af875e79410ff34cc12423732ad82608cd67e1fd06d7b8af478c3",
+        "start_offset": 440,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_7422b19f056b85fe",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:17.371152+00:00",
+      "document_hash": "00837203912af875e79410ff34cc12423732ad82608cd67e1fd06d7b8af478c3",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_1ae3c8d7d2ded689",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_26f0d6241ae70912_s0010"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/certification-itav-equipment-used-healthcare-space",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_26f0d6241ae70912_s0010"
+      ],
+      "supporting_quote": "Regulators",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_33c7bd5ea2ea32d1",
+        "end_offset": 45,
+        "quote": "Developer",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_33c7bd5ea2ea32d1_s0025",
+        "section_sha256": "1e7096ade8cbe463910d5377a066e7f6270a4ab164fe708073d4b44ac68a9055",
+        "start_offset": 36,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_b3a56dd3fcbaf212",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:21.336541+00:00",
+      "document_hash": "1e7096ade8cbe463910d5377a066e7f6270a4ab164fe708073d4b44ac68a9055",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "developers_engineering",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "developers_engineering"
+      },
+      "snapshot_id": "snap_452b0214fc74feeb",
+      "source_family": "benchmarks.ul.com",
+      "source_lineage": [
+        "doc_33c7bd5ea2ea32d1_s0025"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://benchmarks.ul.com/services/benchmark-development-program",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_33c7bd5ea2ea32d1_s0025"
+      ],
+      "supporting_quote": "Developer",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_36b55fb65e6d6399",
+        "end_offset": 20,
+        "quote": "Utilities",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_36b55fb65e6d6399_s0019",
+        "section_sha256": "d97b046a976164c0dd903658bc6c557417c10afb84e65a79e6f56ce55943a634",
+        "start_offset": 11,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_fa986fdfaa4be1cd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.710401+00:00",
+      "document_hash": "d97b046a976164c0dd903658bc6c557417c10afb84e65a79e6f56ce55943a634",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "energy_utilities",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "energy_utilities"
+      },
+      "snapshot_id": "snap_1bf68a7fb5578e9e",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_36b55fb65e6d6399_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/advisory",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_36b55fb65e6d6399_s0019"
+      ],
+      "supporting_quote": "Utilities",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_36b55fb65e6d6399",
+        "end_offset": 76,
+        "quote": "Healthcare Providers",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_36b55fb65e6d6399_s0022",
+        "section_sha256": "ce24bc652d74abf8a8f617b0a705188846f80162f3544dcf15bcd2b6efb209a9",
+        "start_offset": 56,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_aa4b3cd87d7b3fbe",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.710401+00:00",
+      "document_hash": "ce24bc652d74abf8a8f617b0a705188846f80162f3544dcf15bcd2b6efb209a9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "healthcare_providers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "healthcare_providers"
+      },
+      "snapshot_id": "snap_94dcacbe599d87d7",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_36b55fb65e6d6399_s0022"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/advisory",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_36b55fb65e6d6399_s0022"
+      ],
+      "supporting_quote": "Healthcare Providers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_4eeb51cb5b58c91a",
+        "end_offset": 702,
+        "quote": "enterprise",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_4eeb51cb5b58c91a_s0013",
+        "section_sha256": "7950c101e87dd4bd15ab49ac068e3c3bc51ee211faa344b8e89349915ac9fe54",
+        "start_offset": 692,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_f2fd3fc786818df7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:16.394369+00:00",
+      "document_hash": "7950c101e87dd4bd15ab49ac068e3c3bc51ee211faa344b8e89349915ac9fe54",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_3152984c93e37d1d",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_4eeb51cb5b58c91a_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/digital-transformation-and-b2b-chemical-marketplaces",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_4eeb51cb5b58c91a_s0013"
+      ],
+      "supporting_quote": "enterprise",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_ccc2ef2f1e3c38b2",
+        "end_offset": 201,
+        "quote": "banks",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_ccc2ef2f1e3c38b2_s0007",
+        "section_sha256": "86e245ae1dab3bf31af8a6052fee732402d7cc5344e5710a06f310a440204762",
+        "start_offset": 196,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_d407930fd99f95b4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:16.388857+00:00",
+      "document_hash": "86e245ae1dab3bf31af8a6052fee732402d7cc5344e5710a06f310a440204762",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "financial_institutions",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "financial_institutions"
+      },
+      "snapshot_id": "snap_63e23847cdcb0fab",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_ccc2ef2f1e3c38b2_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/governance-esg-reporting",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_ccc2ef2f1e3c38b2_s0007"
+      ],
+      "supporting_quote": "banks",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_62128f4b2f102d70",
+        "end_offset": 38,
+        "quote": "Supply Chain Disruptions",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_62128f4b2f102d70_s0104",
+        "section_sha256": "5eaeedf9464cb25b2e121e454c43c43058c3d993ff3acc9dfbfc1d95dd0307f4",
+        "start_offset": 14,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_ed225f087203dd81",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:17.492345+00:00",
+      "document_hash": "5eaeedf9464cb25b2e121e454c43c43058c3d993ff3acc9dfbfc1d95dd0307f4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "supply_chain_disruption",
+        "summary": "Supply Chain Disruptions"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2caf9121eb71c2f5",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_62128f4b2f102d70_s0104"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/industries/appliances",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_62128f4b2f102d70_s0104"
+      ],
+      "supporting_quote": "Supply Chain Disruptions",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_8586a68564425326",
+        "end_offset": 110,
+        "quote": "safety risks",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_8586a68564425326_s0074",
+        "section_sha256": "063800a051e22257481999da3b0f8f0dda7e5792fba1049e9fae17ec5af703f5",
+        "start_offset": 98,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_538c592281b406fa",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:18.076409+00:00",
+      "document_hash": "063800a051e22257481999da3b0f8f0dda7e5792fba1049e9fae17ec5af703f5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "operational_safety_risk",
+        "summary": "safety risks"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5c3b9e6379e2bce9",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_8586a68564425326_s0074"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/industries/automotive-and-mobility",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_8586a68564425326_s0074"
+      ],
+      "supporting_quote": "safety risks",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_ff7c10e670561728",
+        "end_offset": 176,
+        "quote": "compliance risk",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_ff7c10e670561728_s0011",
+        "section_sha256": "66b7ad94556c3a2dcc022a08ecff956cde40204753ebd260be8d7b119602d4b1",
+        "start_offset": 161,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_ca053401d6607f18",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.939563+00:00",
+      "document_hash": "66b7ad94556c3a2dcc022a08ecff956cde40204753ebd260be8d7b119602d4b1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "compliance_risk",
+        "summary": "compliance risk"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_774eaafb0999979a",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_ff7c10e670561728_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/ai-safety-certification-and-stewardship-services",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_ff7c10e670561728_s0011"
+      ],
+      "supporting_quote": "compliance risk",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_7101b604b1995867",
+        "end_offset": 394,
+        "quote": "machine learning (ML) in automated controls and robotics also escalates concerns about data priv",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_7101b604b1995867_s0122",
+        "section_sha256": "7e21b09035160307224c2e878e6f8622383dfc2a25ad29f0f287cf4c979a16e6",
+        "start_offset": 298,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_6ae88a9d506dc53e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:17.479316+00:00",
+      "document_hash": "7e21b09035160307224c2e878e6f8622383dfc2a25ad29f0f287cf4c979a16e6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "machine learning (ML) in automated controls and robotics also escalates concerns about data priv",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_45ee9f78ddde6045",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_7101b604b1995867_s0122"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/industries/building-technologies-and-construction",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_7101b604b1995867_s0122"
+      ],
+      "supporting_quote": "machine learning (ML) in automated controls and robotics also escalates concerns about data priv",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_cbdcae980d96753f",
+        "end_offset": 79,
+        "quote": "digital twins and sustainability, be ready for what\u2019s next",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_cbdcae980d96753f_s0005",
+        "section_sha256": "3d4a17d9375c1d66d3c84e1f7bfd1bc0448409fd75170830dbf673ad3c31f0e4",
+        "start_offset": 21,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_6e2891a78265c6a3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:16.371259+00:00",
+      "document_hash": "3d4a17d9375c1d66d3c84e1f7bfd1bc0448409fd75170830dbf673ad3c31f0e4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twins and sustainability, be ready for what\u2019s next",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_4a3ec4d0fc87aa78",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_cbdcae980d96753f_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_cbdcae980d96753f_s0005"
+      ],
+      "supporting_quote": "digital twins and sustainability, be ready for what\u2019s next",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_ff7c10e670561728",
+        "end_offset": 107,
+        "quote": "evaluating AI",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_ff7c10e670561728_s0059",
+        "section_sha256": "40d2363b73a7b3a9079686aad29e8fd3859d7a4a451b5e68e26ca53506da25dd",
+        "start_offset": 94,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.85,
+      "claim_id": "clm_d5bd4d041889451b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.939563+00:00",
+      "document_hash": "40d2363b73a7b3a9079686aad29e8fd3859d7a4a451b5e68e26ca53506da25dd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-hypothetical-ai-v1",
+      "object_value": {
+        "implemented": false,
+        "statement": "evaluating AI"
+      },
+      "predicate": "ai_research_or_future",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9c4029553c8c78fc",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_ff7c10e670561728_s0059"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/ai-safety-certification-and-stewardship-services",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_ff7c10e670561728_s0059"
+      ],
+      "supporting_quote": "evaluating AI",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_ff7c10e670561728",
+        "end_offset": 191,
+        "quote": "predictive maintenance, process optimization and user personalization increasingly embedded within exi",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_ff7c10e670561728_s0009",
+        "section_sha256": "c8092a25beb19fb626c1fe6b627e1a89b199977e964cbbc52ec6e0347d224de7",
+        "start_offset": 89,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_1f1f55ad8891458b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.939563+00:00",
+      "document_hash": "c8092a25beb19fb626c1fe6b627e1a89b199977e964cbbc52ec6e0347d224de7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "predictive maintenance, process optimization and user personalization increasingly embedded within exi",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5ca96c48e2ac2f93",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_ff7c10e670561728_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/ai-safety-certification-and-stewardship-services",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_ff7c10e670561728_s0009"
+      ],
+      "supporting_quote": "predictive maintenance, process optimization and user personalization increasingly embedded within exi",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_ff7c10e670561728",
+        "end_offset": 42,
+        "quote": "ISO/IEC 42001",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_ff7c10e670561728_s0064",
+        "section_sha256": "219e9fc10dde08971957787828061ec1ea32c7194010aadee35f8906fa1c7c66",
+        "start_offset": 29,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.92,
+      "claim_id": "clm_e032a74eb0cce45a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.939563+00:00",
+      "document_hash": "219e9fc10dde08971957787828061ec1ea32c7194010aadee35f8906fa1c7c66",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-third-party-ai-assurance-v1",
+      "object_value": {
+        "distinction": "third_party_ai_certification_or_assurance_service",
+        "service": "ISO/IEC 42001"
+      },
+      "predicate": "third_party_ai_assurance",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_923285738072b5bf",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_ff7c10e670561728_s0064"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/ai-safety-certification-and-stewardship-services",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_ff7c10e670561728_s0064"
+      ],
+      "supporting_quote": "ISO/IEC 42001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_0ecd7b7dbc922f29",
+        "end_offset": 12,
+        "quote": "PDF",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_0ecd7b7dbc922f29_s0010",
+        "section_sha256": "3925983db860131a446442e709ff99a7cbe779ce10036f88138eeb1132fcd53c",
+        "start_offset": 9,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_76306c368ac5198b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.303226+00:00",
+      "document_hash": "3925983db860131a446442e709ff99a7cbe779ce10036f88138eeb1132fcd53c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-format-v1",
+      "object_value": "PDF",
+      "predicate": "public_document_artifact",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_86a1b95ce251f28e",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_0ecd7b7dbc922f29_s0010"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/compliance-guidelines-marking-and-labeling-systems",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_0ecd7b7dbc922f29_s0010"
+      ],
+      "supporting_quote": "PDF",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_4eeb51cb5b58c91a",
+        "end_offset": 464,
+        "quote": "CRM",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_4eeb51cb5b58c91a_s0013",
+        "section_sha256": "7950c101e87dd4bd15ab49ac068e3c3bc51ee211faa344b8e89349915ac9fe54",
+        "start_offset": 461,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_8cd5218e70258729",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:16.394369+00:00",
+      "document_hash": "7950c101e87dd4bd15ab49ac068e3c3bc51ee211faa344b8e89349915ac9fe54",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "CRM",
+      "predicate": "data_source",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_3152984c93e37d1d",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_4eeb51cb5b58c91a_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/digital-transformation-and-b2b-chemical-marketplaces",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_4eeb51cb5b58c91a_s0013"
+      ],
+      "supporting_quote": "CRM",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_4eeb51cb5b58c91a",
+        "end_offset": 725,
+        "quote": "ERP",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_4eeb51cb5b58c91a_s0013",
+        "section_sha256": "7950c101e87dd4bd15ab49ac068e3c3bc51ee211faa344b8e89349915ac9fe54",
+        "start_offset": 722,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_7cd5e4a1bf2b0491",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:16.394369+00:00",
+      "document_hash": "7950c101e87dd4bd15ab49ac068e3c3bc51ee211faa344b8e89349915ac9fe54",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "ERP",
+      "predicate": "data_source",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_3152984c93e37d1d",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_4eeb51cb5b58c91a_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/digital-transformation-and-b2b-chemical-marketplaces",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_4eeb51cb5b58c91a_s0013"
+      ],
+      "supporting_quote": "ERP",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_5b98b022429f8a0e",
+        "end_offset": 458,
+        "quote": "safety-critical systems",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_5b98b022429f8a0e_s0023",
+        "section_sha256": "a90ff546575a5ca46a1045ea8c550f49867544eeaec83d0263d25cbaaa881e75",
+        "start_offset": 435,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.92,
+      "claim_id": "clm_ac427504fec1a23f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:18.458625+00:00",
+      "document_hash": "a90ff546575a5ca46a1045ea8c550f49867544eeaec83d0263d25cbaaa881e75",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-constraint-v1",
+      "object_value": "safety-critical systems",
+      "predicate": "data_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_7c86b4fc3abc429f",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_5b98b022429f8a0e_s0023"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/quality-management-frameworks-automotive-cybersecurity",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_5b98b022429f8a0e_s0023"
+      ],
+      "supporting_quote": "safety-critical systems",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_5b98b022429f8a0e",
+        "end_offset": 8,
+        "quote": "ISO 9001",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_5b98b022429f8a0e_s0008",
+        "section_sha256": "c6f805cd5a919f3daa3394453dd03d556a6f69abb62db81391b906d97ff5715b",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_00dc3f4c1793c2e8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:18.458625+00:00",
+      "document_hash": "c6f805cd5a919f3daa3394453dd03d556a6f69abb62db81391b906d97ff5715b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 9001",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_92b4ce65dafa72c1",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_5b98b022429f8a0e_s0008"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/quality-management-frameworks-automotive-cybersecurity",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_5b98b022429f8a0e_s0008"
+      ],
+      "supporting_quote": "ISO 9001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_a42203e690a55e69",
+        "end_offset": 349,
+        "quote": "FDA",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_a42203e690a55e69_s0009",
+        "section_sha256": "e72fcf3b59cf5dd668924b5787f55c199a4785a3568d48561a0e79879567c9d1",
+        "start_offset": 346,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_3e105ea897659382",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:18.447055+00:00",
+      "document_hash": "e72fcf3b59cf5dd668924b5787f55c199a4785a3568d48561a0e79879567c9d1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "FDA",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_59396049dbecfede",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_a42203e690a55e69_s0009"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/insights/compliancewire-2023-compliance-learning-benchmarking-study",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_a42203e690a55e69_s0009"
+      ],
+      "supporting_quote": "FDA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_ff7c10e670561728",
+        "end_offset": 40,
+        "quote": "GDPR",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_ff7c10e670561728_s0016",
+        "section_sha256": "4bab6214aab2475b22f751cdad0d2366d36bf3a8ffd231a04ec71fce2748c640",
+        "start_offset": 36,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_c74cec4b6b4e1f3f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.939563+00:00",
+      "document_hash": "4bab6214aab2475b22f751cdad0d2366d36bf3a8ffd231a04ec71fce2748c640",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "GDPR",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_04c0958db64bbfb2",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_ff7c10e670561728_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/ai-safety-certification-and-stewardship-services",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_ff7c10e670561728_s0016"
+      ],
+      "supporting_quote": "GDPR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_ff7c10e670561728",
+        "end_offset": 42,
+        "quote": "ISO/IEC 42001",
+        "run_id": "u20_19_ulsolutions_v2",
+        "section_id": "doc_ff7c10e670561728_s0064",
+        "section_sha256": "219e9fc10dde08971957787828061ec1ea32c7194010aadee35f8906fa1c7c66",
+        "start_offset": 29,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_90ea3352c3b606c6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:20.939563+00:00",
+      "document_hash": "219e9fc10dde08971957787828061ec1ea32c7194010aadee35f8906fa1c7c66",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "ISO/IEC 42001",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_923285738072b5bf",
+      "source_family": "ul.com",
+      "source_lineage": [
+        "doc_ff7c10e670561728_s0064"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.ul.com/services/ai-safety-certification-and-stewardship-services",
+      "subject_entity": "UL Solutions",
+      "supporting_evidence_ids": [
+        "doc_ff7c10e670561728_s0064"
+      ],
+      "supporting_quote": "ISO/IEC 42001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "documented",
+      "category": "supply_chain_disruption",
+      "status": "supported",
+      "summary": "Supply Chain Disruptions"
+    },
+    {
+      "assertion_origin": "documented",
+      "category": "operational_safety_risk",
+      "status": "supported",
+      "summary": "safety risks"
+    },
+    {
+      "assertion_origin": "inferred",
+      "category": "compliance_risk",
+      "status": "inferred",
+      "summary": "compliance risk"
+    }
+  ],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [
+      "safety-critical systems"
+    ],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [
+      "GDPR",
+      "ISO/IEC 42001"
+    ],
+    "public_document_artifacts": [
+      "PDF"
+    ],
+    "regulatory_constraints": [
+      "ISO 9001",
+      "FDA"
+    ],
+    "sources": [
+      "CRM",
+      "ERP"
+    ],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_volume",
+      "labeling_availability"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [],
+      "discovered_links_count": 723,
+      "fetched_urls": [
+        "https://www.ul.com/",
+        "https://www.ul.com/insights/governance-esg-reporting",
+        "https://www.ul.com/insights/digital-transformation-and-b2b-chemical-marketplaces",
+        "https://www.ul.com/insights/certification-itav-equipment-used-healthcare-space",
+        "https://www.ul.com/industries/appliances",
+        "https://www.ul.com/industries/automotive-and-mobility",
+        "https://www.ul.com/industries/building-technologies-and-construction",
+        "https://www.ul.com/insights/compliance-guidelines-marking-and-labeling-systems",
+        "https://www.ul.com/insights/compliancewire-2023-compliance-learning-benchmarking-study",
+        "https://www.ul.com/insights/compliancewire-guide-audit-preparedness-pharmaceutical-companies",
+        "https://www.ul.com/insights/quality-management-frameworks-automotive-cybersecurity",
+        "https://benchmarks.ul.com/services/benchmark-development-program",
+        "https://www.ul.com/services/advisory",
+        "https://www.ul.com/services/ai-safety-certification-and-stewardship-services",
+        "https://www.ul.com/services/applied-science-and-innovation"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 302,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 5944003,
+        "deadline_reached": false,
+        "dns_cache_hits": 21,
+        "dns_lookups": 2,
+        "elapsed_seconds": 7.266,
+        "failure_counts": {},
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://benchmarks.ul.com": "http_200_parsed",
+          "https://www.ul.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.7273,
+    "independent_source_counts": {
+      "ai_capability": 3,
+      "ai_research_or_future": 1,
+      "business_activity": 1,
+      "business_identity": 1,
+      "customer_pain_point": 3,
+      "data_constraint": 1,
+      "data_source": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "privacy_restriction": 2,
+      "product_offering": 16,
+      "public_document_artifact": 1,
+      "regulatory_constraint": 2,
+      "subindustry": 1,
+      "target_customer_segment": 7,
+      "third_party_ai_assurance": 1,
+      "value_proposition": 9
+    },
+    "inferred_coverage": 0.0,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 47,
+      "manifest_sha256": "d29b99d66cd3a0f61cb7c34ac6b59a7efd413c6dce41b6fed4e4f6fd3b932fe5",
+      "registered_sections": 947,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 54
+    },
+    "registered_sections": 947
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [
+      {
+        "implemented": false,
+        "statement": "evaluating AI"
+      }
+    ],
+    "capabilities": [
+      {
+        "assertion_origin": "advertised",
+        "capability": "machine learning (ML) in automated controls and robotics also escalates concerns about data priv",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twins and sustainability, be ready for what\u2019s next",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "predictive maintenance, process optimization and user personalization increasingly embedded within exi",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": [
+      {
+        "distinction": "third_party_ai_certification_or_assurance_service",
+        "service": "ISO/IEC 42001"
+      }
+    ]
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_about",
+      "priority": 40,
+      "reason": "missing evidence for required dimension: business_objectives",
+      "requesting_agent": "A13",
+      "target_agent": "A10",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.792532,
+    "model_metadata": {
+      "margin": 0.729715,
+      "matched_terms": [
+        "10",
+        "500",
+        "9001",
+        "access",
+        "access management",
+        "administration",
+        "advance",
+        "advisory",
+        "aid",
+        "air",
+        "allowing",
+        "analytics",
+        "and",
+        "and access",
+        "and audit"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.062817,
+        "consumer_apps": 0.007218,
+        "ecommerce": 0.007094,
+        "education": 0.014581,
+        "fintech": 0.011293,
+        "healthcare": 0.028296,
+        "logistics": 0.010838,
+        "manufacturing": 0.051984,
+        "marketplace": 0.013348,
+        "professional_services": 0.792532
+      }
+    },
+    "primary": {
+      "code": "professional_services",
+      "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+      "naics_code": "541611"
+    },
+    "secondary": [],
+    "subindustry": {
+      "code": "testing_inspection_certification",
+      "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+      "parent_industry": "professional_services"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "operational_safety_risk",
+        "entity_id": "ent_0aeee808ee406963",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you achieve a shorter overall timeline",
+        "entity_id": "ent_147658a53d23b16c",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Benchmark Development Program\u2122",
+        "entity_id": "ent_15c68a65b3240d6d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "compliance_risk",
+        "entity_id": "ent_1aa7b77d0566e3f6",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "GDPR",
+        "entity_id": "ent_1fde51b2b0b45f17",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "healthcare_providers",
+        "entity_id": "ent_2167e9078e631a70",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "safety-critical systems",
+        "entity_id": "ent_226ea1c2f72eafec",
+        "entity_type": "data_constraint"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Procyon BDP",
+        "entity_id": "ent_24f0ef83af92d16e",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "supply_chain_disruption",
+        "entity_id": "ent_25e425fa00eb6e14",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO/IEC 42001",
+        "entity_id": "ent_36ca3b470b0c3079",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twins and sustainability, be ready for what\u2019s next",
+        "entity_id": "ent_3812d0103da6e057",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help organizations navigate this landscape",
+        "entity_id": "ent_3824c3c79a70b2ce",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "PDF",
+        "entity_id": "ent_3a8a3c638e6b7623",
+        "entity_type": "document_artifact"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "UL Solutions",
+        "entity_id": "ent_3fe7df6364e973cc",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "BDP membership drives business success",
+        "entity_id": "ent_4e1af25b44dd6a27",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Get connected with our team",
+        "entity_id": "ent_4e5770706545c172",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Leverage on-demand innovation expertise",
+        "entity_id": "ent_4ffe292eb4bcf829",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Applied Science and Innovation",
+        "entity_id": "ent_5d150376021c169d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "An unrivalled recipe for benchmark quality",
+        "entity_id": "ent_6ba990b2fd75e684",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "machine learning (ML) in automated controls and robotics also escalates concerns about data priv",
+        "entity_id": "ent_6c520222e37b02fa",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "implemented=False, statement=evaluating AI",
+        "entity_id": "ent_711b7e66ae50a1ce",
+        "entity_type": "ai_research"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ERP",
+        "entity_id": "ent_7e7d0489eda5d31d",
+        "entity_type": "data_source"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help reduce regulatory ambiguity, accelerate pre-compliance and smooth global market access",
+        "entity_id": "ent_83b95e56abd15b6d",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help identify and address risks early to reduce downstream compliance issues and speed overall time to market",
+        "entity_id": "ent_866606153b04303b",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "CRM",
+        "entity_id": "ent_8a57dae40c956a88",
+        "entity_type": "data_source"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "FDA",
+        "entity_id": "ent_8ced39c524217452",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Filter by",
+        "entity_id": "ent_93482d1e96893528",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "helps companies achieve compliance and sustainability",
+        "entity_id": "ent_948f0834bd62304c",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help them improve efficiency, reduce manual work and create new customer experiences",
+        "entity_id": "ent_9636c5b812ca2f1d",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you navigate the evolving PFAS regulatory landscape, mitigate risks, comply with regulations and advance product safety",
+        "entity_id": "ent_a64eaa726f0ba8ce",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "energy_utilities",
+        "entity_id": "ent_a917bf9621b59c20",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "financial_institutions",
+        "entity_id": "ent_a9ee8e45939b1cbc",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "3DMark BDP",
+        "entity_id": "ent_b15555991e497e55",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you streamline international launches by navigating complex regulatory environments, reducing duplication and accelerating ap",
+        "entity_id": "ent_b7c9f2ab7c4d8676",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_advisory_and_assurance",
+        "entity_id": "ent_b7d340d4290a6816",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you accelerate product development, effectively manage safety, compliance and regulatory risks, enhance security and sustaina",
+        "entity_id": "ent_b9bf19f5ca13e029",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "predictive maintenance, process optimization and user personalization increasingly embedded within exi",
+        "entity_id": "ent_ba0bc1d921cde5bf",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "developers_engineering",
+        "entity_id": "ent_bd12ad64cbea7c77",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Advisory",
+        "entity_id": "ent_c27ea41bf571034e",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Testing and Certification",
+        "entity_id": "ent_c2c914c887707cb3",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "3DMark Mobile BDP",
+        "entity_id": "ent_cf043812385b792c",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 9001",
+        "entity_id": "ent_d0a9f371acb17c0b",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "distinction=third_party_ai_certification_or_assurance_service, service=ISO/IEC 42001",
+        "entity_id": "ent_d91806e9ad036f52",
+        "entity_type": "ai_assurance_service"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help organizations reduce compliance risk and set clear expectations for how AI systems perform",
+        "entity_id": "ent_ddfd7695d49e8fe6",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "entity_id": "ent_df95ab0119f07b5c",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Empower breakthrough innovation",
+        "entity_id": "ent_e0abf2955ca583c1",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Active programs",
+        "entity_id": "ent_ea00a0bc767f09e7",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "How to join",
+        "entity_id": "ent_f90527d56ec21804",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Procyon AI BDP",
+        "entity_id": "ent_ff485810027fb65c",
+        "entity_type": "product"
+      }
+    ],
+    "entity_count": 53,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 52,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_538c592281b406fa"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_d9ca7a317a0549e1",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_0aeee808ee406963",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ca053401d6607f18"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_7e2daf6fd2478c1e",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_1aa7b77d0566e3f6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ed225f087203dd81"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_6deadca539775d91",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_25e425fa00eb6e14",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8fbb4d849e123625"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_7b993610820b3341",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_147658a53d23b16c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_444d79586d83ac02"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_bf5725de91fccf89",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_3824c3c79a70b2ce",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_393a1986a905728f"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_68f5606efc4a3955",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_83b95e56abd15b6d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b257b912c61ab390"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_660076626badefbf",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_866606153b04303b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2ed6b65b4b50b884"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_44c852689fa6ec1a",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_948f0834bd62304c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2053c2aab11b90ed"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_323f76341ba755c8",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_9636c5b812ca2f1d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_54822d7c25665597"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_57d35ee594217329",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_a64eaa726f0ba8ce",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_cbcd802e0c9f47d4"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_1a39dc887f86af63",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_b7c9f2ab7c4d8676",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_08d411b016c60085"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_292d8471363d520e",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_b9bf19f5ca13e029",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_26d9336096d9e28b"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_135ad1aca8fc0c63",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_ddfd7695d49e8fe6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d5bd4d041889451b"
+        ],
+        "relation_type": "EXPLORES_FUTURE_AI",
+        "relationship_id": "rel_50333834563e24f3",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_711b7e66ae50a1ce",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6e2891a78265c6a3"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_f5cf2e8d8edf62c5",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_3812d0103da6e057",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6ae88a9d506dc53e"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_baad6e6fbcb3dfb1",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_6c520222e37b02fa",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1f1f55ad8891458b"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_dd61bce07f17649c",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_ba0bc1d921cde5bf",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ac427504fec1a23f"
+        ],
+        "relation_type": "HAS_DATA_CONSTRAINT",
+        "relationship_id": "rel_f2561873166ce544",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_226ea1c2f72eafec",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e032a74eb0cce45a"
+        ],
+        "relation_type": "OFFERS_AI_ASSURANCE_SERVICE",
+        "relationship_id": "rel_463332ac03ca05de",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_d91806e9ad036f52",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ec2263c0a637c552"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_03f9e9526766cbfc",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_15c68a65b3240d6d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f83dcca0e6d07e7e"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_708c5cde639b83cd",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_24f0ef83af92d16e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_24360ed8bf0de3d0"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_c5cb9e9650984d38",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_4e1af25b44dd6a27",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a6c358255088895a"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_558e62088c7cee29",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_4e5770706545c172",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d985ed9a72b7c51c"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_173ef261451b6bdc",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_4ffe292eb4bcf829",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8119b0d229aa646e"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_bcd126c562c9303b",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_5d150376021c169d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_db9c64e1896f45e5"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_7629483235481c68",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_6ba990b2fd75e684",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8aaa100557b1b6ba"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_7fe5f7692a8c2e1e",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_93482d1e96893528",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_86bbb1abc2ff50ba"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_9e2554576c95a0e7",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_b15555991e497e55",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_45e59f26ccdf92db"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_6d567162ee987c59",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_c27ea41bf571034e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e0f527f328e6dd5e"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_5a8c3f256bd6d52a",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_c2c914c887707cb3",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9035fe5ef5e8060a"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_cd345b59c3024bbc",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_cf043812385b792c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_cedf3888e647f54e"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_a5c058e7a79e6f73",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_e0abf2955ca583c1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f7c1e195c96f6352"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_b6020fcaba1a3bdd",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_ea00a0bc767f09e7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_aea8a3452381db86"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_e669a72185154ff1",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_f90527d56ec21804",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3bc1018ebcf1a1f1"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_5976970a6f30f400",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_ff485810027fb65c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_83066abcf5efbeb7"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_0eeaeace5c57d4ac",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6139f6d93e5ed6a0"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_ba11c55d6b2d38ac",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_df95ab0119f07b5c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_857dad5ff133ea83"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_4668d572a12154d4",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_b7d340d4290a6816",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_76306c368ac5198b"
+        ],
+        "relation_type": "PUBLISHES_DOCUMENT_FORMAT",
+        "relationship_id": "rel_0711b3b26e606d57",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_3a8a3c638e6b7623",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c74cec4b6b4e1f3f"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_e617a8a9c91850cb",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_1fde51b2b0b45f17",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_90ea3352c3b606c6"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_2f9c54848de28b64",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_36ca3b470b0c3079",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3e105ea897659382"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_7c5a6b60308b54d0",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_8ced39c524217452",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_00dc3f4c1793c2e8"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_3eea7bbd6b4c8cee",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_d0a9f371acb17c0b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_aa4b3cd87d7b3fbe"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_3972ddd4fe863605",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_2167e9078e631a70",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7422b19f056b85fe"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_796b03b04d2eb6f1",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_fa986fdfaa4be1cd"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_9b82ebf17c2b0bc7",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_a917bf9621b59c20",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d407930fd99f95b4"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_5b864e2177c389ca",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_a9ee8e45939b1cbc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b3a56dd3fcbaf212"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_ead3f9ce97166913",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_bd12ad64cbea7c77",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f919817a9ee751a4"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_1c34234dbb65eef8",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f2fd3fc786818df7"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_a205d6892f2b956d",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7cd5e4a1bf2b0491"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_dcdd914292d88de9",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_7e7d0489eda5d31d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8cd5218e70258729"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_4fa9c345a1591629",
+        "source_entity_id": "ent_3fe7df6364e973cc",
+        "target_entity_id": "ent_8a57dae40c956a88",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "d29b99d66cd3a0f61cb7c34ac6b59a7efd413c6dce41b6fed4e4f6fd3b932fe5",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "business_objectives"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "Testing and Certification",
+    "3DMark BDP",
+    "How to join",
+    "Procyon BDP",
+    "Procyon AI BDP",
+    "Active programs",
+    "3DMark Mobile BDP",
+    "Benchmark Development Program\u2122",
+    "BDP membership drives business success",
+    "An unrivalled recipe for benchmark quality",
+    "Get connected with our team",
+    "Advisory",
+    "Filter by",
+    "Applied Science and Innovation",
+    "Empower breakthrough innovation",
+    "Leverage on-demand innovation expertise"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_19_ulsolutions_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "industrial_manufacturers",
+    "government_regulators",
+    "developers_engineering",
+    "energy_utilities",
+    "healthcare_providers",
+    "enterprise",
+    "financial_institutions"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [
+    "help you accelerate product development, effectively manage safety, compliance and regulatory risks, enhance security and sustaina",
+    "help you navigate the evolving PFAS regulatory landscape, mitigate risks, comply with regulations and advance product safety",
+    "help reduce regulatory ambiguity, accelerate pre-compliance and smooth global market access",
+    "help you streamline international launches by navigating complex regulatory environments, reducing duplication and accelerating ap",
+    "help identify and address risks early to reduce downstream compliance issues and speed overall time to market",
+    "help you achieve a shorter overall timeline",
+    "helps companies achieve compliance and sustainability",
+    "help organizations navigate this landscape",
+    "help organizations reduce compliance risk and set clear expectations for how AI systems perform",
+    "help them improve efficiency, reduce manual work and create new customer experiences"
+  ],
+  "verification_status": "not_independently_verified"
+}

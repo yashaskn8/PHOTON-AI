@@ -1,0 +1,2957 @@
+{
+  "benchmark_classification": "DEVELOPER_FROZEN_UNSEEN_20_B2B_LIVE_NOT_INDEPENDENT_THIRD_PARTY",
+  "evaluator_version": "atomic-v2",
+  "os_process_memory_after_track": {
+    "current_rss_mb": 65.832,
+    "method": "windows_psapi_GetProcessMemoryInfo",
+    "peak_rss_mb": 98.508
+  },
+  "per_business": [
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "Jacobs",
+      "claims": {
+        "by_status": {
+          "inferred": 4,
+          "supported": 23
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 27,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.7273,
+        "inferred": 0.0
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 4241251,
+        "deadline_reached": false,
+        "dns_cache_hits": 19,
+        "dns_lookups": 2,
+        "elapsed_seconds": 12.344,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://invest.jacobs.com": "http_200_parsed",
+          "https://www.jacobs.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 3,
+        "tripped_origins": []
+      },
+      "id": "u20_01_jacobs",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "Jacobs"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 26,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 25
+      },
+      "official_website": "https://www.jacobs.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.693186,
+        "expected": "professional_services",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 844,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "b2b_saas",
+          "manufacturing"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "infrastructure_environmental_engineering",
+        "hit": true,
+        "predicted": "infrastructure_environmental_engineering"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 13.47
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "WSP",
+      "claims": {
+        "by_status": {
+          "inferred": 7,
+          "supported": 20
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 27,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.6364,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.5455,
+        "inferred": 0.0909
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 3784492,
+        "deadline_reached": true,
+        "dns_cache_hits": 28,
+        "dns_lookups": 1,
+        "elapsed_seconds": 28.031,
+        "failure_counts": {
+          "read_timeout": 5
+        },
+        "requests_attempted": 19,
+        "requests_succeeded": 14,
+        "robots_policies": {
+          "https://www.wsp.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      },
+      "id": "u20_02_wsp",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "WSP"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 26,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 25
+      },
+      "official_website": "https://www.wsp.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.87099,
+        "expected": "professional_services",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 718,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "manufacturing"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "infrastructure_environmental_engineering",
+        "hit": true,
+        "predicted": "infrastructure_environmental_engineering"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 31.14
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "TUV SUD",
+      "claims": {
+        "by_status": {
+          "inferred": 4,
+          "supported": 26
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 30,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.6,
+        "evidence_backed": 0.5455,
+        "inferred": 0.1818
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 2667593,
+        "deadline_reached": false,
+        "dns_cache_hits": 29,
+        "dns_lookups": 5,
+        "elapsed_seconds": 10.391,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://foundation.tuvsud.com": "http_200_parsed",
+          "https://myportal.tuvsud.com": "http_200_parsed",
+          "https://sustainabilityreport.tuvsud.com": "http_200_parsed",
+          "https://www.annualreport.tuvsud.com": "http_200_parsed",
+          "https://www.tuvsud.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      },
+      "id": "u20_03_tuvsud",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": false,
+        "matched_by": "none",
+        "name_matched": false,
+        "observed_identities": []
+      },
+      "knowledge_graph": {
+        "entity_count": 30,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 29
+      },
+      "official_website": "https://www.tuvsud.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.687729,
+        "expected": "professional_services",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 608,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "manufacturing"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "testing_inspection_certification",
+        "hit": true,
+        "predicted": "testing_inspection_certification"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 11.32
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": 0.0,
+        "fn": 1,
+        "fp": 1,
+        "precision": 0.0,
+        "predicted": [
+          "usage_based_api"
+        ],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "Intertek",
+      "claims": {
+        "by_status": {
+          "inferred": 2,
+          "supported": 48
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 50,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.9091,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.8182,
+        "inferred": 0.0909
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 2269976,
+        "deadline_reached": false,
+        "dns_cache_hits": 31,
+        "dns_lookups": 1,
+        "elapsed_seconds": 7.329,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://www.intertek.com": "http_404_unavailable_allow"
+        },
+        "sitemaps_parsed": 0,
+        "tripped_origins": []
+      },
+      "id": "u20_04_intertek",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "Intertek"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 49,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 48
+      },
+      "official_website": "https://www.intertek.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.6523,
+        "expected": "professional_services",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 2209,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.0,
+        "predicted": [
+          "usage_metered"
+        ],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "logistics",
+          "manufacturing"
+        ],
+        "f1": 0.6667,
+        "fn": 1,
+        "fp": 0,
+        "precision": 1.0,
+        "predicted": [
+          "manufacturing"
+        ],
+        "recall": 0.5,
+        "tp": 1
+      },
+      "subindustry": {
+        "expected": "testing_inspection_certification",
+        "hit": true,
+        "predicted": "testing_inspection_certification"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 9.54
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": false
+      },
+      "analytical_status": "no_evidence_inaccessible",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "b2b_subscription_saas",
+          "enterprise_licensing"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "Bentley Systems",
+      "claims": {
+        "by_status": {},
+        "evidence_attribution_accuracy_all_statuses": null,
+        "total_claims": 0,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": null,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.0,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.2,
+        "evidence_backed": 0.0,
+        "inferred": 0.0
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 5503,
+        "deadline_reached": false,
+        "dns_cache_hits": 2,
+        "dns_lookups": 1,
+        "elapsed_seconds": 0.5,
+        "failure_counts": {
+          "http_403_denied": 1
+        },
+        "requests_attempted": 1,
+        "requests_succeeded": 0,
+        "robots_policies": {
+          "https://www.bentley.com": "http_403_unavailable_allow"
+        },
+        "sitemaps_parsed": 0,
+        "tripped_origins": []
+      },
+      "id": "u20_05_bentley",
+      "identity": {
+        "domain_matched": false,
+        "exact_match": false,
+        "matched_by": "none",
+        "name_matched": false,
+        "observed_identities": []
+      },
+      "knowledge_graph": {
+        "entity_count": 1,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 0
+      },
+      "official_website": "https://www.bentley.com/",
+      "pages_fetched": 0,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": null,
+        "expected": "b2b_saas",
+        "hit": false,
+        "is_unknown_gt": false,
+        "predicted": "unknown"
+      },
+      "reachable": false,
+      "registered_sections": 0,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "professional_services"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "industrial_engineering_software",
+        "hit": false,
+        "predicted": "unknown"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "insufficient_evidence",
+      "wall_clock_seconds": 0.73
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "b2b_subscription_saas",
+          "enterprise_licensing"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "Dassault Systemes",
+      "claims": {
+        "by_status": {
+          "inferred": 3,
+          "supported": 34
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 37,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.6,
+        "evidence_backed": 0.6364,
+        "inferred": 0.0909
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 3961048,
+        "deadline_reached": false,
+        "dns_cache_hits": 22,
+        "dns_lookups": 4,
+        "elapsed_seconds": 6.531,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://3dexperiencelab.3ds.com": "http_200_parsed",
+          "https://events.3ds.com": "http_200_parsed",
+          "https://infrastructors.3ds.com": "http_404_unavailable_allow",
+          "https://www.3ds.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      },
+      "id": "u20_06_dassault",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "Dassault Systemes"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 36,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 35
+      },
+      "official_website": "https://www.3ds.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.395654,
+        "expected": "b2b_saas",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "b2b_saas"
+      },
+      "reachable": true,
+      "registered_sections": 757,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "manufacturing"
+        ],
+        "f1": 0.0,
+        "fn": 1,
+        "fp": 2,
+        "precision": 0.0,
+        "predicted": [
+          "healthcare",
+          "professional_services"
+        ],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "industrial_engineering_software",
+        "hit": false,
+        "predicted": "analytics_bi"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 7.6
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": false
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "BDO",
+      "claims": {
+        "by_status": {
+          "inferred": 1,
+          "supported": 13
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 14,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.6364,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.5455,
+        "inferred": 0.0909
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 856533,
+        "deadline_reached": false,
+        "dns_cache_hits": 19,
+        "dns_lookups": 1,
+        "elapsed_seconds": 15.063,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://www.bdo.global": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      },
+      "id": "u20_07_bdo",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "BDO"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 13,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 12
+      },
+      "official_website": "https://www.bdo.global/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.483062,
+        "expected": "professional_services",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 187,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "fintech"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "legal_accounting",
+        "hit": true,
+        "predicted": "legal_accounting"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 15.48
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": false
+      },
+      "analytical_status": "no_evidence_inaccessible",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "ERM",
+      "claims": {
+        "by_status": {},
+        "evidence_attribution_accuracy_all_statuses": null,
+        "total_claims": 0,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": null,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.0,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.2,
+        "evidence_backed": 0.0,
+        "inferred": 0.0
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 5467,
+        "deadline_reached": false,
+        "dns_cache_hits": 2,
+        "dns_lookups": 1,
+        "elapsed_seconds": 0.437,
+        "failure_counts": {
+          "http_403_denied": 1
+        },
+        "requests_attempted": 1,
+        "requests_succeeded": 0,
+        "robots_policies": {
+          "https://www.erm.com": "http_403_unavailable_allow"
+        },
+        "sitemaps_parsed": 0,
+        "tripped_origins": []
+      },
+      "id": "u20_08_erm",
+      "identity": {
+        "domain_matched": false,
+        "exact_match": false,
+        "matched_by": "none",
+        "name_matched": false,
+        "observed_identities": []
+      },
+      "knowledge_graph": {
+        "entity_count": 1,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 0
+      },
+      "official_website": "https://www.erm.com/",
+      "pages_fetched": 0,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": null,
+        "expected": "professional_services",
+        "hit": false,
+        "is_unknown_gt": false,
+        "predicted": "unknown"
+      },
+      "reachable": false,
+      "registered_sections": 0,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "manufacturing"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "infrastructure_environmental_engineering",
+        "hit": false,
+        "predicted": "unknown"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "insufficient_evidence",
+      "wall_clock_seconds": 0.61
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "b2b_subscription_saas",
+          "professional_services_retainer"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "IQVIA",
+      "claims": {
+        "by_status": {
+          "inferred": 3,
+          "supported": 29
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 32,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.6364,
+        "inferred": 0.0909
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 7278551,
+        "deadline_reached": false,
+        "dns_cache_hits": 17,
+        "dns_lookups": 1,
+        "elapsed_seconds": 18.719,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://www.iqvia.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      },
+      "id": "u20_09_iqvia",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "IQVIA"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 30,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 29
+      },
+      "official_website": "https://www.iqvia.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.593573,
+        "expected": "healthcare",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "healthcare"
+      },
+      "reachable": true,
+      "registered_sections": 582,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "b2b_saas",
+          "professional_services"
+        ],
+        "f1": 0.6667,
+        "fn": 1,
+        "fp": 0,
+        "precision": 1.0,
+        "predicted": [
+          "professional_services"
+        ],
+        "recall": 0.5,
+        "tp": 1
+      },
+      "subindustry": {
+        "expected": "clinical_research_cro",
+        "hit": true,
+        "predicted": "clinical_research_cro"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 19.88
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": false
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "ICON",
+      "claims": {
+        "by_status": {
+          "inferred": 1,
+          "supported": 38
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 39,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.6364,
+        "inferred": 0.0909
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 2057290,
+        "deadline_reached": false,
+        "dns_cache_hits": 22,
+        "dns_lookups": 4,
+        "elapsed_seconds": 5.422,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "http://investor.iconplc.com": "http_200_parsed",
+          "https://careers.iconplc.com": "http_200_parsed",
+          "https://iconplc.com": "http_200_parsed",
+          "https://investor.iconplc.com": "http_200_parsed",
+          "https://www.iconplc.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      },
+      "id": "u20_10_icon",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "ICON"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 37,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 36
+      },
+      "official_website": "https://www.iconplc.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.611109,
+        "expected": "healthcare",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "healthcare"
+      },
+      "reachable": true,
+      "registered_sections": 750,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "professional_services"
+        ],
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "predicted": [
+          "professional_services"
+        ],
+        "recall": 1.0,
+        "tp": 1
+      },
+      "subindustry": {
+        "expected": "clinical_research_cro",
+        "hit": true,
+        "predicted": "clinical_research_cro"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 6.56
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "enterprise_licensing"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "ASE",
+      "claims": {
+        "by_status": {
+          "supported": 10
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 10,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.6364,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.6,
+        "evidence_backed": 0.6364,
+        "inferred": 0.0
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 1219473,
+        "deadline_reached": true,
+        "dns_cache_hits": 28,
+        "dns_lookups": 1,
+        "elapsed_seconds": 28.016,
+        "failure_counts": {
+          "read_timeout": 4
+        },
+        "requests_attempted": 13,
+        "requests_succeeded": 8,
+        "robots_policies": {
+          "http://ase.aseglobal.com": "http_200_parsed",
+          "https://ase.aseglobal.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 0,
+        "tripped_origins": [
+          "https://ase.aseglobal.com"
+        ]
+      },
+      "id": "u20_11_ase",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "ASE"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 9,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 8
+      },
+      "official_website": "https://ase.aseglobal.com/",
+      "pages_fetched": 11,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.710116,
+        "expected": "manufacturing",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "manufacturing"
+      },
+      "reachable": true,
+      "registered_sections": 206,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "semiconductor_manufacturing",
+        "hit": false,
+        "predicted": "industrial_equipment"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 41.92
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "enterprise_licensing"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "Amkor Technology",
+      "claims": {
+        "by_status": {
+          "inferred": 1,
+          "supported": 29
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 30,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.8182,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.7273,
+        "inferred": 0.0909
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 959497,
+        "deadline_reached": false,
+        "dns_cache_hits": 52,
+        "dns_lookups": 4,
+        "elapsed_seconds": 14.547,
+        "failure_counts": {},
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "http://amkor.com": "http_200_parsed",
+          "http://ir.amkor.com": "http_200_parsed",
+          "https://amkor.com": "http_200_parsed",
+          "https://cloudservices.amkor.com": "http_404_unavailable_allow",
+          "https://ir.amkor.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      },
+      "id": "u20_12_amkor",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "Amkor Technology"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 28,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 27
+      },
+      "official_website": "https://amkor.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.705706,
+        "expected": "manufacturing",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "manufacturing"
+      },
+      "reachable": true,
+      "registered_sections": 473,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "semiconductor_manufacturing",
+        "hit": true,
+        "predicted": "semiconductor_manufacturing"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 15.24
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "Expeditors",
+      "claims": {
+        "by_status": {
+          "inferred": 2,
+          "supported": 23
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 25,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.4,
+        "evidence_backed": 0.5455,
+        "inferred": 0.1818
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 896821,
+        "deadline_reached": false,
+        "dns_cache_hits": 33,
+        "dns_lookups": 6,
+        "elapsed_seconds": 14.093,
+        "failure_counts": {
+          "dns_failure": 1,
+          "http_404_not_found": 9
+        },
+        "requests_attempted": 25,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "http://info.expeditors.com": "http_200_parsed",
+          "http://web.expeditors.com": "http_404_unavailable_allow",
+          "https://info.expeditors.com": "http_200_parsed",
+          "https://investor.expeditors.com": "http_404_unavailable_allow",
+          "https://web.expeditors.com": "http_404_unavailable_allow",
+          "https://www.expeditors.com": "http_200_parsed",
+          "https://www.investor.expeditors.com": "unreachable_SSRFBlockedError"
+        },
+        "sitemaps_parsed": 0,
+        "tripped_origins": []
+      },
+      "id": "u20_13_expeditors",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "Expeditors"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 23,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 22
+      },
+      "official_website": "https://www.expeditors.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.334046,
+        "expected": "logistics",
+        "hit": false,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 609,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "professional_services"
+        ],
+        "f1": 0.0,
+        "fn": 1,
+        "fp": 2,
+        "precision": 0.0,
+        "predicted": [
+          "b2b_saas",
+          "logistics"
+        ],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "freight_shipping",
+        "hit": false,
+        "predicted": "testing_inspection_certification"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 14.91
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": false
+      },
+      "analytical_status": "no_evidence_inaccessible",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "b2b_subscription_saas",
+          "professional_services_retainer"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "C.H. Robinson",
+      "claims": {
+        "by_status": {},
+        "evidence_attribution_accuracy_all_statuses": null,
+        "total_claims": 0,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": null,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.0,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.2,
+        "evidence_backed": 0.0,
+        "inferred": 0.0
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 0,
+        "deadline_reached": false,
+        "dns_cache_hits": 1,
+        "dns_lookups": 1,
+        "elapsed_seconds": 0.5,
+        "failure_counts": {
+          "robots_disallowed": 1
+        },
+        "requests_attempted": 1,
+        "requests_succeeded": 0,
+        "robots_policies": {
+          "https://www.chrobinson.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 0,
+        "tripped_origins": []
+      },
+      "id": "u20_14_chrobinson",
+      "identity": {
+        "domain_matched": false,
+        "exact_match": false,
+        "matched_by": "none",
+        "name_matched": false,
+        "observed_identities": []
+      },
+      "knowledge_graph": {
+        "entity_count": 1,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 0
+      },
+      "official_website": "https://www.chrobinson.com/",
+      "pages_fetched": 0,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": null,
+        "expected": "logistics",
+        "hit": false,
+        "is_unknown_gt": false,
+        "predicted": "unknown"
+      },
+      "reachable": false,
+      "registered_sections": 0,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "b2b_saas"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "freight_shipping",
+        "hit": false,
+        "predicted": "unknown"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "insufficient_evidence",
+      "wall_clock_seconds": 0.67
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": false
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "AECOM",
+      "claims": {
+        "by_status": {
+          "supported": 37
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 37,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.6364,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.6364,
+        "inferred": 0.0
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 3379682,
+        "deadline_reached": false,
+        "dns_cache_hits": 34,
+        "dns_lookups": 1,
+        "elapsed_seconds": 16.093,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://aecom.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      },
+      "id": "u20_15_aecom",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "AECOM"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 35,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 34
+      },
+      "official_website": "https://aecom.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.866248,
+        "expected": "professional_services",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 660,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "manufacturing"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "infrastructure_environmental_engineering",
+        "hit": true,
+        "predicted": "infrastructure_environmental_engineering"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 17.06
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "professional_services_retainer"
+        ],
+        "f1": null,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "AtkinsRealis",
+      "claims": {
+        "by_status": {
+          "inferred": 1,
+          "supported": 31
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 32,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.7273,
+        "inferred": 0.0
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 6957465,
+        "deadline_reached": false,
+        "dns_cache_hits": 17,
+        "dns_lookups": 2,
+        "elapsed_seconds": 15.125,
+        "failure_counts": {
+          "robots_disallowed": 1
+        },
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://brand.atkinsrealis.com": "http_200_parsed",
+          "https://www.atkinsrealis.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      },
+      "id": "u20_16_atkinsrealis",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "AtkinsRealis"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 21,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 20
+      },
+      "official_website": "https://www.atkinsrealis.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.524799,
+        "expected": "professional_services",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 716,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "manufacturing"
+        ],
+        "f1": 0.0,
+        "fn": 1,
+        "fp": 1,
+        "precision": 0.0,
+        "predicted": [
+          "b2b_saas"
+        ],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "infrastructure_environmental_engineering",
+        "hit": true,
+        "predicted": "infrastructure_environmental_engineering"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 16.86
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "b2b_subscription_saas",
+          "enterprise_licensing"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "SLB",
+      "claims": {
+        "by_status": {
+          "inferred": 4,
+          "supported": 30
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 34,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.4,
+        "evidence_backed": 0.5455,
+        "inferred": 0.1818
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 13586463,
+        "deadline_reached": false,
+        "dns_cache_hits": 18,
+        "dns_lookups": 2,
+        "elapsed_seconds": 23.406,
+        "failure_counts": {
+          "unsupported_content_type": 1
+        },
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://commerce.slb.com": "http_200_parsed",
+          "https://www.slb.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 2,
+        "tripped_origins": []
+      },
+      "id": "u20_17_slb",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "SLB"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 33,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 32
+      },
+      "official_website": "https://www.slb.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.381841,
+        "expected": "manufacturing",
+        "hit": false,
+        "is_unknown_gt": false,
+        "predicted": "b2b_saas"
+      },
+      "reachable": true,
+      "registered_sections": 720,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "b2b_saas",
+          "professional_services"
+        ],
+        "f1": 0.5,
+        "fn": 1,
+        "fp": 1,
+        "precision": 0.5,
+        "predicted": [
+          "manufacturing",
+          "professional_services"
+        ],
+        "recall": 0.5,
+        "tp": 1
+      },
+      "subindustry": {
+        "expected": "energy_services",
+        "hit": false,
+        "predicted": "workflow_automation"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 24.86
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": false
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "b2b_subscription_saas",
+          "enterprise_licensing"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "Baker Hughes",
+      "claims": {
+        "by_status": {
+          "inferred": 1,
+          "supported": 27
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 28,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.6364,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.5455,
+        "inferred": 0.0909
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 6837135,
+        "deadline_reached": false,
+        "dns_cache_hits": 17,
+        "dns_lookups": 3,
+        "elapsed_seconds": 19.64,
+        "failure_counts": {
+          "read_timeout": 1
+        },
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://careers.bakerhughes.com": "http_200_parsed",
+          "https://investors.bakerhughes.com": "http_200_parsed",
+          "https://www.bakerhughes.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      },
+      "id": "u20_18_bakerhughes",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "Baker Hughes"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 27,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 26
+      },
+      "official_website": "https://www.bakerhughes.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.503582,
+        "expected": "manufacturing",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "manufacturing"
+      },
+      "reachable": true,
+      "registered_sections": 465,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "b2b_saas",
+          "professional_services"
+        ],
+        "f1": 0.6667,
+        "fn": 1,
+        "fp": 0,
+        "precision": 1.0,
+        "predicted": [
+          "professional_services"
+        ],
+        "recall": 0.5,
+        "tp": 1
+      },
+      "subindustry": {
+        "expected": "energy_services",
+        "hit": true,
+        "predicted": "energy_services"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 20.79
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "b2b_subscription_saas",
+          "professional_services_retainer"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "UL Solutions",
+      "claims": {
+        "by_status": {
+          "inferred": 5,
+          "supported": 49
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 54,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.7273,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.8,
+        "evidence_backed": 0.7273,
+        "inferred": 0.0
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 5944003,
+        "deadline_reached": false,
+        "dns_cache_hits": 21,
+        "dns_lookups": 2,
+        "elapsed_seconds": 7.266,
+        "failure_counts": {},
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://benchmarks.ul.com": "http_200_parsed",
+          "https://www.ul.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      },
+      "id": "u20_19_ulsolutions",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "UL Solutions"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 53,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 52
+      },
+      "official_website": "https://www.ul.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.792532,
+        "expected": "professional_services",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "professional_services"
+      },
+      "reachable": true,
+      "registered_sections": 947,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "b2b_saas",
+          "manufacturing"
+        ],
+        "f1": null,
+        "fn": 2,
+        "fp": 0,
+        "precision": null,
+        "predicted": [],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "testing_inspection_certification",
+        "hit": true,
+        "predicted": "testing_inspection_certification"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 8.81
+    },
+    {
+      "ai_capability": {
+        "expected_has_ai": null,
+        "match": null,
+        "predicted_has_ai": true
+      },
+      "analytical_status": "complete",
+      "business_models": {
+        "exact_match": false,
+        "expected": [
+          "enterprise_licensing"
+        ],
+        "f1": 0.0,
+        "fn": 1,
+        "fp": 1,
+        "precision": 0.0,
+        "predicted": [
+          "direct_ecommerce_sales"
+        ],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "business_name": "Jabil",
+      "claims": {
+        "by_status": {
+          "inferred": 8,
+          "supported": 45
+        },
+        "evidence_attribution_accuracy_all_statuses": 1.0,
+        "total_claims": 53,
+        "unauthorized_verified_claims": 0,
+        "unsupported_by_status": {},
+        "unsupported_claim_rate_all_statuses": 0.0,
+        "unsupported_claims_all_statuses": 0
+      },
+      "contradictions": {
+        "count": 0,
+        "expected_has_contradiction": null,
+        "match": null,
+        "predicted_has_contradiction": false
+      },
+      "coverage": {
+        "attempted": 0.9091,
+        "contradicted": 0.0,
+        "correct_answerable_fields": 0.6,
+        "evidence_backed": 0.8182,
+        "inferred": 0.0909
+      },
+      "crawl_telemetry": {
+        "bytes_downloaded": 3216996,
+        "deadline_reached": false,
+        "dns_cache_hits": 34,
+        "dns_lookups": 2,
+        "elapsed_seconds": 12.812,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "http://www.jabil.com": "http_200_parsed",
+          "https://jabil.com": "http_200_parsed",
+          "https://www.jabil.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      },
+      "id": "u20_20_jabil",
+      "identity": {
+        "domain_matched": true,
+        "exact_match": true,
+        "matched_by": "exact_normalized",
+        "name_matched": true,
+        "observed_identities": [
+          "Jabil"
+        ]
+      },
+      "knowledge_graph": {
+        "entity_count": 52,
+        "expected_entities_recall": null,
+        "expected_relation_types_recall": null,
+        "integrity_valid": true,
+        "relationship_count": 51
+      },
+      "official_website": "https://www.jabil.com/",
+      "pages_fetched": 15,
+      "pricing": {
+        "correct": true,
+        "expected": "custom_enterprise_undisclosed",
+        "hallucinated_unit_prices": false,
+        "predicted": "unknown"
+      },
+      "primary_industry": {
+        "calibrated_confidence": 0.38219,
+        "expected": "manufacturing",
+        "hit": true,
+        "is_unknown_gt": false,
+        "predicted": "manufacturing"
+      },
+      "reachable": true,
+      "registered_sections": 627,
+      "revenue_models": {
+        "expected": [],
+        "f1": null,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.0,
+        "predicted": [
+          "one_time_product_sale"
+        ],
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "expected": [
+          "logistics"
+        ],
+        "f1": 0.0,
+        "fn": 1,
+        "fp": 2,
+        "precision": 0.0,
+        "predicted": [
+          "b2b_saas",
+          "professional_services"
+        ],
+        "recall": 0.0,
+        "tp": 0
+      },
+      "subindustry": {
+        "expected": "contract_manufacturing_ems",
+        "hit": false,
+        "predicted": "industrial_equipment"
+      },
+      "unknown_handling": {
+        "accuracy": null,
+        "checks": 0,
+        "correct": 0
+      },
+      "verification_status": "not_independently_verified",
+      "wall_clock_seconds": 13.99
+    }
+  ],
+  "provenance": {
+    "commit_sha": "250ddec367071fb71cc484a176bf30ae2944ab39",
+    "config": {
+      "acquisition_timeout_seconds": 28.0,
+      "max_consecutive_origin_failures": 3,
+      "max_followup_requests": 3,
+      "max_pages": 15,
+      "max_request_attempts": 30,
+      "request_timeout_seconds": 8.0,
+      "require_postgres": true
+    },
+    "config_digest": "a0ee2b6f2717af7bea6b3c9c0f9d8fc3c5d7ceab26db703718c9f6a5f951545f",
+    "gt_sha256": "ac5785dc1b0f90cdcc518024733370a4085fefcfdf41b0b27cd6f4c271b21dfc",
+    "os_platform": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.13"
+  },
+  "summary_all_businesses_end_to_end": {
+    "business_count": 20,
+    "metrics": {
+      "ai_capability": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "business_model_exact_match": 0.0,
+      "business_model_macro_f1": 0.0,
+      "business_model_micro": {
+        "f1": 0.0,
+        "fn": 27,
+        "fp": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "calibration": {
+        "brier_score": 0.154174,
+        "ece": 0.28302,
+        "min_required_samples": 10,
+        "raw_brier_small_sample": 0.154174,
+        "raw_ece_small_sample": 0.28302,
+        "reliability_bins": [
+          {
+            "abs_gap": 0.1266,
+            "avg_accuracy": 0.5,
+            "avg_confidence": 0.3734,
+            "bin_high": 0.4,
+            "bin_low": 0.3,
+            "count": 4
+          },
+          {
+            "abs_gap": 0.5169,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.4831,
+            "bin_high": 0.5,
+            "bin_low": 0.4,
+            "count": 1
+          },
+          {
+            "abs_gap": 0.4593,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.5407,
+            "bin_high": 0.6,
+            "bin_low": 0.5,
+            "count": 3
+          },
+          {
+            "abs_gap": 0.3389,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.6611,
+            "bin_high": 0.7,
+            "bin_low": 0.6,
+            "count": 4
+          },
+          {
+            "abs_gap": 0.2639,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.7361,
+            "bin_high": 0.8,
+            "bin_low": 0.7,
+            "count": 3
+          },
+          {
+            "abs_gap": 0.1314,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.8686,
+            "bin_high": 0.9,
+            "bin_low": 0.8,
+            "count": 2
+          }
+        ],
+        "scored_predictions": 17,
+        "statistically_sufficient": true
+      },
+      "contradiction": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "coverage_attempted_mean": 0.6182,
+      "coverage_contradicted_mean": 0.0,
+      "coverage_correct_answerable_mean": 0.63,
+      "coverage_evidence_backed_mean": 0.55,
+      "coverage_inferred_mean": 0.0682,
+      "evidence_attribution_accuracy_all_statuses": 1.0,
+      "identity_exact_accuracy": 0.8,
+      "kg_integrity_rate": 1.0,
+      "pricing_hallucination_count": 0,
+      "pricing_honesty_accuracy": 1.0,
+      "primary_industry_accuracy": 0.75,
+      "primary_industry_macro_f1": 0.6556,
+      "revenue_model_micro": {
+        "f1": null,
+        "fn": 0,
+        "fp": 2,
+        "precision": 0.0,
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "f1": 0.2702,
+        "fn": 19,
+        "fp": 8,
+        "precision": 0.3846,
+        "recall": 0.2083,
+        "tp": 5
+      },
+      "subindustry_accuracy": 0.6,
+      "subindustry_macro_f1": 0.4233,
+      "total_claims_all_statuses": 559,
+      "unauthorized_verified_claims": 0,
+      "unknown_handling_accuracy": null,
+      "unsupported_claim_rate_all_statuses": 0.0,
+      "unsupported_claims_all_statuses": 0
+    },
+    "reachability_rate": 0.85,
+    "reachable_count": 17
+  },
+  "summary_conditional_on_reachable": {
+    "business_count": 17,
+    "metrics": {
+      "ai_capability": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "business_model_exact_match": 0.0,
+      "business_model_macro_f1": 0.0,
+      "business_model_micro": {
+        "f1": 0.0,
+        "fn": 22,
+        "fp": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0
+      },
+      "calibration": {
+        "brier_score": 0.154174,
+        "ece": 0.28302,
+        "min_required_samples": 10,
+        "raw_brier_small_sample": 0.154174,
+        "raw_ece_small_sample": 0.28302,
+        "reliability_bins": [
+          {
+            "abs_gap": 0.1266,
+            "avg_accuracy": 0.5,
+            "avg_confidence": 0.3734,
+            "bin_high": 0.4,
+            "bin_low": 0.3,
+            "count": 4
+          },
+          {
+            "abs_gap": 0.5169,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.4831,
+            "bin_high": 0.5,
+            "bin_low": 0.4,
+            "count": 1
+          },
+          {
+            "abs_gap": 0.4593,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.5407,
+            "bin_high": 0.6,
+            "bin_low": 0.5,
+            "count": 3
+          },
+          {
+            "abs_gap": 0.3389,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.6611,
+            "bin_high": 0.7,
+            "bin_low": 0.6,
+            "count": 4
+          },
+          {
+            "abs_gap": 0.2639,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.7361,
+            "bin_high": 0.8,
+            "bin_low": 0.7,
+            "count": 3
+          },
+          {
+            "abs_gap": 0.1314,
+            "avg_accuracy": 1.0,
+            "avg_confidence": 0.8686,
+            "bin_high": 0.9,
+            "bin_low": 0.8,
+            "count": 2
+          }
+        ],
+        "scored_predictions": 17,
+        "statistically_sufficient": true
+      },
+      "contradiction": {
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tp": 0
+      },
+      "coverage_attempted_mean": 0.7273,
+      "coverage_contradicted_mean": 0.0,
+      "coverage_correct_answerable_mean": 0.7059,
+      "coverage_evidence_backed_mean": 0.6471,
+      "coverage_inferred_mean": 0.0802,
+      "evidence_attribution_accuracy_all_statuses": 1.0,
+      "identity_exact_accuracy": 0.9412,
+      "kg_integrity_rate": 1.0,
+      "pricing_hallucination_count": 0,
+      "pricing_honesty_accuracy": 1.0,
+      "primary_industry_accuracy": 0.8824,
+      "primary_industry_macro_f1": 0.6993,
+      "revenue_model_micro": {
+        "f1": null,
+        "fn": 0,
+        "fp": 2,
+        "precision": 0.0,
+        "recall": null,
+        "tp": 0
+      },
+      "secondary_industry": {
+        "f1": 0.2941,
+        "fn": 16,
+        "fp": 8,
+        "precision": 0.3846,
+        "recall": 0.2381,
+        "tp": 5
+      },
+      "subindustry_accuracy": 0.7059,
+      "subindustry_macro_f1": 0.4325,
+      "total_claims_all_statuses": 559,
+      "unauthorized_verified_claims": 0,
+      "unknown_handling_accuracy": null,
+      "unsupported_claim_rate_all_statuses": 0.0,
+      "unsupported_claims_all_statuses": 0
+    },
+    "reachability_rate": 1.0,
+    "reachable_count": 17
+  },
+  "unreachable_businesses": [
+    "u20_05_bentley",
+    "u20_08_erm",
+    "u20_14_chrobinson"
+  ]
+}

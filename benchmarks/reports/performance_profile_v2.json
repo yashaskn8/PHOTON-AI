@@ -1,0 +1,97 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "python_version": "3.12.13"
+  },
+  "http_pooling_before_vs_after": {
+    "baseline_per_request_client_seconds": 0.7735,
+    "dns_cache_hits": 0,
+    "latency_reduction_pct": 73.05,
+    "optimized_pooled_fetcher_seconds": 0.2085,
+    "pages": 24,
+    "speedup_factor": 3.71
+  },
+  "model_cache_before_vs_after": {
+    "cached_total_ms": 9.453,
+    "iterations": 25,
+    "speedup_factor": 79.0,
+    "uncached_total_ms": 746.444
+  },
+  "native_postgres_50page_batched": {
+    "iterations": 5,
+    "latency_seconds": {
+      "max": 0.736,
+      "mean": 0.6535,
+      "min": 0.589,
+      "p50": 0.6565,
+      "p95": 0.6793,
+      "p99": 0.6793
+    },
+    "pages": 50,
+    "passes_120s_p95_target": true,
+    "skipped": false
+  },
+  "offline_page_scaling": {
+    "10_pages": {
+      "iterations": 5,
+      "latency_seconds": {
+        "max": 0.1029,
+        "mean": 0.0997,
+        "min": 0.0977,
+        "p50": 0.0994,
+        "p95": 0.1001,
+        "p99": 0.1001
+      },
+      "throughput_pages_per_sec": 100.6,
+      "tracemalloc_peak_mb": 0.664
+    },
+    "15_pages": {
+      "iterations": 5,
+      "latency_seconds": {
+        "max": 0.1524,
+        "mean": 0.1392,
+        "min": 0.1313,
+        "p50": 0.1378,
+        "p95": 0.1406,
+        "p99": 0.1406
+      },
+      "throughput_pages_per_sec": 108.85,
+      "tracemalloc_peak_mb": 0.781
+    },
+    "25_pages": {
+      "iterations": 5,
+      "latency_seconds": {
+        "max": 0.2204,
+        "mean": 0.2036,
+        "min": 0.1956,
+        "p50": 0.2008,
+        "p95": 0.2022,
+        "p99": 0.2022
+      },
+      "throughput_pages_per_sec": 124.5,
+      "tracemalloc_peak_mb": 1.081
+    },
+    "50_pages": {
+      "iterations": 20,
+      "latency_seconds": {
+        "max": 0.4541,
+        "mean": 0.4104,
+        "min": 0.3518,
+        "p50": 0.4121,
+        "p95": 0.4365,
+        "p99": 0.4365
+      },
+      "throughput_pages_per_sec": 121.33,
+      "tracemalloc_peak_mb": 2.11
+    }
+  },
+  "os_process_memory": {
+    "current_rss_mb": 57.48,
+    "method": "windows_psapi_GetProcessMemoryInfo",
+    "passes_rss_target": true,
+    "peak_rss_mb": 62.508,
+    "target_peak_rss_max_mb": 1024.0
+  },
+  "suite": "engine01_multi_track_performance_v2"
+}

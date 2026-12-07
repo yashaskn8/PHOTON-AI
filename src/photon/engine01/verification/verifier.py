@@ -54,6 +54,7 @@ _DIMENSION_BY_PREDICATE: dict[str, str] = {
     "secondary_industry": "primary_industry",
     "subindustry": "primary_industry",
     "business_model": "business_model",
+    "business_activity": "business_model",
     "revenue_model": "revenue_model",
     "product_offering": "products_and_services",
     "product_feature": "products_and_services",
@@ -67,6 +68,7 @@ _DIMENSION_BY_PREDICATE: dict[str, str] = {
     "ai_capability": "existing_ai_capabilities",
     "ai_capability_stance": "existing_ai_capabilities",
     "third_party_ai_assurance": "existing_ai_capabilities",
+    "ai_research_or_future": "existing_ai_capabilities",
     "deterministic_automation": "existing_ai_capabilities",
     "business_objective": "business_objectives",
     "strategic_priority": "business_objectives",
@@ -75,6 +77,7 @@ _DIMENSION_BY_PREDICATE: dict[str, str] = {
     "data_constraint": "data_readiness",
     "privacy_restriction": "data_readiness",
     "regulatory_constraint": "data_readiness",
+    "entity_compliance_posture": "data_readiness",
     "data_readiness_status": "data_readiness",
 }
 
@@ -98,6 +101,9 @@ class VerificationOutcome:
     downgraded_count: int
     independent_source_counts: dict[str, int]
     evidence_coverage: float
+    evidence_backed_coverage: float = 0.0
+    inferred_coverage: float = 0.0
+    contradicted_coverage: float = 0.0
 
 
 def _base_scope_key(claim: EvidenceClaim) -> str:
@@ -247,17 +253,29 @@ def verify_and_aggregate_claims(
         pred: count_independent_sources(clist) for pred, clist in sorted(by_predicate.items())
     }
 
-    # Covered vs unknown dimensions
-    covered_dims = {
+    # Honest separated coverage metrics (never conflate CONTRADICTED/INFERRED with SUPPORTED!)
+    n_req = len(REQUIRED_PROFILE_DIMENSIONS)
+    supported_dims = {
         _DIMENSION_BY_PREDICATE[c.predicate]
         for c in final_claims
-        if c.predicate in _DIMENSION_BY_PREDICATE
-        and c.verification_status in (ClaimStatus.SUPPORTED, ClaimStatus.INFERRED, ClaimStatus.CONTRADICTED)
+        if c.predicate in _DIMENSION_BY_PREDICATE and c.verification_status == ClaimStatus.SUPPORTED
     }
-    unknown_dims = tuple(d for d in REQUIRED_PROFILE_DIMENSIONS if d not in covered_dims)
-    coverage = round(
-        (len(REQUIRED_PROFILE_DIMENSIONS) - len(unknown_dims)) / len(REQUIRED_PROFILE_DIMENSIONS), 4
-    )
+    inferred_dims = {
+        _DIMENSION_BY_PREDICATE[c.predicate]
+        for c in final_claims
+        if c.predicate in _DIMENSION_BY_PREDICATE and c.verification_status == ClaimStatus.INFERRED
+    }
+    contradicted_dims = {
+        _DIMENSION_BY_PREDICATE[c.predicate]
+        for c in final_claims
+        if c.predicate in _DIMENSION_BY_PREDICATE and c.verification_status == ClaimStatus.CONTRADICTED
+    }
+    attempted_dims = supported_dims | inferred_dims | contradicted_dims
+    unknown_dims = tuple(d for d in REQUIRED_PROFILE_DIMENSIONS if d not in attempted_dims)
+    attempted_cov = round(len(attempted_dims) / n_req, 4)
+    backed_cov = round(len(supported_dims - contradicted_dims) / n_req, 4)
+    inferred_cov = round(len(inferred_dims - supported_dims - contradicted_dims) / n_req, 4)
+    contradicted_cov = round(len(contradicted_dims) / n_req, 4)
 
     # Bounded deterministic follow-up requests for missing evidence dimensions
     followups: list[FollowupRequest] = []
@@ -295,5 +313,8 @@ def verify_and_aggregate_claims(
         overall_status=overall,
         downgraded_count=downgraded_count,
         independent_source_counts=independent_counts,
-        evidence_coverage=coverage,
+        evidence_coverage=attempted_cov,
+        evidence_backed_coverage=backed_cov,
+        inferred_coverage=inferred_cov,
+        contradicted_coverage=contradicted_cov,
     )

@@ -1,0 +1,3746 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "jabil.com"
+    ],
+    "requested_name": "Jabil",
+    "resolved_identities": [
+      "Jabil"
+    ]
+  },
+  "business_models": [
+    "direct_ecommerce_sales"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "making a positive impact for employees, communities, partners, and the environment",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "to make a positive impact for our employees, our communities, our partners, and our environment",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "to be the world's most technologically advanced and trusted manufacturing solutions provider",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8134,
+    "scored_claim_count": 53
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_0ff345fd4e1063be",
+        "end_offset": 120,
+        "quote": "Meta description: With Jabil\u2019s help, security pioneer meets rapid demand with 40 NPIs and triples production for a key c",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_0ff345fd4e1063be_s0001",
+        "section_sha256": "76ac1dd354c0bc35379aaca4be3145b5431310fa7694e38ec741d808e712d57b",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_c7cf47c1ed980b59",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:34.829947+00:00",
+      "document_hash": "76ac1dd354c0bc35379aaca4be3145b5431310fa7694e38ec741d808e712d57b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "jabil.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_a9c5e652d23965c5",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_0ff345fd4e1063be_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/case-studies/axis-communications.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_0ff345fd4e1063be_s0001"
+      ],
+      "supporting_quote": "Meta description: With Jabil\u2019s help, security pioneer meets rapid demand with 40 NPIs and triples production for a key c",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_0ff345fd4e1063be",
+        "end_offset": 28,
+        "quote": "Jabil",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_0ff345fd4e1063be_s0001",
+        "section_sha256": "76ac1dd354c0bc35379aaca4be3145b5431310fa7694e38ec741d808e712d57b",
+        "start_offset": 23,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_d1dd08dc9f194f63",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:34.829947+00:00",
+      "document_hash": "76ac1dd354c0bc35379aaca4be3145b5431310fa7694e38ec741d808e712d57b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "Jabil",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_a9c5e652d23965c5",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_0ff345fd4e1063be_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/case-studies/axis-communications.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_0ff345fd4e1063be_s0001"
+      ],
+      "supporting_quote": "Jabil",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_2bda566521b6710a",
+        "end_offset": 137,
+        "quote": "tics form the first layer. At this level, software continuously monitors system behavior across vehicle domains. It iden",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_2bda566521b6710a_s0024",
+        "section_sha256": "527d7cc5d0d4ca10f25dde824bcfb9f938d1e76ff310d30360ac282a06084261",
+        "start_offset": 17,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.2243,
+      "claim_id": "clm_b49f0c6a490cec59",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.507109+00:00",
+      "document_hash": "527d7cc5d0d4ca10f25dde824bcfb9f938d1e76ff310d30360ac282a06084261",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "secondary_industry",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_4260588de68854dd",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_2bda566521b6710a_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-architectures-commercial-vehicles.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_2bda566521b6710a_s0024"
+      ],
+      "supporting_quote": "tics form the first layer. At this level, software continuously monitors system behavior across vehicle domains. It iden",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_2bda566521b6710a",
+        "end_offset": 64,
+        "quote": "HVAC, PTOs, refrigeration, hydraulics)",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_2bda566521b6710a_s0049",
+        "section_sha256": "af0e7e920f3a1efab0718a5af7652411269483a135ed1ed91b0391f643e0bddf",
+        "start_offset": 26,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.3784,
+      "claim_id": "clm_5caf858c99d30cdf",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.507109+00:00",
+      "document_hash": "af0e7e920f3a1efab0718a5af7652411269483a135ed1ed91b0391f643e0bddf",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "industrial_equipment",
+        "label": "Industrial Equipment & Machinery",
+        "parent_industry": "manufacturing"
+      },
+      "predicate": "subindustry",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_1e2c4794517fe479",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_2bda566521b6710a_s0049"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-architectures-commercial-vehicles.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_2bda566521b6710a_s0049"
+      ],
+      "supporting_quote": "HVAC, PTOs, refrigeration, hydraulics)",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_61b519702f30c377",
+        "end_offset": 187,
+        "quote": "advanced optics and sensor integration, miniaturization, automation and additive manufacturing workflows.",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_61b519702f30c377_s0021",
+        "section_sha256": "4eb75cd9c3a96d3001b83cb50cefa9b1174a58dc8cc6d825c9346d6dea05e445",
+        "start_offset": 82,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.38219,
+      "claim_id": "clm_729c78417bc71d44",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.210733+00:00",
+      "document_hash": "4eb75cd9c3a96d3001b83cb50cefa9b1174a58dc8cc6d825c9346d6dea05e445",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "manufacturing",
+        "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "naics_code": "332710"
+      },
+      "predicate": "primary_industry",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_06f8b1cf82a64ecd",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_61b519702f30c377_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/industries/digital-commerce-robotics.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_61b519702f30c377_s0021"
+      ],
+      "supporting_quote": "advanced optics and sensor integration, miniaturization, automation and additive manufacturing workflows.",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_c732acd7f79d1f28",
+        "end_offset": 146,
+        "quote": "leading OEMs and Tier 1 suppliers have moved beyond AI pilot programs to scaled deployments, in areas such as AI-assiste",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_c732acd7f79d1f28_s0006",
+        "section_sha256": "f0d8bd2e6298976ab97aea06ca92bb8f6227f1106405e562251f2035179af70b",
+        "start_offset": 26,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.2364,
+      "claim_id": "clm_8714734fea7ae4ad",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:33.323356+00:00",
+      "document_hash": "f0d8bd2e6298976ab97aea06ca92bb8f6227f1106405e562251f2035179af70b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "b2b_saas",
+        "label": "Enterprise Software & Digital Engineering Platforms",
+        "naics_code": "513210"
+      },
+      "predicate": "secondary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9e794e95d59c498d",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_c732acd7f79d1f28_s0006"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://jabil.com/blog/ai-automotive-manufacturing.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_c732acd7f79d1f28_s0006"
+      ],
+      "supporting_quote": "leading OEMs and Tier 1 suppliers have moved beyond AI pilot programs to scaled deployments, in areas such as AI-assiste",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_61b519702f30c377",
+        "end_offset": 20,
+        "quote": "checkout",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_61b519702f30c377_s0016",
+        "section_sha256": "1c94f08d43b7d89cae8fd9c417856c855cafccf58cae3ee7fb8502b9f5ea5850",
+        "start_offset": 12,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_ed384789cd2adb4b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.210733+00:00",
+      "document_hash": "1c94f08d43b7d89cae8fd9c417856c855cafccf58cae3ee7fb8502b9f5ea5850",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-bm-from-revenue-v1",
+      "object_value": "direct_ecommerce_sales",
+      "predicate": "business_model",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b0161b15605e7753",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_61b519702f30c377_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/industries/digital-commerce-robotics.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_61b519702f30c377_s0016"
+      ],
+      "supporting_quote": "checkout",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_61b519702f30c377",
+        "end_offset": 20,
+        "quote": "checkout",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_61b519702f30c377_s0016",
+        "section_sha256": "1c94f08d43b7d89cae8fd9c417856c855cafccf58cae3ee7fb8502b9f5ea5850",
+        "start_offset": 12,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.94,
+      "claim_id": "clm_57abc84c0247504e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.210733+00:00",
+      "document_hash": "1c94f08d43b7d89cae8fd9c417856c855cafccf58cae3ee7fb8502b9f5ea5850",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-revenue-pattern-v1",
+      "object_value": "one_time_product_sale",
+      "predicate": "revenue_model",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "billing_period": "one_time_product_sale"
+      },
+      "snapshot_id": "snap_b0161b15605e7753",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_61b519702f30c377_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/industries/digital-commerce-robotics.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_61b519702f30c377_s0016"
+      ],
+      "supporting_quote": "checkout",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 11,
+        "quote": "MANUFACTURE",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0038",
+        "section_sha256": "f8c6744fecdc0d626ec117b69aff4b14f09747d5a282972c86d3d883eb0c78fd",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_9665d744b8ed218d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "f8c6744fecdc0d626ec117b69aff4b14f09747d5a282972c86d3d883eb0c78fd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "MANUFACTURE",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "MANUFACTURE"
+      },
+      "snapshot_id": "snap_a50fe7706bc47f2a",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0038"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0038"
+      ],
+      "supporting_quote": "MANUFACTURE",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 13,
+        "quote": "SOURCE & PLAN",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0034",
+        "section_sha256": "7f406ab901b2d6034228513e2c734e418755c3cd04c1e503a29f3bfa9f2147b7",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_abd2771505290bc5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "7f406ab901b2d6034228513e2c734e418755c3cd04c1e503a29f3bfa9f2147b7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "SOURCE & PLAN",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "SOURCE & PLAN"
+      },
+      "snapshot_id": "snap_366872d405fb131a",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0034"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0034"
+      ],
+      "supporting_quote": "SOURCE & PLAN",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 137,
+        "quote": "help you accelerate time-to-market, reduce risk, and stay competitive in a fast-moving global market",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0008",
+        "section_sha256": "0d8dff038696852f441092a500d61f2d486d8a92ad8340bfd58ef4723de9f634",
+        "start_offset": 37,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_960fd1ab986afee3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "0d8dff038696852f441092a500d61f2d486d8a92ad8340bfd58ef4723de9f634",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you accelerate time-to-market, reduce risk, and stay competitive in a fast-moving global market",
+      "predicate": "value_proposition",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c28e6690186f5107",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0008"
+      ],
+      "supporting_quote": "help you accelerate time-to-market, reduce risk, and stay competitive in a fast-moving global market",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 24,
+        "quote": "Product Lifecycle Stages",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0019",
+        "section_sha256": "ea7d8d51b9963799494ce516f61325472c4843890cbde3ba7889b270c8a12e5c",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_1ded62d63b32e107",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "ea7d8d51b9963799494ce516f61325472c4843890cbde3ba7889b270c8a12e5c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Product Lifecycle Stages",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Product Lifecycle Stages"
+      },
+      "snapshot_id": "snap_10c69017ce8be66d",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0019"
+      ],
+      "supporting_quote": "Product Lifecycle Stages",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 37,
+        "quote": "Protecting Your Intellectual Property",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0014",
+        "section_sha256": "dde9a0d6d8da6604efa776c71725db2306d7c97b50bf8b0cec5dd97f4cf17414",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_b4f42d382a6f6056",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "dde9a0d6d8da6604efa776c71725db2306d7c97b50bf8b0cec5dd97f4cf17414",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Protecting Your Intellectual Property",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Protecting Your Intellectual Property"
+      },
+      "snapshot_id": "snap_670217c0d57edb8d",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0014"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0014"
+      ],
+      "supporting_quote": "Protecting Your Intellectual Property",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 425,
+        "quote": "help you reduce environmental impact while delivering long-term value to your customers",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0049",
+        "section_sha256": "6c25d7268c4dbf30feed527f35e71738b68797b605ba0f498389ea0daa4c5875",
+        "start_offset": 338,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_f06be54909e7d393",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "6c25d7268c4dbf30feed527f35e71738b68797b605ba0f498389ea0daa4c5875",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you reduce environmental impact while delivering long-term value to your customers",
+      "predicate": "value_proposition",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2303f41673e9664d",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0049"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0049"
+      ],
+      "supporting_quote": "help you reduce environmental impact while delivering long-term value to your customers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 49,
+        "quote": "Our Differentiator: The Customer Engagement Model",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0009",
+        "section_sha256": "4a1293e2d02954c4e5c4ae4ffae5dc12b6080a6e44341776d28d35e14f73a95d",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_69342e8f4690a0ae",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "4a1293e2d02954c4e5c4ae4ffae5dc12b6080a6e44341776d28d35e14f73a95d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Our Differentiator: The Customer Engagement Model",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Our Differentiator: The Customer Engagement Model"
+      },
+      "snapshot_id": "snap_90d16d92918a6efa",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0009"
+      ],
+      "supporting_quote": "Our Differentiator: The Customer Engagement Model",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 58,
+        "quote": "Supply Chain Management",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0003",
+        "section_sha256": "c26bc09349ff514db8235eb5ab237d4d5a56294434bc5a32f5805f6839448230",
+        "start_offset": 35,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_6a550fecfad93289",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "c26bc09349ff514db8235eb5ab237d4d5a56294434bc5a32f5805f6839448230",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Supply Chain Management",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Supply Chain Management"
+      },
+      "snapshot_id": "snap_90f573f91b7fa116",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0003"
+      ],
+      "supporting_quote": "Supply Chain Management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 6,
+        "quote": "DESIGN",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0024",
+        "section_sha256": "195059f59e3a4fecf56356af11d1c104b0e4592ad5c26f79f58844c57fb7984c",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_667a1a66142077b9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "195059f59e3a4fecf56356af11d1c104b0e4592ad5c26f79f58844c57fb7984c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "DESIGN",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "DESIGN"
+      },
+      "snapshot_id": "snap_a9726916dfc4e36c",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0024"
+      ],
+      "supporting_quote": "DESIGN",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 7,
+        "quote": "DELIVER",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0042",
+        "section_sha256": "fdf19fcb2191d4bb8532091fe536a866808c3fe6d86d1230424515f98622b3c8",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_0f36ba14dca4bfec",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "fdf19fcb2191d4bb8532091fe536a866808c3fe6d86d1230424515f98622b3c8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "DELIVER",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "DELIVER"
+      },
+      "snapshot_id": "snap_70c7b15c84a2f9c9",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0042"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0042"
+      ],
+      "supporting_quote": "DELIVER",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 7,
+        "quote": "DEVELOP",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0028",
+        "section_sha256": "331bb232ba10c634c76c6a7e0807035272ba607ccbc9a4974e43053edfee748a",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_dec2ab7af25d25a7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "331bb232ba10c634c76c6a7e0807035272ba607ccbc9a4974e43053edfee748a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "DEVELOP",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "DEVELOP"
+      },
+      "snapshot_id": "snap_bc32493b54a627f4",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0028"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0028"
+      ],
+      "supporting_quote": "DEVELOP",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 7,
+        "quote": "SERVICE",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0046",
+        "section_sha256": "6f3c603b812d364f8d8732d7c3d32720f9e4affcd6a0e50e52c52a0c1fdeee26",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_fb27e823a9d30282",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "6f3c603b812d364f8d8732d7c3d32720f9e4affcd6a0e50e52c52a0c1fdeee26",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "SERVICE",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "SERVICE"
+      },
+      "snapshot_id": "snap_51a6040c7e850ec8",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0046"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0046"
+      ],
+      "supporting_quote": "SERVICE",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 8,
+        "quote": "INNOVATE",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0020",
+        "section_sha256": "3b0d905b2a682eda23b0a49c1834495a092c56a3b9f5645038839158339e795d",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_deb850f0a866f170",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "3b0d905b2a682eda23b0a49c1834495a092c56a3b9f5645038839158339e795d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "INNOVATE",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "INNOVATE"
+      },
+      "snapshot_id": "snap_921d4cabbde82c15",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0020"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0020"
+      ],
+      "supporting_quote": "INNOVATE",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_2bda566521b6710a",
+        "end_offset": 51,
+        "quote": "Software-Defined Architectures Shape Lifetime Costs",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_2bda566521b6710a_s0031",
+        "section_sha256": "fde12497b3cc4a465c0b061683f32286f97bd7c1ca83a163fb810050e1812000",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_e781eeccc38129f3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.507109+00:00",
+      "document_hash": "fde12497b3cc4a465c0b061683f32286f97bd7c1ca83a163fb810050e1812000",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Software-Defined Architectures Shape Lifetime Costs",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Software-Defined Architectures Shape Lifetime Costs"
+      },
+      "snapshot_id": "snap_6127075fa65c6e65",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_2bda566521b6710a_s0031"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-architectures-commercial-vehicles.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_2bda566521b6710a_s0031"
+      ],
+      "supporting_quote": "Software-Defined Architectures Shape Lifetime Costs",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_88a97917230a655a",
+        "end_offset": 30,
+        "quote": "Cybersecurity for SDV Software",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_88a97917230a655a_s0017",
+        "section_sha256": "6080b1240355eb316cf83523ac1614320fa36f8629a2a4470164c767b73c21ee",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_a1503c3f97e619ba",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:31.193164+00:00",
+      "document_hash": "6080b1240355eb316cf83523ac1614320fa36f8629a2a4470164c767b73c21ee",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Cybersecurity for SDV Software",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Cybersecurity for SDV Software"
+      },
+      "snapshot_id": "snap_fa1e0b861cd6602b",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_88a97917230a655a_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-vehicle.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_88a97917230a655a_s0017"
+      ],
+      "supporting_quote": "Cybersecurity for SDV Software",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_88a97917230a655a",
+        "end_offset": 35,
+        "quote": "China's Dominance in the SDV Market",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_88a97917230a655a_s0027",
+        "section_sha256": "564d1d11e35f7f67f4aa91d6ae071fbede7c5cc88692c8faee01c3bc63161a58",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_ef5a931e3fa9edc3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:31.193164+00:00",
+      "document_hash": "564d1d11e35f7f67f4aa91d6ae071fbede7c5cc88692c8faee01c3bc63161a58",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "China's Dominance in the SDV Market",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "China's Dominance in the SDV Market"
+      },
+      "snapshot_id": "snap_c2f294e3930ec5a7",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_88a97917230a655a_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-vehicle.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_88a97917230a655a_s0027"
+      ],
+      "supporting_quote": "China's Dominance in the SDV Market",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_88a97917230a655a",
+        "end_offset": 49,
+        "quote": "The Software-Defined Vehicle\u2019s Changing Landscape",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_88a97917230a655a_s0010",
+        "section_sha256": "ad784edf3211335bc6e22b302be5c1d06850e6581982e769c035ca81a58adfa7",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_207aa5d82c38c871",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:31.193164+00:00",
+      "document_hash": "ad784edf3211335bc6e22b302be5c1d06850e6581982e769c035ca81a58adfa7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "The Software-Defined Vehicle\u2019s Changing Landscape",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "The Software-Defined Vehicle\u2019s Changing Landscape"
+      },
+      "snapshot_id": "snap_9a6a53b936590e79",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_88a97917230a655a_s0010"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-vehicle.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_88a97917230a655a_s0010"
+      ],
+      "supporting_quote": "The Software-Defined Vehicle\u2019s Changing Landscape",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_88a97917230a655a",
+        "end_offset": 8,
+        "quote": "Consumer",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_88a97917230a655a_s0036",
+        "section_sha256": "3fdb18587034711c87a51919426d1052f4e25e2d8813d063c78baec4ecd2a3ec",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_e7c8fdd8e4645288",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:31.193164+00:00",
+      "document_hash": "3fdb18587034711c87a51919426d1052f4e25e2d8813d063c78baec4ecd2a3ec",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Consumer",
+      "predicate": "product_offering",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Consumer"
+      },
+      "snapshot_id": "snap_87cbb137c184d629",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_88a97917230a655a_s0036"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-vehicle.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_88a97917230a655a_s0036"
+      ],
+      "supporting_quote": "Consumer",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_0ff345fd4e1063be",
+        "end_offset": 429,
+        "quote": "manufacturers",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_0ff345fd4e1063be_s0017",
+        "section_sha256": "4c1d81bc2c13b25bf8be653781f7d3081ba0d25425bcef3f643b0e9411108964",
+        "start_offset": 416,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_5d48146ed35b57e9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:34.829947+00:00",
+      "document_hash": "4c1d81bc2c13b25bf8be653781f7d3081ba0d25425bcef3f643b0e9411108964",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_ac6105d344c8e320",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_0ff345fd4e1063be_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/case-studies/axis-communications.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_0ff345fd4e1063be_s0017"
+      ],
+      "supporting_quote": "manufacturers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 177,
+        "quote": "carrier",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0044",
+        "section_sha256": "9c1cb54b8903cdc81b42b84be74513ee36db89027521c6b85d57451d3fd1be16",
+        "start_offset": 170,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_a3bd8566ec6e111c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "9c1cb54b8903cdc81b42b84be74513ee36db89027521c6b85d57451d3fd1be16",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "logistics_shippers",
+      "predicate": "target_customer_segment",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "logistics_shippers"
+      },
+      "snapshot_id": "snap_0bef261be830bdee",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0044"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0044"
+      ],
+      "supporting_quote": "carrier",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_4c5911a78b650f19",
+        "end_offset": 30,
+        "quote": "Enterprise",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_4c5911a78b650f19_s0021",
+        "section_sha256": "625a3b5e5619d1004e4eb0977aa1dc59c44878f16ba48acf73dccc1a1af8dffb",
+        "start_offset": 20,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_72553b71a7aba3bd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:27.256205+00:00",
+      "document_hash": "625a3b5e5619d1004e4eb0977aa1dc59c44878f16ba48acf73dccc1a1af8dffb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_44670ef73f1bb8f0",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_4c5911a78b650f19_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_4c5911a78b650f19_s0021"
+      ],
+      "supporting_quote": "Enterprise",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_5b67b9cff93d2744",
+        "end_offset": 307,
+        "quote": "runners",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_5b67b9cff93d2744_s0009",
+        "section_sha256": "b5e6023ddd609be668bcbaaa4993db3018a2c7f158fa46ec792e314c39a71815",
+        "start_offset": 300,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_1f121ad4d79172b8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:33.644138+00:00",
+      "document_hash": "b5e6023ddd609be668bcbaaa4993db3018a2c7f158fa46ec792e314c39a71815",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "consumers_individuals",
+      "predicate": "target_customer_segment",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "consumers_individuals"
+      },
+      "snapshot_id": "snap_c197d440cd3e79bb",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_5b67b9cff93d2744_s0009"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/artificial-intelligence-in-manufacturing.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_5b67b9cff93d2744_s0009"
+      ],
+      "supporting_quote": "runners",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_61b519702f30c377",
+        "end_offset": 28,
+        "quote": "engineering teams",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_61b519702f30c377_s0021",
+        "section_sha256": "4eb75cd9c3a96d3001b83cb50cefa9b1174a58dc8cc6d825c9346d6dea05e445",
+        "start_offset": 11,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_2e24e4901da4506c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.210733+00:00",
+      "document_hash": "4eb75cd9c3a96d3001b83cb50cefa9b1174a58dc8cc6d825c9346d6dea05e445",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "developers_engineering",
+      "predicate": "target_customer_segment",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "developers_engineering"
+      },
+      "snapshot_id": "snap_06f8b1cf82a64ecd",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_61b519702f30c377_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/industries/digital-commerce-robotics.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_61b519702f30c377_s0021"
+      ],
+      "supporting_quote": "engineering teams",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_84f19a8acfd076e9",
+        "end_offset": 419,
+        "quote": "emissions reporting",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_84f19a8acfd076e9_s0035",
+        "section_sha256": "5155756ac961f7577f7e4ac80ab6f456e805aa5eef1b34b03bdd6e62b04734d7",
+        "start_offset": 400,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_321ee498ea10c220",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:32.829118+00:00",
+      "document_hash": "5155756ac961f7577f7e4ac80ab6f456e805aa5eef1b34b03bdd6e62b04734d7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-enterprise-workflow-v1",
+      "object_value": "emissions reporting",
+      "predicate": "customer_workflow",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_41fa8d585d7ac09c",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_84f19a8acfd076e9_s0035"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/sustainability-goals.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_84f19a8acfd076e9_s0035"
+      ],
+      "supporting_quote": "emissions reporting",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_e84bd574668c699e",
+        "end_offset": 358,
+        "quote": "hospitals",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_e84bd574668c699e_s0026",
+        "section_sha256": "0eaa0841ab0f928c33cea0e1ceca57c99343b5b9b321b2f0a0dfa14f42b94514",
+        "start_offset": 349,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_47319b62ecf3ad30",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:35.720847+00:00",
+      "document_hash": "0eaa0841ab0f928c33cea0e1ceca57c99343b5b9b321b2f0a0dfa14f42b94514",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "healthcare_providers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "healthcare_providers"
+      },
+      "snapshot_id": "snap_f2584dc2f3c5ea5b",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_e84bd574668c699e_s0026"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/energy-storage-systems-growth.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_e84bd574668c699e_s0026"
+      ],
+      "supporting_quote": "hospitals",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_2bda566521b6710a",
+        "end_offset": 64,
+        "quote": "downtime fleets experience over decades, not just years",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_2bda566521b6710a_s0012",
+        "section_sha256": "1b5a9704237264dba2cc495f6f01560f8d38abaf4a8c44aeee7774ac226ab80e",
+        "start_offset": 9,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_d23250d5f23921a4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.507109+00:00",
+      "document_hash": "1b5a9704237264dba2cc495f6f01560f8d38abaf4a8c44aeee7774ac226ab80e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "latency_scalability",
+        "summary": "downtime fleets experience over decades, not just years"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9e5aa072855aeb0c",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_2bda566521b6710a_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-architectures-commercial-vehicles.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_2bda566521b6710a_s0012"
+      ],
+      "supporting_quote": "downtime fleets experience over decades, not just years",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_88a97917230a655a",
+        "end_offset": 398,
+        "quote": "cyber threats, making cybersecurity as critical as functional safety",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_88a97917230a655a_s0019",
+        "section_sha256": "595807bf42b90832885092c5886c18c12323c778b3215f35b5a8d547e13c1a83",
+        "start_offset": 330,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_6ebdd9e29563e5c8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:31.193164+00:00",
+      "document_hash": "595807bf42b90832885092c5886c18c12323c778b3215f35b5a8d547e13c1a83",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "operational_safety_risk",
+        "summary": "cyber threats, making cybersecurity as critical as functional safety"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_a4529e45dc1e9e87",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_88a97917230a655a_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-vehicle.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_88a97917230a655a_s0019"
+      ],
+      "supporting_quote": "cyber threats, making cybersecurity as critical as functional safety",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 248,
+        "quote": "predictive analytics and close collaboration with customers and suppliers, we make sourcing decision",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0036",
+        "section_sha256": "0296733e6ae24824b9a962675947583650287a312d11121a2b71f489741542ca",
+        "start_offset": 148,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_b9faa5740b178d1f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "0296733e6ae24824b9a962675947583650287a312d11121a2b71f489741542ca",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "predictive analytics and close collaboration with customers and suppliers, we make sourcing decision",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_3ec1b2102c354e3d",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0036"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0036"
+      ],
+      "supporting_quote": "predictive analytics and close collaboration with customers and suppliers, we make sourcing decision",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_1f9bbd7d4d8227c2",
+        "end_offset": 350,
+        "quote": "machine learning and artificial intelligence \u2014 to meet your product\u2019s unique requirements",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_1f9bbd7d4d8227c2_s0040",
+        "section_sha256": "4ff9ad3caf9ecf1f3b12044645ad7f814986751c38fd28258caee23e405f94bd",
+        "start_offset": 261,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_37d405cff3a156f9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.502597+00:00",
+      "document_hash": "4ff9ad3caf9ecf1f3b12044645ad7f814986751c38fd28258caee23e405f94bd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "machine learning and artificial intelligence \u2014 to meet your product\u2019s unique requirements",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_db3609662df0e577",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_1f9bbd7d4d8227c2_s0040"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/solutions.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_1f9bbd7d4d8227c2_s0040"
+      ],
+      "supporting_quote": "machine learning and artificial intelligence \u2014 to meet your product\u2019s unique requirements",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_2bda566521b6710a",
+        "end_offset": 49,
+        "quote": "Predictive maintenance represents the third layer",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_2bda566521b6710a_s0028",
+        "section_sha256": "6f38874c497784009001c421b7791642aee937ca889058b5f08e99b24731061e",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_21dbdbc51ad5ac94",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.507109+00:00",
+      "document_hash": "6f38874c497784009001c421b7791642aee937ca889058b5f08e99b24731061e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Predictive maintenance represents the third layer",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e1c94c620f54e049",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_2bda566521b6710a_s0028"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-architectures-commercial-vehicles.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_2bda566521b6710a_s0028"
+      ],
+      "supporting_quote": "Predictive maintenance represents the third layer",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_2bda566521b6710a",
+        "end_offset": 53,
+        "quote": "anomaly detection builds on that visibility",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_2bda566521b6710a_s0026",
+        "section_sha256": "0abc1333558ef1ebee06352297b63fc3e376bf6ada88883c269bf6d242ff773c",
+        "start_offset": 10,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_26e7f98c1cc32d77",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:30.507109+00:00",
+      "document_hash": "0abc1333558ef1ebee06352297b63fc3e376bf6ada88883c269bf6d242ff773c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "anomaly detection builds on that visibility",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c058545d8d9c4b3a",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_2bda566521b6710a_s0026"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-architectures-commercial-vehicles.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_2bda566521b6710a_s0026"
+      ],
+      "supporting_quote": "anomaly detection builds on that visibility",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_5b67b9cff93d2744",
+        "end_offset": 128,
+        "quote": "natural language processing and learning",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_5b67b9cff93d2744_s0021",
+        "section_sha256": "a9e03b6acbf7b58fbfa3af0154764dc656c100da5cdcb801accb3d5234b3979b",
+        "start_offset": 88,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_138c6c1ac627fa77",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:33.644138+00:00",
+      "document_hash": "a9e03b6acbf7b58fbfa3af0154764dc656c100da5cdcb801accb3d5234b3979b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "natural language processing and learning",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ec0992f2cba1eb63",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_5b67b9cff93d2744_s0021"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/artificial-intelligence-in-manufacturing.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_5b67b9cff93d2744_s0021"
+      ],
+      "supporting_quote": "natural language processing and learning",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_5b67b9cff93d2744",
+        "end_offset": 158,
+        "quote": "machine learning, computer vision and predictive analytics \u2014 to supplement human skills",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_5b67b9cff93d2744_s0020",
+        "section_sha256": "dcaf57145e796f0202c8deaaa0a98bbbc5e1eb91d4f98a577ee0bcbeed8927e9",
+        "start_offset": 71,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_cf1a8145c1a9e9e4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:33.644138+00:00",
+      "document_hash": "dcaf57145e796f0202c8deaaa0a98bbbc5e1eb91d4f98a577ee0bcbeed8927e9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "machine learning, computer vision and predictive analytics \u2014 to supplement human skills",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_90aced1ba170d4f2",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_5b67b9cff93d2744_s0020"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/artificial-intelligence-in-manufacturing.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_5b67b9cff93d2744_s0020"
+      ],
+      "supporting_quote": "machine learning, computer vision and predictive analytics \u2014 to supplement human skills",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_5b67b9cff93d2744",
+        "end_offset": 186,
+        "quote": "predictive analytics, automation, quality improvement, and smarter factory operations",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_5b67b9cff93d2744_s0001",
+        "section_sha256": "63ee2ea7dab1bd364150c6d55ed73b451abd102be2dd0d96ee6a7f053d6b2cb6",
+        "start_offset": 101,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_8d5ce9d45d3d777a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:33.644138+00:00",
+      "document_hash": "63ee2ea7dab1bd364150c6d55ed73b451abd102be2dd0d96ee6a7f053d6b2cb6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "predictive analytics, automation, quality improvement, and smarter factory operations",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2ce2a0cc9b9e59e3",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_5b67b9cff93d2744_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/artificial-intelligence-in-manufacturing.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_5b67b9cff93d2744_s0001"
+      ],
+      "supporting_quote": "predictive analytics, automation, quality improvement, and smarter factory operations",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_5b67b9cff93d2744",
+        "end_offset": 524,
+        "quote": "computer vision and machine learning, the Assisted Defect Recognition technology can analyze im",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_5b67b9cff93d2744_s0020",
+        "section_sha256": "dcaf57145e796f0202c8deaaa0a98bbbc5e1eb91d4f98a577ee0bcbeed8927e9",
+        "start_offset": 429,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_7a1a3f46d0c9ec0f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:33.644138+00:00",
+      "document_hash": "dcaf57145e796f0202c8deaaa0a98bbbc5e1eb91d4f98a577ee0bcbeed8927e9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "computer vision and machine learning, the Assisted Defect Recognition technology can analyze im",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_90aced1ba170d4f2",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_5b67b9cff93d2744_s0020"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/artificial-intelligence-in-manufacturing.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_5b67b9cff93d2744_s0020"
+      ],
+      "supporting_quote": "computer vision and machine learning, the Assisted Defect Recognition technology can analyze im",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_88a97917230a655a",
+        "end_offset": 206,
+        "quote": "digital twins",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_88a97917230a655a_s0047",
+        "section_sha256": "d04c35081baebecea8301b80025b5a76c7e677743f6b98f41a876895460cdb9d",
+        "start_offset": 193,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_c2b9381458651917",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:31.193164+00:00",
+      "document_hash": "d04c35081baebecea8301b80025b5a76c7e677743f6b98f41a876895460cdb9d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twins",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_4c98762d47857737",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_88a97917230a655a_s0047"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-vehicle.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_88a97917230a655a_s0047"
+      ],
+      "supporting_quote": "digital twins",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_88a97917230a655a",
+        "end_offset": 208,
+        "quote": "anomaly detection, and cryptographic agility",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_88a97917230a655a_s0024",
+        "section_sha256": "629da6b52e3eb800e37deb3f589804c4ccf645bfc0ec10a5e8062281ac5537e8",
+        "start_offset": 164,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_a6a6ff32055a67b2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:31.193164+00:00",
+      "document_hash": "629da6b52e3eb800e37deb3f589804c4ccf645bfc0ec10a5e8062281ac5537e8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "anomaly detection, and cryptographic agility",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_37bfc1ed3f8b386e",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_88a97917230a655a_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jabil.com/blog/software-defined-vehicle.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_88a97917230a655a_s0024"
+      ],
+      "supporting_quote": "anomaly detection, and cryptographic agility",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_c732acd7f79d1f28",
+        "end_offset": 218,
+        "quote": "digital twin workflows to validate complex systems such as optics-based driver assistance sy",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_c732acd7f79d1f28_s0011",
+        "section_sha256": "d1b587c626af9d5b89b0967621a5579b3dd3ba571fdc70c84eab710ff8564f09",
+        "start_offset": 126,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_d31fc6ff6d2e1133",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:33.323356+00:00",
+      "document_hash": "d1b587c626af9d5b89b0967621a5579b3dd3ba571fdc70c84eab710ff8564f09",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twin workflows to validate complex systems such as optics-based driver assistance sy",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_3bf63b3b73e3270c",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_c732acd7f79d1f28_s0011"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://jabil.com/blog/ai-automotive-manufacturing.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_c732acd7f79d1f28_s0011"
+      ],
+      "supporting_quote": "digital twin workflows to validate complex systems such as optics-based driver assistance sy",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_c732acd7f79d1f28",
+        "end_offset": 247,
+        "quote": "digital twins, computer vision, edge AI on the shop floor, and data-space collaboration",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_c732acd7f79d1f28_s0006",
+        "section_sha256": "f0d8bd2e6298976ab97aea06ca92bb8f6227f1106405e562251f2035179af70b",
+        "start_offset": 160,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_fbed41afb15231c3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:33.323356+00:00",
+      "document_hash": "f0d8bd2e6298976ab97aea06ca92bb8f6227f1106405e562251f2035179af70b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twins, computer vision, edge AI on the shop floor, and data-space collaboration",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9e794e95d59c498d",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_c732acd7f79d1f28_s0006"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://jabil.com/blog/ai-automotive-manufacturing.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_c732acd7f79d1f28_s0006"
+      ],
+      "supporting_quote": "digital twins, computer vision, edge AI on the shop floor, and data-space collaboration",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_c732acd7f79d1f28",
+        "end_offset": 345,
+        "quote": "predictive maintenance, and agile production",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_c732acd7f79d1f28_s0023",
+        "section_sha256": "3e7ffbd1e4d508e71f41ff5e660814fa73fc1e323764e5fe0fe61af58270d9bd",
+        "start_offset": 301,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_b8e2556f1cb447a1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:33.323356+00:00",
+      "document_hash": "3e7ffbd1e4d508e71f41ff5e660814fa73fc1e323764e5fe0fe61af58270d9bd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "predictive maintenance, and agile production",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f20fb9fcba8a0ca9",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_c732acd7f79d1f28_s0023"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://jabil.com/blog/ai-automotive-manufacturing.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_c732acd7f79d1f28_s0023"
+      ],
+      "supporting_quote": "predictive maintenance, and agile production",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_c732acd7f79d1f28",
+        "end_offset": 91,
+        "quote": "Digital Twin: Fewer Recalls, Faster Containment, and Improved Customer Satisfaction",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_c732acd7f79d1f28_s0021",
+        "section_sha256": "bc5c626a48667a02911b4f84fe687888830a4013b4acd2eb617518d0c25fb1a1",
+        "start_offset": 8,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_33138ba8cfd0ca66",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:33.323356+00:00",
+      "document_hash": "bc5c626a48667a02911b4f84fe687888830a4013b4acd2eb617518d0c25fb1a1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Digital Twin: Fewer Recalls, Faster Containment, and Improved Customer Satisfaction",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_d0fbbb78efd522a9",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_c732acd7f79d1f28_s0021"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://jabil.com/blog/ai-automotive-manufacturing.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_c732acd7f79d1f28_s0021"
+      ],
+      "supporting_quote": "Digital Twin: Fewer Recalls, Faster Containment, and Improved Customer Satisfaction",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_758660514fa26114",
+        "end_offset": 102,
+        "quote": "purpose: making a positive impact for employees, communities, partners, and the environment",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_758660514fa26114_s0019",
+        "section_sha256": "a9353909c2faf375acb5f18f4d037974d1250a8098eb7c8ba752c841a63f145d",
+        "start_offset": 11,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_ac1bb7ef655fc98b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:28.951322+00:00",
+      "document_hash": "a9353909c2faf375acb5f18f4d037974d1250a8098eb7c8ba752c841a63f145d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "making a positive impact for employees, communities, partners, and the environment"
+      },
+      "predicate": "business_objective",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f6a820b4cc5f3fc6",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_758660514fa26114_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://jabil.com/about-us.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_758660514fa26114_s0019"
+      ],
+      "supporting_quote": "purpose: making a positive impact for employees, communities, partners, and the environment",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_758660514fa26114",
+        "end_offset": 249,
+        "quote": "purpose: to make a positive impact for our employees, our communities, our partners, and our environment",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_758660514fa26114_s0008",
+        "section_sha256": "35c95545599f4e36a934ec7bb58e4110c0f2031e82b7e335222c9e65cb46e41e",
+        "start_offset": 145,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_99c7c5813be7e1a4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:28.951322+00:00",
+      "document_hash": "35c95545599f4e36a934ec7bb58e4110c0f2031e82b7e335222c9e65cb46e41e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "to make a positive impact for our employees, our communities, our partners, and our environment"
+      },
+      "predicate": "business_objective",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_fa14af3f891645b3",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_758660514fa26114_s0008"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://jabil.com/about-us.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_758660514fa26114_s0008"
+      ],
+      "supporting_quote": "purpose: to make a positive impact for our employees, our communities, our partners, and our environment",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_758660514fa26114",
+        "end_offset": 447,
+        "quote": "vision: to be the world's most technologically advanced and trusted manufacturing solutions provider",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_758660514fa26114_s0033",
+        "section_sha256": "ffad9cd13f13617084f67106af65e5f0a76c0f04a2941007d83f58292302482d",
+        "start_offset": 347,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_620895e03580dfee",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:28.951322+00:00",
+      "document_hash": "ffad9cd13f13617084f67106af65e5f0a76c0f04a2941007d83f58292302482d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "to be the world's most technologically advanced and trusted manufacturing solutions provider"
+      },
+      "predicate": "business_objective",
+      "published_at": "",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_18c589c2f7e9d36b",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_758660514fa26114_s0033"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://jabil.com/about-us.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_758660514fa26114_s0033"
+      ],
+      "supporting_quote": "vision: to be the world's most technologically advanced and trusted manufacturing solutions provider",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_c732acd7f79d1f28",
+        "end_offset": 138,
+        "quote": "digital twin",
+        "run_id": "u20_20_jabil_v2",
+        "section_id": "doc_c732acd7f79d1f28_s0011",
+        "section_sha256": "d1b587c626af9d5b89b0967621a5579b3dd3ba571fdc70c84eab710ff8564f09",
+        "start_offset": 126,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_44095d57350ee3c8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:37:33.323356+00:00",
+      "document_hash": "d1b587c626af9d5b89b0967621a5579b3dd3ba571fdc70c84eab710ff8564f09",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "digital twin",
+      "predicate": "data_source",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_3bf63b3b73e3270c",
+      "source_family": "jabil.com",
+      "source_lineage": [
+        "doc_c732acd7f79d1f28_s0011"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://jabil.com/blog/ai-automotive-manufacturing.html",
+      "subject_entity": "Jabil",
+      "supporting_evidence_ids": [
+        "doc_c732acd7f79d1f28_s0011"
+      ],
+      "supporting_quote": "digital twin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "latency_scalability",
+      "status": "inferred",
+      "summary": "downtime fleets experience over decades, not just years"
+    },
+    {
+      "assertion_origin": "inferred",
+      "category": "operational_safety_risk",
+      "status": "inferred",
+      "summary": "cyber threats, making cybersecurity as critical as functional safety"
+    }
+  ],
+  "customer_workflows": [
+    "emissions reporting"
+  ],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [],
+    "sources": [
+      "digital twin"
+    ],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_volume",
+      "labeling_availability",
+      "privacy_governance"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://www.jabil.com/dam/jcr:e1d4046c-df3a-490c-b5b9-af12a3640567/Jabil_Axis_CS_DIGITAL_03.pdf"
+      ],
+      "discovered_links_count": 523,
+      "fetched_urls": [
+        "https://www.jabil.com/",
+        "https://jabil.com/about-us.html",
+        "https://www.jabil.com/about-us/culture.html",
+        "https://www.jabil.com/about-us/global-locations.html",
+        "https://www.jabil.com/blog/software-defined-architectures-commercial-vehicles.html",
+        "https://www.jabil.com/blog/software-defined-vehicle.html",
+        "https://www.jabil.com/industries/digital-commerce-robotics.html",
+        "https://www.jabil.com/solutions.html",
+        "https://www.jabil.com/blog/ai-automotive-manufacturing.html",
+        "https://www.jabil.com/blog/artificial-intelligence-in-manufacturing.html",
+        "https://www.jabil.com/blog/sustainability-goals.html",
+        "https://jabil.com/blog/ai-automotive-manufacturing.html",
+        "https://www.jabil.com/blog/energy-storage-systems-growth.html",
+        "https://jabil.com/case-studies.html",
+        "https://www.jabil.com/case-studies/axis-communications.html"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 254,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 3216996,
+        "deadline_reached": false,
+        "dns_cache_hits": 34,
+        "dns_lookups": 2,
+        "elapsed_seconds": 12.812,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "http://www.jabil.com": "http_200_parsed",
+          "https://jabil.com": "http_200_parsed",
+          "https://www.jabil.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.9091,
+    "evidence_backed_coverage": 0.8182,
+    "independent_source_counts": {
+      "ai_capability": 13,
+      "business_identity": 1,
+      "business_model": 1,
+      "business_objective": 3,
+      "customer_pain_point": 2,
+      "customer_workflow": 1,
+      "data_source": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "product_offering": 16,
+      "revenue_model": 1,
+      "secondary_industry": 2,
+      "subindustry": 1,
+      "target_customer_segment": 6,
+      "value_proposition": 2
+    },
+    "inferred_coverage": 0.0909,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 47,
+      "manifest_sha256": "a5f2bd3d91d1e517c4141e5e09e6197d2a0c45d6865f1bc1ae77d7e67fca0440",
+      "registered_sections": 627,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 53
+    },
+    "registered_sections": 627
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "advertised",
+        "capability": "predictive analytics and close collaboration with customers and suppliers, we make sourcing decision",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "machine learning and artificial intelligence \u2014 to meet your product\u2019s unique requirements",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "Predictive maintenance represents the third layer",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "anomaly detection builds on that visibility",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "natural language processing and learning",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "machine learning, computer vision and predictive analytics \u2014 to supplement human skills",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "predictive analytics, automation, quality improvement, and smarter factory operations",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "computer vision and machine learning, the Assisted Defect Recognition technology can analyze im",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twins",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "anomaly detection, and cryptographic agility",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "digital twin workflows to validate complex systems such as optics-based driver assistance sy",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "digital twins, computer vision, edge AI on the shop floor, and data-space collaboration",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "predictive maintenance, and agile production",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "Digital Twin: Fewer Recalls, Faster Containment, and Improved Customer Satisfaction",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 3,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.38219,
+    "model_metadata": {
+      "margin": 0.14578,
+      "matched_terms": [
+        "10",
+        "12",
+        "3d",
+        "500",
+        "access",
+        "access management",
+        "additive",
+        "additive manufacturing",
+        "administration",
+        "advance",
+        "aerospace",
+        "agency",
+        "air",
+        "alerts",
+        "allowing"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.23641,
+        "consumer_apps": 0.014415,
+        "ecommerce": 0.015077,
+        "education": 0.01361,
+        "fintech": 0.017827,
+        "healthcare": 0.028616,
+        "logistics": 0.050287,
+        "manufacturing": 0.38219,
+        "marketplace": 0.017305,
+        "professional_services": 0.224263
+      }
+    },
+    "primary": {
+      "code": "manufacturing",
+      "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+      "naics_code": "332710"
+    },
+    "secondary": [
+      {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      {
+        "code": "b2b_saas",
+        "label": "Enterprise Software & Digital Engineering Platforms",
+        "naics_code": "513210"
+      }
+    ],
+    "subindustry": {
+      "code": "industrial_equipment",
+      "label": "Industrial Equipment & Machinery",
+      "parent_industry": "manufacturing"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "operational_safety_risk",
+        "entity_id": "ent_0aeee808ee406963",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "INNOVATE",
+        "entity_id": "ent_1237c1c1f42feaa1",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "entity_id": "ent_12aba637b63b75a5",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Jabil",
+        "entity_id": "ent_131ecddd498cd4fe",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "computer vision and machine learning, the Assisted Defect Recognition technology can analyze im",
+        "entity_id": "ent_17a3ea4614a4b03b",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=to be the world's most technologically advanced and trusted manufacturing solutions provider",
+        "entity_id": "ent_1801e89bc390f8f5",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Enterprise Software & Digital Engineering Platforms",
+        "entity_id": "ent_19df8b12ca9ed917",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "predictive analytics, automation, quality improvement, and smarter factory operations",
+        "entity_id": "ent_203bb59f2d7b214a",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "healthcare_providers",
+        "entity_id": "ent_2167e9078e631a70",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "one_time_product_sale",
+        "entity_id": "ent_2247257f247c1103",
+        "entity_type": "revenue_model"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Supply Chain Management",
+        "entity_id": "ent_406212e0d16bee90",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "SOURCE & PLAN",
+        "entity_id": "ent_48c0fef39a0366a1",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "machine learning and artificial intelligence \u2014 to meet your product\u2019s unique requirements",
+        "entity_id": "ent_48e6ac8d7b67f93f",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "machine learning, computer vision and predictive analytics \u2014 to supplement human skills",
+        "entity_id": "ent_49477f9cd459f3ad",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "predictive maintenance, and agile production",
+        "entity_id": "ent_4b9f582f5296f058",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "China's Dominance in the SDV Market",
+        "entity_id": "ent_4e49276ad0470aff",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=to make a positive impact for our employees, our communities, our partners, and our environment",
+        "entity_id": "ent_5344c4d799fca91d",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "DESIGN",
+        "entity_id": "ent_55083e874f80c0e7",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Software-Defined Architectures Shape Lifetime Costs",
+        "entity_id": "ent_581fe73b500a1d8b",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=making a positive impact for employees, communities, partners, and the environment",
+        "entity_id": "ent_5b946f85c5b4512c",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "direct_ecommerce_sales",
+        "entity_id": "ent_650aff4cb9101009",
+        "entity_type": "business_model"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "consumers_individuals",
+        "entity_id": "ent_652e0b05017d148f",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "predictive analytics and close collaboration with customers and suppliers, we make sourcing decision",
+        "entity_id": "ent_6d3efee2a318ff40",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twins",
+        "entity_id": "ent_6e858618539228c4",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "DEVELOP",
+        "entity_id": "ent_736f357575385e3d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "MANUFACTURE",
+        "entity_id": "ent_75986cdd404b66f7",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Our Differentiator: The Customer Engagement Model",
+        "entity_id": "ent_76b6019a477bde1a",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Industrial Equipment & Machinery",
+        "entity_id": "ent_771fc781f8be34ed",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "logistics_shippers",
+        "entity_id": "ent_7c037cfb720729b1",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "The Software-Defined Vehicle\u2019s Changing Landscape",
+        "entity_id": "ent_7ecc9f50b2b64683",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "anomaly detection builds on that visibility",
+        "entity_id": "ent_973044bafa6e05fb",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "anomaly detection, and cryptographic agility",
+        "entity_id": "ent_9d78573895f3da01",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "latency_scalability",
+        "entity_id": "ent_9e8ef6892b344551",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Predictive maintenance represents the third layer",
+        "entity_id": "ent_a578dce308a4f9fd",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twin workflows to validate complex systems such as optics-based driver assistance sy",
+        "entity_id": "ent_a75517318d4f2df5",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "DELIVER",
+        "entity_id": "ent_a8821f667d4014cc",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "emissions reporting",
+        "entity_id": "ent_ac23235a924edffb",
+        "entity_type": "workflow"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "natural language processing and learning",
+        "entity_id": "ent_acda5f5a90b736b8",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you accelerate time-to-market, reduce risk, and stay competitive in a fast-moving global market",
+        "entity_id": "ent_b0830b1dec0ca16f",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "developers_engineering",
+        "entity_id": "ent_bd12ad64cbea7c77",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you reduce environmental impact while delivering long-term value to your customers",
+        "entity_id": "ent_bd96a874fb5db848",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Protecting Your Intellectual Property",
+        "entity_id": "ent_be04ee3cae00b41c",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Cybersecurity for SDV Software",
+        "entity_id": "ent_c9d6e3b559f1b29d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Consumer",
+        "entity_id": "ent_db0ea8460de99fcb",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "SERVICE",
+        "entity_id": "ent_db9f5ab7a594b6e4",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Product Lifecycle Stages",
+        "entity_id": "ent_ddb7cd82c933fe15",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital Twin: Fewer Recalls, Faster Containment, and Improved Customer Satisfaction",
+        "entity_id": "ent_ed30156c7f4177cf",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twins, computer vision, edge AI on the shop floor, and data-space collaboration",
+        "entity_id": "ent_f3e789cb2c257146",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twin",
+        "entity_id": "ent_f9c4dab101256e64",
+        "entity_type": "data_source"
+      }
+    ],
+    "entity_count": 52,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 51,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6ebdd9e29563e5c8"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_cdb9bd455743985b",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_0aeee808ee406963",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d23250d5f23921a4"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_c70a3b8411fc56e5",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_9e8ef6892b344551",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_960fd1ab986afee3"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_669331546628459d",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_b0830b1dec0ca16f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f06be54909e7d393"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_98a1bdba6e3a38d0",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_bd96a874fb5db848",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7a1a3f46d0c9ec0f"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_c5753f4f52805dc9",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_17a3ea4614a4b03b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8d5ce9d45d3d777a"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_3707cf6140ac4cd0",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_203bb59f2d7b214a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_37d405cff3a156f9"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_80bb167b6399c3b1",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_48e6ac8d7b67f93f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_cf1a8145c1a9e9e4"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_8be51045dedcca4a",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_49477f9cd459f3ad",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b8e2556f1cb447a1"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_14108326d9b877b8",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_4b9f582f5296f058",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b9faa5740b178d1f"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_884b3aa58b225e95",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_6d3efee2a318ff40",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c2b9381458651917"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_d5fcd09c5d3a4804",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_6e858618539228c4",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_26e7f98c1cc32d77"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_b52b34f5eaff4405",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_973044bafa6e05fb",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a6a6ff32055a67b2"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_185af880a7aa2639",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_9d78573895f3da01",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_21dbdbc51ad5ac94"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_e8b3ae93a66ff6ad",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_a578dce308a4f9fd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d31fc6ff6d2e1133"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_d221d6cf754d6146",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_a75517318d4f2df5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_138c6c1ac627fa77"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_4e4cabb6dd546350",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_acda5f5a90b736b8",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_33138ba8cfd0ca66"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_c0e647de505e03dd",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_ed30156c7f4177cf",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_fbed41afb15231c3"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_8a4daa158b74bdfa",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_f3e789cb2c257146",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_deb850f0a866f170"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_c4e596c10d0925ea",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_1237c1c1f42feaa1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6a550fecfad93289"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_a1649d1a196ca6e6",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_406212e0d16bee90",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_abd2771505290bc5"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_328d21646a1377e6",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_48c0fef39a0366a1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ef5a931e3fa9edc3"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_9e8cd9899954b3dc",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_4e49276ad0470aff",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_667a1a66142077b9"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_2cfce439d1631305",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_55083e874f80c0e7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e781eeccc38129f3"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_b643636b9fd1717a",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_581fe73b500a1d8b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_dec2ab7af25d25a7"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_8ae1d02290ebed4b",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_736f357575385e3d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9665d744b8ed218d"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_563344682568c653",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_75986cdd404b66f7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_69342e8f4690a0ae"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_950edab8c6ab1908",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_76b6019a477bde1a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_207aa5d82c38c871"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_e0507b91b15a271c",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_7ecc9f50b2b64683",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0f36ba14dca4bfec"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_fb16b8e9ba603459",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_a8821f667d4014cc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b4f42d382a6f6056"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_f1626f58d702930c",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_be04ee3cae00b41c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a1503c3f97e619ba"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_9b4fe583357b1f2e",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_c9d6e3b559f1b29d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e7c8fdd8e4645288"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_4ecffeeffdb69442",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_db0ea8460de99fcb",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_fb27e823a9d30282"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_2c89b9aac7124546",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_db9f5ab7a594b6e4",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1ded62d63b32e107"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_7c3e0fe8aef242a1",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_ddb7cd82c933fe15",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_729c78417bc71d44"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_7df00cdd133ab1f8",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_12aba637b63b75a5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8714734fea7ae4ad"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_96d6965514d05f8c",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_19df8b12ca9ed917",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b49f0c6a490cec59"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_59179a9a063fb77d",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5caf858c99d30cdf"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_1d89195e171db1f9",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_771fc781f8be34ed",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_620895e03580dfee"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_599b681a8c651ef9",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_1801e89bc390f8f5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_99c7c5813be7e1a4"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_0954e69ed3ca4d0c",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_5344c4d799fca91d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ac1bb7ef655fc98b"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_95599d2e7926f3ff",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_5b946f85c5b4512c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_321ee498ea10c220"
+        ],
+        "relation_type": "SUPPORTS_WORKFLOW",
+        "relationship_id": "rel_8ff3b1502faca5cf",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_ac23235a924edffb",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_47319b62ecf3ad30"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_8e1e9f08a502a7a0",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_2167e9078e631a70",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1f121ad4d79172b8"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_69e4e4e017e9a78e",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_652e0b05017d148f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a3bd8566ec6e111c"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_c42fee94d3faa005",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_7c037cfb720729b1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2e24e4901da4506c"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_5b37a853af55d0fe",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_bd12ad64cbea7c77",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5d48146ed35b57e9"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_b3b696eb33abd2ea",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_72553b71a7aba3bd"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_6da215145ef71847",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ed384789cd2adb4b"
+        ],
+        "relation_type": "USES_BUSINESS_MODEL",
+        "relationship_id": "rel_4208a87384cfa9c8",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_650aff4cb9101009",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_44095d57350ee3c8"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_39ce3e5fba844fbc",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_f9c4dab101256e64",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_57abc84c0247504e"
+        ],
+        "relation_type": "USES_REVENUE_MODEL",
+        "relationship_id": "rel_8784748c48fdbe5c",
+        "source_entity_id": "ent_131ecddd498cd4fe",
+        "target_entity_id": "ent_2247257f247c1103",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "a5f2bd3d91d1e517c4141e5e09e6197d2a0c45d6865f1bc1ae77d7e67fca0440",
+  "missing_information": [
+    "pricing_structure"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "MANUFACTURE",
+    "SOURCE & PLAN",
+    "Product Lifecycle Stages",
+    "Protecting Your Intellectual Property",
+    "Our Differentiator: The Customer Engagement Model",
+    "Supply Chain Management",
+    "DESIGN",
+    "DELIVER",
+    "DEVELOP",
+    "SERVICE",
+    "INNOVATE",
+    "Software-Defined Architectures Shape Lifetime Costs",
+    "Cybersecurity for SDV Software",
+    "China's Dominance in the SDV Market",
+    "The Software-Defined Vehicle\u2019s Changing Landscape",
+    "Consumer"
+  ],
+  "revenue_models": [
+    "one_time_product_sale"
+  ],
+  "run_id": "u20_20_jabil_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "industrial_manufacturers",
+    "logistics_shippers",
+    "enterprise",
+    "consumers_individuals",
+    "developers_engineering",
+    "healthcare_providers"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [
+    "help you accelerate time-to-market, reduce risk, and stay competitive in a fast-moving global market",
+    "help you reduce environmental impact while delivering long-term value to your customers"
+  ],
+  "verification_status": "not_independently_verified"
+}

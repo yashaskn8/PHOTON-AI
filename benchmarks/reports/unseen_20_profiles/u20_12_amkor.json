@@ -1,0 +1,2142 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "contract_manufacturing_delivery"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [
+        "Toshiba",
+        "NMD and Toshiba"
+      ],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": "1968",
+    "official_domains": [
+      "amkor.com",
+      "cloudservices.amkor.com",
+      "ir.amkor.com"
+    ],
+    "requested_name": "Amkor Technology",
+    "resolved_identities": [
+      "Amkor Technology"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "we are committed to upholding the highest standards of integrity in all of our business dealings",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "We are committed to environmental stewardship, responsible business practices, and upholding our core values of Reliability and Trust \u2014 driving positive change",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8551,
+    "scored_claim_count": 30
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_23e1fe7c2e5dbaba",
+        "end_offset": 120,
+        "quote": "@type: WebPage | description: Amkor Semiconductor Services: testing, package characterization & engineering support. Glo",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_23e1fe7c2e5dbaba_s0001",
+        "section_sha256": "6ac6b909e0162418ccd554c588b2bbece138cc256604a3016d0c9469a94a0922",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_c9a82c5d9ffadebb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.122559+00:00",
+      "document_hash": "6ac6b909e0162418ccd554c588b2bbece138cc256604a3016d0c9469a94a0922",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "amkor.com",
+      "predicate": "official_domain",
+      "published_at": "2017-12-06T04:03:30+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_fee27ea6bcd046cc",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_23e1fe7c2e5dbaba_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_23e1fe7c2e5dbaba_s0001"
+      ],
+      "supporting_quote": "@type: WebPage | description: Amkor Semiconductor Services: testing, package characterization & engineering support. Glo",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_23e1fe7c2e5dbaba",
+        "end_offset": 198,
+        "quote": "Amkor Technology",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_23e1fe7c2e5dbaba_s0001",
+        "section_sha256": "6ac6b909e0162418ccd554c588b2bbece138cc256604a3016d0c9469a94a0922",
+        "start_offset": 182,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_e0d9686946fcc169",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.122559+00:00",
+      "document_hash": "6ac6b909e0162418ccd554c588b2bbece138cc256604a3016d0c9469a94a0922",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "Amkor Technology",
+      "predicate": "business_identity",
+      "published_at": "2017-12-06T04:03:30+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_fee27ea6bcd046cc",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_23e1fe7c2e5dbaba_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_23e1fe7c2e5dbaba_s0001"
+      ],
+      "supporting_quote": "Amkor Technology",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_9ef2748cb7dde62e",
+        "end_offset": 59,
+        "quote": "joint venture with Toshiba in",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_9ef2748cb7dde62e_s0074",
+        "section_sha256": "8097ceb63663730319a0e1c23d19071cfbd1fd75ac39684eb27e5c1c00cf709f",
+        "start_offset": 30,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_b677fbdb7bd0f83d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:29.074068+00:00",
+      "document_hash": "8097ceb63663730319a0e1c23d19071cfbd1fd75ac39684eb27e5c1c00cf709f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-joint-venture-v1",
+      "object_value": "Toshiba",
+      "predicate": "joint_venture",
+      "published_at": "2017-11-20T19:07:00+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_412dfaf6e2876e7a",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_9ef2748cb7dde62e_s0074"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/company-history/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_9ef2748cb7dde62e_s0074"
+      ],
+      "supporting_quote": "joint venture with Toshiba in",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_9ef2748cb7dde62e",
+        "end_offset": 87,
+        "quote": "joint venture with NMD and Toshiba",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_9ef2748cb7dde62e_s0063",
+        "section_sha256": "265f596ccec961b1d69b15bb7bc91ecde4418a9959223e482a0236ef33f9f2ef",
+        "start_offset": 53,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_f2414ce3c74c0f2d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:29.074068+00:00",
+      "document_hash": "265f596ccec961b1d69b15bb7bc91ecde4418a9959223e482a0236ef33f9f2ef",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-joint-venture-v1",
+      "object_value": "NMD and Toshiba",
+      "predicate": "joint_venture",
+      "published_at": "2017-11-20T19:07:00+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_459d06086483ee87",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_9ef2748cb7dde62e_s0063"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/company-history/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_9ef2748cb7dde62e_s0063"
+      ],
+      "supporting_quote": "joint venture with NMD and Toshiba",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_b46ef664da4ce422",
+        "end_offset": 135,
+        "quote": "Founded in 1968",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_b46ef664da4ce422_s0005",
+        "section_sha256": "77009fbf7b338fb8d5cb2053ed580aaf98b40cbb029529616ef92f4e028e0a08",
+        "start_offset": 120,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_a8b98abdf854d12c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:35.597023+00:00",
+      "document_hash": "77009fbf7b338fb8d5cb2053ed580aaf98b40cbb029529616ef92f4e028e0a08",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-founded-year-v1",
+      "object_value": "1968",
+      "predicate": "founded_year",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_27ccb74568b27598",
+      "source_family": "ir.amkor.com",
+      "source_lineage": [
+        "doc_b46ef664da4ce422_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://ir.amkor.com/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_b46ef664da4ce422_s0005"
+      ],
+      "supporting_quote": "Founded in 1968",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_8581719baf6ac43f",
+        "end_offset": 170,
+        "quote": "semiconductor assembly & test quality management. IATF 16949 certified automotive OSAT with zero-defect focus. | name: Q",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_8581719baf6ac43f_s0001",
+        "section_sha256": "0648f9a99d50bb9c5600c960496941b1f026f6555560586f926084639201236c",
+        "start_offset": 50,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.6986,
+      "claim_id": "clm_296abaee06b8f402",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:33.664922+00:00",
+      "document_hash": "0648f9a99d50bb9c5600c960496941b1f026f6555560586f926084639201236c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "semiconductor_manufacturing",
+        "label": "Semiconductor OSAT, Packaging & Foundry Services (NAICS 334413)",
+        "parent_industry": "manufacturing"
+      },
+      "predicate": "subindustry",
+      "published_at": "2017-11-30T18:03:39+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ef7dc4a0efba7664",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_8581719baf6ac43f_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/quality-management/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_8581719baf6ac43f_s0001"
+      ],
+      "supporting_quote": "semiconductor assembly & test quality management. IATF 16949 certified automotive OSAT with zero-defect focus. | name: Q",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_8581719baf6ac43f",
+        "end_offset": 274,
+        "quote": "and processes consistently and proactively delivers value to our customers. Amkor delivers industry-leading quality thro",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_8581719baf6ac43f_s0016",
+        "section_sha256": "d5f3f6967bfcf5ce59d423aed9f6281d6580f8d87f370a2a2a88b3b948230392",
+        "start_offset": 154,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.705706,
+      "claim_id": "clm_0714d4c06d228bd7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:33.664922+00:00",
+      "document_hash": "d5f3f6967bfcf5ce59d423aed9f6281d6580f8d87f370a2a2a88b3b948230392",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "manufacturing",
+        "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "naics_code": "332710"
+      },
+      "predicate": "primary_industry",
+      "published_at": "2017-11-30T18:03:39+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_90d4eea3bc50e6ca",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_8581719baf6ac43f_s0016"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/quality-management/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_8581719baf6ac43f_s0016"
+      ],
+      "supporting_quote": "and processes consistently and proactively delivers value to our customers. Amkor delivers industry-leading quality thro",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_9ef2748cb7dde62e",
+        "end_offset": 202,
+        "quote": "Semiconductor Assembly and Test",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_9ef2748cb7dde62e_s0016",
+        "section_sha256": "0a361264747aa552f7d858f05bf73c7555729cc5b95fd2d9c74ee87133c32bd8",
+        "start_offset": 171,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_4eca94503a59f78e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:29.074068+00:00",
+      "document_hash": "0a361264747aa552f7d858f05bf73c7555729cc5b95fd2d9c74ee87133c32bd8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "contract_manufacturing_delivery",
+      "predicate": "business_activity",
+      "published_at": "2017-11-20T19:07:00+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_6a5ef4b3cfa249b9",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_9ef2748cb7dde62e_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/company-history/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_9ef2748cb7dde62e_s0016"
+      ],
+      "supporting_quote": "Semiconductor Assembly and Test",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_23e1fe7c2e5dbaba",
+        "end_offset": 13,
+        "quote": "Test Services",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_23e1fe7c2e5dbaba_s0020",
+        "section_sha256": "9524849a1fa8b1519556b85df0ced9707e7bf300252bdecf5d231a9b40fdc790",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_e222c327ef15a8e1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.122559+00:00",
+      "document_hash": "9524849a1fa8b1519556b85df0ced9707e7bf300252bdecf5d231a9b40fdc790",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Test Services",
+      "predicate": "product_offering",
+      "published_at": "2017-12-06T04:03:30+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Test Services"
+      },
+      "snapshot_id": "snap_a2edb444d1439ea0",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_23e1fe7c2e5dbaba_s0020"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_23e1fe7c2e5dbaba_s0020"
+      ],
+      "supporting_quote": "Test Services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_23e1fe7c2e5dbaba",
+        "end_offset": 13,
+        "quote": "Wafer Bumping",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_23e1fe7c2e5dbaba_s0022",
+        "section_sha256": "42d386720d27d822710c6f931945bd5ff2c39ebffa5017dfa7dacc9871cc9b4f",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_86149c4174599551",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.122559+00:00",
+      "document_hash": "42d386720d27d822710c6f931945bd5ff2c39ebffa5017dfa7dacc9871cc9b4f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Wafer Bumping",
+      "predicate": "product_offering",
+      "published_at": "2017-12-06T04:03:30+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Wafer Bumping"
+      },
+      "snapshot_id": "snap_d64d7922921c1c54",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_23e1fe7c2e5dbaba_s0022"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_23e1fe7c2e5dbaba_s0022"
+      ],
+      "supporting_quote": "Wafer Bumping",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_23e1fe7c2e5dbaba",
+        "end_offset": 15,
+        "quote": "Design Services",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_23e1fe7c2e5dbaba_s0016",
+        "section_sha256": "f01c77a6e11513dfdee2096a667a41a6c6be878e7fc5ab604c70e17dd279e2be",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_2350aedaf64b28a3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.122559+00:00",
+      "document_hash": "f01c77a6e11513dfdee2096a667a41a6c6be878e7fc5ab604c70e17dd279e2be",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Design Services",
+      "predicate": "product_offering",
+      "published_at": "2017-12-06T04:03:30+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Design Services"
+      },
+      "snapshot_id": "snap_e41a7aa17286e012",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_23e1fe7c2e5dbaba_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_23e1fe7c2e5dbaba_s0016"
+      ],
+      "supporting_quote": "Design Services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_23e1fe7c2e5dbaba",
+        "end_offset": 24,
+        "quote": "Package Characterization",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_23e1fe7c2e5dbaba_s0018",
+        "section_sha256": "f770f152aa873ef352b415121f67f1dccf4e90379950f83b43aabf9dcbdef1ad",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_321f0189a698c43f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.122559+00:00",
+      "document_hash": "f770f152aa873ef352b415121f67f1dccf4e90379950f83b43aabf9dcbdef1ad",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Package Characterization",
+      "predicate": "product_offering",
+      "published_at": "2017-12-06T04:03:30+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Package Characterization"
+      },
+      "snapshot_id": "snap_19eb282b768c906e",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_23e1fe7c2e5dbaba_s0018"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_23e1fe7c2e5dbaba_s0018"
+      ],
+      "supporting_quote": "Package Characterization",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_23e2d8bf5ed9fbfa",
+        "end_offset": 28,
+        "quote": "RF Characterization and Test",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_23e2d8bf5ed9fbfa_s0023",
+        "section_sha256": "055e3ad629866663df02b28f01c71e67b0e703ca92140b693de4ed31e4638e29",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_14e6cd58ef0d2213",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.896306+00:00",
+      "document_hash": "055e3ad629866663df02b28f01c71e67b0e703ca92140b693de4ed31e4638e29",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "RF Characterization and Test",
+      "predicate": "product_offering",
+      "published_at": "2017-12-07T23:22:02+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "RF Characterization and Test"
+      },
+      "snapshot_id": "snap_80fb4f13bf320998",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_23e2d8bf5ed9fbfa_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/package-characterization/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_23e2d8bf5ed9fbfa_s0023"
+      ],
+      "supporting_quote": "RF Characterization and Test",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_23e2d8bf5ed9fbfa",
+        "end_offset": 32,
+        "quote": "Thermal Package Characterization",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_23e2d8bf5ed9fbfa_s0019",
+        "section_sha256": "c6dcc1e3f22bc8ae1fd1b4d1c2525c8db5bf9a3246460f647f76f4390e984c07",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_24b1523250a7ed33",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.896306+00:00",
+      "document_hash": "c6dcc1e3f22bc8ae1fd1b4d1c2525c8db5bf9a3246460f647f76f4390e984c07",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Thermal Package Characterization",
+      "predicate": "product_offering",
+      "published_at": "2017-12-07T23:22:02+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Thermal Package Characterization"
+      },
+      "snapshot_id": "snap_2b0388e48530a892",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_23e2d8bf5ed9fbfa_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/package-characterization/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_23e2d8bf5ed9fbfa_s0019"
+      ],
+      "supporting_quote": "Thermal Package Characterization",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_23e2d8bf5ed9fbfa",
+        "end_offset": 35,
+        "quote": "Electrical Package Characterization",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_23e2d8bf5ed9fbfa_s0021",
+        "section_sha256": "771c5277433909c8b0373462fdb58f8736df47be121672e3cb61f9b326c7064b",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_5b2d0eb8a8f3e16d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.896306+00:00",
+      "document_hash": "771c5277433909c8b0373462fdb58f8736df47be121672e3cb61f9b326c7064b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Electrical Package Characterization",
+      "predicate": "product_offering",
+      "published_at": "2017-12-07T23:22:02+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Electrical Package Characterization"
+      },
+      "snapshot_id": "snap_bfd58d0bb197914d",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_23e2d8bf5ed9fbfa_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/package-characterization/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_23e2d8bf5ed9fbfa_s0021"
+      ],
+      "supporting_quote": "Electrical Package Characterization",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_23e2d8bf5ed9fbfa",
+        "end_offset": 35,
+        "quote": "Mechanical Package Characterization",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_23e2d8bf5ed9fbfa_s0017",
+        "section_sha256": "f3e84de6853b516cde04f23dc4fa30a428114a6446660eed4132b33a5544ae63",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_37c99da7337c288f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.896306+00:00",
+      "document_hash": "f3e84de6853b516cde04f23dc4fa30a428114a6446660eed4132b33a5544ae63",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Mechanical Package Characterization",
+      "predicate": "product_offering",
+      "published_at": "2017-12-07T23:22:02+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Mechanical Package Characterization"
+      },
+      "snapshot_id": "snap_0292261cf06e4a13",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_23e2d8bf5ed9fbfa_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/package-characterization/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_23e2d8bf5ed9fbfa_s0017"
+      ],
+      "supporting_quote": "Mechanical Package Characterization",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_7eafc3d974cc0cd5",
+        "end_offset": 142,
+        "quote": "semiconductor packaging",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_7eafc3d974cc0cd5_s0001",
+        "section_sha256": "e53d747a42637f14b09dee92711a67dd7a3d560d5448bba0f14feafe7c0131ee",
+        "start_offset": 119,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_b68bfa52edc20ed3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:38.243674+00:00",
+      "document_hash": "e53d747a42637f14b09dee92711a67dd7a3d560d5448bba0f14feafe7c0131ee",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "semiconductor packaging",
+      "predicate": "product_offering",
+      "published_at": "2017-11-29T06:41:44+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "semiconductor packaging"
+      },
+      "snapshot_id": "snap_5084be726161ce1e",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_7eafc3d974cc0cd5_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/news/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_7eafc3d974cc0cd5_s0001"
+      ],
+      "supporting_quote": "semiconductor packaging",
+      "units": null,
+      "validity_period": "2017",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_9e3b86a3bf16c54a",
+        "end_offset": 19,
+        "quote": "Online Design Rules",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_9e3b86a3bf16c54a_s0025",
+        "section_sha256": "3588426f476bc3d6cb07a95240bb9648dda49485bd313f357e1e78bf109cede9",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_e010cdc9474d4a0e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.102541+00:00",
+      "document_hash": "3588426f476bc3d6cb07a95240bb9648dda49485bd313f357e1e78bf109cede9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Online Design Rules",
+      "predicate": "product_offering",
+      "published_at": "2017-12-07T23:16:26+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Online Design Rules"
+      },
+      "snapshot_id": "snap_86d952d88c714de1",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_9e3b86a3bf16c54a_s0025"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/design-services/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_9e3b86a3bf16c54a_s0025"
+      ],
+      "supporting_quote": "Online Design Rules",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_9e3b86a3bf16c54a",
+        "end_offset": 21,
+        "quote": "Design for Cost (DFC)",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_9e3b86a3bf16c54a_s0023",
+        "section_sha256": "dcc039e330adac596ddaef6290e87127fdf075306761cc842174905342927261",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_5bc800dd399ce36d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.102541+00:00",
+      "document_hash": "dcc039e330adac596ddaef6290e87127fdf075306761cc842174905342927261",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Design for Cost (DFC)",
+      "predicate": "product_offering",
+      "published_at": "2017-12-07T23:16:26+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Design for Cost (DFC)"
+      },
+      "snapshot_id": "snap_3dc1e4b150b9e56e",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_9e3b86a3bf16c54a_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/design-services/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_9e3b86a3bf16c54a_s0023"
+      ],
+      "supporting_quote": "Design for Cost (DFC)",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_9e3b86a3bf16c54a",
+        "end_offset": 35,
+        "quote": "Package Assembly Design Kits (PADK)",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_9e3b86a3bf16c54a_s0021",
+        "section_sha256": "cc494be8deb1a93169c3bff5c18a672a5147e8e8208be701bbac5ac1f90451bb",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_f2c9fb1845364de5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.102541+00:00",
+      "document_hash": "cc494be8deb1a93169c3bff5c18a672a5147e8e8208be701bbac5ac1f90451bb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Package Assembly Design Kits (PADK)",
+      "predicate": "product_offering",
+      "published_at": "2017-12-07T23:16:26+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Package Assembly Design Kits (PADK)"
+      },
+      "snapshot_id": "snap_c87142991402f198",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_9e3b86a3bf16c54a_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/design-services/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_9e3b86a3bf16c54a_s0021"
+      ],
+      "supporting_quote": "Package Assembly Design Kits (PADK)",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_9e3b86a3bf16c54a",
+        "end_offset": 44,
+        "quote": "Chip Package Board Co-Design/Co-Verification",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_9e3b86a3bf16c54a_s0019",
+        "section_sha256": "a2bd3f0cfcfe231388a6dbdca67e1e38e49c8d7559dfac9a0a05b6f1d5024826",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_270c819dd74496b6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.102541+00:00",
+      "document_hash": "a2bd3f0cfcfe231388a6dbdca67e1e38e49c8d7559dfac9a0a05b6f1d5024826",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Chip Package Board Co-Design/Co-Verification",
+      "predicate": "product_offering",
+      "published_at": "2017-12-07T23:16:26+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Chip Package Board Co-Design/Co-Verification"
+      },
+      "snapshot_id": "snap_51d7f34784cd2702",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_9e3b86a3bf16c54a_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/design-services/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_9e3b86a3bf16c54a_s0019"
+      ],
+      "supporting_quote": "Chip Package Board Co-Design/Co-Verification",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_b46ef664da4ce422",
+        "end_offset": 475,
+        "quote": "electronics manufacturing",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_b46ef664da4ce422_s0005",
+        "section_sha256": "77009fbf7b338fb8d5cb2053ed580aaf98b40cbb029529616ef92f4e028e0a08",
+        "start_offset": 450,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_40b5f5d5e560ca83",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:35.597023+00:00",
+      "document_hash": "77009fbf7b338fb8d5cb2053ed580aaf98b40cbb029529616ef92f4e028e0a08",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "electronics manufacturing",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "electronics manufacturing"
+      },
+      "snapshot_id": "snap_27ccb74568b27598",
+      "source_family": "ir.amkor.com",
+      "source_lineage": [
+        "doc_b46ef664da4ce422_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://ir.amkor.com/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_b46ef664da4ce422_s0005"
+      ],
+      "supporting_quote": "electronics manufacturing",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_b132f0beaec52116",
+        "end_offset": 48,
+        "quote": "Educator",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_b132f0beaec52116_s0019",
+        "section_sha256": "c1dfee01202e88d3d6a69e6f2f4ca614ba20ab94c78c867585cc5407cf086c45",
+        "start_offset": 40,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_00821275e67c5bfa",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:28.875498+00:00",
+      "document_hash": "c1dfee01202e88d3d6a69e6f2f4ca614ba20ab94c78c867585cc5407cf086c45",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "education_institutions",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "education_institutions"
+      },
+      "snapshot_id": "snap_5fc543e14ec16328",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_b132f0beaec52116_s0019"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/category/company-news/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_b132f0beaec52116_s0019"
+      ],
+      "supporting_quote": "Educator",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_b46ef664da4ce422",
+        "end_offset": 318,
+        "quote": "OEMs",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_b46ef664da4ce422_s0005",
+        "section_sha256": "77009fbf7b338fb8d5cb2053ed580aaf98b40cbb029529616ef92f4e028e0a08",
+        "start_offset": 314,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_1e4fce164a586f39",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:35.597023+00:00",
+      "document_hash": "77009fbf7b338fb8d5cb2053ed580aaf98b40cbb029529616ef92f4e028e0a08",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_27ccb74568b27598",
+      "source_family": "ir.amkor.com",
+      "source_lineage": [
+        "doc_b46ef664da4ce422_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://ir.amkor.com/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_b46ef664da4ce422_s0005"
+      ],
+      "supporting_quote": "OEMs",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_23e1fe7c2e5dbaba",
+        "end_offset": 793,
+        "quote": "operational risk",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_23e1fe7c2e5dbaba_s0015",
+        "section_sha256": "9c6c48806e5b9008c033a2b53b8f4d407da29ab41404fbbbdf633719ddb76e41",
+        "start_offset": 777,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_fd327a83f443f52b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:31.122559+00:00",
+      "document_hash": "9c6c48806e5b9008c033a2b53b8f4d407da29ab41404fbbbdf633719ddb76e41",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "operational_safety_risk",
+        "summary": "operational risk"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": "2017-12-06T04:03:30+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2c5ab084855ebce4",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_23e1fe7c2e5dbaba_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/services/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_23e1fe7c2e5dbaba_s0015"
+      ],
+      "supporting_quote": "operational risk",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_9cfba94459575a89",
+        "end_offset": 231,
+        "quote": "Machine Learning - Amkor Technology ",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_9cfba94459575a89_s0001",
+        "section_sha256": "392d2613e1ecda56d1e80c8635f0f154fadf8c03165f5f3239adbb5c1137fa68",
+        "start_offset": 195,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_c412a533304f826c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:33.648444+00:00",
+      "document_hash": "392d2613e1ecda56d1e80c8635f0f154fadf8c03165f5f3239adbb5c1137fa68",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Machine Learning - Amkor Technology",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": "2017-11-26T21:37:39+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9c516468e71c9e52",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_9cfba94459575a89_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/applications/artificial-intelligence/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_9cfba94459575a89_s0001"
+      ],
+      "supporting_quote": "Machine Learning - Amkor Technology ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_7c118598795976ca",
+        "end_offset": 142,
+        "quote": "we are committed to upholding the highest standards of integrity in all of our business dealings",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_7c118598795976ca_s0023",
+        "section_sha256": "a6d673b94436e67836a50b570276ead3253b390ad21a61412c5a25b491a08baa",
+        "start_offset": 46,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_cf91c8fa3f91dd7c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:28.330149+00:00",
+      "document_hash": "a6d673b94436e67836a50b570276ead3253b390ad21a61412c5a25b491a08baa",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "we are committed to upholding the highest standards of integrity in all of our business dealings"
+      },
+      "predicate": "business_objective",
+      "published_at": "2022-08-03T21:29:12+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_d70b764a901028c5",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_7c118598795976ca_s0023"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/corporate-responsibility/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_7c118598795976ca_s0023"
+      ],
+      "supporting_quote": "we are committed to upholding the highest standards of integrity in all of our business dealings",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_7c118598795976ca",
+        "end_offset": 175,
+        "quote": "We are committed to environmental stewardship, responsible business practices, and upholding our core values of Reliability and Trust \u2014 driving positive change ",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_7c118598795976ca_s0015",
+        "section_sha256": "39892dfd6830f79e1ad380158254b02e3750afb8bc015fc5097ceda9142d4fb5",
+        "start_offset": 15,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_de48e558a8d989ef",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:28.330149+00:00",
+      "document_hash": "39892dfd6830f79e1ad380158254b02e3750afb8bc015fc5097ceda9142d4fb5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "We are committed to environmental stewardship, responsible business practices, and upholding our core values of Reliability and Trust \u2014 driving positive change"
+      },
+      "predicate": "business_objective",
+      "published_at": "2022-08-03T21:29:12+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_227904033a675f18",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_7c118598795976ca_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/corporate-responsibility/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_7c118598795976ca_s0015"
+      ],
+      "supporting_quote": "We are committed to environmental stewardship, responsible business practices, and upholding our core values of Reliability and Trust \u2014 driving positive change ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_9cb8c0c796958a0d",
+        "end_offset": 130,
+        "quote": "GDPR",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_9cb8c0c796958a0d_s0001",
+        "section_sha256": "cdb8074c3bde487ef75b96e979ab396553aa52001deae786c7c6f96f8bcc985b",
+        "start_offset": 126,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_b6c446a90a0546eb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:33.697542+00:00",
+      "document_hash": "cdb8074c3bde487ef75b96e979ab396553aa52001deae786c7c6f96f8bcc985b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "GDPR",
+      "predicate": "privacy_restriction",
+      "published_at": "2020-09-14T19:32:17+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_0c6efa6da754475b",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_9cb8c0c796958a0d_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/privacy-request/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_9cb8c0c796958a0d_s0001"
+      ],
+      "supporting_quote": "GDPR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_9cb8c0c796958a0d",
+        "end_offset": 137,
+        "quote": "CCPA",
+        "run_id": "u20_12_amkor_v2",
+        "section_id": "doc_9cb8c0c796958a0d_s0001",
+        "section_sha256": "cdb8074c3bde487ef75b96e979ab396553aa52001deae786c7c6f96f8bcc985b",
+        "start_offset": 133,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_1edaefabc05dd5b8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:33.697542+00:00",
+      "document_hash": "cdb8074c3bde487ef75b96e979ab396553aa52001deae786c7c6f96f8bcc985b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "CCPA",
+      "predicate": "privacy_restriction",
+      "published_at": "2020-09-14T19:32:17+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_0c6efa6da754475b",
+      "source_family": "amkor.com",
+      "source_lineage": [
+        "doc_9cb8c0c796958a0d_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://amkor.com/privacy-request/",
+      "subject_entity": "Amkor Technology",
+      "supporting_evidence_ids": [
+        "doc_9cb8c0c796958a0d_s0001"
+      ],
+      "supporting_quote": "CCPA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "operational_safety_risk",
+      "status": "inferred",
+      "summary": "operational risk"
+    }
+  ],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [
+      "GDPR",
+      "CCPA"
+    ],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_sources",
+      "data_volume",
+      "labeling_availability"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [],
+      "discovered_links_count": 339,
+      "fetched_urls": [
+        "https://amkor.com/",
+        "https://amkor.com/category/company-news/",
+        "https://amkor.com/company-history/",
+        "https://amkor.com/corporate-responsibility/",
+        "https://amkor.com/services/",
+        "https://amkor.com/services/design-services/",
+        "https://amkor.com/services/package-characterization/",
+        "https://amkor.com/services/wafer-bumping/",
+        "https://amkor.com/applications/artificial-intelligence/",
+        "https://amkor.com/privacy-notice/",
+        "https://amkor.com/privacy-request/",
+        "https://amkor.com/quality-management/",
+        "https://ir.amkor.com/",
+        "https://cloudservices.amkor.com/",
+        "https://amkor.com/news/"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 157,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 959497,
+        "deadline_reached": false,
+        "dns_cache_hits": 52,
+        "dns_lookups": 4,
+        "elapsed_seconds": 14.547,
+        "failure_counts": {},
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "http://amkor.com": "http_200_parsed",
+          "http://ir.amkor.com": "http_200_parsed",
+          "https://amkor.com": "http_200_parsed",
+          "https://cloudservices.amkor.com": "http_404_unavailable_allow",
+          "https://ir.amkor.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.8182,
+    "evidence_backed_coverage": 0.7273,
+    "independent_source_counts": {
+      "ai_capability": 1,
+      "business_activity": 1,
+      "business_identity": 1,
+      "business_objective": 2,
+      "customer_pain_point": 1,
+      "founded_year": 1,
+      "joint_venture": 2,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "privacy_restriction": 1,
+      "product_offering": 14,
+      "subindustry": 1,
+      "target_customer_segment": 2
+    },
+    "inferred_coverage": 0.0909,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 26,
+      "manifest_sha256": "46b1dcd82f1cb4296ddaf5a383f34acd9459878371af60dde234865599e1435e",
+      "registered_sections": 473,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 30
+    },
+    "registered_sections": 473
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "documented",
+        "capability": "Machine Learning - Amkor Technology",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.705706,
+    "model_metadata": {
+      "margin": 0.606517,
+      "matched_terms": [
+        "10",
+        "12",
+        "3d",
+        "access",
+        "accounting",
+        "administration",
+        "agency",
+        "analytics",
+        "and",
+        "and access",
+        "and audit",
+        "and customer",
+        "and final",
+        "and high",
+        "and post"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.069776,
+        "consumer_apps": 0.014177,
+        "ecommerce": 0.012703,
+        "education": 0.019364,
+        "fintech": 0.016545,
+        "healthcare": 0.028059,
+        "logistics": 0.014329,
+        "manufacturing": 0.705706,
+        "marketplace": 0.020152,
+        "professional_services": 0.099189
+      }
+    },
+    "primary": {
+      "code": "manufacturing",
+      "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+      "naics_code": "332710"
+    },
+    "secondary": [],
+    "subindustry": {
+      "code": "semiconductor_manufacturing",
+      "label": "Semiconductor OSAT, Packaging & Foundry Services (NAICS 334413)",
+      "parent_industry": "manufacturing"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "operational_safety_risk",
+        "entity_id": "ent_0aeee808ee406963",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "entity_id": "ent_12aba637b63b75a5",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Chip Package Board Co-Design/Co-Verification",
+        "entity_id": "ent_19b973beeabee206",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "GDPR",
+        "entity_id": "ent_1fde51b2b0b45f17",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Machine Learning - Amkor Technology",
+        "entity_id": "ent_2c6c42cc1f30a9af",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=we are committed to upholding the highest standards of integrity in all of our business dealings",
+        "entity_id": "ent_3a79063a42d32342",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Thermal Package Characterization",
+        "entity_id": "ent_43d8dfcd3737716e",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Package Characterization",
+        "entity_id": "ent_53ded54ef019cfae",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Design Services",
+        "entity_id": "ent_5ce1cd6f4249c0e2",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Electrical Package Characterization",
+        "entity_id": "ent_5ffc2ba308fe3efc",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Package Assembly Design Kits (PADK)",
+        "entity_id": "ent_658251a6ee73a608",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Mechanical Package Characterization",
+        "entity_id": "ent_663d073f2882cf19",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "education_institutions",
+        "entity_id": "ent_6cf8169f2e056fab",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Online Design Rules",
+        "entity_id": "ent_734a675ed12bbae2",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Toshiba",
+        "entity_id": "ent_83b63e896c95180d",
+        "entity_type": "joint_venture"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Design for Cost (DFC)",
+        "entity_id": "ent_89fb36eeaef1801c",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "CCPA",
+        "entity_id": "ent_a166265209103d82",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "electronics manufacturing",
+        "entity_id": "ent_b658e4ce154b722d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "semiconductor packaging",
+        "entity_id": "ent_cb19fccb088f938c",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Semiconductor OSAT, Packaging & Foundry Services (NAICS 334413)",
+        "entity_id": "ent_d1e37c3eecff2036",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "RF Characterization and Test",
+        "entity_id": "ent_d5a5874c2e36a453",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=We are committed to environmental stewardship, responsible business practices, and upholding our core values of Reliability and Trust \u2014 driving positive change",
+        "entity_id": "ent_e4f80a4aa284bef4",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [
+          "USA and Taiwan Corporation"
+        ],
+        "attributes": {},
+        "canonical_name": "Amkor Technology",
+        "entity_id": "ent_ec449c43a759d03f",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Test Services",
+        "entity_id": "ent_eca5d1e2f7a4d31e",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Wafer Bumping",
+        "entity_id": "ent_f08442dea65aec3d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "contract_manufacturing_delivery",
+        "entity_id": "ent_fc5f311200445f4d",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "NMD and Toshiba",
+        "entity_id": "ent_feff8b734b21fb81",
+        "entity_type": "joint_venture"
+      }
+    ],
+    "entity_count": 28,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 27,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_fd327a83f443f52b"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_6ce133e572e13c9b",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_0aeee808ee406963",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c412a533304f826c"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_f5bf9cbc576320ac",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_2c6c42cc1f30a9af",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b677fbdb7bd0f83d"
+        ],
+        "relation_type": "HAS_JOINT_VENTURE",
+        "relationship_id": "rel_089da49f003169c4",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_83b63e896c95180d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f2414ce3c74c0f2d"
+        ],
+        "relation_type": "HAS_JOINT_VENTURE",
+        "relationship_id": "rel_5f7e1ba1aba39911",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_feff8b734b21fb81",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_270c819dd74496b6"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_030ea5e8b169de93",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_19b973beeabee206",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_24b1523250a7ed33"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_ff1d456c7e40d0e1",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_43d8dfcd3737716e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_321f0189a698c43f"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_0375dafa158846bf",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_53ded54ef019cfae",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2350aedaf64b28a3"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_194e4eac8267c109",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_5ce1cd6f4249c0e2",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5b2d0eb8a8f3e16d"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_f992b7d75771eb2f",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_5ffc2ba308fe3efc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f2c9fb1845364de5"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_38ef24789a658401",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_658251a6ee73a608",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_37c99da7337c288f"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_eb9cbf6019945898",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_663d073f2882cf19",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e010cdc9474d4a0e"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_b5495eba679d39f5",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_734a675ed12bbae2",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5bc800dd399ce36d"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_288b515b770fc4ec",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_89fb36eeaef1801c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_40b5f5d5e560ca83"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_c7414e8f53603aa2",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_b658e4ce154b722d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b68bfa52edc20ed3"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_d94f0411b177d585",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_cb19fccb088f938c",
+        "validity_period": "2017"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_14e6cd58ef0d2213"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_d4002f7332536350",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_d5a5874c2e36a453",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e222c327ef15a8e1"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_9ece36cba7ba234d",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_eca5d1e2f7a4d31e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_86149c4174599551"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_c783aae9d7d37d33",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_f08442dea65aec3d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0714d4c06d228bd7"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_8c4dd45fe3d3418f",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_12aba637b63b75a5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_296abaee06b8f402"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_d3d2f08294f8e4d0",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_d1e37c3eecff2036",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_4eca94503a59f78e"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_645b73551f1e3efb",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_fc5f311200445f4d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_cf91c8fa3f91dd7c"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_1ba0f5f93330557b",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_3a79063a42d32342",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_de48e558a8d989ef"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_da421d9226990102",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_e4f80a4aa284bef4",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b6c446a90a0546eb"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_1d757a0276936e4c",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_1fde51b2b0b45f17",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1edaefabc05dd5b8"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_cc8cd53adf7229dd",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_a166265209103d82",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_00821275e67c5bfa"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_ae2025cd0dc9811b",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_6cf8169f2e056fab",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1e4fce164a586f39"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_d9edeb75dcea1bae",
+        "source_entity_id": "ent_ec449c43a759d03f",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "46b1dcd82f1cb4296ddaf5a383f34acd9459878371af60dde234865599e1435e",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "Test Services",
+    "Wafer Bumping",
+    "Design Services",
+    "Package Characterization",
+    "RF Characterization and Test",
+    "Thermal Package Characterization",
+    "Electrical Package Characterization",
+    "Mechanical Package Characterization",
+    "semiconductor packaging",
+    "Online Design Rules",
+    "Design for Cost (DFC)",
+    "Package Assembly Design Kits (PADK)",
+    "Chip Package Board Co-Design/Co-Verification",
+    "electronics manufacturing"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_12_amkor_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "education_institutions",
+    "industrial_manufacturers"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [],
+  "verification_status": "not_independently_verified"
+}

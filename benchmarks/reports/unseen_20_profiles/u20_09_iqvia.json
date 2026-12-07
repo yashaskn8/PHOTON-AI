@@ -1,0 +1,2305 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "professional_advisory_and_assurance"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "iqvia.com"
+    ],
+    "requested_name": "IQVIA",
+    "resolved_identities": [
+      "IQVIA"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "Our vision is to advance healthcare everywhere by transforming data and local insights into scalable and sustainable solutions, delivered with trusted",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "our mission to accelerate innovations that enable better outcomes",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.814,
+    "scored_claim_count": 32
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_00629baf687393a6",
+        "end_offset": 120,
+        "quote": "Meta description: IQVIA is working to advance public health in partnership with other companies, governments, and non-go",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_00629baf687393a6_s0001",
+        "section_sha256": "c5bb4605d440fe7d06b204e182217aa06bf1c28dc5f4c1f01abad66c1d32950a",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_6cad76e8e5a45ee3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:26.387667+00:00",
+      "document_hash": "c5bb4605d440fe7d06b204e182217aa06bf1c28dc5f4c1f01abad66c1d32950a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "iqvia.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e6ecc0c87cb7fbb9",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_00629baf687393a6_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/about-us/commitment-to-global-health",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_00629baf687393a6_s0001"
+      ],
+      "supporting_quote": "Meta description: IQVIA is working to advance public health in partnership with other companies, governments, and non-go",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_00629baf687393a6",
+        "end_offset": 23,
+        "quote": "IQVIA",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_00629baf687393a6_s0001",
+        "section_sha256": "c5bb4605d440fe7d06b204e182217aa06bf1c28dc5f4c1f01abad66c1d32950a",
+        "start_offset": 18,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_59ec9defbf706264",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:26.387667+00:00",
+      "document_hash": "c5bb4605d440fe7d06b204e182217aa06bf1c28dc5f4c1f01abad66c1d32950a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "IQVIA",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e6ecc0c87cb7fbb9",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_00629baf687393a6_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/about-us/commitment-to-global-health",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_00629baf687393a6_s0001"
+      ],
+      "supporting_quote": "IQVIA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_00629baf687393a6",
+        "end_offset": 209,
+        "quote": "clinical research. We design and implement surveillance systems, real-world evidence studies, and clinical trials, lever",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_00629baf687393a6_s0017",
+        "section_sha256": "4a4b1c0bfd21fd51db70ea23c10457b7d5f4bbe4863532b18f945144ad8196d1",
+        "start_offset": 89,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.5876,
+      "claim_id": "clm_3b1b8749c3294368",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:26.387667+00:00",
+      "document_hash": "4a4b1c0bfd21fd51db70ea23c10457b7d5f4bbe4863532b18f945144ad8196d1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "clinical_research_cro",
+        "label": "Clinical Research Organization (CRO) & Trial Services (NAICS 541714)",
+        "parent_industry": "healthcare"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_0b9015abb173d49f",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_00629baf687393a6_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/about-us/commitment-to-global-health",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_00629baf687393a6_s0017"
+      ],
+      "supporting_quote": "clinical research. We design and implement surveillance systems, real-world evidence studies, and clinical trials, lever",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_835d92b301e822ad",
+        "end_offset": 128,
+        "quote": "Assurance Advance audit readiness, complaint handling, and post-market surveillance. Our expert MedTech teams, through s",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_835d92b301e822ad_s0009",
+        "section_sha256": "58c17a3b6a4485b4c3fedca88b6a4d84d09179f94709ca0fb5b49d25e32ed733",
+        "start_offset": 8,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.2579,
+      "claim_id": "clm_c147b4308ca341b6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:32.373223+00:00",
+      "document_hash": "58c17a3b6a4485b4c3fedca88b6a4d84d09179f94709ca0fb5b49d25e32ed733",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "secondary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_0f77ca4a05c3e050",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_835d92b301e822ad_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/sub-brands/medtech/library/case-studies/digitizing-medical-device-field-corrective-actions-with-iqvia-medtech",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_835d92b301e822ad_s0009"
+      ],
+      "supporting_quote": "Assurance Advance audit readiness, complaint handling, and post-market surveillance. Our expert MedTech teams, through s",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_f66bdd22a75d21fa",
+        "end_offset": 158,
+        "quote": "advanced analytics, technology solutions, and clinical research services to the life sciences industry. IQVIA creates in",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_f66bdd22a75d21fa_s0024",
+        "section_sha256": "77cafb5084193d76526808c0b8e268cf5e5817beef56d5edaa70b1b5029e5c93",
+        "start_offset": 38,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.593573,
+      "claim_id": "clm_6bbe311a042f8a4d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:26.125837+00:00",
+      "document_hash": "77cafb5084193d76526808c0b8e268cf5e5817beef56d5edaa70b1b5029e5c93",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "healthcare",
+        "label": "Healthcare, Clinical Research & Life Sciences",
+        "naics_code": "621111"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_363624da6bc9d1e8",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_f66bdd22a75d21fa_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/about-us",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_f66bdd22a75d21fa_s0024"
+      ],
+      "supporting_quote": "advanced analytics, technology solutions, and clinical research services to the life sciences industry. IQVIA creates in",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_00629baf687393a6",
+        "end_offset": 74,
+        "quote": "clinical research",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_00629baf687393a6_s0004",
+        "section_sha256": "98e76cb1863878708392d42927de11316a9a4f0b26b5fbe100197fc88156bf88",
+        "start_offset": 57,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_27840a1db15fd608",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:26.387667+00:00",
+      "document_hash": "98e76cb1863878708392d42927de11316a9a4f0b26b5fbe100197fc88156bf88",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "professional_advisory_and_assurance",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_be44fa79bb1fa1a0",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_00629baf687393a6_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/about-us/commitment-to-global-health",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_00629baf687393a6_s0004"
+      ],
+      "supporting_quote": "clinical research",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_08279538d2afe1d5",
+        "end_offset": 19,
+        "quote": "Real world evidence",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_08279538d2afe1d5_s0017",
+        "section_sha256": "620dc5afa62837cb141432c10ecea820211325f574d50e98b78642ca0134ae8d",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_477c565af3a528d4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:25.168019+00:00",
+      "document_hash": "620dc5afa62837cb141432c10ecea820211325f574d50e98b78642ca0134ae8d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Real world evidence",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Real world evidence"
+      },
+      "snapshot_id": "snap_81223736db3ca512",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_08279538d2afe1d5_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_08279538d2afe1d5_s0017"
+      ],
+      "supporting_quote": "Real world evidence",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_2675db3cf61365b5",
+        "end_offset": 32,
+        "quote": "Meeting patients where they are\u200b",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_2675db3cf61365b5_s0003",
+        "section_sha256": "bc033dfcf83e8f0d0bde4c3cfa7de25b1c309ee8648fdcce4b77b845cf501c33",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_590b09717bbb4d8d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:29.725989+00:00",
+      "document_hash": "bc033dfcf83e8f0d0bde4c3cfa7de25b1c309ee8648fdcce4b77b845cf501c33",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Meeting patients where they are\u200b",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Meeting patients where they are\u200b"
+      },
+      "snapshot_id": "snap_8f9be824727b224d",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_2675db3cf61365b5_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/patient-centricity",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_2675db3cf61365b5_s0003"
+      ],
+      "supporting_quote": "Meeting patients where they are\u200b",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_2675db3cf61365b5",
+        "end_offset": 35,
+        "quote": "Explore patient-centered solutions\u200b",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_2675db3cf61365b5_s0004",
+        "section_sha256": "091db4e19bcb25a50ddc351813f0396f92f4575e8b29e464baed6731439e3828",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_b32e64c9f0acb7d4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:29.725989+00:00",
+      "document_hash": "091db4e19bcb25a50ddc351813f0396f92f4575e8b29e464baed6731439e3828",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Explore patient-centered solutions\u200b",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Explore patient-centered solutions\u200b"
+      },
+      "snapshot_id": "snap_2603c37c447b7486",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_2675db3cf61365b5_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/patient-centricity",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_2675db3cf61365b5_s0004"
+      ],
+      "supporting_quote": "Explore patient-centered solutions\u200b",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_2675db3cf61365b5",
+        "end_offset": 38,
+        "quote": "Studies designed with patients in mind",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_2675db3cf61365b5_s0011",
+        "section_sha256": "4bb4a9896bc0166219153a5bb9e000b5bba1399f66c3a434eb3cdcf9a72bbe19",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_3d71e4093f842320",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:29.725989+00:00",
+      "document_hash": "4bb4a9896bc0166219153a5bb9e000b5bba1399f66c3a434eb3cdcf9a72bbe19",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Studies designed with patients in mind",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Studies designed with patients in mind"
+      },
+      "snapshot_id": "snap_0ecdcb1dc0edf732",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_2675db3cf61365b5_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/patient-centricity",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_2675db3cf61365b5_s0011"
+      ],
+      "supporting_quote": "Studies designed with patients in mind",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_2675db3cf61365b5",
+        "end_offset": 51,
+        "quote": "Smarter trials through patient-centric translation\u200b",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_2675db3cf61365b5_s0022",
+        "section_sha256": "42ae5da625c857a087752de6069c66e20d2cf349084549d343afa053e354ed57",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_eef633f6b6a1941b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:29.725989+00:00",
+      "document_hash": "42ae5da625c857a087752de6069c66e20d2cf349084549d343afa053e354ed57",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Smarter trials through patient-centric translation\u200b",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Smarter trials through patient-centric translation\u200b"
+      },
+      "snapshot_id": "snap_619105ee9fb01c52",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_2675db3cf61365b5_s0022"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/patient-centricity",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_2675db3cf61365b5_s0022"
+      ],
+      "supporting_quote": "Smarter trials through patient-centric translation\u200b",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_391f56c86d23fae7",
+        "end_offset": 13,
+        "quote": "Market Access",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_391f56c86d23fae7_s0019",
+        "section_sha256": "f5045a33c56778ec8485d7dc72f64bf9f332d335da1ab1b8c42980d5f75a641a",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_1694b53ae59f3745",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:31.308805+00:00",
+      "document_hash": "f5045a33c56778ec8485d7dc72f64bf9f332d335da1ab1b8c42980d5f75a641a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Market Access",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Market Access"
+      },
+      "snapshot_id": "snap_6d2fdf084e285b0c",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_391f56c86d23fae7_s0019"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/commercialization/commercial-analytics/pricing-and-market-access",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_391f56c86d23fae7_s0019"
+      ],
+      "supporting_quote": "Market Access",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_391f56c86d23fae7",
+        "end_offset": 22,
+        "quote": "Market Access Insights",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_391f56c86d23fae7_s0022",
+        "section_sha256": "e2d4d87a2360a721b2b02f85043688752609f117dd0e329e6cc8a2c58f93fc60",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_40d1efe7562f270f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:31.308805+00:00",
+      "document_hash": "e2d4d87a2360a721b2b02f85043688752609f117dd0e329e6cc8a2c58f93fc60",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Market Access Insights",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Market Access Insights"
+      },
+      "snapshot_id": "snap_60dfa8a3d22fcbe9",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_391f56c86d23fae7_s0022"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/commercialization/commercial-analytics/pricing-and-market-access",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_391f56c86d23fae7_s0022"
+      ],
+      "supporting_quote": "Market Access Insights",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_391f56c86d23fae7",
+        "end_offset": 33,
+        "quote": "Market Access Planning (MAP) Tool",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_391f56c86d23fae7_s0023",
+        "section_sha256": "6c9bc2733dd799e0ca442b4f95a5f697fb8eda9a3f10efd545699f75f778efbf",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_44ab46eca14da56e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:31.308805+00:00",
+      "document_hash": "6c9bc2733dd799e0ca442b4f95a5f697fb8eda9a3f10efd545699f75f778efbf",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Market Access Planning (MAP) Tool",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Market Access Planning (MAP) Tool"
+      },
+      "snapshot_id": "snap_5f98a6d2e41502fa",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_391f56c86d23fae7_s0023"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/commercialization/commercial-analytics/pricing-and-market-access",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_391f56c86d23fae7_s0023"
+      ],
+      "supporting_quote": "Market Access Planning (MAP) Tool",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_391f56c86d23fae7",
+        "end_offset": 33,
+        "quote": "Optimize patient value and access",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_391f56c86d23fae7_s0003",
+        "section_sha256": "7213ec389c5f2ed5b1b743963530be9b44f673ac28bdf3b6a6931280bfc3847c",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_fd4fd9f28fdd3788",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:31.308805+00:00",
+      "document_hash": "7213ec389c5f2ed5b1b743963530be9b44f673ac28bdf3b6a6931280bfc3847c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Optimize patient value and access",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Optimize patient value and access"
+      },
+      "snapshot_id": "snap_02d7b0d9d95823f5",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_391f56c86d23fae7_s0003"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/commercialization/commercial-analytics/pricing-and-market-access",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_391f56c86d23fae7_s0003"
+      ],
+      "supporting_quote": "Optimize patient value and access",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_391f56c86d23fae7",
+        "end_offset": 36,
+        "quote": "Value and Access Strategy Consulting",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_391f56c86d23fae7_s0020",
+        "section_sha256": "0dcb8e1e5d0ca8a3a32387fe11f99c957b437bceef21e343cea895c2da68079a",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_53295ea455f7da75",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:31.308805+00:00",
+      "document_hash": "0dcb8e1e5d0ca8a3a32387fe11f99c957b437bceef21e343cea895c2da68079a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Value and Access Strategy Consulting",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Value and Access Strategy Consulting"
+      },
+      "snapshot_id": "snap_08524268103e70fa",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_391f56c86d23fae7_s0020"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/commercialization/commercial-analytics/pricing-and-market-access",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_391f56c86d23fae7_s0020"
+      ],
+      "supporting_quote": "Value and Access Strategy Consulting",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_391f56c86d23fae7",
+        "end_offset": 52,
+        "quote": "Real-World Evidence",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_391f56c86d23fae7_s0036",
+        "section_sha256": "74a8a9ae66edf97ab3277a8a1710d93a075a0c892397cd29022fe9a546035d5d",
+        "start_offset": 33,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_72c38c0e2a5a100b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:31.308805+00:00",
+      "document_hash": "74a8a9ae66edf97ab3277a8a1710d93a075a0c892397cd29022fe9a546035d5d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Real-World Evidence",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Real-World Evidence"
+      },
+      "snapshot_id": "snap_dd4f2bfdc447fb19",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_391f56c86d23fae7_s0036"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/commercialization/commercial-analytics/pricing-and-market-access",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_391f56c86d23fae7_s0036"
+      ],
+      "supporting_quote": "Real-World Evidence",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_391f56c86d23fae7",
+        "end_offset": 8,
+        "quote": "E-Groups",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_391f56c86d23fae7_s0026",
+        "section_sha256": "af6b736c5a60fb97f83496687cb34159a2d04a5acfc130cc416f9aa2dff794c6",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_b81768552a2621a8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:31.308805+00:00",
+      "document_hash": "af6b736c5a60fb97f83496687cb34159a2d04a5acfc130cc416f9aa2dff794c6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "E-Groups",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "E-Groups"
+      },
+      "snapshot_id": "snap_fa1d810f980e41ad",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_391f56c86d23fae7_s0026"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/commercialization/commercial-analytics/pricing-and-market-access",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_391f56c86d23fae7_s0026"
+      ],
+      "supporting_quote": "E-Groups",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_391f56c86d23fae7",
+        "end_offset": 8,
+        "quote": "IRP Tool",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_391f56c86d23fae7_s0025",
+        "section_sha256": "398f44183d38cf263f93487f905439933f55d0a6cfc78871bd8333feb6377c64",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_881e3921a80d1bb1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:31.308805+00:00",
+      "document_hash": "398f44183d38cf263f93487f905439933f55d0a6cfc78871bd8333feb6377c64",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "IRP Tool",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "IRP Tool"
+      },
+      "snapshot_id": "snap_ae80124500ab9eda",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_391f56c86d23fae7_s0025"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/commercialization/commercial-analytics/pricing-and-market-access",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_391f56c86d23fae7_s0025"
+      ],
+      "supporting_quote": "IRP Tool",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_737ea3c629dc47b5",
+        "end_offset": 24,
+        "quote": "Research and Development",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_737ea3c629dc47b5_s0013",
+        "section_sha256": "03581b4f1687a3f3695a62bb40abf082a5f7aa676c0e748c676858a704bf345a",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_5f5599ebb354968b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:30.063522+00:00",
+      "document_hash": "03581b4f1687a3f3695a62bb40abf082a5f7aa676c0e748c676858a704bf345a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Research and Development",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Research and Development"
+      },
+      "snapshot_id": "snap_9feaac3f8718a5ea",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_737ea3c629dc47b5_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_737ea3c629dc47b5_s0013"
+      ],
+      "supporting_quote": "Research and Development",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_737ea3c629dc47b5",
+        "end_offset": 32,
+        "quote": "IQVIA solutions and capabilities",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_737ea3c629dc47b5_s0002",
+        "section_sha256": "a0ea630188489f760666dcf605db47c94bda745a4db4d4b24284b7e626ad2a68",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_18b9125a9e46ceb9",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:30.063522+00:00",
+      "document_hash": "a0ea630188489f760666dcf605db47c94bda745a4db4d4b24284b7e626ad2a68",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "IQVIA solutions and capabilities",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "IQVIA solutions and capabilities"
+      },
+      "snapshot_id": "snap_375d7b43dc43770b",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_737ea3c629dc47b5_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_737ea3c629dc47b5_s0002"
+      ],
+      "supporting_quote": "IQVIA solutions and capabilities",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_737ea3c629dc47b5",
+        "end_offset": 33,
+        "quote": "Pharmacovigilance",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_737ea3c629dc47b5_s0031",
+        "section_sha256": "0706378e4c69ede206fea0b8d76b045054fcfbd4bbbd6ccced4aec3f317dc3e3",
+        "start_offset": 16,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_95f68cdbe9269fab",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:30.063522+00:00",
+      "document_hash": "0706378e4c69ede206fea0b8d76b045054fcfbd4bbbd6ccced4aec3f317dc3e3",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Pharmacovigilance",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Pharmacovigilance"
+      },
+      "snapshot_id": "snap_a828c5405637dfd4",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_737ea3c629dc47b5_s0031"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_737ea3c629dc47b5_s0031"
+      ],
+      "supporting_quote": "Pharmacovigilance",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_737ea3c629dc47b5",
+        "end_offset": 140,
+        "quote": "enterprise",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_737ea3c629dc47b5_s0033",
+        "section_sha256": "f531a8ee9b409723bf8776e77294c5e78f6f90b3a95d449d562a8a0534a04836",
+        "start_offset": 130,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_dc1899c375d19395",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:30.063522+00:00",
+      "document_hash": "f531a8ee9b409723bf8776e77294c5e78f6f90b3a95d449d562a8a0534a04836",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_7ee1789a503d30d3",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_737ea3c629dc47b5_s0033"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_737ea3c629dc47b5_s0033"
+      ],
+      "supporting_quote": "enterprise",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_737ea3c629dc47b5",
+        "end_offset": 28,
+        "quote": "Manufacturers",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_737ea3c629dc47b5_s0037",
+        "section_sha256": "fe58891a39fda8621c8eb81529501a702edcf7467ad12614d010f596fa90a7fd",
+        "start_offset": 15,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_5228f70169a36464",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:30.063522+00:00",
+      "document_hash": "fe58891a39fda8621c8eb81529501a702edcf7467ad12614d010f596fa90a7fd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_1c7b37fdbb96b28f",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_737ea3c629dc47b5_s0037"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_737ea3c629dc47b5_s0037"
+      ],
+      "supporting_quote": "Manufacturers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_feeff23d7d7ad6a7",
+        "end_offset": 162,
+        "quote": "physician",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_feeff23d7d7ad6a7_s0076",
+        "section_sha256": "78657df64f5718bb70190c5fd1feb7bba150f43918804cbf78852b3f2f511973",
+        "start_offset": 153,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_7e3aefeae963eea2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:29.997186+00:00",
+      "document_hash": "78657df64f5718bb70190c5fd1feb7bba150f43918804cbf78852b3f2f511973",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "healthcare_providers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "healthcare_providers"
+      },
+      "snapshot_id": "snap_91a36ef3269b9a3c",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_feeff23d7d7ad6a7_s0076"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/real-world-evidence",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_feeff23d7d7ad6a7_s0076"
+      ],
+      "supporting_quote": "physician",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_feeff23d7d7ad6a7",
+        "end_offset": 45,
+        "quote": "regulators",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_feeff23d7d7ad6a7_s0021",
+        "section_sha256": "7398295650d458c207a5f35c7c7e097a12e178942880c8c035d19d07290f207d",
+        "start_offset": 35,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_6bfc90242798a570",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:29.997186+00:00",
+      "document_hash": "7398295650d458c207a5f35c7c7e097a12e178942880c8c035d19d07290f207d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_e948939d98baae6f",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_feeff23d7d7ad6a7_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/real-world-evidence",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_feeff23d7d7ad6a7_s0021"
+      ],
+      "supporting_quote": "regulators",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_5cf2db78a0699b5d",
+        "end_offset": 44,
+        "quote": "Machine Learning",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_5cf2db78a0699b5d_s0006",
+        "section_sha256": "c4098211f157e4a8a610fbbb4824a730d03d9263fac8ebc7f65f8757f9be2690",
+        "start_offset": 28,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_f7d532e903f0a365",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:32.084490+00:00",
+      "document_hash": "c4098211f157e4a8a610fbbb4824a730d03d9263fac8ebc7f65f8757f9be2690",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Machine Learning",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_42ffa07c37eb67a2",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_5cf2db78a0699b5d_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/insights",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_5cf2db78a0699b5d_s0006"
+      ],
+      "supporting_quote": "Machine Learning",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_737ea3c629dc47b5",
+        "end_offset": 72,
+        "quote": "predictive analytics to improve human health",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_737ea3c629dc47b5_s0042",
+        "section_sha256": "314a35520bc820c6c070907d1ec239000dca422685da696eb26658aa7d45281d",
+        "start_offset": 28,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_2b7764e2cfd262a0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:30.063522+00:00",
+      "document_hash": "314a35520bc820c6c070907d1ec239000dca422685da696eb26658aa7d45281d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "predictive analytics to improve human health",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2d47937b1382765e",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_737ea3c629dc47b5_s0042"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_737ea3c629dc47b5_s0042"
+      ],
+      "supporting_quote": "predictive analytics to improve human health",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_feeff23d7d7ad6a7",
+        "end_offset": 27,
+        "quote": "Natural Language Processing",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_feeff23d7d7ad6a7_s0017",
+        "section_sha256": "b11715562f26ff15acd462701d4a427dbaae610f687fbdd3530581892ec5e1ac",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_2fab5f275654e3e6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:29.997186+00:00",
+      "document_hash": "b11715562f26ff15acd462701d4a427dbaae610f687fbdd3530581892ec5e1ac",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Natural Language Processing",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_7a164fc189be6146",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_feeff23d7d7ad6a7_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/solutions/real-world-evidence",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_feeff23d7d7ad6a7_s0017"
+      ],
+      "supporting_quote": "Natural Language Processing",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_00629baf687393a6",
+        "end_offset": 151,
+        "quote": "Our vision is to advance healthcare everywhere by transforming data and local insights into scalable and sustainable solutions, delivered with trusted ",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_00629baf687393a6_s0030",
+        "section_sha256": "a08ca8518983296f4d79458115c39750047bb89012bde383c5d263f53be2d00a",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_27060036b7afc6b3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:26.387667+00:00",
+      "document_hash": "a08ca8518983296f4d79458115c39750047bb89012bde383c5d263f53be2d00a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "Our vision is to advance healthcare everywhere by transforming data and local insights into scalable and sustainable solutions, delivered with trusted"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_0e97635a790790e8",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_00629baf687393a6_s0030"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/about-us/commitment-to-global-health",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_00629baf687393a6_s0030"
+      ],
+      "supporting_quote": "Our vision is to advance healthcare everywhere by transforming data and local insights into scalable and sustainable solutions, delivered with trusted ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_f66bdd22a75d21fa",
+        "end_offset": 174,
+        "quote": "our mission to accelerate innovations that enable better outcomes",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_f66bdd22a75d21fa_s0015",
+        "section_sha256": "535fd487628373a9434962740e1ddf33f28512439228114d0f283e02d53cf865",
+        "start_offset": 109,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_6e2611b50fc3d360",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:26.125837+00:00",
+      "document_hash": "535fd487628373a9434962740e1ddf33f28512439228114d0f283e02d53cf865",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "our mission to accelerate innovations that enable better outcomes"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_aa2a90f359e25c2c",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_f66bdd22a75d21fa_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/about-us",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_f66bdd22a75d21fa_s0015"
+      ],
+      "supporting_quote": "our mission to accelerate innovations that enable better outcomes",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_ea20cb51817788b1",
+        "end_offset": 409,
+        "quote": "FDA",
+        "run_id": "u20_09_iqvia_v2",
+        "section_id": "doc_ea20cb51817788b1_s0039",
+        "section_sha256": "60e67784a5ba8a218a9ffcf1cbdb4830a4095e484384c05eab58aa9702deebf5",
+        "start_offset": 406,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_b1ad5efe20407e34",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:31.230151+00:00",
+      "document_hash": "60e67784a5ba8a218a9ffcf1cbdb4830a4095e484384c05eab58aa9702deebf5",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "FDA",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_53c248e09e5a1f12",
+      "source_family": "iqvia.com",
+      "source_lineage": [
+        "doc_ea20cb51817788b1_s0039"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.iqvia.com/sub-brands/medtech/quality-assurance",
+      "subject_entity": "IQVIA",
+      "supporting_evidence_ids": [
+        "doc_ea20cb51817788b1_s0039"
+      ],
+      "supporting_quote": "FDA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [
+      "FDA"
+    ],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_sources",
+      "data_volume",
+      "labeling_availability",
+      "privacy_governance"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-arabic-ar.pdf?amp%3Bhash=E635F7ED1E502CBE7DC9CC02B56ECE3F05BE02CD&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-br-port-pt-br.pdf?amp%3Bhash=DD64A7A35A8824A546F0FE7CF8F71177CED491B1&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-chinese-trdtl-zh-hk.pdf?amp%3Bhash=D46CAC6FFAAA37E8B0AD6E8D43174D325516526F&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-dutch-nl.pdf?amp%3Bhash=57C19B69B6E64BA4BDE7E0E26D1B32203DD3835C&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-english-en.pdf?amp%3Bhash=2972A691389DED5EC964C1FB3431962164489A40&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-french-fr.pdf?amp%3Bhash=FE046E2AB56463BF123D9F1374DC289583A1EC91&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-german-de.pdf?amp%3Bhash=C57680DDD1E254D8FF59738CDA8738AA5F90544B&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-greek-el.pdf?amp%3Bhash=83CC83E6C0DC597AC3887487B2C244C5127570F5&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-italian-it.pdf?amp%3Bhash=C7EEEDC93738D136648187C4EE54E7C95381C014&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-japanese-ja.pdf?amp%3Bhash=08AF9F33608229D73BBBA4A3AC73E21B7AC981AB&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-korean-ko.pdf?amp%3Bhash=3BA0FD44BFB789903DFDA315974181F0FEE9F6FB&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-la-spanish-es-la.pdf?amp%3Bhash=27497DB0127E2B46FF827813D4F865888244BABA&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-polish-pl.pdf?amp%3Bhash=497D76192E7BFE359CD887C05D7566A352A39DC8&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-russian-ru.pdf?amp%3Bhash=2BB834F9CBC625BA7EB8B3CAE3A4B1AF8CBFFBA5&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-swedish-sv.pdf?amp%3Bhash=3F0A21A88EA96FE3F29ACA10CD21BC24F208E48B&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-thai-th.pdf?amp%3Bhash=EB2A7FF8AA1AAEFC69F90506600466DDA7DC55D7&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-turkish-tr.pdf?amp%3Bhash=B352E050EB82DD82316CDC18E60367FB70ACA06A&la=en",
+        "https://www.iqvia.com/-/media/iqvia/pdfs/about-us/doing-the-right-thing/iqvia-code-of-conduct-zh-cn-hr.pdf?amp%3Bhash=1D753EC2247F858E872E3637A927DF895EFB25B6&la=en"
+      ],
+      "discovered_links_count": 635,
+      "fetched_urls": [
+        "https://www.iqvia.com/",
+        "https://www.iqvia.com/about-us",
+        "https://www.iqvia.com/about-us/code-of-conduct",
+        "https://www.iqvia.com/about-us/commitment-to-global-health",
+        "https://www.iqvia.com/solutions",
+        "https://www.iqvia.com/solutions/commercialization",
+        "https://www.iqvia.com/solutions/patient-centricity",
+        "https://www.iqvia.com/solutions/real-world-evidence",
+        "https://www.iqvia.com/solutions/commercialization/commercial-analytics/pricing-and-market-access",
+        "https://www.iqvia.com/form-pages/aiplatform",
+        "https://www.iqvia.com/analyst-reports/report/aim-research-top-pharma-commercial-analytics-platforms-2025",
+        "https://www.iqvia.com/sub-brands/medtech/quality-assurance",
+        "https://www.iqvia.com/sub-brands/medtech/library/case-studies/digitizing-medical-device-field-corrective-actions-with-iqvia-medtech",
+        "https://www.iqvia.com/sub-brands/medtech/library/case-studies/maintaining-balance-in-the-field",
+        "https://www.iqvia.com/insights"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 300,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 7278551,
+        "deadline_reached": false,
+        "dns_cache_hits": 17,
+        "dns_lookups": 1,
+        "elapsed_seconds": 18.719,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://www.iqvia.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.6364,
+    "independent_source_counts": {
+      "ai_capability": 3,
+      "business_activity": 1,
+      "business_identity": 1,
+      "business_objective": 2,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "product_offering": 15,
+      "regulatory_constraint": 1,
+      "secondary_industry": 1,
+      "subindustry": 1,
+      "target_customer_segment": 4
+    },
+    "inferred_coverage": 0.0909,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 30,
+      "manifest_sha256": "dbb841f71e7d35358de5e39e445845aff58fd9ffdf0755c3b9010dee235c9f94",
+      "registered_sections": 582,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 32
+    },
+    "registered_sections": 582
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "advertised",
+        "capability": "Machine Learning",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "predictive analytics to improve human health",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "Natural Language Processing",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 4,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.593573,
+    "model_metadata": {
+      "margin": 0.335696,
+      "matched_terms": [
+        "10",
+        "500",
+        "access",
+        "actuarial",
+        "advance",
+        "agency",
+        "allowing",
+        "analytics",
+        "and",
+        "and access",
+        "and asset",
+        "and clinical",
+        "and compliance",
+        "and global",
+        "and high"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.077198,
+        "consumer_apps": 0.008836,
+        "ecommerce": 0.005207,
+        "education": 0.013693,
+        "fintech": 0.012636,
+        "healthcare": 0.593573,
+        "logistics": 0.009386,
+        "manufacturing": 0.014585,
+        "marketplace": 0.00701,
+        "professional_services": 0.257876
+      }
+    },
+    "primary": {
+      "code": "healthcare",
+      "label": "Healthcare, Clinical Research & Life Sciences",
+      "naics_code": "621111"
+    },
+    "secondary": [
+      {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      }
+    ],
+    "subindustry": {
+      "code": "clinical_research_cro",
+      "label": "Clinical Research Organization (CRO) & Trial Services (NAICS 541714)",
+      "parent_industry": "healthcare"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Optimize patient value and access",
+        "entity_id": "ent_060d864852bf95b8",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Smarter trials through patient-centric translation\u200b",
+        "entity_id": "ent_197c1c033460aa05",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Clinical Research Organization (CRO) & Trial Services (NAICS 541714)",
+        "entity_id": "ent_1a9e6f8f52806425",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Market Access",
+        "entity_id": "ent_1b79de6ade582bdb",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "healthcare_providers",
+        "entity_id": "ent_2167e9078e631a70",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Explore patient-centered solutions\u200b",
+        "entity_id": "ent_38729f740e1c2844",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "IQVIA solutions and capabilities",
+        "entity_id": "ent_3feeaa7e9ecd1d53",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Natural Language Processing",
+        "entity_id": "ent_4777e552440c792e",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "IQVIA",
+        "entity_id": "ent_49ae7784ccbb982c",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Research and Development",
+        "entity_id": "ent_615127df13a03d06",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "predictive analytics to improve human health",
+        "entity_id": "ent_75dfedf02c290dfd",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Market Access Planning (MAP) Tool",
+        "entity_id": "ent_7810273e57ca7d11",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "E-Groups",
+        "entity_id": "ent_7b2ad0fe2e25ea0f",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=Our vision is to advance healthcare everywhere by transforming data and local insights into scalable and sustainable solutions, delivered with trusted",
+        "entity_id": "ent_88e0ad533cb7f5d8",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "FDA",
+        "entity_id": "ent_8ced39c524217452",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Meeting patients where they are\u200b",
+        "entity_id": "ent_9467e723dacbb11e",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=our mission to accelerate innovations that enable better outcomes",
+        "entity_id": "ent_9a068c8d83f8c5cb",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "IRP Tool",
+        "entity_id": "ent_a10cf427e18c2245",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Market Access Insights",
+        "entity_id": "ent_a7b011af5e2fb8a7",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [
+          "Real-World Evidence"
+        ],
+        "attributes": {},
+        "canonical_name": "Real world evidence",
+        "entity_id": "ent_a9baf073b4526957",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_advisory_and_assurance",
+        "entity_id": "ent_b7d340d4290a6816",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Studies designed with patients in mind",
+        "entity_id": "ent_c142ad8dcd046fdd",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Value and Access Strategy Consulting",
+        "entity_id": "ent_e5e7f06447b58b31",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Machine Learning",
+        "entity_id": "ent_f3818ead3ddd83bd",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Healthcare, Clinical Research & Life Sciences",
+        "entity_id": "ent_f978d6ac75716378",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Pharmacovigilance",
+        "entity_id": "ent_feec6b39c81ef6c2",
+        "entity_type": "product"
+      }
+    ],
+    "entity_count": 30,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 29,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2fab5f275654e3e6"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_2368ba28c4ce9211",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_4777e552440c792e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2b7764e2cfd262a0"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_5910c71794bc1543",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_75dfedf02c290dfd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f7d532e903f0a365"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_00366c0185bb5650",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_f3818ead3ddd83bd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_fd4fd9f28fdd3788"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_f98bc40bb17a9b12",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_060d864852bf95b8",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_eef633f6b6a1941b"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_49e2c2ae32b1c078",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_197c1c033460aa05",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1694b53ae59f3745"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_2c757e9821cff24f",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_1b79de6ade582bdb",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b32e64c9f0acb7d4"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_414a6dcdce0e44c2",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_38729f740e1c2844",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_18b9125a9e46ceb9"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_b0ecbdb9aec06aa7",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_3feeaa7e9ecd1d53",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5f5599ebb354968b"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_d6327ecb6dbb7598",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_615127df13a03d06",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_44ab46eca14da56e"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_cbce44c94718b0df",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_7810273e57ca7d11",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b81768552a2621a8"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_2bdfabd39b62f35a",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_7b2ad0fe2e25ea0f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_590b09717bbb4d8d"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_49fd44d89ceef75a",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_9467e723dacbb11e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_881e3921a80d1bb1"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_458856a71c0db231",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_a10cf427e18c2245",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_40d1efe7562f270f"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_847ed0d8d05c2ecb",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_a7b011af5e2fb8a7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_477c565af3a528d4",
+          "clm_72c38c0e2a5a100b"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_03d0f67dd8f8d6a3",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_a9baf073b4526957",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3d71e4093f842320"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_9834d8a66b85fef7",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_c142ad8dcd046fdd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_53295ea455f7da75"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_263c034a2b8a5604",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_e5e7f06447b58b31",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_95f68cdbe9269fab"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_1f5a35d9ad7185dd",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_feec6b39c81ef6c2",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6bbe311a042f8a4d"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_e896555bb2aa01d4",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_f978d6ac75716378",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c147b4308ca341b6"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_b353b0476f4916a0",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_3b1b8749c3294368"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_8a64b2539fe2022e",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_1a9e6f8f52806425",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_27840a1db15fd608"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_276c1376efe97e2f",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_b7d340d4290a6816",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_27060036b7afc6b3"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_ac0832ea05ff8b8b",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_88e0ad533cb7f5d8",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6e2611b50fc3d360"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_44f061c418d4783d",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_9a068c8d83f8c5cb",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b1ad5efe20407e34"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_c9379e718aae3887",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_8ced39c524217452",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7e3aefeae963eea2"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_80a142bcce2fd5c0",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_2167e9078e631a70",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6bfc90242798a570"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_bf5a99d13084f7f6",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5228f70169a36464"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_3ff2915b84c76019",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_dc1899c375d19395"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_c242cd8e1d3eba3a",
+        "source_entity_id": "ent_49ae7784ccbb982c",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "dbb841f71e7d35358de5e39e445845aff58fd9ffdf0755c3b9010dee235c9f94",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "customer_pain_points"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "Real world evidence",
+    "Meeting patients where they are\u200b",
+    "Explore patient-centered solutions\u200b",
+    "Studies designed with patients in mind",
+    "Smarter trials through patient-centric translation\u200b",
+    "Market Access",
+    "Market Access Insights",
+    "Market Access Planning (MAP) Tool",
+    "Optimize patient value and access",
+    "Value and Access Strategy Consulting",
+    "Real-World Evidence",
+    "E-Groups",
+    "IRP Tool",
+    "Research and Development",
+    "IQVIA solutions and capabilities",
+    "Pharmacovigilance"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_09_iqvia_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "enterprise",
+    "industrial_manufacturers",
+    "healthcare_providers",
+    "government_regulators"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [],
+  "verification_status": "not_independently_verified"
+}

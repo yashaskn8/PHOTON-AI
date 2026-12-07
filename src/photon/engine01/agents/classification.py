@@ -26,12 +26,13 @@ from photon.engine01.runtime.base_agent import (
 # Subindustry keyword signatures anchored strictly to NAICS-Photon taxonomy
 _SUBINDUSTRY_TERMS: dict[str, dict[str, tuple[str, ...]]] = {
     "b2b_saas": {
-        "developer_tools": ("sdk", "ci/cd", "observability", "tracing", "feature flag", "developer", "api", "devops", "deployment"),
+        "developer_tools": ("sdk", "ci/cd", "observability", "tracing", "feature flag", "devops", "deployment"),
         "workflow_automation": ("workflow", "ticketing", "service desk", "orchestration", "incident", "collaboration", "workspace"),
         "crm_sales": ("crm", "pipeline", "deal tracking", "revenue operations", "sales", "lead"),
         "analytics_bi": ("analytics", "business intelligence", "sql", "dashboard", "warehouse", "reporting"),
         "cybersecurity": ("cybersecurity", "zero-trust", "sso", "mfa", "identity", "siem", "vulnerability", "scim"),
         "hr_payroll": ("hris", "payroll", "onboarding", "benefits", "recruiting", "workforce"),
+        "industrial_engineering_software": ("industrial software", "digital twin", "scada", "pi system", "cad", "plm", "bim", "process simulation", "asset performance", "plant engineering", "engineering design", "3dexperience", "industrial operations"),
     },
     "fintech": {
         "payments_processing": ("payment", "merchant", "acquiring", "card", "ach", "settlement", "interchange", "checkout", "billing"),
@@ -47,7 +48,8 @@ _SUBINDUSTRY_TERMS: dict[str, dict[str, tuple[str, ...]]] = {
     "healthcare": {
         "telehealth": ("telehealth", "virtual care", "telemedicine", "physicians", "patients", "therapy"),
         "clinical_ehr": ("ehr", "electronic health record", "hl7", "fhir", "icd-10", "clinical", "outpatient", "dental", "radiographs"),
-        "biotech_pharma": ("biotech", "genomics", "sequencing", "clinical trial", "pharmacy", "pathology", "biomarker"),
+        "biotech_pharma": ("biotech", "genomics", "sequencing", "pharmacy", "pathology", "biomarker"),
+        "clinical_research_cro": ("clinical trials", "contract research", "cro", "pharmacovigilance", "biostatistics", "real-world evidence", "clinical development", "drug development", "phase iii", "clinical research"),
     },
     "education": {
         "lms_courses": ("lms", "learning management", "courses", "gradebook", "bootcamp", "cohort", "tutoring"),
@@ -56,7 +58,10 @@ _SUBINDUSTRY_TERMS: dict[str, dict[str, tuple[str, ...]]] = {
     },
     "manufacturing": {
         "industrial_equipment": ("machinery", "robotics", "plc", "hvac", "packaging", "hydraulic", "tractors", "factory"),
-        "electronics_hardware": ("semiconductor", "pcb", "wafer", "surface-mount", "sensors", "iot hardware", "electronics"),
+        "electronics_hardware": ("pcb", "surface-mount", "sensors", "iot hardware", "electronics"),
+        "semiconductor_manufacturing": ("semiconductor", "osat", "wafer bumping", "flip-chip", "chip packaging", "ic assembly", "system-in-package", "foundry", "semiconductor test"),
+        "contract_manufacturing_ems": ("contract manufacturing", "electronics manufacturing services", "ems", "supply chain manufacturing", "precision manufacturing", "design and manufacturing"),
+        "energy_services": ("oilfield", "subsea", "drilling", "reservoir", "turbomachinery", "energy technology", "well construction", "upstream", "lng", "carbon capture"),
         "custom_fabrication": ("cnc", "machining", "sheet metal", "injection molding", "3d printing", "fabrication", "iso-9001"),
     },
     "logistics": {
@@ -65,11 +70,12 @@ _SUBINDUSTRY_TERMS: dict[str, dict[str, tuple[str, ...]]] = {
         "supply_chain_visibility": ("telematics", "eld", "gps visibility", "yard management", "wms", "drayage", "container"),
     },
     "professional_services": {
-        "management_consulting": ("management consulting", "strategy", "due diligence", "transformation", "advisory"),
-        "legal_accounting": ("law practice", "cpa", "tax advisory", "audit", "litigation", "patents", "regulatory counsel", "accounting"),
+        "management_consulting": ("management consulting", "due diligence", "post-merger", "executive advisory"),
+        "legal_accounting": ("law practice", "cpa", "tax advisory", "audit", "litigation", "patents", "regulatory counsel", "accounting", "assurance and tax"),
         "agency_engineering": ("consultancy", "design agency", "brand strategy", "penetration testing", "custom software", "recruiting agency"),
-        "testing_inspection_certification": ("testing", "inspection", "certification", "classification", "statutory", "iso 9001", "assurance", "conformity", "verification"),
+        "testing_inspection_certification": ("testing", "inspection", "certification", "classification", "statutory", "iso 9001", "assurance", "conformity", "verification", "safety science", "laboratory testing", "tic"),
         "maritime_engineering_assurance": ("maritime", "marine", "classification society", "vessels", "shipbuilding", "offshore", "imo", "iacs", "solas", "marpol", "fleet"),
+        "infrastructure_environmental_engineering": ("infrastructure", "civil engineering", "environmental consulting", "transportation", "water systems", "urban planning", "remediation", "sustainability consulting", "buildings"),
     },
     "marketplace": {
         "talent_services_marketplace": ("freelance", "contractors", "home services", "plumbers", "booking commission", "escrow"),
@@ -85,15 +91,62 @@ _SUBINDUSTRY_TERMS: dict[str, dict[str, tuple[str, ...]]] = {
 _REVENUE_RULES: tuple[tuple[str, str, re.Pattern[str]], ...] = (
     ("per_seat_subscription", "b2b_subscription_saas", re.compile(r"\b(?:per\s+(?:seat|user|member|agent)\s*(?:/|per)?\s*(?:month|year|mo|yr))\b", re.I)),
     ("recurring_subscription", "b2b_subscription_saas", re.compile(r"\b(?:(?:USD|EUR|GBP|\$|€|£)\s*\d[\d,]*(?:\.\d+)?\s*(?:/|per)\s*(?:month|year|mo|yr)|monthly\s+subscription|annual\s+subscription|billed\s+(?:monthly|annually))\b", re.I)),
-    ("usage_metered", "usage_based_api", re.compile(r"\b(?:pay[- ]as[- ]you[- ]go|usage[- ]based|metered|per\s+1,?000\s+(?:api\s+)?(?:calls|requests|tokens|events)|per\s+(?:gb|tb|api\s+call|compute\s+credit))\b", re.I)),
-    ("transaction_take_rate", "transaction_fee", re.compile(r"\b(?:\d+(?:\.\d+)?%\s*(?:\+\s*(?:\$|USD|EUR|GBP)?\s*\d+(?:\.\d+)?)?\s*per\s+(?:transaction|card|payment|transfer)|interchange|transaction\s+fee|take\s+rate)\b", re.I)),
+    ("usage_metered", "usage_based_api", re.compile(r"\b(?:pay[- ]as[- ]you[- ]go|usage[- ]based\s+(?:pricing|billing)|metered\s+(?:billing|usage|api|pricing)|per\s+1,?000\s+(?:api\s+)?(?:calls|requests|tokens|events)|per\s+(?:gb|tb|api\s+call|compute\s+credit))\b", re.I)),
+    ("transaction_take_rate", "transaction_fee", re.compile(r"\b(?:\d+(?:\.\d+)?%\s*(?:\+\s*(?:\$|USD|EUR|GBP)?\s*\d+(?:\.\d+)?)?\s*per\s+(?:transaction|card|payment|transfer)|interchange\s+fee|card\s+interchange|transaction\s+fee|take\s+rate)\b", re.I)),
     ("commission_split", "marketplace_commission", re.compile(r"\b(?:\d+(?:\.\d+)?%\s*(?:seller|host|platform|booking|marketplace)\s*(?:commission|fee)|marketplace\s+(?:commission|service\s+fee)|escrow\s+milestone)\b", re.I)),
-    ("enterprise_annual_license", "enterprise_licensing", re.compile(r"\b(?:enterprise\s+(?:annual\s+)?licens(?:e|ing)|perpetual\s+license|on[- ]premise\s+license|node[- ]based\s+license)\b", re.I)),
-    ("one_time_product_sale", "direct_ecommerce_sales", re.compile(r"\b(?:add\s+to\s+cart|free\s+shipping|direct[- ]to[- ]consumer|online\s+storefront|checkout|30[- ]day\s+returns|wholesale\s+pallet)\b", re.I)),
-    ("project_or_hourly_fee", "professional_services_retainer", re.compile(r"\b(?:monthly\s+retainer|hourly\s+(?:rate|fee)|fixed[- ]scope\s+(?:engagement|delivery)|advisory\s+retainer|billable\s+hours|technical\s+advisory|advisory\s+services|classification\s+and\s+certification|inspection\s+and\s+certification|statutory\s+compliance|certification\s+services|assurance\s+services)\b", re.I)),
-    ("enterprise_annual_license", "enterprise_licensing", re.compile(r"\b(?:enterprise\s+(?:annual\s+)?licens(?:e|ing)|perpetual\s+license|on[- ]premise\s+license|node[- ]based\s+license|fleet\s+management\s+software|enterprise\s+software\s+platform|digital\s+solutions?\s+platform|cloud\s+fleet\s+manager|industrial\s+software)\b", re.I)),
-    ("advertising", "advertising_supported", re.compile(r"\b(?:ad[- ]supported|display\s+ads|rewarded\s+video\s+ads|audio\s+advertising)\b", re.I)),
+    ("enterprise_annual_license", "enterprise_licensing", re.compile(r"\b(?:enterprise\s+(?:annual\s+)?licens(?:e|ing)|perpetual\s+license|on[- ]premise\s+license|node[- ]based\s+license|annual\s+software\s+license)\b", re.I)),
+    ("one_time_product_sale", "direct_ecommerce_sales", re.compile(r"\b(?:add\s+to\s+cart|free\s+shipping|direct[- ]to[- ]consumer|online\s+storefront|ecommerce\s+checkout|online\s+checkout|30[- ]day\s+returns|wholesale\s+pallet)\b", re.I)),
+    ("project_or_hourly_fee", "professional_services_retainer", re.compile(r"\b(?:monthly\s+retainer|hourly\s+(?:rate|fee)|fixed[- ]scope\s+(?:engagement|delivery)|advisory\s+retainer|billable\s+hours|retainer\s+fee)\b", re.I)),
+    ("advertising", "advertising_supported", re.compile(r"\b(?:ad[- ]supported\s+(?:tier|plan|model|streaming|version)|monetized\s+(?:by|via)\s+(?:display\s+)?ads|rewarded\s+video\s+ads|audio\s+advertising)\b", re.I)),
 )
+
+# Separate business-activity patterns (infers business_model delivery mode, NEVER fabricates disclosed revenue_model!)
+_ACTIVITY_RULES: tuple[tuple[str, re.Pattern[str]], ...] = (
+    (
+        "professional_advisory_and_assurance",
+        re.compile(
+            r"\b(?:technical\s+advisory|advisory\s+services|classification\s+and\s+certification|"
+            r"inspection\s+and\s+certification|consulting\s+and\s+inspection|statutory\s+compliance|"
+            r"certification\s+services|assurance\s+services|engineering\s+consulting|clinical\s+research|"
+            r"clinical\s+trials?|audit\s+and\s+assurance|tax\s+and\s+advisory|management\s+consulting|"
+            r"testing,?\s+inspection\s+and\s+certification|environmental\s+consulting)\b",
+            re.I,
+        ),
+    ),
+    (
+        "enterprise_software_delivery",
+        re.compile(
+            r"\b(?:fleet\s+management\s+software|enterprise\s+software\s+platform|digital\s+solutions?\s+platform|"
+            r"industrial\s+software|cloud\s+platform|digital\s+twin\s+platform|engineering\s+software|"
+            r"cad\s+software|simulation\s+software|plm\s+software|saas\s+platform)\b",
+            re.I,
+        ),
+    ),
+    (
+        "contract_manufacturing_delivery",
+        re.compile(
+            r"\b(?:contract\s+manufacturing|electronics\s+manufacturing\s+services|electronics\s+manufacturing|"
+            r"semiconductor\s+(?:assembly|packaging)\s+and\s+test|osat\s+services|"
+            r"oilfield\s+services|energy\s+technology\s+solutions)\b",
+            re.I,
+        ),
+    ),
+    (
+        "global_logistics_execution",
+        re.compile(
+            r"\b(?:freight\s+forwarding|contract\s+logistics|customs\s+brokerage|"
+            r"ocean\s+freight|air\s+freight|supply\s+chain\s+logistics|sea\s+logistics)\b",
+            re.I,
+        ),
+    ),
+)
+
+_ACTIVITY_TO_BUSINESS_MODELS: dict[str, tuple[str, ...]] = {
+    "professional_advisory_and_assurance": ("professional_services_retainer",),
+    "enterprise_software_delivery": ("b2b_subscription_saas", "enterprise_licensing"),
+    "contract_manufacturing_delivery": ("enterprise_licensing",),
+    "global_logistics_execution": ("professional_services_retainer",),
+}
 
 
 def _best_anchor_section(
@@ -300,23 +353,31 @@ class A05BusinessModelIntelligenceAgent(ProductionAgent):
     def observe(self, ctx: AgentContext) -> AgentObservation:
         combined = " ".join(r.section.text for r in ctx.registered_evidence)
         rule_hits: list[tuple[str, str, RegisteredEvidence, int, int]] = []
+        activity_hits: list[tuple[str, RegisteredEvidence, int, int]] = []
         for rec in ctx.registered_evidence:
             for rev_model, bm_label, pattern in _REVENUE_RULES:
                 m = pattern.search(rec.section.text)
                 if m:
                     rule_hits.append((rev_model, bm_label, rec, m.start(), m.end()))
+            for act_label, apat in _ACTIVITY_RULES:
+                am = apat.search(rec.section.text)
+                if am:
+                    activity_hits.append((act_label, rec, am.start(), am.end()))
         return AgentObservation(
             relevant_evidence_ids=tuple(r.section.section_id for r in ctx.registered_evidence),
-            signals={"combined_text": combined, "rule_hits": rule_hits},
+            signals={"combined_text": combined, "rule_hits": rule_hits, "activity_hits": activity_hits},
         )
 
     def assess(self, ctx: AgentContext, obs: AgentObservation) -> AgentAssessment:
         ml_hits = self._classifier.predict_multilabel(obs.signals["combined_text"])
-        has_signal = bool(obs.signals["rule_hits"] or ml_hits)
+        has_signal = bool(obs.signals["rule_hits"] or obs.signals["activity_hits"] or ml_hits)
         return AgentAssessment(
             has_sufficient_evidence=has_signal,
             missing_evidence_kinds=() if has_signal else ("official_pricing",),
-            notes=f"{len(obs.signals['rule_hits'])} revenue rules, {len(ml_hits)} multilabel ML hits",
+            notes=(
+                f"{len(obs.signals['rule_hits'])} billing rules, "
+                f"{len(obs.signals['activity_hits'])} activity signals, {len(ml_hits)} multilabel ML hits"
+            ),
         )
 
     def decide(
@@ -380,7 +441,45 @@ class A05BusinessModelIntelligenceAgent(ProductionAgent):
                     )
                 )
 
-        # 2. Classical multilabel TF-IDF classifier for simultaneous models (e.g. freemium, b2c_subscription)
+        emitted_activities: set[str] = set()
+        for act_label, rec, start, end in obs.signals["activity_hits"]:
+            if act_label not in emitted_activities:
+                emitted_activities.add(act_label)
+                claims.append(
+                    build_claim(
+                        rec,
+                        subject_entity=ctx.business_input.business_name,
+                        predicate="business_activity",
+                        object_value=act_label,
+                        start=start,
+                        end=end,
+                        agent_id=self.agent_id,
+                        extractor_version=ctx.config.extractor_version,
+                        assertion_origin=AssertionOrigin.DOCUMENTED,
+                        calibrated_confidence=0.90,
+                        inference_rule_id="a05-business-activity-v1",
+                    )
+                )
+            for bm_from_act in _ACTIVITY_TO_BUSINESS_MODELS.get(act_label, ()):
+                if bm_from_act not in emitted_bm:
+                    emitted_bm.add(bm_from_act)
+                    claims.append(
+                        build_claim(
+                            rec,
+                            subject_entity=ctx.business_input.business_name,
+                            predicate="business_model",
+                            object_value=bm_from_act,
+                            start=start,
+                            end=end,
+                            agent_id=self.agent_id,
+                            extractor_version=ctx.config.extractor_version,
+                            assertion_origin=AssertionOrigin.INFERRED,
+                            calibrated_confidence=0.80,
+                            inference_rule_id="a05-bm-from-activity-v1",
+                        )
+                    )
+
+        # 2. Classical multilabel TF-IDF classifier for simultaneous models (marked INFERRED unless rule-backed)
         ml_hits = self._classifier.predict_multilabel(obs.signals["combined_text"])
         for bm_label, prob, matched in ml_hits:
             if bm_label in emitted_bm:
@@ -426,6 +525,6 @@ def build_default_classification_agents(
 
     rdir = Path(resources_dir)
     taxonomy = load_taxonomy(rdir)
-    ind_clf = PureJsonLinearClassifier.load(rdir / "models" / "industry_primary_v1.json")
-    bm_clf = PureJsonLinearClassifier.load(rdir / "models" / "business_model_v1.json")
+    ind_clf = PureJsonLinearClassifier.load_cached(rdir / "models" / "industry_primary_v1.json")
+    bm_clf = PureJsonLinearClassifier.load_cached(rdir / "models" / "business_model_v1.json")
     return A04IndustryClassificationAgent(ind_clf, taxonomy), A05BusinessModelIntelligenceAgent(bm_clf)

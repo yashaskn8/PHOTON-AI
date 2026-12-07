@@ -1,0 +1,893 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "ase.aseglobal.com"
+    ],
+    "requested_name": "ASE",
+    "resolved_identities": [
+      "ASE"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "Our strategy is to leverage on AI, Big Data and Smart Automation to achieve full digital transformation",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8823,
+    "scored_claim_count": 10
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_139b2601ce40ef64",
+        "end_offset": 120,
+        "quote": "@type: WebPage | description: ASE is committed to continuously invest in talent cultivation by motivating employees to f",
+        "run_id": "u20_11_ase_v2",
+        "section_id": "doc_139b2601ce40ef64_s0001",
+        "section_sha256": "ad00c3cd3e51c49202c7f811fb7ff8ed46924efc7b0456df64ea42abce708af8",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_56f34c2c162d4f2d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:23.276976+00:00",
+      "document_hash": "ad00c3cd3e51c49202c7f811fb7ff8ed46924efc7b0456df64ea42abce708af8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "ase.aseglobal.com",
+      "predicate": "official_domain",
+      "published_at": "2023-02-22T16:54:23+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_cb5f5de920169a84",
+      "source_family": "ase.aseglobal.com",
+      "source_lineage": [
+        "doc_139b2601ce40ef64_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://ase.aseglobal.com/about-ase/careers/",
+      "subject_entity": "ASE",
+      "supporting_evidence_ids": [
+        "doc_139b2601ce40ef64_s0001"
+      ],
+      "supporting_quote": "@type: WebPage | description: ASE is committed to continuously invest in talent cultivation by motivating employees to f",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_139b2601ce40ef64",
+        "end_offset": 33,
+        "quote": "ASE",
+        "run_id": "u20_11_ase_v2",
+        "section_id": "doc_139b2601ce40ef64_s0001",
+        "section_sha256": "ad00c3cd3e51c49202c7f811fb7ff8ed46924efc7b0456df64ea42abce708af8",
+        "start_offset": 30,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_2ebecc65d21b76f1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:23.276976+00:00",
+      "document_hash": "ad00c3cd3e51c49202c7f811fb7ff8ed46924efc7b0456df64ea42abce708af8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "ASE",
+      "predicate": "business_identity",
+      "published_at": "2023-02-22T16:54:23+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_cb5f5de920169a84",
+      "source_family": "ase.aseglobal.com",
+      "source_lineage": [
+        "doc_139b2601ce40ef64_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://ase.aseglobal.com/about-ase/careers/",
+      "subject_entity": "ASE",
+      "supporting_evidence_ids": [
+        "doc_139b2601ce40ef64_s0001"
+      ],
+      "supporting_quote": "ASE",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_139b2601ce40ef64",
+        "end_offset": 323,
+        "quote": "packaging, design and production of interconnect materials, front-end engineering test, wafer probing and final test. | ",
+        "run_id": "u20_11_ase_v2",
+        "section_id": "doc_139b2601ce40ef64_s0004",
+        "section_sha256": "65c79b7d1e938b718ea8212725d364279ae2bdea8ec13e547414b45600ed88b1",
+        "start_offset": 203,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.703,
+      "claim_id": "clm_9e732a17f1b835f0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:23.276976+00:00",
+      "document_hash": "65c79b7d1e938b718ea8212725d364279ae2bdea8ec13e547414b45600ed88b1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "industrial_equipment",
+        "label": "Industrial Equipment & Machinery",
+        "parent_industry": "manufacturing"
+      },
+      "predicate": "subindustry",
+      "published_at": "2023-02-22T16:54:23+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_216e16875b90e1e5",
+      "source_family": "ase.aseglobal.com",
+      "source_lineage": [
+        "doc_139b2601ce40ef64_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://ase.aseglobal.com/about-ase/careers/",
+      "subject_entity": "ASE",
+      "supporting_evidence_ids": [
+        "doc_139b2601ce40ef64_s0004"
+      ],
+      "supporting_quote": "packaging, design and production of interconnect materials, front-end engineering test, wafer probing and final test. | ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_2cf3f51469463717",
+        "end_offset": 146,
+        "quote": "and personal data is an integral component of ASEH\u2019s internal control and risk management system. ASEH on an annual basi",
+        "run_id": "u20_11_ase_v2",
+        "section_id": "doc_2cf3f51469463717_s0044",
+        "section_sha256": "15193eeb9385c542720ea10517b88e3838ae7010bb2d08e681902ced88345a19",
+        "start_offset": 26,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.710116,
+      "claim_id": "clm_69f1a82d0f488618",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:05.171385+00:00",
+      "document_hash": "15193eeb9385c542720ea10517b88e3838ae7010bb2d08e681902ced88345a19",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "manufacturing",
+        "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "naics_code": "332710"
+      },
+      "predicate": "primary_industry",
+      "published_at": "2023-02-22T16:55:36+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_da011cb64de0e8f2",
+      "source_family": "ase.aseglobal.com",
+      "source_lineage": [
+        "doc_2cf3f51469463717_s0044"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://ase.aseglobal.com/privacy-policy/",
+      "subject_entity": "ASE",
+      "supporting_evidence_ids": [
+        "doc_2cf3f51469463717_s0044"
+      ],
+      "supporting_quote": "and personal data is an integral component of ASEH\u2019s internal control and risk management system. ASEH on an annual basi",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_7396d9a720ecbc0c",
+        "end_offset": 62,
+        "quote": "semiconductor packaging",
+        "run_id": "u20_11_ase_v2",
+        "section_id": "doc_7396d9a720ecbc0c_s0001",
+        "section_sha256": "493958ce698210d143346225f8ac8f5310222162666bcc6bd9dc5680d9fb855d",
+        "start_offset": 39,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_6e2a453b3fa8e05d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:05.102808+00:00",
+      "document_hash": "493958ce698210d143346225f8ac8f5310222162666bcc6bd9dc5680d9fb855d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "semiconductor packaging",
+      "predicate": "product_offering",
+      "published_at": "2023-05-13T13:59:19+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "semiconductor packaging"
+      },
+      "snapshot_id": "snap_cde76982f308382a",
+      "source_family": "ase.aseglobal.com",
+      "source_lineage": [
+        "doc_7396d9a720ecbc0c_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://ase.aseglobal.com/applications/ai/",
+      "subject_entity": "ASE",
+      "supporting_evidence_ids": [
+        "doc_7396d9a720ecbc0c_s0001"
+      ],
+      "supporting_quote": "semiconductor packaging",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_5deafda94e1b387f",
+        "end_offset": 424,
+        "quote": "enterprise",
+        "run_id": "u20_11_ase_v2",
+        "section_id": "doc_5deafda94e1b387f_s0016",
+        "section_sha256": "b8623cc9e42bf471d0cb353b4890b4e51294dee39a00a7b1a4d609aad560a7eb",
+        "start_offset": 414,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_e04d214c1c99f9ce",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:23.219441+00:00",
+      "document_hash": "b8623cc9e42bf471d0cb353b4890b4e51294dee39a00a7b1a4d609aad560a7eb",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": "2023-02-22T16:52:04+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_7c95d7d07c448290",
+      "source_family": "ase.aseglobal.com",
+      "source_lineage": [
+        "doc_5deafda94e1b387f_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://ase.aseglobal.com/about-ase/",
+      "subject_entity": "ASE",
+      "supporting_evidence_ids": [
+        "doc_5deafda94e1b387f_s0016"
+      ],
+      "supporting_quote": "enterprise",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_7396d9a720ecbc0c",
+        "end_offset": 217,
+        "quote": "natural language processing and facial recognition to chatbots and self-driving cars, AI is being used to a",
+        "run_id": "u20_11_ase_v2",
+        "section_id": "doc_7396d9a720ecbc0c_s0009",
+        "section_sha256": "052f0630d6838953e33d571d03fa2fddecfa405758f133c86ac04259a807b881",
+        "start_offset": 110,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_1e9910802c1f1e01",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:05.102808+00:00",
+      "document_hash": "052f0630d6838953e33d571d03fa2fddecfa405758f133c86ac04259a807b881",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "natural language processing and facial recognition to chatbots and self-driving cars, AI is being used to a",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": "2023-05-13T13:59:19+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_afa2f6456a5865fe",
+      "source_family": "ase.aseglobal.com",
+      "source_lineage": [
+        "doc_7396d9a720ecbc0c_s0009"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://ase.aseglobal.com/applications/ai/",
+      "subject_entity": "ASE",
+      "supporting_evidence_ids": [
+        "doc_7396d9a720ecbc0c_s0009"
+      ],
+      "supporting_quote": "natural language processing and facial recognition to chatbots and self-driving cars, AI is being used to a",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_7396d9a720ecbc0c",
+        "end_offset": 598,
+        "quote": "predictive analytics in smart manufacturing to deliver cost-effective as well as reliable IC packagi",
+        "run_id": "u20_11_ase_v2",
+        "section_id": "doc_7396d9a720ecbc0c_s0010",
+        "section_sha256": "733a74eca0433d1d56a9fa905cdecd0966bcb0cb30ae0ed87784dc5ff4432506",
+        "start_offset": 498,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_405235703f53e1a6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:05.102808+00:00",
+      "document_hash": "733a74eca0433d1d56a9fa905cdecd0966bcb0cb30ae0ed87784dc5ff4432506",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "predictive analytics in smart manufacturing to deliver cost-effective as well as reliable IC packagi",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": "2023-05-13T13:59:19+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ecbc572673a4af61",
+      "source_family": "ase.aseglobal.com",
+      "source_lineage": [
+        "doc_7396d9a720ecbc0c_s0010"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://ase.aseglobal.com/applications/ai/",
+      "subject_entity": "ASE",
+      "supporting_evidence_ids": [
+        "doc_7396d9a720ecbc0c_s0010"
+      ],
+      "supporting_quote": "predictive analytics in smart manufacturing to deliver cost-effective as well as reliable IC packagi",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_5deafda94e1b387f",
+        "end_offset": 384,
+        "quote": "Our strategy is to leverage on AI, Big Data and Smart Automation to achieve full digital transformation",
+        "run_id": "u20_11_ase_v2",
+        "section_id": "doc_5deafda94e1b387f_s0014",
+        "section_sha256": "49ce8f19cdc68197bfc3fc95cdb4e0f0ea30880e20c9819f7b08422d07a97b0f",
+        "start_offset": 281,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_0cd04f316d342ceb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:23.219441+00:00",
+      "document_hash": "49ce8f19cdc68197bfc3fc95cdb4e0f0ea30880e20c9819f7b08422d07a97b0f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "Our strategy is to leverage on AI, Big Data and Smart Automation to achieve full digital transformation"
+      },
+      "predicate": "business_objective",
+      "published_at": "2023-02-22T16:52:04+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_88688ad184c13feb",
+      "source_family": "ase.aseglobal.com",
+      "source_lineage": [
+        "doc_5deafda94e1b387f_s0014"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://ase.aseglobal.com/about-ase/",
+      "subject_entity": "ASE",
+      "supporting_evidence_ids": [
+        "doc_5deafda94e1b387f_s0014"
+      ],
+      "supporting_quote": "Our strategy is to leverage on AI, Big Data and Smart Automation to achieve full digital transformation",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_2cf3f51469463717",
+        "end_offset": 373,
+        "quote": "GDPR",
+        "run_id": "u20_11_ase_v2",
+        "section_id": "doc_2cf3f51469463717_s0006",
+        "section_sha256": "86bc7e92dd837c7eb446ae2d229bb0a7f782be71ce8bbd1ee18c695386cfd01b",
+        "start_offset": 369,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_247e0641c71229db",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:35:05.171385+00:00",
+      "document_hash": "86bc7e92dd837c7eb446ae2d229bb0a7f782be71ce8bbd1ee18c695386cfd01b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "GDPR",
+      "predicate": "privacy_restriction",
+      "published_at": "2023-02-22T16:55:36+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_684ea25ff095b689",
+      "source_family": "ase.aseglobal.com",
+      "source_lineage": [
+        "doc_2cf3f51469463717_s0006"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://ase.aseglobal.com/privacy-policy/",
+      "subject_entity": "ASE",
+      "supporting_evidence_ids": [
+        "doc_2cf3f51469463717_s0006"
+      ],
+      "supporting_quote": "GDPR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [
+      "GDPR"
+    ],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_sources",
+      "data_volume",
+      "labeling_availability"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://ase.aseglobal.com/public/downloads/en/privacy-policy-en.pdf"
+      ],
+      "discovered_links_count": 158,
+      "fetched_urls": [
+        "https://ase.aseglobal.com/",
+        "https://ase.aseglobal.com/about-ase/",
+        "https://ase.aseglobal.com/about-ase/careers/",
+        "https://ase.aseglobal.com/about-ase/contact/",
+        "https://ase.aseglobal.com/about-ase/corporate-governance/",
+        "http://ase.aseglobal.com/applications/ai/",
+        "https://ase.aseglobal.com/applications/ai/",
+        "https://ase.aseglobal.com/privacy-policy/",
+        "https://ase.aseglobal.com/about-ase/",
+        "https://ase.aseglobal.com/about-ase/corporate-governance/",
+        "https://ase.aseglobal.com/about-ase/careers/"
+      ],
+      "followup_pages_fetched": 3,
+      "followup_passes_executed": 1,
+      "followup_telemetry": {
+        "bytes_downloaded": 343908,
+        "deadline_reached": false,
+        "dns_cache_hits": 39,
+        "dns_lookups": 1,
+        "elapsed_seconds": 13.031,
+        "failure_counts": {},
+        "requests_attempted": 3,
+        "requests_succeeded": 3,
+        "robots_policies": {
+          "http://ase.aseglobal.com": "http_200_parsed",
+          "https://ase.aseglobal.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      },
+      "pages_fetched": 11,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 0,
+      "skipped_or_failed_count": 4,
+      "telemetry": {
+        "bytes_downloaded": 1219473,
+        "deadline_reached": true,
+        "dns_cache_hits": 28,
+        "dns_lookups": 1,
+        "elapsed_seconds": 28.016,
+        "failure_counts": {
+          "read_timeout": 4
+        },
+        "requests_attempted": 13,
+        "requests_succeeded": 8,
+        "robots_policies": {
+          "http://ase.aseglobal.com": "http_200_parsed",
+          "https://ase.aseglobal.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 0,
+        "tripped_origins": [
+          "https://ase.aseglobal.com"
+        ]
+      }
+    },
+    "dimension_coverage_ratio": 0.6364,
+    "evidence_backed_coverage": 0.6364,
+    "independent_source_counts": {
+      "ai_capability": 2,
+      "business_identity": 1,
+      "business_objective": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "privacy_restriction": 1,
+      "product_offering": 1,
+      "subindustry": 1,
+      "target_customer_segment": 1
+    },
+    "inferred_coverage": 0.0,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 9,
+      "manifest_sha256": "55b9f52ad3e827fb13f1315dcaeaeb9f1498c42a95ea39e6d04a90adb9a3b0fc",
+      "registered_sections": 206,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 10
+    },
+    "registered_sections": 206
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "documented",
+        "capability": "natural language processing and facial recognition to chatbots and self-driving cars, AI is being used to a",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "predictive analytics in smart manufacturing to deliver cost-effective as well as reliable IC packagi",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.710116,
+    "model_metadata": {
+      "margin": 0.586307,
+      "matched_terms": [
+        "3d",
+        "access",
+        "administration",
+        "advance",
+        "analytics",
+        "and",
+        "and environmental",
+        "and final",
+        "assembly",
+        "assembly and",
+        "assessments",
+        "assessments and",
+        "audit",
+        "audits",
+        "automation"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.050046,
+        "consumer_apps": 0.015014,
+        "ecommerce": 0.008823,
+        "education": 0.017534,
+        "fintech": 0.016171,
+        "healthcare": 0.020009,
+        "logistics": 0.020237,
+        "manufacturing": 0.710116,
+        "marketplace": 0.01824,
+        "professional_services": 0.123809
+      }
+    },
+    "primary": {
+      "code": "manufacturing",
+      "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+      "naics_code": "332710"
+    },
+    "secondary": [],
+    "subindustry": {
+      "code": "industrial_equipment",
+      "label": "Industrial Equipment & Machinery",
+      "parent_industry": "manufacturing"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "entity_id": "ent_12aba637b63b75a5",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "natural language processing and facial recognition to chatbots and self-driving cars, AI is being used to a",
+        "entity_id": "ent_17f7fbe418ae0b72",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "GDPR",
+        "entity_id": "ent_1fde51b2b0b45f17",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ASE",
+        "entity_id": "ent_707e34d4f43165b9",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Industrial Equipment & Machinery",
+        "entity_id": "ent_771fc781f8be34ed",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=Our strategy is to leverage on AI, Big Data and Smart Automation to achieve full digital transformation",
+        "entity_id": "ent_98a3addee3638715",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "predictive analytics in smart manufacturing to deliver cost-effective as well as reliable IC packagi",
+        "entity_id": "ent_c32f4e02bf8697b5",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "semiconductor packaging",
+        "entity_id": "ent_cb19fccb088f938c",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      }
+    ],
+    "entity_count": 9,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 8,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1e9910802c1f1e01"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_c4b19da686e0d301",
+        "source_entity_id": "ent_707e34d4f43165b9",
+        "target_entity_id": "ent_17f7fbe418ae0b72",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_405235703f53e1a6"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_db6611ecad79b323",
+        "source_entity_id": "ent_707e34d4f43165b9",
+        "target_entity_id": "ent_c32f4e02bf8697b5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6e2a453b3fa8e05d"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_7523451217546327",
+        "source_entity_id": "ent_707e34d4f43165b9",
+        "target_entity_id": "ent_cb19fccb088f938c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_69f1a82d0f488618"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_11dac841c4611ca8",
+        "source_entity_id": "ent_707e34d4f43165b9",
+        "target_entity_id": "ent_12aba637b63b75a5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9e732a17f1b835f0"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_5cb9b202113a70bd",
+        "source_entity_id": "ent_707e34d4f43165b9",
+        "target_entity_id": "ent_771fc781f8be34ed",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0cd04f316d342ceb"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_7e2e1a57d537b70b",
+        "source_entity_id": "ent_707e34d4f43165b9",
+        "target_entity_id": "ent_98a3addee3638715",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_247e0641c71229db"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_b5400413f2508c10",
+        "source_entity_id": "ent_707e34d4f43165b9",
+        "target_entity_id": "ent_1fde51b2b0b45f17",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e04d214c1c99f9ce"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_8f4de2c67db61455",
+        "source_entity_id": "ent_707e34d4f43165b9",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "55b9f52ad3e827fb13f1315dcaeaeb9f1498c42a95ea39e6d04a90adb9a3b0fc",
+  "missing_information": [
+    "business_model",
+    "revenue_model",
+    "pricing_structure",
+    "customer_pain_points"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "semiconductor packaging"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_11_ase_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "enterprise"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [],
+  "verification_status": "not_independently_verified"
+}

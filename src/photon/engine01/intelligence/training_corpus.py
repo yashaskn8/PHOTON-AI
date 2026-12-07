@@ -41,6 +41,8 @@ INDUSTRY_TRAIN_CORPUS: tuple[tuple[str, str], ...] = (
     ("Hospital pharmacy inventory management, sterile compounding compliance, medication dispensing safety, and clinical decision alerts.", "healthcare"),
     ("Biotech genomics sequencing assay services for oncology research, biomarker discovery, and CLIA-certified clinical labs.", "healthcare"),
     ("Dental and orthodontic practice management software handling patient scheduling, digital radiographs, and dental insurance claims.", "healthcare"),
+    ("Global contract research organization CRO managing Phase I-IV clinical trials, biostatistics, pharmacovigilance, real-world clinical evidence, and regulatory drug submissions.", "healthcare"),
+    ("Life sciences clinical trial management, central diagnostic laboratory testing, patient recruitment, and FDA EMA clinical development services.", "healthcare"),
     # education
     ("Online learning management system LMS for universities and schools with course authoring, gradebooks, quizzes, and student attendance.", "education"),
     ("Interactive coding bootcamp and technical certification academy offering mentor-led cohorts, project portfolios, and career placement.", "education"),
@@ -59,6 +61,9 @@ INDUSTRY_TRAIN_CORPUS: tuple[tuple[str, str], ...] = (
     ("Specialty chemical coatings, industrial adhesives, polymer compounding, and batch plant safety compliance manufacturing.", "manufacturing"),
     ("Automated packaging machinery, bottling lines, palletizers, and food-grade stainless steel processing equipment.", "manufacturing"),
     ("Agricultural tractors, precision irrigation valves, hydraulic pumps, and heavy-duty mechanical components manufactured in-house.", "manufacturing"),
+    ("Outsourced semiconductor assembly and testing OSAT services including flip-chip wafer bumping, system-in-package SiP integration, and final IC chip testing.", "manufacturing"),
+    ("Global electronics manufacturing services EMS and contract manufacturing partner delivering precision supply chain engineering, enclosure assembly, and high-volume PCB production.", "manufacturing"),
+    ("Integrated energy technology and oilfield services company providing subsea production equipment, turbomachinery, reservoir drilling systems, and industrial emissions reduction.", "manufacturing"),
     # logistics
     ("Third-party logistics 3PL warehousing, pick-and-pack fulfillment centers, inventory replenishment, and parcel carrier rate shopping.", "logistics"),
     ("Full truckload FTL and less-than-truckload LTL freight brokerage matching shippers with vetted commercial trucking carriers.", "logistics"),
@@ -80,7 +85,10 @@ INDUSTRY_TRAIN_CORPUS: tuple[tuple[str, str], ...] = (
     ("Independent testing, inspection, and certification TIC organization performing ISO 9001 audits, statutory compliance surveys, and safety assurance.", "professional_services"),
     ("Classification society and technical advisory organization verifying vessel hull safety, IMO SOLAS MARPOL compliance, and decarbonisation pathways.", "professional_services"),
     ("Industrial risk management and engineering assurance consultancy certifying energy assets, offshore platforms, and safety-critical infrastructure.", "professional_services"),
+    ("Global infrastructure engineering and environmental consulting firm delivering transportation design, water systems, urban planning, environmental remediation, and program management.", "professional_services"),
+    ("Independent product safety science, laboratory testing, electromagnetic compatibility EMC certification, and regulatory market access compliance services.", "professional_services"),
     ("Enterprise industrial engineering software platform delivering digital twin simulation, SCADA telemetry, process optimization, and asset lifecycle management.", "b2b_saas"),
+    ("3D CAD, product lifecycle management PLM, infrastructure engineering design software, and collaborative BIM digital twin solutions for industrial engineers.", "b2b_saas"),
     ("Cloud fleet management and maritime operations SaaS platform for voyage optimization, regulatory compliance databases, and crew competency training.", "b2b_saas"),
     # marketplace
     ("Two-sided freelance talent marketplace connecting independent contractors with businesses, featuring escrow milestones and commission fees.", "marketplace"),

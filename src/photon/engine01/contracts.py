@@ -135,6 +135,7 @@ class BusinessInput:
     description: str | None = None
     objectives: tuple[str, ...] = ()
     authorized_domains: tuple[str, ...] = ()
+    authorized_subsidiary_domains: tuple[str, ...] = ()
     github_repos: tuple[str, ...] = ()
     authorized_documents: tuple[dict[str, Any], ...] = ()
     product_info: tuple[dict[str, Any], ...] = ()
@@ -165,6 +166,8 @@ class EvidenceSection:
     section_type: str = "narrative"
     heading_path: tuple[str, ...] = ()
     metadata: dict[str, Any] = field(default_factory=dict)
+    raw_document_sha256: str | None = None
+    transform_version: str = "extract-v2"
 
     @classmethod
     def create(
@@ -178,6 +181,8 @@ class EvidenceSection:
         section_type: str = "narrative",
         heading_path: tuple[str, ...] = (),
         metadata: dict[str, Any] | None = None,
+        raw_document_sha256: str | None = None,
+        transform_version: str = "extract-v2",
     ) -> EvidenceSection:
         parsed_origin = origin if isinstance(origin, SourceOrigin) else SourceOrigin(origin)
         return cls(
@@ -191,6 +196,8 @@ class EvidenceSection:
             section_type=section_type,
             heading_path=tuple(heading_path),
             metadata=dict(metadata or {}),
+            raw_document_sha256=raw_document_sha256,
+            transform_version=transform_version,
         )
 
     def check(self) -> None:

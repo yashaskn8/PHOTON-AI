@@ -48,21 +48,34 @@ _VALUE_PROP_RE = re.compile(
     r"\b(?:helps?\s+[a-z0-9 ,\-]{3,60}\s+(?:reduce|automate|accelerate|eliminate|streamline|save|improve|navigate|optimis[e|z]e|achieve)\s+[^.;|\n]{6,110})",
     re.I,
 )
+# Strict commercial/pricing context required (generic "Contact us" is NOT proof of custom pricing!)
 _CUSTOM_PRICING_RE = re.compile(
-    r"\b(?:contact\s+(?:us|sales|our\s+(?:team|experts))|request\s+a\s+(?:quote|proposal|demo)|"
-    r"custom\s+(?:enterprise\s+)?pricing|tailored\s+(?:proposal|pricing|solutions?)|bespoke\s+(?:pricing|contracts?)|"
-    r"get\s+in\s+touch\s+with\s+our\s+experts)\b",
+    r"\b(?:request\s+a\s+(?:quote|proposal|pricing)|get\s+a\s+quote|contact\s+sales|"
+    r"custom\s+(?:enterprise\s+)?pricing|tailored\s+(?:proposal|pricing)|bespoke\s+(?:pricing|contracts?)|"
+    r"pricing\s+(?:inquiry|on\s+request|upon\s+request)|enterprise\s+quote)\b",
     re.I,
 )
 _ENTERPRISE_OFFERING_RE = re.compile(
     r"\b((?:classification\s+and\s+certification|statutory\s+compliance|marine\s+classification|"
     r"technical\s+advisory|maritime\s+advisory|decarbonisation\s+advisory|energy\s+transition\s+advisory|"
     r"fleet\s+management|voyage\s+optimis(?:ation|ation)|voyage\s+optimization|crew\s+training|"
-    r"inspection\s+services|testing\s+and\s+certification|cyber\s*security\s+assurance|"
-    r"ai\s+assurance(?:\s+framework)?|digital\s+twin(?:\s+platform)?|asset\s+integrity\s+management|"
+    r"inspection\s+services|testing\s+and\s+certification|conformity\s+assessment|laboratory\s+testing|"
+    r"cyber\s*security\s+assurance|ai\s+assurance(?:\s+framework)?|digital\s+twin(?:\s+platform)?|"
+    r"asset\s+integrity\s+management|asset\s+performance\s+management|process\s+simulation|"
     r"supply\s+chain\s+(?:assurance|visibility|management)|freight\s+forwarding|contract\s+logistics|"
-    r"process\s+simulation|cloud\s+fleet\s+manager|learning\s+platform|risk\s+management\s+software))\b",
+    r"customs\s+brokerage|clinical\s+trial\s+management|pharmacovigilance|real[- ]world\s+evidence|"
+    r"semiconductor\s+(?:assembly|packaging|testing)|contract\s+manufacturing|electronics\s+manufacturing|"
+    r"environmental\s+consulting|infrastructure\s+engineering|program\s+management|"
+    r"subsea\s+production|well\s+construction|product\s+safety\s+certification|"
+    r"cloud\s+fleet\s+manager|learning\s+platform|risk\s+management\s+software))\b",
     re.I,
+)
+_GENERIC_HEADING_NOISE = frozenset(
+    {
+        "products", "services", "solutions", "overview", "about us", "contact us",
+        "learn more", "resources", "insights", "news", "careers", "industries",
+        "our services", "our solutions", "our products", "featured", "latest",
+    }
 )
 
 _CURRENCY_MAP = {"$": "USD", "€": "EUR", "£": "GBP", "USD": "USD", "EUR": "EUR", "GBP": "GBP"}
@@ -319,6 +332,66 @@ class A06ProductIntelligenceAgent(ProductionAgent):
                             inference_rule_id="a06-enterprise-offering-v1",
                         )
                     )
+
+            # 3b. JSON-LD structured Product/Service/SoftwareApplication extraction
+            if rec.section.section_type == "json_ld":
+                ld = rec.section.metadata.get("json_ld") or {}
+                ld_type = str(ld.get("@type") or "").lower()
+                ld_name = str(ld.get("name") or "").strip()
+                if (
+                    ld_type in ("product", "service", "softwareapplication", "webapplication")
+                    and 2 <= len(ld_name) <= 64
+                    and ld_name.lower() not in seen_products
+                    and ld_name.lower() != ctx.business_input.business_name.lower()
+                ):
+                    idx_ld = text.find(ld_name)
+                    if idx_ld != -1:
+                        seen_products.add(ld_name.lower())
+                        claims.append(
+                            build_claim(
+                                rec,
+                                subject_entity=ctx.business_input.business_name,
+                                predicate="product_offering",
+                                object_value=ld_name,
+                                start=idx_ld,
+                                end=idx_ld + len(ld_name),
+                                agent_id=self.agent_id,
+                                extractor_version=ctx.config.extractor_version,
+                                assertion_origin=AssertionOrigin.DOCUMENTED,
+                                scope=ClaimScope(product=ld_name),
+                                calibrated_confidence=0.93,
+                                inference_rule_id="a06-jsonld-offering-v1",
+                            )
+                        )
+
+            # 3c. Structured catalog headings on dedicated product/service/solution pages
+            if (
+                rec.section.section_type == "heading"
+                and any(k in rec.source_url.lower() for k in ("/product", "/service", "/solution", "/platform", "/software"))
+                and 4 <= len(text) <= 58
+                and text.lower() not in _GENERIC_HEADING_NOISE
+                and text.lower() not in seen_products
+                and "?" not in text
+                and len(text.split()) <= 6
+                and len(seen_products) < 16
+            ):
+                seen_products.add(text.lower())
+                claims.append(
+                    build_claim(
+                        rec,
+                        subject_entity=ctx.business_input.business_name,
+                        predicate="product_offering",
+                        object_value=text,
+                        start=0,
+                        end=len(text),
+                        agent_id=self.agent_id,
+                        extractor_version=ctx.config.extractor_version,
+                        assertion_origin=AssertionOrigin.DOCUMENTED,
+                        scope=ClaimScope(product=text),
+                        calibrated_confidence=0.82,
+                        inference_rule_id="a06-catalog-heading-v1",
+                    )
+                )
 
             # 4. Product features
             for m in _FEATURE_RE.finditer(text):

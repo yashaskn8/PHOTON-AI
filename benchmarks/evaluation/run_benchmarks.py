@@ -22,11 +22,20 @@ DATASET_PATH = REPO_ROOT / "benchmarks" / "datasets" / "synthetic_dev_benchmark.
 REPORTS_DIR = REPO_ROOT / "benchmarks" / "reports"
 
 
-def _f1(tp: int, fp: int, fn: int) -> tuple[float, float, float]:
-    prec = tp / (tp + fp) if (tp + fp) else 1.0
-    rec = tp / (tp + fn) if (tp + fn) else 1.0
-    f1 = (2 * prec * rec / (prec + rec)) if (prec + rec) else 0.0
-    return round(prec, 4), round(rec, 4), round(f1, 4)
+def _f1(tp: int, fp: int, fn: int) -> tuple[float | None, float | None, float | None]:
+    prec = tp / (tp + fp) if (tp + fp) > 0 else None
+    rec = tp / (tp + fn) if (tp + fn) > 0 else None
+    if prec is None or rec is None:
+        f1 = None
+    elif (prec + rec) == 0.0:
+        f1 = 0.0
+    else:
+        f1 = 2 * prec * rec / (prec + rec)
+    return (
+        round(prec, 4) if prec is not None else None,
+        round(rec, 4) if rec is not None else None,
+        round(f1, 4) if f1 is not None else None,
+    )
 
 
 async def run_accuracy_benchmark(engine: BusinessUnderstandingEngine) -> dict[str, Any]:
@@ -170,18 +179,18 @@ async def run_accuracy_benchmark(engine: BusinessUnderstandingEngine) -> dict[st
         "dataset_sha256": dataset_sha,
         "business_count": len(cases),
         "metrics": {
-            "business_identity_accuracy": round(id_correct / len(cases), 4),
-            "primary_industry_accuracy": round(ind_correct / max(ind_total, 1), 4),
+            "business_identity_accuracy": round(id_correct / len(cases), 4) if cases else None,
+            "primary_industry_accuracy": round(ind_correct / ind_total, 4) if ind_total else None,
             "subindustry_f1": sub_f1,
             "business_model_precision": bm_prec,
             "business_model_recall": bm_rec,
             "business_model_f1": bm_f1,
-            "revenue_model_precision": round(rev_tp / max(rev_tp + rev_fp, 1), 4),
+            "revenue_model_precision": round(rev_tp / (rev_tp + rev_fp), 4) if (rev_tp + rev_fp) else None,
             "ai_capability_precision": ai_prec,
             "ai_capability_recall": ai_rec,
             "ai_capability_f1": ai_f1,
             "contradiction_f1": ctr_f1,
-            "unknown_handling_accuracy": round(unk_correct / max(unk_total, 1), 4) if unk_total else 1.0,
+            "unknown_handling_accuracy": round(unk_correct / unk_total, 4) if unk_total else None,
             "unsupported_verified_claims": unsupported_verified,
             "knowledge_graph_integrity_failures": kg_invalid,
             "expected_calibration_error": ece,

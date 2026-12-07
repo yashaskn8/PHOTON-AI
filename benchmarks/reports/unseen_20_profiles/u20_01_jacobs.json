@@ -1,0 +1,2005 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "invest.jacobs.com",
+      "jacobs.com"
+    ],
+    "requested_name": "Jacobs",
+    "resolved_identities": [
+      "Jacobs"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "We are committed to our clients by bringing innovative solutions that lead to profitable growth and shared success",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "our purpose to life by enabling our people to truly live our company values, so we can push the limits of what\u2019s possible to impact the communities in",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8707,
+    "scored_claim_count": 27
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_05492f57993c0a88",
+        "end_offset": 34,
+        "quote": "Jacobs",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_05492f57993c0a88_s0001",
+        "section_sha256": "84548f1a24966b4417cca33c0e5426d729627653ba84dff4b095c7e4ac210fcc",
+        "start_offset": 28,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_c86d5a16f2346bd8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:55.219339+00:00",
+      "document_hash": "84548f1a24966b4417cca33c0e5426d729627653ba84dff4b095c7e4ac210fcc",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "Jacobs",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_817b172c09b996a3",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_05492f57993c0a88_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/policies/privacy-policy",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_05492f57993c0a88_s0001"
+      ],
+      "supporting_quote": "Jacobs",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_05492f57993c0a88",
+        "end_offset": 65,
+        "quote": "@type: Organization | name: Jacobs | url: https://www.jacobs.com/",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_05492f57993c0a88_s0001",
+        "section_sha256": "84548f1a24966b4417cca33c0e5426d729627653ba84dff4b095c7e4ac210fcc",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_b25e37a46f859623",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:55.219339+00:00",
+      "document_hash": "84548f1a24966b4417cca33c0e5426d729627653ba84dff4b095c7e4ac210fcc",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "jacobs.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_817b172c09b996a3",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_05492f57993c0a88_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/policies/privacy-policy",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_05492f57993c0a88_s0001"
+      ],
+      "supporting_quote": "@type: Organization | name: Jacobs | url: https://www.jacobs.com/",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_a19e01089005c6c1",
+        "end_offset": 143,
+        "quote": "and more data from various sources such as IoT sensors, imagery, crowdsourcing, etc., and geospatial capabilities enable",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_a19e01089005c6c1_s0016",
+        "section_sha256": "883c037d9ba4b9b20b44ce16c68508a7e02b64046a0cf413d68eea2cfa4e7e2b",
+        "start_offset": 23,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.693186,
+      "claim_id": "clm_c0514cfbcb4faffc",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:51.326666+00:00",
+      "document_hash": "883c037d9ba4b9b20b44ce16c68508a7e02b64046a0cf413d68eea2cfa4e7e2b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "primary_industry",
+      "published_at": "2026-04-19",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_71cba40dbea4ac00",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_a19e01089005c6c1_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/insights/qa/digital-technologies-and-future-geospatial-intelligence-qa-asvin-bhudia",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_a19e01089005c6c1_s0016"
+      ],
+      "supporting_quote": "and more data from various sources such as IoT sensors, imagery, crowdsourcing, etc., and geospatial capabilities enable",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_d3402993d215b735",
+        "end_offset": 369,
+        "quote": "water systems to advance high\u2011performance fabs and supporting infrastructure.",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_d3402993d215b735_s0018",
+        "section_sha256": "9f6d405c2a9b12cd7fbf0aa0019c2d6da5d23c71954152fe2d5a27f39823be34",
+        "start_offset": 292,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.6863,
+      "claim_id": "clm_fde76aedc4a0d74c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:53.818117+00:00",
+      "document_hash": "9f6d405c2a9b12cd7fbf0aa0019c2d6da5d23c71954152fe2d5a27f39823be34",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "infrastructure_environmental_engineering",
+        "label": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)",
+        "parent_industry": "professional_services"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_1753e1ef634fabf7",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_d3402993d215b735_s0018"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/industries/advanced-manufacturing",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_d3402993d215b735_s0018"
+      ],
+      "supporting_quote": "water systems to advance high\u2011performance fabs and supporting infrastructure.",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_59dc664e1665d0fd",
+        "end_offset": 122,
+        "quote": "Digital Infrastructure",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_59dc664e1665d0fd_s0002",
+        "section_sha256": "bd1879952e63f8a35508760274e254a220ddf902e672388baef6fd8e6992823c",
+        "start_offset": 100,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_16633ee1df1407fd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:52.003593+00:00",
+      "document_hash": "bd1879952e63f8a35508760274e254a220ddf902e672388baef6fd8e6992823c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "Digital Infrastructure",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Digital Infrastructure"
+      },
+      "snapshot_id": "snap_2e3f1b79950dfe66",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_59dc664e1665d0fd_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/industries/digital-infrastructure",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_59dc664e1665d0fd_s0002"
+      ],
+      "supporting_quote": "Digital Infrastructure",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_59dc664e1665d0fd",
+        "end_offset": 149,
+        "quote": "program management",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_59dc664e1665d0fd_s0026",
+        "section_sha256": "9097dbca6cfe048e339439de371b904eb186f4e161e5d6490cd6f0267f399e37",
+        "start_offset": 131,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_19b812c66824378e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:52.003593+00:00",
+      "document_hash": "9097dbca6cfe048e339439de371b904eb186f4e161e5d6490cd6f0267f399e37",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "program management",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "program management"
+      },
+      "snapshot_id": "snap_717df895f66e134f",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_59dc664e1665d0fd_s0026"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/industries/digital-infrastructure",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_59dc664e1665d0fd_s0026"
+      ],
+      "supporting_quote": "program management",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_818481c0c9b1edc0",
+        "end_offset": 24,
+        "quote": "Digital Twin",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_818481c0c9b1edc0_s0017",
+        "section_sha256": "3dbc0927dc3d2f6c759db1279822324b80234bc85d23e8f2a41fd5144337c2f0",
+        "start_offset": 12,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_970867188902b722",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:50.098981+00:00",
+      "document_hash": "3dbc0927dc3d2f6c759db1279822324b80234bc85d23e8f2a41fd5144337c2f0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Digital Twin",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Digital Twin"
+      },
+      "snapshot_id": "snap_4da679110bc66927",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_818481c0c9b1edc0_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_818481c0c9b1edc0_s0017"
+      ],
+      "supporting_quote": "Digital Twin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_05492f57993c0a88",
+        "end_offset": 75,
+        "quote": "bank",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_05492f57993c0a88_s0018",
+        "section_sha256": "9f3c9decca4873874cac33f40ec83d62f7583ff7cccfa4debbc632628caf9581",
+        "start_offset": 71,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_7fc2ff2e52d9045a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:55.219339+00:00",
+      "document_hash": "9f3c9decca4873874cac33f40ec83d62f7583ff7cccfa4debbc632628caf9581",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "financial_institutions",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "financial_institutions"
+      },
+      "snapshot_id": "snap_27bd59414a1a79a3",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_05492f57993c0a88_s0018"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/policies/privacy-policy",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_05492f57993c0a88_s0018"
+      ],
+      "supporting_quote": "bank",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_59dc664e1665d0fd",
+        "end_offset": 20,
+        "quote": "Utilities",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_59dc664e1665d0fd_s0024",
+        "section_sha256": "0ed948912807a8ff8d0b7accef8312878f8fbdd23b29435b0228d347ec1445f0",
+        "start_offset": 11,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_69a793ad2bb2652b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:52.003593+00:00",
+      "document_hash": "0ed948912807a8ff8d0b7accef8312878f8fbdd23b29435b0228d347ec1445f0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "energy_utilities",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "energy_utilities"
+      },
+      "snapshot_id": "snap_368ce9b4cf14e756",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_59dc664e1665d0fd_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/industries/digital-infrastructure",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_59dc664e1665d0fd_s0024"
+      ],
+      "supporting_quote": "Utilities",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_818481c0c9b1edc0",
+        "end_offset": 126,
+        "quote": "developers",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_818481c0c9b1edc0_s0015",
+        "section_sha256": "3ba1069fa5632e5c8a07b82c47cda8f5fa0801c4e709af88fea64d2620a14c48",
+        "start_offset": 116,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_8c1203520039575d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:50.098981+00:00",
+      "document_hash": "3ba1069fa5632e5c8a07b82c47cda8f5fa0801c4e709af88fea64d2620a14c48",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "developers_engineering",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "developers_engineering"
+      },
+      "snapshot_id": "snap_9688730c334d1ce5",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_818481c0c9b1edc0_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_818481c0c9b1edc0_s0015"
+      ],
+      "supporting_quote": "developers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_9ee5b6be28969b4c",
+        "end_offset": 1306,
+        "quote": "Regulators",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_9ee5b6be28969b4c_s0033",
+        "section_sha256": "7bdd18d16351a4a461b387b773828ab9c6cdb5a5f5b901d0c2260531c206c84d",
+        "start_offset": 1296,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_f84c285af2585a8f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:52.948313+00:00",
+      "document_hash": "7bdd18d16351a4a461b387b773828ab9c6cdb5a5f5b901d0c2260531c206c84d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_638927f0e2a8d5c7",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_9ee5b6be28969b4c_s0033"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/energy-readiness-equation",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_9ee5b6be28969b4c_s0033"
+      ],
+      "supporting_quote": "Regulators",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_d3402993d215b735",
+        "end_offset": 154,
+        "quote": "Manufacturers",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_d3402993d215b735_s0011",
+        "section_sha256": "d9558b5aca5d3290574fc02efd4c74466ddde14f9e3f2900ea5ddc8d881d4023",
+        "start_offset": 141,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_0579a87415af06b4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:53.818117+00:00",
+      "document_hash": "d9558b5aca5d3290574fc02efd4c74466ddde14f9e3f2900ea5ddc8d881d4023",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_9cc3065079cab513",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_d3402993d215b735_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/industries/advanced-manufacturing",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_d3402993d215b735_s0011"
+      ],
+      "supporting_quote": "Manufacturers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_d72207ad2f43b77f",
+        "end_offset": 85,
+        "quote": "hospital",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_d72207ad2f43b77f_s0021",
+        "section_sha256": "d907677ca95aad17430907feedb035d16061503fab17cafba69c0d98a3375053",
+        "start_offset": 77,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_ad9399b54ee41575",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:52.901226+00:00",
+      "document_hash": "d907677ca95aad17430907feedb035d16061503fab17cafba69c0d98a3375053",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "healthcare_providers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "healthcare_providers"
+      },
+      "snapshot_id": "snap_b6f47c9a016e025b",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_d72207ad2f43b77f_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/industries",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_d72207ad2f43b77f_s0021"
+      ],
+      "supporting_quote": "hospital",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_818481c0c9b1edc0",
+        "end_offset": 158,
+        "quote": "operational risk",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_818481c0c9b1edc0_s0017",
+        "section_sha256": "3dbc0927dc3d2f6c759db1279822324b80234bc85d23e8f2a41fd5144337c2f0",
+        "start_offset": 142,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_73d899e84fa6dfab",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:50.098981+00:00",
+      "document_hash": "3dbc0927dc3d2f6c759db1279822324b80234bc85d23e8f2a41fd5144337c2f0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "operational_safety_risk",
+        "summary": "operational risk"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_4da679110bc66927",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_818481c0c9b1edc0_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_818481c0c9b1edc0_s0017"
+      ],
+      "supporting_quote": "operational risk",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_9ee5b6be28969b4c",
+        "end_offset": 1010,
+        "quote": "Supply chain disruption",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_9ee5b6be28969b4c_s0034",
+        "section_sha256": "2ca21debd57dd8f18eacc737433dcfcfebbde12609d662d3a9444c999fc9f81f",
+        "start_offset": 987,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_107d18e02a912046",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:52.948313+00:00",
+      "document_hash": "2ca21debd57dd8f18eacc737433dcfcfebbde12609d662d3a9444c999fc9f81f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "supply_chain_disruption",
+        "summary": "Supply chain disruption"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_97959ecaa699e48b",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_9ee5b6be28969b4c_s0034"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/energy-readiness-equation",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_9ee5b6be28969b4c_s0034"
+      ],
+      "supporting_quote": "Supply chain disruption",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_9ee5b6be28969b4c",
+        "end_offset": 229,
+        "quote": "bottlenecks",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_9ee5b6be28969b4c_s0195",
+        "section_sha256": "0927afa300ccaf572e112e089937e476208701069284f5b98c1aebfb5aab0c51",
+        "start_offset": 218,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_da4293e6b87d2766",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:52.948313+00:00",
+      "document_hash": "0927afa300ccaf572e112e089937e476208701069284f5b98c1aebfb5aab0c51",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "latency_scalability",
+        "summary": "bottlenecks"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_44164d361414b8d8",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_9ee5b6be28969b4c_s0195"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/energy-readiness-equation",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_9ee5b6be28969b4c_s0195"
+      ],
+      "supporting_quote": "bottlenecks",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_59dc664e1665d0fd",
+        "end_offset": 132,
+        "quote": "digital twins, simulation and advanced modeling to optimize infrastructure performance",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_59dc664e1665d0fd_s0022",
+        "section_sha256": "4cb6df12598c2e92f492df22c8307b3aeb790351eed27753332aedf640cb6dc6",
+        "start_offset": 46,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_9f2491b6196e7513",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:52.003593+00:00",
+      "document_hash": "4cb6df12598c2e92f492df22c8307b3aeb790351eed27753332aedf640cb6dc6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twins, simulation and advanced modeling to optimize infrastructure performance",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_68b8e6e9d35070e0",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_59dc664e1665d0fd_s0022"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/industries/digital-infrastructure",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_59dc664e1665d0fd_s0022"
+      ],
+      "supporting_quote": "digital twins, simulation and advanced modeling to optimize infrastructure performance",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_6150697956d5c209",
+        "end_offset": 85,
+        "quote": "machine learning for wastewater treatment optimization ",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_6150697956d5c209_s0004",
+        "section_sha256": "aa445d436314c6feb8d7617f0e20243889337c74a8e849e76a3bab6187335cf1",
+        "start_offset": 30,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_0b0e90aa239abe3c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:55.187721+00:00",
+      "document_hash": "aa445d436314c6feb8d7617f0e20243889337c74a8e849e76a3bab6187335cf1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "machine learning for wastewater treatment optimization",
+        "classification": "documented_technical"
+      },
+      "predicate": "ai_capability",
+      "published_at": "2026-04-19",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_d4c38ff810a1027f",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_6150697956d5c209_s0004"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/insights/thought-leadership/ai-and-machine-learning-wastewater-treatment-optimization",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_6150697956d5c209_s0004"
+      ],
+      "supporting_quote": "machine learning for wastewater treatment optimization ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_818481c0c9b1edc0",
+        "end_offset": 104,
+        "quote": "Digital Twin Data Center Digital Twin Our data center digital twin models real-world system ",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_818481c0c9b1edc0_s0017",
+        "section_sha256": "3dbc0927dc3d2f6c759db1279822324b80234bc85d23e8f2a41fd5144337c2f0",
+        "start_offset": 12,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_f3d38eb0e5678966",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:50.098981+00:00",
+      "document_hash": "3dbc0927dc3d2f6c759db1279822324b80234bc85d23e8f2a41fd5144337c2f0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "Digital Twin Data Center Digital Twin Our data center digital twin models real-world system",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_4da679110bc66927",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_818481c0c9b1edc0_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_818481c0c9b1edc0_s0017"
+      ],
+      "supporting_quote": "Digital Twin Data Center Digital Twin Our data center digital twin models real-world system ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_a19e01089005c6c1",
+        "end_offset": 338,
+        "quote": "digital twins and smart cities, to provide a more cohesive communication and engagement mecha",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_a19e01089005c6c1_s0018",
+        "section_sha256": "d3debeba2e34abc1fa732e48762b866c1eb189b4db189b49ea9f98220cf3b39a",
+        "start_offset": 245,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_ff3e9b5f24f76835",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:51.326666+00:00",
+      "document_hash": "d3debeba2e34abc1fa732e48762b866c1eb189b4db189b49ea9f98220cf3b39a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twins and smart cities, to provide a more cohesive communication and engagement mecha",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": "2026-04-19",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_319ca73de79b05e7",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_a19e01089005c6c1_s0018"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/insights/qa/digital-technologies-and-future-geospatial-intelligence-qa-asvin-bhudia",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_a19e01089005c6c1_s0018"
+      ],
+      "supporting_quote": "digital twins and smart cities, to provide a more cohesive communication and engagement mecha",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_ce1ca53cb301002c",
+        "end_offset": 216,
+        "quote": "We are committed to our clients by bringing innovative solutions that lead to profitable growth and shared success",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_ce1ca53cb301002c_s0017",
+        "section_sha256": "0a6e8729062423698c7b9a21dff4ed3bacca276d96e0d6f2bed2b712b26c0526",
+        "start_offset": 102,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_dd9ec2b148ffb2bd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:57.125186+00:00",
+      "document_hash": "0a6e8729062423698c7b9a21dff4ed3bacca276d96e0d6f2bed2b712b26c0526",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "We are committed to our clients by bringing innovative solutions that lead to profitable growth and shared success"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_a4ef65845fec4f8c",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_ce1ca53cb301002c_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/about",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_ce1ca53cb301002c_s0017"
+      ],
+      "supporting_quote": "We are committed to our clients by bringing innovative solutions that lead to profitable growth and shared success",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_fc7022dd19654f15",
+        "end_offset": 184,
+        "quote": "our purpose to life by enabling our people to truly live our company values, so we can push the limits of what\u2019s possible to impact the communities in ",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_fc7022dd19654f15_s0006",
+        "section_sha256": "86620872c301af4bf39d1ab0b6244b829bea726430a90161cc34ed0ab2d280f4",
+        "start_offset": 33,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_68789dfefa8d113f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:56.330352+00:00",
+      "document_hash": "86620872c301af4bf39d1ab0b6244b829bea726430a90161cc34ed0ab2d280f4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "our purpose to life by enabling our people to truly live our company values, so we can push the limits of what\u2019s possible to impact the communities in"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_0c25b43a0ac55f02",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_fc7022dd19654f15_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/about/collectively-program",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_fc7022dd19654f15_s0006"
+      ],
+      "supporting_quote": "our purpose to life by enabling our people to truly live our company values, so we can push the limits of what\u2019s possible to impact the communities in ",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_05492f57993c0a88",
+        "end_offset": 246,
+        "quote": "CCPA",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_05492f57993c0a88_s0012",
+        "section_sha256": "32eb70bd3177d407201a52ecf9f3d02f423dabb9515390efbad9c5d40d42be1f",
+        "start_offset": 242,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_466bd32d219905ab",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:55.219339+00:00",
+      "document_hash": "32eb70bd3177d407201a52ecf9f3d02f423dabb9515390efbad9c5d40d42be1f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "CCPA",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_0684faa85d0e2ab1",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_05492f57993c0a88_s0012"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/policies/privacy-policy",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_05492f57993c0a88_s0012"
+      ],
+      "supporting_quote": "CCPA",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_818481c0c9b1edc0",
+        "end_offset": 24,
+        "quote": "Digital Twin",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_818481c0c9b1edc0_s0017",
+        "section_sha256": "3dbc0927dc3d2f6c759db1279822324b80234bc85d23e8f2a41fd5144337c2f0",
+        "start_offset": 12,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_1ad6cbe26ed93ab3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:50.098981+00:00",
+      "document_hash": "3dbc0927dc3d2f6c759db1279822324b80234bc85d23e8f2a41fd5144337c2f0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "Digital Twin",
+      "predicate": "data_source",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_4da679110bc66927",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_818481c0c9b1edc0_s0017"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_818481c0c9b1edc0_s0017"
+      ],
+      "supporting_quote": "Digital Twin",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_a19e01089005c6c1",
+        "end_offset": 77,
+        "quote": "IoT sensors",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_a19e01089005c6c1_s0016",
+        "section_sha256": "883c037d9ba4b9b20b44ce16c68508a7e02b64046a0cf413d68eea2cfa4e7e2b",
+        "start_offset": 66,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_e2779c3303672b0b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:51.326666+00:00",
+      "document_hash": "883c037d9ba4b9b20b44ce16c68508a7e02b64046a0cf413d68eea2cfa4e7e2b",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-source-v1",
+      "object_value": "IoT sensors",
+      "predicate": "data_source",
+      "published_at": "2026-04-19",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_71cba40dbea4ac00",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_a19e01089005c6c1_s0016"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/insights/qa/digital-technologies-and-future-geospatial-intelligence-qa-asvin-bhudia",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_a19e01089005c6c1_s0016"
+      ],
+      "supporting_quote": "IoT sensors",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_a733bde700366c1a",
+        "end_offset": 28,
+        "quote": "PDF",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_a733bde700366c1a_s0013",
+        "section_sha256": "bba5abb5027667b5c5cfae1cb3cb24d5e14b3e2801c8548e993941a1b85c1302",
+        "start_offset": 25,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_aca4900a3d7cd4f1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:57.748076+00:00",
+      "document_hash": "bba5abb5027667b5c5cfae1cb3cb24d5e14b3e2801c8548e993941a1b85c1302",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-format-v1",
+      "object_value": "PDF",
+      "predicate": "public_document_artifact",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_85723a9906c82121",
+      "source_family": "invest.jacobs.com",
+      "source_lineage": [
+        "doc_a733bde700366c1a_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://invest.jacobs.com/overview/default.aspx",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_a733bde700366c1a_s0013"
+      ],
+      "supporting_quote": "PDF",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_d870af14f2af04de",
+        "end_offset": 103,
+        "quote": "PDF",
+        "run_id": "u20_01_jacobs_v2",
+        "section_id": "doc_d870af14f2af04de_s0034",
+        "section_sha256": "3c56dbcd478112d66465ce75e7943ca3bd898ad7b58e5c5757dca562141970ae",
+        "start_offset": 100,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_e094a737fd4e67b4",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:32:55.217346+00:00",
+      "document_hash": "3c56dbcd478112d66465ce75e7943ca3bd898ad7b58e5c5757dca562141970ae",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-format-v1",
+      "object_value": "PDF",
+      "predicate": "data_format",
+      "published_at": "2025-10-31",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_dff94bb21f6c0f83",
+      "source_family": "jacobs.com",
+      "source_lineage": [
+        "doc_d870af14f2af04de_s0034"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.jacobs.com/insights/report/sustainability-regeneration",
+      "subject_entity": "Jacobs",
+      "supporting_evidence_ids": [
+        "doc_d870af14f2af04de_s0034"
+      ],
+      "supporting_quote": "PDF",
+      "units": null,
+      "validity_period": "2025",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "operational_safety_risk",
+      "status": "inferred",
+      "summary": "operational risk"
+    },
+    {
+      "assertion_origin": "documented",
+      "category": "supply_chain_disruption",
+      "status": "supported",
+      "summary": "Supply chain disruption"
+    },
+    {
+      "assertion_origin": "documented",
+      "category": "latency_scalability",
+      "status": "supported",
+      "summary": "bottlenecks"
+    }
+  ],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [
+      "PDF"
+    ],
+    "privacy_restrictions": [
+      "CCPA"
+    ],
+    "public_document_artifacts": [
+      "PDF"
+    ],
+    "regulatory_constraints": [],
+    "sources": [
+      "Digital Twin",
+      "IoT sensors"
+    ],
+    "unknown_dimensions": [
+      "data_quality_constraints",
+      "data_volume",
+      "labeling_availability"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://www.jacobs.com/sites/default/files/file/2026-04/jacobs-recruitment-privacy-notice-may2025.pdf",
+        "https://www.jacobs.com/sites/default/files/file/2026-04/jacobs-recruitment-terms-of-use-may2025.pdf",
+        "https://www.jacobs.com/sites/default/files/file/2026-05/DataSubjectRequestForm_FINAL.pdf"
+      ],
+      "discovered_links_count": 576,
+      "fetched_urls": [
+        "https://www.jacobs.com/",
+        "https://www.jacobs.com/industries/corporate-real-estate",
+        "https://www.jacobs.com/industries/digital-infrastructure",
+        "https://www.jacobs.com/insights/qa/digital-technologies-and-future-geospatial-intelligence-qa-asvin-bhudia",
+        "https://www.jacobs.com/energy-readiness-equation",
+        "https://www.jacobs.com/industries",
+        "https://www.jacobs.com/industries/advanced-manufacturing",
+        "https://www.jacobs.com/industries/aviation",
+        "https://www.jacobs.com/insights/report/airports-catalysts-decarbonization",
+        "https://www.jacobs.com/insights/report/sustainability-regeneration",
+        "https://www.jacobs.com/insights/thought-leadership/ai-and-machine-learning-wastewater-treatment-optimization",
+        "https://www.jacobs.com/policies/privacy-policy",
+        "https://invest.jacobs.com/overview/default.aspx",
+        "https://www.jacobs.com/about",
+        "https://www.jacobs.com/about/collectively-program"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 301,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 4241251,
+        "deadline_reached": false,
+        "dns_cache_hits": 19,
+        "dns_lookups": 2,
+        "elapsed_seconds": 12.344,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://invest.jacobs.com": "http_200_parsed",
+          "https://www.jacobs.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 3,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.7273,
+    "independent_source_counts": {
+      "ai_capability": 4,
+      "business_identity": 1,
+      "business_objective": 2,
+      "customer_pain_point": 3,
+      "data_format": 1,
+      "data_source": 2,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "privacy_restriction": 1,
+      "product_offering": 3,
+      "public_document_artifact": 1,
+      "subindustry": 1,
+      "target_customer_segment": 6
+    },
+    "inferred_coverage": 0.0,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 21,
+      "manifest_sha256": "f04be5f0a65e91d1450a53d003bc5a2b54230ebedb7e68f811709a72f6264c03",
+      "registered_sections": 844,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 27
+    },
+    "registered_sections": 844
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twins, simulation and advanced modeling to optimize infrastructure performance",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "documented",
+        "capability": "machine learning for wastewater treatment optimization",
+        "classification": "documented_technical",
+        "functional_verified": false,
+        "status": "supported"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "Digital Twin Data Center Digital Twin Our data center digital twin models real-world system",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twins and smart cities, to provide a more cohesive communication and engagement mecha",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.693186,
+    "model_metadata": {
+      "margin": 0.57218,
+      "matched_terms": [
+        "10",
+        "12",
+        "500",
+        "access",
+        "advance",
+        "advisory",
+        "aid",
+        "air",
+        "alerts",
+        "allowing",
+        "analytics",
+        "and",
+        "and asset",
+        "and compliance",
+        "and construction"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.121006,
+        "consumer_apps": 0.0104,
+        "ecommerce": 0.006204,
+        "education": 0.022242,
+        "fintech": 0.01978,
+        "healthcare": 0.026955,
+        "logistics": 0.019596,
+        "manufacturing": 0.064399,
+        "marketplace": 0.016232,
+        "professional_services": 0.693186
+      }
+    },
+    "primary": {
+      "code": "professional_services",
+      "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+      "naics_code": "541611"
+    },
+    "secondary": [],
+    "subindustry": {
+      "code": "infrastructure_environmental_engineering",
+      "label": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)",
+      "parent_industry": "professional_services"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "operational_safety_risk",
+        "entity_id": "ent_0aeee808ee406963",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "healthcare_providers",
+        "entity_id": "ent_2167e9078e631a70",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "supply_chain_disruption",
+        "entity_id": "ent_25e425fa00eb6e14",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "PDF",
+        "entity_id": "ent_37ee2b7be4e749d4",
+        "entity_type": "data_format"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "PDF",
+        "entity_id": "ent_3a8a3c638e6b7623",
+        "entity_type": "document_artifact"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=our purpose to life by enabling our people to truly live our company values, so we can push the limits of what\u2019s possible to impact the communities in",
+        "entity_id": "ent_4b9ef0626481a271",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twins, simulation and advanced modeling to optimize infrastructure performance",
+        "entity_id": "ent_4e70a2d78384ddf5",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "program management",
+        "entity_id": "ent_532f153746cfb13a",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital Twin Data Center Digital Twin Our data center digital twin models real-world system",
+        "entity_id": "ent_7f35e193168046c7",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twins and smart cities, to provide a more cohesive communication and engagement mecha",
+        "entity_id": "ent_91b7c11efbc8e381",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital Twin",
+        "entity_id": "ent_91b8286534adf8c6",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "IoT sensors",
+        "entity_id": "ent_975edd41d65a753e",
+        "entity_type": "data_source"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Infrastructure, Civil & Environmental Engineering Consulting (NAICS 541330)",
+        "entity_id": "ent_9bdbacaded06bddd",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "latency_scalability",
+        "entity_id": "ent_9e8ef6892b344551",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "CCPA",
+        "entity_id": "ent_a166265209103d82",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "energy_utilities",
+        "entity_id": "ent_a917bf9621b59c20",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "financial_institutions",
+        "entity_id": "ent_a9ee8e45939b1cbc",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "developers_engineering",
+        "entity_id": "ent_bd12ad64cbea7c77",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=We are committed to our clients by bringing innovative solutions that lead to profitable growth and shared success",
+        "entity_id": "ent_bd4f8f7312fdf55f",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [
+          "Jacobs Solutions Inc.",
+          "Proactive and embedded Improving but inconsistent Limited"
+        ],
+        "attributes": {},
+        "canonical_name": "Jacobs",
+        "entity_id": "ent_c023838daefcfebb",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital Infrastructure",
+        "entity_id": "ent_dd5696a729ec4d87",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "machine learning for wastewater treatment optimization",
+        "entity_id": "ent_f4cf1cdc186f6dd1",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Digital Twin",
+        "entity_id": "ent_f9c4dab101256e64",
+        "entity_type": "data_source"
+      }
+    ],
+    "entity_count": 26,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 25,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_73d899e84fa6dfab"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_0413151f75fd625e",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_0aeee808ee406963",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_107d18e02a912046"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_0f539a4790e44b67",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_25e425fa00eb6e14",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_da4293e6b87d2766"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_68127d179ed816e4",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_9e8ef6892b344551",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9f2491b6196e7513"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_70ad3e9b57863ca4",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_4e70a2d78384ddf5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f3d38eb0e5678966"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_6d202661cfba87dc",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_7f35e193168046c7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ff3e9b5f24f76835"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_a00185663c2acc24",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_91b7c11efbc8e381",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0b0e90aa239abe3c"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_7ad814e710182331",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_f4cf1cdc186f6dd1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_19b812c66824378e"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_6c282d08210bb609",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_532f153746cfb13a",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_970867188902b722"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_ef5c0669d71bde7f",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_91b8286534adf8c6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_16633ee1df1407fd"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_756ab35ee040a428",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_dd5696a729ec4d87",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c0514cfbcb4faffc"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_36fdf94449cf6e3e",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_fde76aedc4a0d74c"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_9344cf53f8a2e968",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_9bdbacaded06bddd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_aca4900a3d7cd4f1"
+        ],
+        "relation_type": "PUBLISHES_DOCUMENT_FORMAT",
+        "relationship_id": "rel_cf9db8f7b1c94f5f",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_3a8a3c638e6b7623",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_68789dfefa8d113f"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_10dc108d82e4e496",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_4b9ef0626481a271",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_dd9ec2b148ffb2bd"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_b260e30a4a5edebf",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_bd4f8f7312fdf55f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_466bd32d219905ab"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_2811bd93ed8f008c",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_a166265209103d82",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e094a737fd4e67b4"
+        ],
+        "relation_type": "SUPPORTS_DATA_FORMAT",
+        "relationship_id": "rel_5327677b83cf36f0",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_37ee2b7be4e749d4",
+        "validity_period": "2025"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ad9399b54ee41575"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_7236c7d6894c6c10",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_2167e9078e631a70",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f84c285af2585a8f"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_71cd6f678cc3c83a",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_69a793ad2bb2652b"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_af0df1956da719d3",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_a917bf9621b59c20",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7fc2ff2e52d9045a"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_9f67479b5ee513b4",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_a9ee8e45939b1cbc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8c1203520039575d"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_ecf27d4dc965e0d5",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_bd12ad64cbea7c77",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0579a87415af06b4"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_0c1bf63e46327920",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e2779c3303672b0b"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_6fd78f6256c859a3",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_975edd41d65a753e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1ad6cbe26ed93ab3"
+        ],
+        "relation_type": "USES_DATA_SOURCE",
+        "relationship_id": "rel_6b0760932bcd4f20",
+        "source_entity_id": "ent_c023838daefcfebb",
+        "target_entity_id": "ent_f9c4dab101256e64",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "f04be5f0a65e91d1450a53d003bc5a2b54230ebedb7e68f811709a72f6264c03",
+  "missing_information": [
+    "business_model",
+    "revenue_model",
+    "pricing_structure"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "Digital Infrastructure",
+    "program management",
+    "Digital Twin"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_01_jacobs_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "financial_institutions",
+    "energy_utilities",
+    "developers_engineering",
+    "government_regulators",
+    "industrial_manufacturers",
+    "healthcare_providers"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [],
+  "verification_status": "not_independently_verified"
+}

@@ -1,0 +1,2451 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "contract_manufacturing_delivery"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "slb.com"
+    ],
+    "requested_name": "SLB",
+    "resolved_identities": [
+      "SLB"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "our vision to harness AI for energy optimization, and we are enthusiastic that SLB shares this outlook",
+      "validity_period": "2025"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.7839,
+    "scored_claim_count": 34
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_13ebfd72ef3b9cc8",
+        "end_offset": 13,
+        "quote": "Data Transfer",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_13ebfd72ef3b9cc8_s0001",
+        "section_sha256": "786b69ddbcd0a426b130e1301dd4652359a1910f1ac0abd19e34e6f792298667",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_2a5efa16acc3e077",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:49.778953+00:00",
+      "document_hash": "786b69ddbcd0a426b130e1301dd4652359a1910f1ac0abd19e34e6f792298667",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "slb.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_eb6c2321146ce0c0",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_13ebfd72ef3b9cc8_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/data-transfer",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_13ebfd72ef3b9cc8_s0001"
+      ],
+      "supporting_quote": "Data Transfer",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_13ebfd72ef3b9cc8",
+        "end_offset": 3,
+        "quote": "SLB",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_13ebfd72ef3b9cc8_s0009",
+        "section_sha256": "82e9ab300e3489e387294ba81557a7237522c6695de75931b830925e8674e504",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_dcd2f4b0e11e98fd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:49.778953+00:00",
+      "document_hash": "82e9ab300e3489e387294ba81557a7237522c6695de75931b830925e8674e504",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "SLB",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_5acec01882222174",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_13ebfd72ef3b9cc8_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/data-transfer",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_13ebfd72ef3b9cc8_s0009"
+      ],
+      "supporting_quote": "SLB",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_693ee16a0fc55129",
+        "end_offset": 148,
+        "quote": "sensors, electronics reliability, and harsh-environment technologies Insights Article 6 min read Oil & Gas To predict el",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_693ee16a0fc55129_s0035",
+        "section_sha256": "faebf07a5fbb52140b765aef32d3b64a690bbd19c2f91ef747604810dca71f93",
+        "start_offset": 28,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.1495,
+      "claim_id": "clm_8ab06c3771906d47",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:44.305630+00:00",
+      "document_hash": "faebf07a5fbb52140b765aef32d3b64a690bbd19c2f91ef747604810dca71f93",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "manufacturing",
+        "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "naics_code": "332710"
+      },
+      "predicate": "secondary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_fc5f36466815d435",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_693ee16a0fc55129_s0035"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_693ee16a0fc55129_s0035"
+      ],
+      "supporting_quote": "sensors, electronics reliability, and harsh-environment technologies Insights Article 6 min read Oil & Gas To predict el",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_8e5fb22114207452",
+        "end_offset": 278,
+        "quote": "infrastructure, cooling has become one of the industry's most critical challenges. Kelvion adds a leading thermal manage",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_8e5fb22114207452_s0007",
+        "section_sha256": "3ef10eb8f8d654f6951d39efdd554fa421e7f9b2dd0fff2ca5337bae470d727d",
+        "start_offset": 158,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.3139,
+      "claim_id": "clm_f5cb1fdd23478dd0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:39.946767+00:00",
+      "document_hash": "3ef10eb8f8d654f6951d39efdd554fa421e7f9b2dd0fff2ca5337bae470d727d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1-secondary",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "secondary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f82bbfd45b1efb66",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_8e5fb22114207452_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/newsroom/kelvion-faq",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_8e5fb22114207452_s0007"
+      ],
+      "supporting_quote": "infrastructure, cooling has become one of the industry's most critical challenges. Kelvion adds a leading thermal manage",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_93efddb3cb1fdb5c",
+        "end_offset": 275,
+        "quote": "collaboration workspace assesses readiness, builds tailored solutions on governed data from the Lumi platform, and moves",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_93efddb3cb1fdb5c_s0052",
+        "section_sha256": "e6e2075edd743f2ec8ca6b50871b1be1c4bd8f4c3974fc902a2dd8df2b412b4e",
+        "start_offset": 155,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.378,
+      "claim_id": "clm_446c080f60874aad",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.890467+00:00",
+      "document_hash": "e6e2075edd743f2ec8ca6b50871b1be1c4bd8f4c3974fc902a2dd8df2b412b4e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "workflow_automation",
+        "label": "Workflow & Operations Software",
+        "parent_industry": "b2b_saas"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_239ddaf471b6e64e",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_93efddb3cb1fdb5c_s0052"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/data-and-ai-platform",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_93efddb3cb1fdb5c_s0052"
+      ],
+      "supporting_quote": "collaboration workspace assesses readiness, builds tailored solutions on governed data from the Lumi platform, and moves",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_c839a45bf3da2d68",
+        "end_offset": 716,
+        "quote": "and other similar words. Forward-looking statements address matters that are, to varying degrees, uncertain, such as sta",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_c839a45bf3da2d68_s0042",
+        "section_sha256": "bfde8512e944feb1dd8125c3f97c8c1a6e5ab928aa41e88bfc741d9c43b39008",
+        "start_offset": 596,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.381841,
+      "claim_id": "clm_b46f04e0e6c82c6d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:39.941750+00:00",
+      "document_hash": "bfde8512e944feb1dd8125c3f97c8c1a6e5ab928aa41e88bfc741d9c43b39008",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "b2b_saas",
+        "label": "Enterprise Software & Digital Engineering Platforms",
+        "naics_code": "513210"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_c0883724f9b11d77",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_c839a45bf3da2d68_s0042"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/newsroom/championx-faq",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_c839a45bf3da2d68_s0042"
+      ],
+      "supporting_quote": "and other similar words. Forward-looking statements address matters that are, to varying degrees, uncertain, such as sta",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_693ee16a0fc55129",
+        "end_offset": 22,
+        "quote": "Contract Manufacturing",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_693ee16a0fc55129_s0018",
+        "section_sha256": "b057d1c15fc354d2b9ff712671c4817795fd6e494ccede2512e83ad45e61b3c7",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_376582cec42db8c1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:44.305630+00:00",
+      "document_hash": "b057d1c15fc354d2b9ff712671c4817795fd6e494ccede2512e83ad45e61b3c7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "contract_manufacturing_delivery",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_cba8afc4459accd6",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_693ee16a0fc55129_s0018"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_693ee16a0fc55129_s0018"
+      ],
+      "supporting_quote": "Contract Manufacturing",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_4dc5fa9be52a35cc",
+        "end_offset": 75,
+        "quote": "well construction",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_4dc5fa9be52a35cc_s0036",
+        "section_sha256": "4e00b0fc5307befb96305516e36855a2efd0071da4be09a5383c6b148c74b777",
+        "start_offset": 58,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_4b7401a1be0b65a1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:38.746142+00:00",
+      "document_hash": "4e00b0fc5307befb96305516e36855a2efd0071da4be09a5383c6b148c74b777",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "well construction",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "well construction"
+      },
+      "snapshot_id": "snap_9b78c0e3b812ec10",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_4dc5fa9be52a35cc_s0036"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_4dc5fa9be52a35cc_s0036"
+      ],
+      "supporting_quote": "well construction",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 11,
+        "quote": "Dive deeper",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0022",
+        "section_sha256": "be8d9ea86cf350aba01b5353e2ca0706fa4535baff5e9b18cb130372a9b0b3f6",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_1a6e66ea6d1fac53",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "be8d9ea86cf350aba01b5353e2ca0706fa4535baff5e9b18cb130372a9b0b3f6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Dive deeper",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Dive deeper"
+      },
+      "snapshot_id": "snap_7316b5ce8bd0eb35",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0022"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0022"
+      ],
+      "supporting_quote": "Dive deeper",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 14,
+        "quote": "Minimize costs",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0013",
+        "section_sha256": "85f19123710af7a02ac79629a93ba401334dbecbbfdadcb1480656ba763b061e",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_10260a08ff6111c5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "85f19123710af7a02ac79629a93ba401334dbecbbfdadcb1480656ba763b061e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Minimize costs",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Minimize costs"
+      },
+      "snapshot_id": "snap_d8afcb0cca3cd58b",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0013"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0013"
+      ],
+      "supporting_quote": "Minimize costs",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 14,
+        "quote": "Mitigate risks",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0015",
+        "section_sha256": "89a0574c08ce8852f1d9595d53a79e8a3782b30835894933a1cff1b0148c20d4",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_46a632fa127eb75f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "89a0574c08ce8852f1d9595d53a79e8a3782b30835894933a1cff1b0148c20d4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Mitigate risks",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Mitigate risks"
+      },
+      "snapshot_id": "snap_6fd30d16ea5a5d50",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0015"
+      ],
+      "supporting_quote": "Mitigate risks",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 15,
+        "quote": "Other solutions",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0043",
+        "section_sha256": "56adf816c7a3bc97bd14bebcfc13238fbf42f5edd8882f37a97d4cfda5a98c70",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_ae8a83f0dd491070",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "56adf816c7a3bc97bd14bebcfc13238fbf42f5edd8882f37a97d4cfda5a98c70",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Other solutions",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Other solutions"
+      },
+      "snapshot_id": "snap_7219b596a0ab37ab",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0043"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0043"
+      ],
+      "supporting_quote": "Other solutions",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 18,
+        "quote": "Make things simple",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0011",
+        "section_sha256": "9e47e5c380b67e6675192f1b3e89e09530b312dbc69a04d36db7a2c8ccfb21be",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_470ea877ae6d4399",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "9e47e5c380b67e6675192f1b3e89e09530b312dbc69a04d36db7a2c8ccfb21be",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Make things simple",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Make things simple"
+      },
+      "snapshot_id": "snap_b453409ce2bc41ed",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0011"
+      ],
+      "supporting_quote": "Make things simple",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 25,
+        "quote": "Step into energy\u2019s future",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0037",
+        "section_sha256": "0137b54d8f781b7965e99908d82adcd66699242c56da768d218a8b9b958a7a28",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_499185fd11e84993",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "0137b54d8f781b7965e99908d82adcd66699242c56da768d218a8b9b958a7a28",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Step into energy\u2019s future",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Step into energy\u2019s future"
+      },
+      "snapshot_id": "snap_c7a28775e218aa19",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0037"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0037"
+      ],
+      "supporting_quote": "Step into energy\u2019s future",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 26,
+        "quote": "Carbon Capture and Storage",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0002",
+        "section_sha256": "2b036c077c7775c249faffc8ec3eb08f565b4484dff2bc82faed3d86f93325e2",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_ec7d135da2bda640",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "2b036c077c7775c249faffc8ec3eb08f565b4484dff2bc82faed3d86f93325e2",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Carbon Capture and Storage",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Carbon Capture and Storage"
+      },
+      "snapshot_id": "snap_c3a0ab52acf28b96",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0002"
+      ],
+      "supporting_quote": "Carbon Capture and Storage",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 27,
+        "quote": "Be part of the winning team",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0058",
+        "section_sha256": "87bf7df060ad23d94db91fc66c1da97b618a3532a5e7633988c7e3d9709345b1",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_1c7407ec2e518086",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "87bf7df060ad23d94db91fc66c1da97b618a3532a5e7633988c7e3d9709345b1",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Be part of the winning team",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Be part of the winning team"
+      },
+      "snapshot_id": "snap_3904e32171461143",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0058"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0058"
+      ],
+      "supporting_quote": "Be part of the winning team",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 27,
+        "quote": "See our solutions in action",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0025",
+        "section_sha256": "910269a3b1a6cee6720e1c279f11958f0248dd3dc0f2c359095914054b003b2a",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_7fbd65c5124791e8",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "910269a3b1a6cee6720e1c279f11958f0248dd3dc0f2c359095914054b003b2a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "See our solutions in action",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "See our solutions in action"
+      },
+      "snapshot_id": "snap_9c70d8b79526b64e",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0025"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0025"
+      ],
+      "supporting_quote": "See our solutions in action",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 27,
+        "quote": "process simulation",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0035",
+        "section_sha256": "4a99dfbe63872fe32185da840ec04ec65870fd3a2a448f67f568ed1a07737091",
+        "start_offset": 9,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_0a73578f72d87b11",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "4a99dfbe63872fe32185da840ec04ec65870fd3a2a448f67f568ed1a07737091",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "process simulation",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "process simulation"
+      },
+      "snapshot_id": "snap_b4d078c8d97a2c4f",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0035"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0035"
+      ],
+      "supporting_quote": "process simulation",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 29,
+        "quote": "Getting to net zero with CCUS",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0005",
+        "section_sha256": "557461493d9378f2fc1ff48a20f1ae795ad439510540bce4e3e26166d09de7fd",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_68d1fe0a7968a486",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "557461493d9378f2fc1ff48a20f1ae795ad439510540bce4e3e26166d09de7fd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Getting to net zero with CCUS",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Getting to net zero with CCUS"
+      },
+      "snapshot_id": "snap_5badefb5498ba22c",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0005"
+      ],
+      "supporting_quote": "Getting to net zero with CCUS",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 32,
+        "quote": "Let\u2019s redefine what\u2019s achievable",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0024",
+        "section_sha256": "2d125d44cf480f2519e965bbcf9311b1a7219dd64a742fa9240ef7a177432360",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_6b21643146f613b5",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "2d125d44cf480f2519e965bbcf9311b1a7219dd64a742fa9240ef7a177432360",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Let\u2019s redefine what\u2019s achievable",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Let\u2019s redefine what\u2019s achievable"
+      },
+      "snapshot_id": "snap_edf009a4f7c4e7f4",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0024"
+      ],
+      "supporting_quote": "Let\u2019s redefine what\u2019s achievable",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_693ee16a0fc55129",
+        "end_offset": 22,
+        "quote": "Contract Manufacturing",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_693ee16a0fc55129_s0018",
+        "section_sha256": "b057d1c15fc354d2b9ff712671c4817795fd6e494ccede2512e83ad45e61b3c7",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_450c08acded9a02c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:44.305630+00:00",
+      "document_hash": "b057d1c15fc354d2b9ff712671c4817795fd6e494ccede2512e83ad45e61b3c7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "Contract Manufacturing",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Contract Manufacturing"
+      },
+      "snapshot_id": "snap_cba8afc4459accd6",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_693ee16a0fc55129_s0018"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_693ee16a0fc55129_s0018"
+      ],
+      "supporting_quote": "Contract Manufacturing",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_693ee16a0fc55129",
+        "end_offset": 25,
+        "quote": "The hardest balancing act",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_693ee16a0fc55129_s0004",
+        "section_sha256": "920cd955203f83e1d436dde2880b3447fce35afd2ff41329b1655733907f200f",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_163a8bf9e29c9edd",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:44.305630+00:00",
+      "document_hash": "920cd955203f83e1d436dde2880b3447fce35afd2ff41329b1655733907f200f",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "The hardest balancing act",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "The hardest balancing act"
+      },
+      "snapshot_id": "snap_4957a714ddef167f",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_693ee16a0fc55129_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_693ee16a0fc55129_s0004"
+      ],
+      "supporting_quote": "The hardest balancing act",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_693ee16a0fc55129",
+        "end_offset": 55,
+        "quote": "Planetary problems. Global solutions. Local deployment.",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_693ee16a0fc55129_s0003",
+        "section_sha256": "0d54abe100c40b9e04e2fccd4086a0df51283b36e9aab9d165140c60af75e12d",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_353212f25bc423b7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:44.305630+00:00",
+      "document_hash": "0d54abe100c40b9e04e2fccd4086a0df51283b36e9aab9d165140c60af75e12d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Planetary problems. Global solutions. Local deployment.",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Planetary problems. Global solutions. Local deployment."
+      },
+      "snapshot_id": "snap_025dfdf0e1f8a750",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_693ee16a0fc55129_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_693ee16a0fc55129_s0003"
+      ],
+      "supporting_quote": "Planetary problems. Global solutions. Local deployment.",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 17,
+        "quote": "Banks",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0040",
+        "section_sha256": "f1a124c3948765dfd8821218bfd5e4a180cf9ec29d7073c681ed04e4764536f8",
+        "start_offset": 12,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_d7173f7fffb2ed40",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "f1a124c3948765dfd8821218bfd5e4a180cf9ec29d7073c681ed04e4764536f8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "financial_institutions",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "financial_institutions"
+      },
+      "snapshot_id": "snap_de9d378404f8a0ad",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0040"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0040"
+      ],
+      "supporting_quote": "Banks",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_693ee16a0fc55129",
+        "end_offset": 70,
+        "quote": "enterprise",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_693ee16a0fc55129_s0010",
+        "section_sha256": "31d1bfb912907cf48912d83c1235f0b2d0d315e0ec9f85ae0f1e84536e33088e",
+        "start_offset": 60,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_37bd976e359e40e1",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:44.305630+00:00",
+      "document_hash": "31d1bfb912907cf48912d83c1235f0b2d0d315e0ec9f85ae0f1e84536e33088e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_ba6c11fa15cc7113",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_693ee16a0fc55129_s0010"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_693ee16a0fc55129_s0010"
+      ],
+      "supporting_quote": "enterprise",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_8e5fb22114207452",
+        "end_offset": 29,
+        "quote": "developer",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_8e5fb22114207452_s0014",
+        "section_sha256": "0188f1468541df88ef9c870d16b111fb85ae38b048136249a787838774d91144",
+        "start_offset": 20,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_d4b01ff9acd6c850",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:39.946767+00:00",
+      "document_hash": "0188f1468541df88ef9c870d16b111fb85ae38b048136249a787838774d91144",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "developers_engineering",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "developers_engineering"
+      },
+      "snapshot_id": "snap_8591144292de6445",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_8e5fb22114207452_s0014"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/newsroom/kelvion-faq",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_8e5fb22114207452_s0014"
+      ],
+      "supporting_quote": "developer",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_8e5fb22114207452",
+        "end_offset": 46,
+        "quote": "manufacturer",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_8e5fb22114207452_s0014",
+        "section_sha256": "0188f1468541df88ef9c870d16b111fb85ae38b048136249a787838774d91144",
+        "start_offset": 34,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_e39c3bfbe206216e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:39.946767+00:00",
+      "document_hash": "0188f1468541df88ef9c870d16b111fb85ae38b048136249a787838774d91144",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_8591144292de6445",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_8e5fb22114207452_s0014"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/newsroom/kelvion-faq",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_8e5fb22114207452_s0014"
+      ],
+      "supporting_quote": "manufacturer",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_93efddb3cb1fdb5c",
+        "end_offset": 85,
+        "quote": "energy companies",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_93efddb3cb1fdb5c_s0049",
+        "section_sha256": "271c3e078cbe5ea210fa778daecc8f817253c47d4bccab6f7a452e4fff437321",
+        "start_offset": 69,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_0798322c3976656b",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.890467+00:00",
+      "document_hash": "271c3e078cbe5ea210fa778daecc8f817253c47d4bccab6f7a452e4fff437321",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "energy_utilities",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "energy_utilities"
+      },
+      "snapshot_id": "snap_e0769ef1025bc574",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_93efddb3cb1fdb5c_s0049"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/data-and-ai-platform",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_93efddb3cb1fdb5c_s0049"
+      ],
+      "supporting_quote": "energy companies",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_9995698c753c47d9",
+        "end_offset": 172,
+        "quote": "regulators",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_9995698c753c47d9_s0021",
+        "section_sha256": "3a0e2ab6c48c84bcdc935102cc4dc961cb01205e3d10e3f3781c4a139103f23e",
+        "start_offset": 162,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_37166a95b89e67cc",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:49.149632+00:00",
+      "document_hash": "3a0e2ab6c48c84bcdc935102cc4dc961cb01205e3d10e3f3781c4a139103f23e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_530909cd901e567e",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_9995698c753c47d9_s0021"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/contact-us",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_9995698c753c47d9_s0021"
+      ],
+      "supporting_quote": "regulators",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_622aa18a18b8cebd",
+        "end_offset": 271,
+        "quote": "operational risk",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_622aa18a18b8cebd_s0006",
+        "section_sha256": "3a3cd21b3c0f966f6bbd5de1d08e74e698d21f7be8a2d4ffc5db272696769407",
+        "start_offset": 255,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_bf50724e9d8e9503",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.710205+00:00",
+      "document_hash": "3a3cd21b3c0f966f6bbd5de1d08e74e698d21f7be8a2d4ffc5db272696769407",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "operational_safety_risk",
+        "summary": "operational risk"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_128c427c0357e5c3",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_622aa18a18b8cebd_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/carbon-capture-and-storage",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_622aa18a18b8cebd_s0006"
+      ],
+      "supporting_quote": "operational risk",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_93efddb3cb1fdb5c",
+        "end_offset": 148,
+        "quote": "manual reconciliation",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_93efddb3cb1fdb5c_s0005",
+        "section_sha256": "1c9883e631912f7c2f12b210d82b64eba80a10f3ed6b285a70bce1dff956b0ef",
+        "start_offset": 127,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_253eaee85860024d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.890467+00:00",
+      "document_hash": "1c9883e631912f7c2f12b210d82b64eba80a10f3ed6b285a70bce1dff956b0ef",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "manual_processes",
+        "summary": "manual reconciliation"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_4d1d93b06a61a1d5",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_93efddb3cb1fdb5c_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/data-and-ai-platform",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_93efddb3cb1fdb5c_s0005"
+      ],
+      "supporting_quote": "manual reconciliation",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_93efddb3cb1fdb5c",
+        "end_offset": 37,
+        "quote": "data silos",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_93efddb3cb1fdb5c_s0047",
+        "section_sha256": "e2ba15cefe17dfafab9a78ebeb487391634cf3d254e85617d5dd279788dac15e",
+        "start_offset": 27,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_f349a87879211937",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.890467+00:00",
+      "document_hash": "e2ba15cefe17dfafab9a78ebeb487391634cf3d254e85617d5dd279788dac15e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "data_silos",
+        "summary": "data silos"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e41163d3efaa8511",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_93efddb3cb1fdb5c_s0047"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/data-and-ai-platform",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_93efddb3cb1fdb5c_s0047"
+      ],
+      "supporting_quote": "data silos",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_93efddb3cb1fdb5c",
+        "end_offset": 240,
+        "quote": "machine learning workflows to transform decades of disparate formats into high-quality datasets",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_93efddb3cb1fdb5c_s0015",
+        "section_sha256": "b1fc7cb4d3b655bdc2e70d124fdb2c7c43e82f6f6cea33222dd450ac88797890",
+        "start_offset": 145,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_6fc396f376e65c18",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:43.890467+00:00",
+      "document_hash": "b1fc7cb4d3b655bdc2e70d124fdb2c7c43e82f6f6cea33222dd450ac88797890",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "machine learning workflows to transform decades of disparate formats into high-quality datasets",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b3efb91cf17e72ca",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_93efddb3cb1fdb5c_s0015"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/solutions/data-and-ai-platform",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_93efddb3cb1fdb5c_s0015"
+      ],
+      "supporting_quote": "machine learning workflows to transform decades of disparate formats into high-quality datasets",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_abed96950702c198",
+        "end_offset": 129,
+        "quote": "our vision to harness AI for energy optimization, and we are enthusiastic that SLB shares this outlook",
+        "run_id": "u20_17_slb_v2",
+        "section_id": "doc_abed96950702c198_s0012",
+        "section_sha256": "35f5802d3346cac5a66059d49f381cc69812331d2d0483421bc115ce024b2bb7",
+        "start_offset": 27,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_b52f02b46892df1c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:36:47.462268+00:00",
+      "document_hash": "35f5802d3346cac5a66059d49f381cc69812331d2d0483421bc115ce024b2bb7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-goal-phrase-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "our vision to harness AI for energy optimization, and we are enthusiastic that SLB shares this outlook"
+      },
+      "predicate": "business_objective",
+      "published_at": "2025-08-07T08:00:00+00:00",
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ea76f7795362638b",
+      "source_family": "slb.com",
+      "source_lineage": [
+        "doc_abed96950702c198_s0012"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.slb.com/newsroom/press-release/2025/aiq-slb-energyai-pr",
+      "subject_entity": "SLB",
+      "supporting_evidence_ids": [
+        "doc_abed96950702c198_s0012"
+      ],
+      "supporting_quote": "our vision to harness AI for energy optimization, and we are enthusiastic that SLB shares this outlook",
+      "units": null,
+      "validity_period": "2025",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "operational_safety_risk",
+      "status": "inferred",
+      "summary": "operational risk"
+    },
+    {
+      "assertion_origin": "inferred",
+      "category": "manual_processes",
+      "status": "inferred",
+      "summary": "manual reconciliation"
+    },
+    {
+      "assertion_origin": "inferred",
+      "category": "data_silos",
+      "status": "inferred",
+      "summary": "data silos"
+    }
+  ],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_sources",
+      "data_volume",
+      "labeling_availability",
+      "privacy_governance"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [],
+      "discovered_links_count": 844,
+      "fetched_urls": [
+        "https://www.slb.com/",
+        "https://www.slb.com/newsroom",
+        "https://www.slb.com/newsroom/championx-faq",
+        "https://www.slb.com/newsroom/kelvion-faq",
+        "https://www.slb.com/products-and-services",
+        "https://www.slb.com/solutions",
+        "https://www.slb.com/solutions/carbon-capture-and-storage",
+        "https://www.slb.com/solutions/data-and-ai-platform",
+        "https://www.slb.com/about/driving-energy-innovation/innovating-in-oil-and-gas",
+        "https://commerce.slb.com/",
+        "https://www.slb.com/newsroom/press-release/2025/aiq-slb-energyai-pr",
+        "https://www.slb.com/contact-us",
+        "https://www.slb.com/contact-us/hps",
+        "https://www.slb.com/contact-us/slb-new-energy",
+        "https://www.slb.com/data-transfer"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 301,
+      "skipped_or_failed_count": 1,
+      "telemetry": {
+        "bytes_downloaded": 13586463,
+        "deadline_reached": false,
+        "dns_cache_hits": 18,
+        "dns_lookups": 2,
+        "elapsed_seconds": 23.406,
+        "failure_counts": {
+          "unsupported_content_type": 1
+        },
+        "requests_attempted": 16,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://commerce.slb.com": "http_200_parsed",
+          "https://www.slb.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 2,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.5455,
+    "independent_source_counts": {
+      "ai_capability": 1,
+      "business_activity": 1,
+      "business_identity": 1,
+      "business_objective": 1,
+      "customer_pain_point": 3,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "product_offering": 16,
+      "secondary_industry": 2,
+      "subindustry": 1,
+      "target_customer_segment": 5
+    },
+    "inferred_coverage": 0.1818,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 32,
+      "manifest_sha256": "0fe32de1aeeb803307d3b010b2ca060758b78cf9740ec9d7d715ebc870c53df5",
+      "registered_sections": 720,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 34
+    },
+    "registered_sections": 720
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "advertised",
+        "capability": "machine learning workflows to transform decades of disparate formats into high-quality datasets",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 3,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_security",
+      "priority": 35,
+      "reason": "missing evidence for required dimension: data_readiness",
+      "requesting_agent": "A13",
+      "target_agent": "A11",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.381841,
+    "model_metadata": {
+      "margin": 0.067892,
+      "matched_terms": [
+        "10",
+        "12",
+        "500",
+        "access",
+        "accounting",
+        "acquiring",
+        "advance",
+        "aerospace",
+        "allowing",
+        "alumni",
+        "analytics",
+        "and",
+        "and asset",
+        "and collaborative",
+        "and customer"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.381841,
+        "consumer_apps": 0.017763,
+        "ecommerce": 0.008985,
+        "education": 0.022987,
+        "fintech": 0.019511,
+        "healthcare": 0.042901,
+        "logistics": 0.020472,
+        "manufacturing": 0.149484,
+        "marketplace": 0.022107,
+        "professional_services": 0.313948
+      }
+    },
+    "primary": {
+      "code": "b2b_saas",
+      "label": "Enterprise Software & Digital Engineering Platforms",
+      "naics_code": "513210"
+    },
+    "secondary": [
+      {
+        "code": "manufacturing",
+        "label": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "naics_code": "332710"
+      },
+      {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      }
+    ],
+    "subindustry": {
+      "code": "workflow_automation",
+      "label": "Workflow & Operations Software",
+      "parent_industry": "b2b_saas"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "operational_safety_risk",
+        "entity_id": "ent_0aeee808ee406963",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Manufacturing, Semiconductors, Energy & Industrial Systems",
+        "entity_id": "ent_12aba637b63b75a5",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Enterprise Software & Digital Engineering Platforms",
+        "entity_id": "ent_19df8b12ca9ed917",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Let\u2019s redefine what\u2019s achievable",
+        "entity_id": "ent_237ac525609234bb",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Step into energy\u2019s future",
+        "entity_id": "ent_2e36d439696016cd",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Getting to net zero with CCUS",
+        "entity_id": "ent_2f4c5024a5932b49",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "See our solutions in action",
+        "entity_id": "ent_50bc795b301d3bd7",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "process simulation",
+        "entity_id": "ent_66eeceb98424d42d",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Make things simple",
+        "entity_id": "ent_72e31c1da729dfbd",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=our vision to harness AI for energy optimization, and we are enthusiastic that SLB shares this outlook",
+        "entity_id": "ent_7382c30ece0c1b75",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "machine learning workflows to transform decades of disparate formats into high-quality datasets",
+        "entity_id": "ent_73c0981f63132039",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Carbon Capture and Storage",
+        "entity_id": "ent_7af73645dea14448",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Other solutions",
+        "entity_id": "ent_7b69d573f8791a06",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "data_silos",
+        "entity_id": "ent_80d38d3147904b2f",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Be part of the winning team",
+        "entity_id": "ent_8238999e8ca68dd2",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "The hardest balancing act",
+        "entity_id": "ent_916ce22e6d3403b6",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "manual_processes",
+        "entity_id": "ent_938863cb7aed8f02",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [
+          "ChampionX Corporation",
+          "MW equivalent production for Energy Development Corporation",
+          "US subsidiary that will be merged into ChampionX Corporation"
+        ],
+        "attributes": {},
+        "canonical_name": "SLB",
+        "entity_id": "ent_97752019c9c2f798",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Planetary problems. Global solutions. Local deployment.",
+        "entity_id": "ent_a161bc77e1881aa2",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "well construction",
+        "entity_id": "ent_a2260b03e98fea78",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "energy_utilities",
+        "entity_id": "ent_a917bf9621b59c20",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "financial_institutions",
+        "entity_id": "ent_a9ee8e45939b1cbc",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Contract Manufacturing",
+        "entity_id": "ent_b29a680af4a56ce1",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Dive deeper",
+        "entity_id": "ent_bccd3df64052e352",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Workflow & Operations Software",
+        "entity_id": "ent_bcd1f07ee067051d",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "developers_engineering",
+        "entity_id": "ent_bd12ad64cbea7c77",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Minimize costs",
+        "entity_id": "ent_e93d8b2266af8892",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Mitigate risks",
+        "entity_id": "ent_f982dfad8fedca7c",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "contract_manufacturing_delivery",
+        "entity_id": "ent_fc5f311200445f4d",
+        "entity_type": "business_activity"
+      }
+    ],
+    "entity_count": 33,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 32,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_bf50724e9d8e9503"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_4495c1a37081734f",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_0aeee808ee406963",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f349a87879211937"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_5e5a6fd35fab0d3a",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_80d38d3147904b2f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_253eaee85860024d"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_ca37ed4e638f440d",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_938863cb7aed8f02",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6fc396f376e65c18"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_869d289174f44487",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_73c0981f63132039",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_6b21643146f613b5"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_d0f83ea5c86b8ca9",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_237ac525609234bb",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_499185fd11e84993"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_0e912f9cc57b4ae2",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_2e36d439696016cd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_68d1fe0a7968a486"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_9cac24cf02cc5db1",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_2f4c5024a5932b49",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7fbd65c5124791e8"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_7d98c582edabcd93",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_50bc795b301d3bd7",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0a73578f72d87b11"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_735d25487441454b",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_66eeceb98424d42d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_470ea877ae6d4399"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_2139f66509ef9cb7",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_72e31c1da729dfbd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ec7d135da2bda640"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_75df4d1bee9c68a8",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_7af73645dea14448",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ae8a83f0dd491070"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_5c4659b8953f1362",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_7b69d573f8791a06",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1c7407ec2e518086"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_1634410bd2e442fb",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_8238999e8ca68dd2",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_163a8bf9e29c9edd"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_0cfea89a380da4ac",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_916ce22e6d3403b6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_353212f25bc423b7"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_d639fa6eb9c9e225",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_a161bc77e1881aa2",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_4b7401a1be0b65a1"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_e3ab8273a8d22618",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_a2260b03e98fea78",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_450c08acded9a02c"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_9d1b2060d3b02cb0",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_b29a680af4a56ce1",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1a6e66ea6d1fac53"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_9cc4ccf37e0d760d",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_bccd3df64052e352",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_10260a08ff6111c5"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_21f41f0bc4876fff",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_e93d8b2266af8892",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_46a632fa127eb75f"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_5235bc11dbc3cd2e",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_f982dfad8fedca7c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b46f04e0e6c82c6d"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_22ef29d508304c44",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_19df8b12ca9ed917",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_8ab06c3771906d47"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_a472be2e2039f8c1",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_12aba637b63b75a5",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f5cb1fdd23478dd0"
+        ],
+        "relation_type": "OPERATES_IN_SECONDARY_INDUSTRY",
+        "relationship_id": "rel_686e6e0aec013fb8",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_446c080f60874aad"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_7450a5ea1bcfe8bb",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_bcd1f07ee067051d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_376582cec42db8c1"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_b90a35cb444a570e",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_fc5f311200445f4d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b52f02b46892df1c"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_4cc501ddd60b1002",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_7382c30ece0c1b75",
+        "validity_period": "2025"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_37166a95b89e67cc"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_1427ad0d621d6e82",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_0798322c3976656b"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_fcd4ee9a79dc7d30",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_a917bf9621b59c20",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d7173f7fffb2ed40"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_5e972bcc5ad9d8d4",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_a9ee8e45939b1cbc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_d4b01ff9acd6c850"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_c8a482f488941877",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_bd12ad64cbea7c77",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e39c3bfbe206216e"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_41cea657ebe7d51d",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_37bd976e359e40e1"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_e8849cead7c10837",
+        "source_entity_id": "ent_97752019c9c2f798",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "0fe32de1aeeb803307d3b010b2ca060758b78cf9740ec9d7d715ebc870c53df5",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "data_readiness"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "well construction",
+    "Dive deeper",
+    "Minimize costs",
+    "Mitigate risks",
+    "Other solutions",
+    "Make things simple",
+    "Step into energy\u2019s future",
+    "Carbon Capture and Storage",
+    "Be part of the winning team",
+    "See our solutions in action",
+    "process simulation",
+    "Getting to net zero with CCUS",
+    "Let\u2019s redefine what\u2019s achievable",
+    "Contract Manufacturing",
+    "The hardest balancing act",
+    "Planetary problems. Global solutions. Local deployment."
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_17_slb_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "financial_institutions",
+    "enterprise",
+    "developers_engineering",
+    "industrial_manufacturers",
+    "energy_utilities",
+    "government_regulators"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [],
+  "verification_status": "not_independently_verified"
+}

@@ -1,0 +1,1152 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "professional_advisory_and_assurance"
+  ],
+  "business_identity": {
+    "ambiguous": false,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": true,
+    "founded_year": null,
+    "official_domains": [
+      "bdo.global"
+    ],
+    "requested_name": "BDO",
+    "resolved_identities": [
+      "BDO"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "People helping people",
+      "validity_period": "2026"
+    },
+    {
+      "assertion_origin": "documented",
+      "declared_by_organization": false,
+      "objective": "to provide our clients with exceptional service",
+      "validity_period": "2026"
+    }
+  ],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8323,
+    "scored_claim_count": 14
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_1107c516d98f4f49",
+        "end_offset": 38,
+        "quote": "BDO",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_1107c516d98f4f49_s0003",
+        "section_sha256": "c7ba5b2fb8d4a3a6d9e5e2792f194265944092fa931f4d5af2b1ccbcebc4eb77",
+        "start_offset": 35,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_9707f828589eeddf",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:07.062683+00:00",
+      "document_hash": "c7ba5b2fb8d4a3a6d9e5e2792f194265944092fa931f4d5af2b1ccbcebc4eb77",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-identity-exact-v1",
+      "object_value": "BDO",
+      "predicate": "business_identity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b80415b35135863f",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_1107c516d98f4f49_s0003"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/industries/real-estate-construction/developers",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_1107c516d98f4f49_s0003"
+      ],
+      "supporting_quote": "BDO",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_1107c516d98f4f49",
+        "end_offset": 58,
+        "quote": "Commercial, residential, retail and industrial development",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_1107c516d98f4f49_s0001",
+        "section_sha256": "8e79d75a92746ffa6bab7a9fcc3d508fe3f38ead56781d1cad063d0def22bed0",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_36edd6f2295eae19",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:07.062683+00:00",
+      "document_hash": "8e79d75a92746ffa6bab7a9fcc3d508fe3f38ead56781d1cad063d0def22bed0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "bdo.global",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_10c9e915bab6d32f",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_1107c516d98f4f49_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/industries/real-estate-construction/developers",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_1107c516d98f4f49_s0001"
+      ],
+      "supporting_quote": "Commercial, residential, retail and industrial development",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_1107c516d98f4f49",
+        "end_offset": 428,
+        "quote": "audit & tax advice to provide a unique insight into the market conditions.",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_1107c516d98f4f49_s0003",
+        "section_sha256": "c7ba5b2fb8d4a3a6d9e5e2792f194265944092fa931f4d5af2b1ccbcebc4eb77",
+        "start_offset": 354,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.4396,
+      "claim_id": "clm_2d4dda31a53abf0a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:07.062683+00:00",
+      "document_hash": "c7ba5b2fb8d4a3a6d9e5e2792f194265944092fa931f4d5af2b1ccbcebc4eb77",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "legal_accounting",
+        "label": "Legal, Tax & Accounting Services",
+        "parent_industry": "professional_services"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b80415b35135863f",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_1107c516d98f4f49_s0003"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/industries/real-estate-construction/developers",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_1107c516d98f4f49_s0003"
+      ],
+      "supporting_quote": "audit & tax advice to provide a unique insight into the market conditions.",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_88e79dd0576abe94",
+        "end_offset": 205,
+        "quote": "accessing the survey from the BDO Global website (www.bdo.global) or BDO Global social media platforms, by Brussels Worl",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_88e79dd0576abe94_s0003",
+        "section_sha256": "14598115255c2d6e1ff36338400be26306659788d01308dd8f5febfd3aee90c8",
+        "start_offset": 85,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.483062,
+      "claim_id": "clm_17a5d5f45fa7a1ec",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:05.867589+00:00",
+      "document_hash": "14598115255c2d6e1ff36338400be26306659788d01308dd8f5febfd3aee90c8",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_766f2045f2119aa6",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_88e79dd0576abe94_s0003"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/sustainability-survey-%E2%80%93-disclaimer",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_88e79dd0576abe94_s0003"
+      ],
+      "supporting_quote": "accessing the survey from the BDO Global website (www.bdo.global) or BDO Global social media platforms, by Brussels Worl",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_50047c3e96eeb87f",
+        "end_offset": 30,
+        "quote": "Assurance services",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_50047c3e96eeb87f_s0004",
+        "section_sha256": "da5ae79cc4325be2d30b95e52300455d063503d5d49e2aefd2aac3de90de68c4",
+        "start_offset": 12,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_b37b9516ae9f8492",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:09.686551+00:00",
+      "document_hash": "da5ae79cc4325be2d30b95e52300455d063503d5d49e2aefd2aac3de90de68c4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "professional_advisory_and_assurance",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_963835eb9e17c330",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_50047c3e96eeb87f_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/services/audit-assurance",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_50047c3e96eeb87f_s0004"
+      ],
+      "supporting_quote": "Assurance services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_50047c3e96eeb87f",
+        "end_offset": 160,
+        "quote": "help organisations improve their performance and manage risk",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_50047c3e96eeb87f_s0004",
+        "section_sha256": "da5ae79cc4325be2d30b95e52300455d063503d5d49e2aefd2aac3de90de68c4",
+        "start_offset": 100,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_ab81566992214b4d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:09.686551+00:00",
+      "document_hash": "da5ae79cc4325be2d30b95e52300455d063503d5d49e2aefd2aac3de90de68c4",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help organisations improve their performance and manage risk",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_963835eb9e17c330",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_50047c3e96eeb87f_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/services/audit-assurance",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_50047c3e96eeb87f_s0004"
+      ],
+      "supporting_quote": "help organisations improve their performance and manage risk",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_50047c3e96eeb87f",
+        "end_offset": 183,
+        "quote": "BDO Global",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_50047c3e96eeb87f_s0001",
+        "section_sha256": "e6eae341e0c15d38b9adaaa1c3ed401332eacbad46f932b9940dda26fc936bbd",
+        "start_offset": 173,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_36ff1133d5767938",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:09.686551+00:00",
+      "document_hash": "e6eae341e0c15d38b9adaaa1c3ed401332eacbad46f932b9940dda26fc936bbd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "BDO Global",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "BDO Global"
+      },
+      "snapshot_id": "snap_378875c0c60409e1",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_50047c3e96eeb87f_s0001"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/services/audit-assurance",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_50047c3e96eeb87f_s0001"
+      ],
+      "supporting_quote": "BDO Global",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_bfed5957362c0d62",
+        "end_offset": 31,
+        "quote": "Business Services & Outsourcing",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_bfed5957362c0d62_s0002",
+        "section_sha256": "f415c53088905b8c74255c2604e35690a4af4371c5932ebb11499c90a82dd292",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_4c935e88931bfdc6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:14.072594+00:00",
+      "document_hash": "f415c53088905b8c74255c2604e35690a4af4371c5932ebb11499c90a82dd292",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Business Services & Outsourcing",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Business Services & Outsourcing"
+      },
+      "snapshot_id": "snap_26cedf7e653e9f98",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_bfed5957362c0d62_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/services/business-services-outsourcing",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_bfed5957362c0d62_s0002"
+      ],
+      "supporting_quote": "Business Services & Outsourcing",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_1107c516d98f4f49",
+        "end_offset": 10,
+        "quote": "Developers",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_1107c516d98f4f49_s0002",
+        "section_sha256": "e1caeb08315c6cadf43de497c78a7f360e3e3dadfd3614daced89e1b9907cbbc",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_79c4dad34649f5bc",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:07.062683+00:00",
+      "document_hash": "e1caeb08315c6cadf43de497c78a7f360e3e3dadfd3614daced89e1b9907cbbc",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "developers_engineering",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "developers_engineering"
+      },
+      "snapshot_id": "snap_7b746ff5ccc47c22",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_1107c516d98f4f49_s0002"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/industries/real-estate-construction/developers",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_1107c516d98f4f49_s0002"
+      ],
+      "supporting_quote": "Developers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_8c8bb75321e92ddd",
+        "end_offset": 176,
+        "quote": "enterprises",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_8c8bb75321e92ddd_s0012",
+        "section_sha256": "2d088d2fc833664b1b225e5058a19df7050634bd6508ff12d52858ac48df92f6",
+        "start_offset": 165,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_f97035ebf6e3237f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:08.400523+00:00",
+      "document_hash": "2d088d2fc833664b1b225e5058a19df7050634bd6508ff12d52858ac48df92f6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "enterprise",
+      "predicate": "target_customer_segment",
+      "published_at": "2026-11-26T11:59:39Z",
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "enterprise"
+      },
+      "snapshot_id": "snap_7f0489a960f25fe7",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_8c8bb75321e92ddd_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/insights/tax/international-tax/pillar-two-updates-status-of-implementation-around-the-world",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_8c8bb75321e92ddd_s0012"
+      ],
+      "supporting_quote": "enterprises",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_fb415127266990e4",
+        "end_offset": 87,
+        "quote": "regulators",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_fb415127266990e4_s0023",
+        "section_sha256": "ef33f3b6d876da1419ce5d9e9717170f273c9fcc0586556bcf07926c16441bf0",
+        "start_offset": 77,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_38d0c068f8e9061e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:07.007879+00:00",
+      "document_hash": "ef33f3b6d876da1419ce5d9e9717170f273c9fcc0586556bcf07926c16441bf0",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "government_regulators",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "government_regulators"
+      },
+      "snapshot_id": "snap_853f408aed117e3e",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_fb415127266990e4_s0023"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/privacy-policy",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_fb415127266990e4_s0023"
+      ],
+      "supporting_quote": "regulators",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_bfed5957362c0d62",
+        "end_offset": 358,
+        "quote": "compliance burden",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_bfed5957362c0d62_s0003",
+        "section_sha256": "391b8b8b7416d0f4615b579917d697d41c6f8c36697b37ca21f249ea63b46d13",
+        "start_offset": 341,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_1a7bc7979f06139c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:14.072594+00:00",
+      "document_hash": "391b8b8b7416d0f4615b579917d697d41c6f8c36697b37ca21f249ea63b46d13",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "compliance_risk",
+        "summary": "compliance burden"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_7fd5451467352818",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_bfed5957362c0d62_s0003"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/services/business-services-outsourcing",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_bfed5957362c0d62_s0003"
+      ],
+      "supporting_quote": "compliance burden",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_7a2497bbb0a59f27",
+        "end_offset": 136,
+        "quote": "purpose: People helping people",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_7a2497bbb0a59f27_s0009",
+        "section_sha256": "f141775d55a0c619ad0b7892b6e600dfb102e2d527bfba4b2c71083162707504",
+        "start_offset": 106,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_e1a12bfaaa2cd250",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:03.857937+00:00",
+      "document_hash": "f141775d55a0c619ad0b7892b6e600dfb102e2d527bfba4b2c71083162707504",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "People helping people"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_26d2a52da1159ffc",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_7a2497bbb0a59f27_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/about",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_7a2497bbb0a59f27_s0009"
+      ],
+      "supporting_quote": "purpose: People helping people",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A10",
+      "anchor": {
+        "document_id": "doc_7a2497bbb0a59f27",
+        "end_offset": 220,
+        "quote": "goal: to provide our clients with exceptional service",
+        "run_id": "u20_07_bdo_v2",
+        "section_id": "doc_7a2497bbb0a59f27_s0024",
+        "section_sha256": "976ec8168c6ba0ae05cec86a8bb503649a2e9a453f5c8bfc0d02b9f80f810518",
+        "start_offset": 167,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_b9bcb575e3345f99",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:34:03.857937+00:00",
+      "document_hash": "976ec8168c6ba0ae05cec86a8bb503649a2e9a453f5c8bfc0d02b9f80f810518",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a10-documented-objective-v1",
+      "object_value": {
+        "declared_by_organization": false,
+        "objective": "to provide our clients with exceptional service"
+      },
+      "predicate": "business_objective",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_dd65be119c40723e",
+      "source_family": "bdo.global",
+      "source_lineage": [
+        "doc_7a2497bbb0a59f27_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.bdo.global/en-gb/about",
+      "subject_entity": "BDO",
+      "supporting_evidence_ids": [
+        "doc_7a2497bbb0a59f27_s0024"
+      ],
+      "supporting_quote": "goal: to provide our clients with exceptional service",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "compliance_risk",
+      "status": "inferred",
+      "summary": "compliance burden"
+    }
+  ],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [],
+    "public_document_artifacts": [],
+    "regulatory_constraints": [],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_sources",
+      "data_volume",
+      "labeling_availability",
+      "privacy_governance"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://www.bdo.global/getmedia/ac1ee568-15fd-4779-a60b-4915eb95d560/BSO-Brochure-Multinational-1.pdf"
+      ],
+      "discovered_links_count": 362,
+      "fetched_urls": [
+        "https://www.bdo.global/en-gb/home",
+        "https://www.bdo.global/en-gb/about",
+        "https://www.bdo.global/en-gb/services",
+        "https://www.bdo.global/en-gb/about/global-network",
+        "https://www.bdo.global/en-gb/sustainability-en",
+        "https://www.bdo.global/en-gb/sustainability-survey-%E2%80%93-disclaimer",
+        "https://www.bdo.global/en-gb/industries",
+        "https://www.bdo.global/en-gb/insights/sustainability",
+        "https://www.bdo.global/en-gb/privacy-policy",
+        "https://www.bdo.global/en-gb/industries/real-estate-construction/developers",
+        "https://www.bdo.global/en-gb/insights",
+        "https://www.bdo.global/en-gb/insights/tax/international-tax/pillar-two-updates-status-of-implementation-around-the-world",
+        "https://www.bdo.global/en-gb/services/advisory",
+        "https://www.bdo.global/en-gb/services/audit-assurance",
+        "https://www.bdo.global/en-gb/services/business-services-outsourcing"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 300,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 856533,
+        "deadline_reached": false,
+        "dns_cache_hits": 19,
+        "dns_lookups": 1,
+        "elapsed_seconds": 15.063,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://www.bdo.global": "http_200_parsed"
+        },
+        "sitemaps_parsed": 1,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.6364,
+    "evidence_backed_coverage": 0.5455,
+    "independent_source_counts": {
+      "business_activity": 1,
+      "business_identity": 1,
+      "business_objective": 2,
+      "customer_pain_point": 1,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "product_offering": 2,
+      "subindustry": 1,
+      "target_customer_segment": 3,
+      "value_proposition": 1
+    },
+    "inferred_coverage": 0.0909,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 12,
+      "manifest_sha256": "ad85cfe479856734af111ca7b7bf8a5bd933ce258296a632322a90b206855354",
+      "registered_sections": 187,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 14
+    },
+    "registered_sections": 187
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_docs",
+      "priority": 25,
+      "reason": "missing evidence for required dimension: existing_ai_capabilities",
+      "requesting_agent": "A13",
+      "target_agent": "A09",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_security",
+      "priority": 35,
+      "reason": "missing evidence for required dimension: data_readiness",
+      "requesting_agent": "A13",
+      "target_agent": "A11",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.483062,
+    "model_metadata": {
+      "margin": 0.373969,
+      "matched_terms": [
+        "10",
+        "access",
+        "accounting",
+        "advisory",
+        "agency",
+        "allowing",
+        "and",
+        "and compliance",
+        "and employer",
+        "and global",
+        "and industrial",
+        "and regulatory",
+        "and technical",
+        "application",
+        "assets"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.103512,
+        "consumer_apps": 0.042395,
+        "ecommerce": 0.020163,
+        "education": 0.025779,
+        "fintech": 0.042733,
+        "healthcare": 0.041974,
+        "logistics": 0.070058,
+        "manufacturing": 0.061232,
+        "marketplace": 0.109093,
+        "professional_services": 0.483062
+      }
+    },
+    "primary": {
+      "code": "professional_services",
+      "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+      "naics_code": "541611"
+    },
+    "secondary": [],
+    "subindustry": {
+      "code": "legal_accounting",
+      "label": "Legal, Tax & Accounting Services",
+      "parent_industry": "professional_services"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "compliance_risk",
+        "entity_id": "ent_1aa7b77d0566e3f6",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Legal, Tax & Accounting Services",
+        "entity_id": "ent_1f41b83c05ef5ddc",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=to provide our clients with exceptional service",
+        "entity_id": "ent_4d712f0ffd9fca66",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "government_regulators",
+        "entity_id": "ent_552a524a80aac982",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help organisations improve their performance and manage risk",
+        "entity_id": "ent_5596a568fb516d59",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "BDO Global",
+        "entity_id": "ent_64a854ba0ef86dcb",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Business Services & Outsourcing",
+        "entity_id": "ent_743d53c05f62ff72",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_advisory_and_assurance",
+        "entity_id": "ent_b7d340d4290a6816",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "developers_engineering",
+        "entity_id": "ent_bd12ad64cbea7c77",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "declared_by_organization=False, objective=People helping people",
+        "entity_id": "ent_cbff08e65397aecd",
+        "entity_type": "objective"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "enterprise",
+        "entity_id": "ent_dae0e8c5f1026f8a",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [
+          "BDO Firms. Neither BDO International Limited",
+          "BDO International Limited",
+          "BDO Member Firms. Neither BDO International Limited",
+          "Belgium. Each of BDO International Limited",
+          "Each of BDO International Limited"
+        ],
+        "attributes": {},
+        "canonical_name": "BDO",
+        "entity_id": "ent_e3f6c3b59d6b314f",
+        "entity_type": "organization"
+      }
+    ],
+    "entity_count": 13,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 12,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_1a7bc7979f06139c"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_fd8a1cf53a5af390",
+        "source_entity_id": "ent_e3f6c3b59d6b314f",
+        "target_entity_id": "ent_1aa7b77d0566e3f6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ab81566992214b4d"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_c3592a79e13204bb",
+        "source_entity_id": "ent_e3f6c3b59d6b314f",
+        "target_entity_id": "ent_5596a568fb516d59",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_36ff1133d5767938"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_938ae5d6b31b8735",
+        "source_entity_id": "ent_e3f6c3b59d6b314f",
+        "target_entity_id": "ent_64a854ba0ef86dcb",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_4c935e88931bfdc6"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_76d3d704f760c4c2",
+        "source_entity_id": "ent_e3f6c3b59d6b314f",
+        "target_entity_id": "ent_743d53c05f62ff72",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_17a5d5f45fa7a1ec"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_d36c27ef423a4a69",
+        "source_entity_id": "ent_e3f6c3b59d6b314f",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2d4dda31a53abf0a"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_7406821e92bb027f",
+        "source_entity_id": "ent_e3f6c3b59d6b314f",
+        "target_entity_id": "ent_1f41b83c05ef5ddc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b37b9516ae9f8492"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_72f6a0a840a3a586",
+        "source_entity_id": "ent_e3f6c3b59d6b314f",
+        "target_entity_id": "ent_b7d340d4290a6816",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b9bcb575e3345f99"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_c0b8ed41845491bb",
+        "source_entity_id": "ent_e3f6c3b59d6b314f",
+        "target_entity_id": "ent_4d712f0ffd9fca66",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e1a12bfaaa2cd250"
+        ],
+        "relation_type": "PURSUES_OBJECTIVE",
+        "relationship_id": "rel_5089adf810f72820",
+        "source_entity_id": "ent_e3f6c3b59d6b314f",
+        "target_entity_id": "ent_cbff08e65397aecd",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_38d0c068f8e9061e"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_3798333713766823",
+        "source_entity_id": "ent_e3f6c3b59d6b314f",
+        "target_entity_id": "ent_552a524a80aac982",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_79c4dad34649f5bc"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_fc9cd4c5e009911e",
+        "source_entity_id": "ent_e3f6c3b59d6b314f",
+        "target_entity_id": "ent_bd12ad64cbea7c77",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f97035ebf6e3237f"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_5ec3239619bf3b9e",
+        "source_entity_id": "ent_e3f6c3b59d6b314f",
+        "target_entity_id": "ent_dae0e8c5f1026f8a",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "ad85cfe479856734af111ca7b7bf8a5bd933ce258296a632322a90b206855354",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "existing_ai_capabilities",
+    "data_readiness"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "BDO Global",
+    "Business Services & Outsourcing"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_07_bdo_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "developers_engineering",
+    "enterprise",
+    "government_regulators"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [
+    "help organisations improve their performance and manage risk"
+  ],
+  "verification_status": "not_independently_verified"
+}

@@ -5,7 +5,12 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Any
 
-from photon.engine01.acquisition.fetcher import RestrictedFetcher
+from photon.engine01.acquisition.fetcher import (
+    CrawlResult,
+    RestrictedFetcher,
+    classify_page_category,
+    page_priority,
+)
 from photon.engine01.agents import create_all_agents
 from photon.engine01.config import EngineConfig
 from photon.engine01.contracts import (
@@ -32,7 +37,25 @@ from photon.engine01.runtime.coordinator import (
     TaskSpec,
 )
 from photon.engine01.security.prohibited import assert_no_prohibited_imports
-from photon.engine01.security.url_guard import normalize_domain
+from photon.engine01.security.url_guard import (
+    is_authorized_domain,
+    normalize_domain,
+    registrable_domain,
+)
+
+_FOLLOWUP_KIND_TO_CATEGORY: dict[str, tuple[str, ...]] = {
+    "business_identity": ("about",),
+    "industry": ("industries", "about"),
+    "business_models": ("products", "about"),
+    "products_and_services": ("products", "docs"),
+    "pricing_structures": ("pricing", "products"),
+    "official_pricing": ("pricing",),
+    "official_docs": ("docs",),
+    "customer_workflows": ("customers", "products"),
+    "existing_ai_capabilities": ("ai_tech", "docs"),
+    "business_objectives": ("about", "investors"),
+    "data_readiness": ("docs", "compliance", "ai_tech"),
+}
 
 
 @dataclass(frozen=True)
@@ -44,24 +67,34 @@ class AnalysisResult:
     failed_tasks: tuple[str, ...]
 
 
-def _build_default_dag() -> list[TaskSpec]:
+def _build_default_dag(task_prefix: str = "") -> list[TaskSpec]:
     """Build deterministic 14-agent DAG: A01..A03 -> {A04..A11} -> A12 -> A13 -> A14."""
-    parallel_bi = ("t_a04", "t_a05", "t_a06", "t_a07", "t_a08", "t_a09", "t_a10", "t_a11")
+    p = task_prefix
+    parallel_bi = (
+        f"{p}t_a04",
+        f"{p}t_a05",
+        f"{p}t_a06",
+        f"{p}t_a07",
+        f"{p}t_a08",
+        f"{p}t_a09",
+        f"{p}t_a10",
+        f"{p}t_a11",
+    )
     return [
-        TaskSpec("t_a01", "A01", priority=10),
-        TaskSpec("t_a02", "A02", priority=15, depends_on=("t_a01",)),
-        TaskSpec("t_a03", "A03", priority=20, depends_on=("t_a02",)),
-        TaskSpec("t_a04", "A04", priority=30, depends_on=("t_a03",)),
-        TaskSpec("t_a05", "A05", priority=32, depends_on=("t_a03",)),
-        TaskSpec("t_a06", "A06", priority=35, depends_on=("t_a03",)),
-        TaskSpec("t_a07", "A07", priority=36, depends_on=("t_a03",)),
-        TaskSpec("t_a08", "A08", priority=38, depends_on=("t_a03",)),
-        TaskSpec("t_a09", "A09", priority=40, depends_on=("t_a03",)),
-        TaskSpec("t_a10", "A10", priority=42, depends_on=("t_a03",)),
-        TaskSpec("t_a11", "A11", priority=44, depends_on=("t_a03",)),
-        TaskSpec("t_a12", "A12", priority=70, depends_on=parallel_bi),
-        TaskSpec("t_a13", "A13", priority=80, depends_on=("t_a12",)),
-        TaskSpec("t_a14", "A14", priority=90, depends_on=("t_a13",)),
+        TaskSpec(f"{p}t_a01", "A01", priority=10),
+        TaskSpec(f"{p}t_a02", "A02", priority=15, depends_on=(f"{p}t_a01",)),
+        TaskSpec(f"{p}t_a03", "A03", priority=20, depends_on=(f"{p}t_a02",)),
+        TaskSpec(f"{p}t_a04", "A04", priority=30, depends_on=(f"{p}t_a03",)),
+        TaskSpec(f"{p}t_a05", "A05", priority=32, depends_on=(f"{p}t_a03",)),
+        TaskSpec(f"{p}t_a06", "A06", priority=35, depends_on=(f"{p}t_a03",)),
+        TaskSpec(f"{p}t_a07", "A07", priority=36, depends_on=(f"{p}t_a03",)),
+        TaskSpec(f"{p}t_a08", "A08", priority=38, depends_on=(f"{p}t_a03",)),
+        TaskSpec(f"{p}t_a09", "A09", priority=40, depends_on=(f"{p}t_a03",)),
+        TaskSpec(f"{p}t_a10", "A10", priority=42, depends_on=(f"{p}t_a03",)),
+        TaskSpec(f"{p}t_a11", "A11", priority=44, depends_on=(f"{p}t_a03",)),
+        TaskSpec(f"{p}t_a12", "A12", priority=70, depends_on=parallel_bi),
+        TaskSpec(f"{p}t_a13", "A13", priority=80, depends_on=(f"{p}t_a12",)),
+        TaskSpec(f"{p}t_a14", "A14", priority=90, depends_on=(f"{p}t_a13",)),
     ]
 
 
@@ -77,6 +110,10 @@ class BusinessUnderstandingEngine:
         assert_no_prohibited_imports()
         self._config = config or EngineConfig()
         self._config.validate()
+        if self._config.require_postgres and db_pool is None:
+            raise RuntimeError(
+                "PostgreSQL DatabasePool is required when config.require_postgres=True"
+            )
         self._db_pool = db_pool
         self._agents = create_all_agents(self._config.resources_dir)
 
@@ -225,6 +262,44 @@ class BusinessUnderstandingEngine:
 
         return records, sorted(set(discovered_links))
 
+    def _extract_crawl_pages(
+        self,
+        business_input: BusinessInput,
+        crawl: CrawlResult,
+        records: list[RegisteredEvidence],
+        seen_section_ids: set[str],
+        discovered_links: list[str],
+        validity_period: str,
+    ) -> list[str]:
+        all_links = set(discovered_links) | set(crawl.discovered_links)
+        for page in crawl.pages:
+            extracted = extract_html_document(
+                business_input.tenant_id,
+                business_input.run_id,
+                page.final_url,
+                page.origin,
+                page.body,
+            )
+            all_links.update(extracted.discovered_links)
+            page_period = extracted.inferred_validity_period or validity_period
+            for sec in extracted.sections:
+                if sec.section_id in seen_section_ids:
+                    continue
+                seen_section_ids.add(sec.section_id)
+                records.append(
+                    RegisteredEvidence(
+                        section=sec,
+                        subject=business_input.business_name,
+                        validity_period=page_period,
+                        source_family=normalize_domain(page.final_url) or "official_website",
+                        source_url=page.final_url,
+                        source_type=page.content_type,
+                        retrieved_at=page.retrieved_at,
+                        published_at=extracted.published_at,
+                    )
+                )
+        return sorted(all_links)
+
     async def analyze(
         self,
         business_input: BusinessInput,
@@ -239,84 +314,12 @@ class BusinessUnderstandingEngine:
         """Execute full 14-agent Engine 01 analysis and return versioned machine-readable profile."""
         assert_no_prohibited_imports()
         business_input.validate()
-
-        discovered_links: list[str] = []
-        crawl_summary: dict[str, Any] = {}
-        if pre_registered_evidence is not None:
-            records = list(pre_registered_evidence)
-        else:
-            records, discovered_links = self._collect_input_evidence(
-                business_input, validity_period=validity_period, retrieved_at=retrieved_at
+        if self._config.require_postgres and self._db_pool is None:
+            raise RuntimeError(
+                "PostgreSQL DatabasePool is required when config.require_postgres=True"
             )
-            # Autonomous multi-page acquisition ONLY when explicitly authorized and configured
-            if (
-                not self._config.offline_only
-                and self._config.allow_live_acquisition
-                and business_input.official_website
-            ):
-                auth_domains = tuple(
-                    sorted(
-                        {
-                            normalize_domain(d)
-                            for d in (
-                                *business_input.authorized_domains,
-                                business_input.official_website,
-                            )
-                            if d
-                        }
-                    )
-                )
-                active_fetcher = fetcher or RestrictedFetcher(self._config, auth_domains)
-                crawl = await active_fetcher.crawl_authorized_site(
-                    business_input.official_website,
-                    max_pages=self._config.budget.max_pages,
-                )
-                crawl_summary = {
-                    "pages_fetched": len(crawl.pages),
-                    "robots_loaded": crawl.robots_loaded,
-                    "sitemap_urls_discovered": crawl.sitemap_urls_discovered,
-                    "discovered_links_count": len(crawl.discovered_links),
-                    "skipped_or_failed_count": len(crawl.skipped_or_failed),
-                    "fetched_urls": [p.final_url for p in crawl.pages],
-                }
-                discovered_links = sorted(set(discovered_links) | set(crawl.discovered_links))
-                seen_section_ids: set[str] = {r.section.section_id for r in records}
-                for page in crawl.pages:
-                    extracted = extract_html_document(
-                        business_input.tenant_id,
-                        business_input.run_id,
-                        page.final_url,
-                        page.origin,
-                        page.body,
-                    )
-                    discovered_links = sorted(set(discovered_links) | set(extracted.discovered_links))
-                    page_period = extracted.inferred_validity_period or validity_period
-                    for sec in extracted.sections:
-                        if sec.section_id in seen_section_ids:
-                            continue
-                        seen_section_ids.add(sec.section_id)
-                        records.append(
-                            RegisteredEvidence(
-                                section=sec,
-                                subject=business_input.business_name,
-                                validity_period=page_period,
-                                source_family=normalize_domain(page.final_url) or "official_website",
-                                source_url=page.final_url,
-                                source_type=page.content_type,
-                                retrieved_at=page.retrieved_at,
-                                published_at=extracted.published_at,
-                            )
-                        )
 
-        # Register immutable manifest (fails closed on digest/tenant/identity mismatch)
-        manifest = EvidenceManifest.register(
-            business_input.tenant_id,
-            business_input.run_id,
-            records,
-            expected_digest=expected_manifest_digest,
-        )
-
-        # Choose PostgreSQL durable store or in-memory deterministic store
+        # Register durable PostgreSQL run BEFORE acquisition begins so interrupted runs remain auditable
         pg_store: PostgresStore | None = None
         business_id: str | None = None
         if self._db_pool is not None:
@@ -327,8 +330,82 @@ class BusinessUnderstandingEngine:
                     "max_pages": self._config.budget.max_pages,
                     "max_followup_requests": self._config.budget.max_followup_requests,
                     "max_total_tasks": self._config.budget.max_total_tasks,
+                    "max_request_attempts": self._config.budget.max_request_attempts,
+                    "acquisition_timeout_seconds": self._config.budget.acquisition_timeout_seconds,
                 },
             )
+            task_store: PostgresStore | InMemoryTaskStore = pg_store
+        else:
+            task_store = InMemoryTaskStore()
+
+        discovered_links: list[str] = []
+        crawl_summary: dict[str, Any] = {}
+        active_fetcher: RestrictedFetcher | None = None
+        auth_domains: tuple[str, ...] = ()
+        fetched_urls: list[str] = []
+        seen_section_ids: set[str] = set()
+        followup_passes_executed = 0
+
+        if pre_registered_evidence is not None:
+            records = list(pre_registered_evidence)
+            seen_section_ids = {r.section.section_id for r in records}
+        else:
+            records, discovered_links = self._collect_input_evidence(
+                business_input, validity_period=validity_period, retrieved_at=retrieved_at
+            )
+            seen_section_ids = {r.section.section_id for r in records}
+            # Autonomous multi-page acquisition ONLY when explicitly authorized and configured
+            if (
+                not self._config.offline_only
+                and self._config.allow_live_acquisition
+                and business_input.official_website
+            ):
+                domain_candidates = [
+                    registrable_domain(business_input.official_website),
+                    normalize_domain(business_input.official_website),
+                    *(normalize_domain(d) for d in business_input.authorized_domains if d),
+                    *(
+                        normalize_domain(d)
+                        for d in business_input.authorized_subsidiary_domains
+                        if d
+                    ),
+                ]
+                auth_domains = tuple(sorted({d for d in domain_candidates if d}))
+                active_fetcher = fetcher or RestrictedFetcher(self._config, auth_domains)
+                crawl = await active_fetcher.crawl_authorized_site(
+                    business_input.official_website,
+                    max_pages=self._config.budget.max_pages,
+                )
+                fetched_urls = [p.final_url for p in crawl.pages]
+                crawl_summary = {
+                    "pages_fetched": len(crawl.pages),
+                    "robots_loaded": crawl.robots_loaded,
+                    "sitemap_urls_discovered": crawl.sitemap_urls_discovered,
+                    "discovered_links_count": len(crawl.discovered_links),
+                    "discovered_documents": list(crawl.discovered_documents),
+                    "skipped_or_failed_count": len(crawl.skipped_or_failed),
+                    "fetched_urls": list(fetched_urls),
+                    "telemetry": crawl.telemetry.to_dict() if crawl.telemetry else {},
+                    "followup_passes_executed": 0,
+                }
+                discovered_links = self._extract_crawl_pages(
+                    business_input,
+                    crawl,
+                    records,
+                    seen_section_ids,
+                    discovered_links,
+                    validity_period,
+                )
+
+        # Register immutable manifest (fails closed on digest/tenant/identity mismatch)
+        manifest = EvidenceManifest.register(
+            business_input.tenant_id,
+            business_input.run_id,
+            records,
+            expected_digest=expected_manifest_digest,
+        )
+
+        if pg_store is not None:
             await pg_store.persist_registered_evidence(
                 business_input.tenant_id,
                 business_input.run_id,
@@ -336,9 +413,6 @@ class BusinessUnderstandingEngine:
                 manifest.manifest_sha256,
                 "engine01_controller",
             )
-            task_store: PostgresStore | InMemoryTaskStore = pg_store
-        else:
-            task_store = InMemoryTaskStore()
 
         coordinator = DeterministicCoordinator(
             self._agents,
@@ -346,58 +420,159 @@ class BusinessUnderstandingEngine:
             self._config.budget,
         )
 
-        def _build_ctx(claimed: ClaimedTask, emissions: dict[str, AgentEmission]) -> AgentContext:
-            prior_claims: tuple[EvidenceClaim, ...] = ()
-            prior_meta: dict[str, Any] = {"discovered_links": discovered_links}
+        def _make_ctx_builder(
+            current_manifest: EvidenceManifest,
+            current_links: list[str],
+            task_prefix: str = "",
+        ) -> Any:
+            def _build_ctx(
+                claimed: ClaimedTask, emissions: dict[str, AgentEmission]
+            ) -> AgentContext:
+                prior_claims: tuple[EvidenceClaim, ...] = ()
+                prior_meta: dict[str, Any] = {"discovered_links": current_links}
+                t12 = f"{task_prefix}t_a12"
+                t13 = f"{task_prefix}t_a13"
+                t01 = f"{task_prefix}t_a01"
 
-            if claimed.agent_id == "A12":
-                # Collect claims from all upstream agents deterministically
-                collected = [
-                    c
-                    for tid in sorted(emissions)
-                    if tid != "t_a12"
-                    for c in emissions[tid].claims
-                ]
-                prior_claims = tuple(collected)
-            elif claimed.agent_id == "A13":
-                prior_claims = emissions["t_a12"].claims if "t_a12" in emissions else ()
-            elif claimed.agent_id == "A14":
-                prior_claims = emissions["t_a13"].claims if "t_a13" in emissions else ()
-                if "t_a01" in emissions:
-                    prior_meta["legal_entities_observed"] = emissions["t_a01"].metadata.get(
-                        "legal_entities_observed", []
-                    )
+                if claimed.agent_id == "A12":
+                    collected = [
+                        c
+                        for tid in sorted(emissions)
+                        if tid.startswith(task_prefix) and tid != t12
+                        for c in emissions[tid].claims
+                    ]
+                    prior_claims = tuple(collected)
+                elif claimed.agent_id == "A13":
+                    prior_claims = emissions[t12].claims if t12 in emissions else ()
+                elif claimed.agent_id == "A14":
+                    prior_claims = emissions[t13].claims if t13 in emissions else ()
+                    if t01 in emissions:
+                        prior_meta["legal_entities_observed"] = emissions[t01].metadata.get(
+                            "legal_entities_observed", []
+                        )
 
-            return AgentContext(
-                business_input=business_input,
-                config=self._config,
-                registered_evidence=manifest.records,
-                manifest_sha256=manifest.manifest_sha256,
-                prior_claims=prior_claims,
-                prior_metadata=prior_meta,
-                remaining_followup_budget=self._config.budget.max_followup_requests,
-                task_payload=claimed.payload,
-            )
+                return AgentContext(
+                    business_input=business_input,
+                    config=self._config,
+                    registered_evidence=current_manifest.records,
+                    manifest_sha256=current_manifest.manifest_sha256,
+                    prior_claims=prior_claims,
+                    prior_metadata=prior_meta,
+                    remaining_followup_budget=self._config.budget.max_followup_requests,
+                    task_payload=claimed.payload,
+                )
+
+            return _build_ctx
 
         coord_result = await coordinator.execute_dag(
             business_input,
             _build_default_dag(),
-            _build_ctx,
+            _make_ctx_builder(manifest, discovered_links, ""),
             task_order_override=task_order_override,
         )
+        active_prefix = ""
+
+        # Bounded A13 acquisition feedback loop (at most 1 targeted follow-up pass within page & request budgets)
+        a13_pass1 = coord_result.emissions.get("t_a13")
+        remaining_pages = self._config.budget.max_pages - len(fetched_urls)
+        if (
+            pre_registered_evidence is None
+            and active_fetcher is not None
+            and business_input.official_website
+            and a13_pass1 is not None
+            and a13_pass1.followup_requests
+            and remaining_pages > 0
+            and self._config.budget.max_followup_requests > 0
+            and task_order_override is None
+        ):
+            requested_cats: list[str] = []
+            for req in a13_pass1.followup_requests:
+                requested_cats.extend(_FOLLOWUP_KIND_TO_CATEGORY.get(req.evidence_kind, ()))
+            priority_cats = tuple(dict.fromkeys(requested_cats))
+            fetched_set = set(fetched_urls)
+            candidate_urls = [
+                u
+                for u in discovered_links
+                if u not in fetched_set and is_authorized_domain(u, auth_domains)
+            ]
+            # Prefer links matching missing categories
+            candidate_urls.sort(
+                key=lambda u: (
+                    0 if classify_page_category(u) in priority_cats else 1,
+                    page_priority(u),
+                    u,
+                )
+            )
+            followup_limit = min(remaining_pages, self._config.budget.max_followup_requests)
+            selected_seeds = tuple(candidate_urls[: followup_limit * 2])
+            if selected_seeds:
+                followup_crawl = await active_fetcher.crawl_authorized_site(
+                    business_input.official_website,
+                    max_pages=followup_limit,
+                    extra_seed_urls=selected_seeds,
+                    priority_categories=priority_cats,
+                    already_visited=frozenset(fetched_urls),
+                )
+                followup_passes_executed = 1
+                if followup_crawl.pages:
+                    fetched_urls.extend(p.final_url for p in followup_crawl.pages)
+                    discovered_links = self._extract_crawl_pages(
+                        business_input,
+                        followup_crawl,
+                        records,
+                        seen_section_ids,
+                        discovered_links,
+                        validity_period,
+                    )
+                    crawl_summary["pages_fetched"] = len(fetched_urls)
+                    crawl_summary["fetched_urls"] = list(fetched_urls)
+                    crawl_summary["followup_passes_executed"] = followup_passes_executed
+                    crawl_summary["followup_pages_fetched"] = len(followup_crawl.pages)
+                    crawl_summary["followup_telemetry"] = (
+                        followup_crawl.telemetry.to_dict() if followup_crawl.telemetry else {}
+                    )
+                    manifest = EvidenceManifest.register(
+                        business_input.tenant_id,
+                        business_input.run_id,
+                        records,
+                        expected_digest=None,
+                    )
+                    if pg_store is not None:
+                        await pg_store.persist_registered_evidence(
+                            business_input.tenant_id,
+                            business_input.run_id,
+                            list(manifest.records),
+                            manifest.manifest_sha256,
+                            "engine01_followup_controller",
+                        )
+                    active_prefix = "p2_"
+                    coord_result = await coordinator.execute_dag(
+                        business_input,
+                        _build_default_dag(active_prefix),
+                        _make_ctx_builder(manifest, discovered_links, active_prefix),
+                    )
+                else:
+                    crawl_summary["followup_passes_executed"] = followup_passes_executed
+                    crawl_summary["followup_pages_fetched"] = 0
+
+        # Normalize emission keys back to t_a01..t_a14 for profile assembly
+        normalized_emissions = {
+            (k[len(active_prefix) :] if active_prefix and k.startswith(active_prefix) else k): v
+            for k, v in coord_result.emissions.items()
+        }
 
         profile = self._assemble_profile(
             business_input=business_input,
             manifest=manifest,
-            emissions=coord_result.emissions,
+            emissions=normalized_emissions,
             audit_events=coord_result.audit_events,
             crawl_summary=crawl_summary,
         )
         profile_sha = sha256_text(canonical_json(profile))
 
         if pg_store is not None and business_id is not None:
-            a13 = coord_result.emissions.get("t_a13")
-            a14 = coord_result.emissions.get("t_a14")
+            a13 = normalized_emissions.get("t_a13")
+            a14 = normalized_emissions.get("t_a14")
             await pg_store.persist_results(
                 business_input.tenant_id,
                 business_input.run_id,
@@ -467,11 +642,20 @@ class BusinessUnderstandingEngine:
         if verified_claims:
             raise RuntimeError("invariant violation: claim marked VERIFIED without independent verification")
 
+        # Operational vs analytical completion status
+        if len(manifest.records) == 0:
+            analytical_status = "no_evidence_inaccessible"
+        elif float(a13.metadata.get("evidence_backed_coverage", 0.0) if a13 else 0.0) >= 0.5:
+            analytical_status = "complete"
+        else:
+            analytical_status = "partial_evidence"
+
         return {
             "schema_version": "photon.engine01.profile.v1",
             "tenant_id": business_input.tenant_id,
             "run_id": business_input.run_id,
             "manifest_sha256": manifest.manifest_sha256,
+            "analytical_status": analytical_status,
             "business_identity": {
                 "requested_name": business_input.business_name,
                 "resolved_identities": [c.object_value for c in _claims_for("business_identity")]
@@ -485,13 +669,20 @@ class BusinessUnderstandingEngine:
                     "subsidiaries_and_acquisitions": [
                         c.object_value for c in _claims_for("subsidiary_or_acquisition")
                     ],
+                    "former_subsidiaries": [c.object_value for c in _claims_for("former_subsidiary")],
                     "divested_entities": [c.object_value for c in _claims_for("divested_entity")],
+                    "joint_ventures": [c.object_value for c in _claims_for("joint_venture")],
+                    "partner_organizations": [c.object_value for c in _claims_for("partner_organization")],
                 },
                 "ambiguous": bool(a01.metadata.get("ambiguous_identity", False) if a01 else True),
+                "evidence_corroborated_identity": bool(
+                    a01.metadata.get("evidence_corroborated_identity", False) if a01 else False
+                ),
                 "coverage_limitations": (a01.metadata.get("coverage_limitations", []) if a01 else []),
             },
             "industry": industry_block,
             "business_models": [c.object_value for c in _claims_for("business_model")] or ["unknown"],
+            "business_activities": [c.object_value for c in _claims_for("business_activity")],
             "revenue_models": [c.object_value for c in _claims_for("revenue_model")] or ["unknown"],
             "products_and_services": [c.object_value for c in _claims_for("product_offering")]
             or ["unknown"],
@@ -547,6 +738,9 @@ class BusinessUnderstandingEngine:
                 "third_party_ai_assurance_services": [
                     c.object_value for c in _claims_for("third_party_ai_assurance")
                 ],
+                "ai_research_or_future": [
+                    c.object_value for c in _claims_for("ai_research_or_future")
+                ],
                 "deterministic_automation": [
                     c.object_value for c in _claims_for("deterministic_automation")
                 ],
@@ -573,9 +767,15 @@ class BusinessUnderstandingEngine:
             "data_readiness": {
                 "sources": [c.object_value for c in _claims_for("data_source")],
                 "formats": [c.object_value for c in _claims_for("data_format")],
+                "public_document_artifacts": [
+                    c.object_value for c in _claims_for("public_document_artifact")
+                ],
                 "constraints": [c.object_value for c in _claims_for("data_constraint")],
                 "privacy_restrictions": [c.object_value for c in _claims_for("privacy_restriction")],
                 "regulatory_constraints": [c.object_value for c in _claims_for("regulatory_constraint")],
+                "entity_compliance_posture": [
+                    c.object_value for c in _claims_for("entity_compliance_posture")
+                ],
                 "unknown_dimensions": (
                     a11.metadata.get("unknown_readiness_dimensions", []) if a11 else []
                 ),
@@ -583,6 +783,15 @@ class BusinessUnderstandingEngine:
             "evidence_coverage": {
                 "dimension_coverage_ratio": float(
                     a13.metadata.get("evidence_coverage", 0.0) if a13 else 0.0
+                ),
+                "evidence_backed_coverage": float(
+                    a13.metadata.get("evidence_backed_coverage", 0.0) if a13 else 0.0
+                ),
+                "inferred_coverage": float(
+                    a13.metadata.get("inferred_coverage", 0.0) if a13 else 0.0
+                ),
+                "contradicted_coverage": float(
+                    a13.metadata.get("contradicted_coverage", 0.0) if a13 else 0.0
                 ),
                 "registered_sections": len(manifest.records),
                 "independent_source_counts": (

@@ -1,0 +1,2208 @@
+{
+  "agent_execution_summary": {
+    "agents_executed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14"
+    ],
+    "audit_event_count": 98
+  },
+  "analytical_status": "complete",
+  "business_activities": [
+    "professional_advisory_and_assurance"
+  ],
+  "business_identity": {
+    "ambiguous": true,
+    "corporate_structure": {
+      "divested_entities": [],
+      "former_subsidiaries": [],
+      "joint_ventures": [],
+      "parent_organizations": [],
+      "partner_organizations": [],
+      "subsidiaries_and_acquisitions": []
+    },
+    "coverage_limitations": [
+      "official_pricing",
+      "public_registry"
+    ],
+    "evidence_corroborated_identity": false,
+    "founded_year": null,
+    "official_domains": [
+      "annualreport.tuvsud.com",
+      "foundation.tuvsud.com",
+      "myportal.tuvsud.com",
+      "tuvsud.com"
+    ],
+    "requested_name": "TUV SUD",
+    "resolved_identities": [
+      "unknown"
+    ]
+  },
+  "business_models": [
+    "unknown"
+  ],
+  "business_objectives": [],
+  "calibrated_confidence": {
+    "mean_claim_confidence": 0.8593,
+    "scored_claim_count": 30
+  },
+  "claims": [
+    {
+      "agent_id": "A01",
+      "anchor": {
+        "document_id": "doc_16f0dc242c11b96a",
+        "end_offset": 21,
+        "quote": "@type: BreadcrumbList",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_16f0dc242c11b96a_s0001",
+        "section_sha256": "8ffe85f857ccf8f37a2324bf28f3a4d59815166e5da01d7b38075e27dc674cd7",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "observed",
+      "calibrated_confidence": 0.98,
+      "claim_id": "clm_e48a56facfadf7eb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.672849+00:00",
+      "document_hash": "8ffe85f857ccf8f37a2324bf28f3a4d59815166e5da01d7b38075e27dc674cd7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a01-domain-match-v1",
+      "object_value": "foundation.tuvsud.com",
+      "predicate": "official_domain",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_ea286a0be672a5fb",
+      "source_family": "foundation.tuvsud.com",
+      "source_lineage": [
+        "doc_16f0dc242c11b96a_s0001"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://foundation.tuvsud.com/privacy-statement",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_16f0dc242c11b96a_s0001"
+      ],
+      "supporting_quote": "@type: BreadcrumbList",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_8b7ac044df0a24bb",
+        "end_offset": 283,
+        "quote": "and we want you to feel safe and secure when you visit our website or use our online offers. T\u00dcV S\u00dcD is a leading techni",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_8b7ac044df0a24bb_s0005",
+        "section_sha256": "1f75dbac996865790ae915f68e222bd8fc9785a8331d33e35ca5787008057a30",
+        "start_offset": 163,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.687729,
+      "claim_id": "clm_2890e863d306ddf3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:36.103016+00:00",
+      "document_hash": "1f75dbac996865790ae915f68e222bd8fc9785a8331d33e35ca5787008057a30",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "industry_primary_v1@3d3a7eb7",
+      "object_value": {
+        "code": "professional_services",
+        "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "naics_code": "541611"
+      },
+      "predicate": "primary_industry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_bd77226fb76d7de1",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_8b7ac044df0a24bb_s0005"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/privacy-statement",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_8b7ac044df0a24bb_s0005"
+      ],
+      "supporting_quote": "and we want you to feel safe and secure when you visit our website or use our online offers. T\u00dcV S\u00dcD is a leading techni",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A04",
+      "anchor": {
+        "document_id": "doc_c2f551a211377cc8",
+        "end_offset": 227,
+        "quote": "testing, inspection and certification company, we support STEM (science, technology, engineering, mathematics) education",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c2f551a211377cc8_s0006",
+        "section_sha256": "572d838dfe5d4dd77193cda0a02b5a16e7afc2df93ea8ce86c88acc7631b5cd9",
+        "start_offset": 107,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.6809,
+      "claim_id": "clm_b83710580cb5672c",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:36.816722+00:00",
+      "document_hash": "572d838dfe5d4dd77193cda0a02b5a16e7afc2df93ea8ce86c88acc7631b5cd9",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a04-subindustry-hierarchy-v1",
+      "object_value": {
+        "code": "testing_inspection_certification",
+        "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "parent_industry": "professional_services"
+      },
+      "predicate": "subindustry",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e4f8271d10a9549a",
+      "source_family": "foundation.tuvsud.com",
+      "source_lineage": [
+        "doc_c2f551a211377cc8_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://foundation.tuvsud.com/",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c2f551a211377cc8_s0006"
+      ],
+      "supporting_quote": "testing, inspection and certification company, we support STEM (science, technology, engineering, mathematics) education",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A05",
+      "anchor": {
+        "document_id": "doc_8b7ac044df0a24bb",
+        "end_offset": 426,
+        "quote": "advisory services",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_8b7ac044df0a24bb_s0005",
+        "section_sha256": "1f75dbac996865790ae915f68e222bd8fc9785a8331d33e35ca5787008057a30",
+        "start_offset": 409,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.9,
+      "claim_id": "clm_5b251c185f4c4d8e",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:36.103016+00:00",
+      "document_hash": "1f75dbac996865790ae915f68e222bd8fc9785a8331d33e35ca5787008057a30",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a05-business-activity-v1",
+      "object_value": "professional_advisory_and_assurance",
+      "predicate": "business_activity",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_bd77226fb76d7de1",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_8b7ac044df0a24bb_s0005"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/privacy-statement",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_8b7ac044df0a24bb_s0005"
+      ],
+      "supporting_quote": "advisory services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_c4c0e56a3d4847b0",
+        "end_offset": 159,
+        "quote": "help organisations improve operations, reduce risks, and maintain a competitive edge amidst industrial and regulatory challenges",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c4c0e56a3d4847b0_s0034",
+        "section_sha256": "1009893b8a59c9c5d4a5bf4de017a4b9f6a048d3d756adde028b28b8123f815d",
+        "start_offset": 31,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_9b45f968a856fc48",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.252503+00:00",
+      "document_hash": "1009893b8a59c9c5d4a5bf4de017a4b9f6a048d3d756adde028b28b8123f815d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help organisations improve operations, reduce risks, and maintain a competitive edge amidst industrial and regulatory challenges",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2515787c7c188684",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c4c0e56a3d4847b0_s0034"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/management-system-certification",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c4c0e56a3d4847b0_s0034"
+      ],
+      "supporting_quote": "help organisations improve operations, reduce risks, and maintain a competitive edge amidst industrial and regulatory challenges",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_c4c0e56a3d4847b0",
+        "end_offset": 16,
+        "quote": "Related services",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c4c0e56a3d4847b0_s0025",
+        "section_sha256": "6f78c685910072a44cfa80f01384533486071dab70af3180090441afb3a3bb67",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_e51e497b6d8d46ab",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.252503+00:00",
+      "document_hash": "6f78c685910072a44cfa80f01384533486071dab70af3180090441afb3a3bb67",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Related services",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Related services"
+      },
+      "snapshot_id": "snap_29b87f826226f49f",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c4c0e56a3d4847b0_s0025"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/management-system-certification",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c4c0e56a3d4847b0_s0025"
+      ],
+      "supporting_quote": "Related services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_c4c0e56a3d4847b0",
+        "end_offset": 17,
+        "quote": "Common challenges",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c4c0e56a3d4847b0_s0005",
+        "section_sha256": "ee216983fd74cf84becf48be53c490686005237229f4e48c5baf0640c80b7791",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_7e4487bac2798f30",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.252503+00:00",
+      "document_hash": "ee216983fd74cf84becf48be53c490686005237229f4e48c5baf0640c80b7791",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Common challenges",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Common challenges"
+      },
+      "snapshot_id": "snap_3eb96d07b01835a3",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c4c0e56a3d4847b0_s0005"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/management-system-certification",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c4c0e56a3d4847b0_s0005"
+      ],
+      "supporting_quote": "Common challenges",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_c4c0e56a3d4847b0",
+        "end_offset": 205,
+        "quote": "Discover our management system certification services",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c4c0e56a3d4847b0_s0002",
+        "section_sha256": "5558f8916f70386e43a9ef08d42e9a220aed865b4d9e08c61532e8bf42590012",
+        "start_offset": 152,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_dcaf4b8b388c1eb7",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.252503+00:00",
+      "document_hash": "5558f8916f70386e43a9ef08d42e9a220aed865b4d9e08c61532e8bf42590012",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "Discover our management system certification services",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Discover our management system certification services"
+      },
+      "snapshot_id": "snap_a85a48f3048a9799",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c4c0e56a3d4847b0_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/management-system-certification",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c4c0e56a3d4847b0_s0002"
+      ],
+      "supporting_quote": "Discover our management system certification services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_c4c0e56a3d4847b0",
+        "end_offset": 31,
+        "quote": "Management system certification",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c4c0e56a3d4847b0_s0004",
+        "section_sha256": "46af7ab518efde3443ed918861515e22d342c7d3e6ba73fda2bef2da01522b46",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_26cd897aed82900f",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.252503+00:00",
+      "document_hash": "46af7ab518efde3443ed918861515e22d342c7d3e6ba73fda2bef2da01522b46",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Management system certification",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Management system certification"
+      },
+      "snapshot_id": "snap_1eeeaeed3a92d3b8",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c4c0e56a3d4847b0_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/management-system-certification",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c4c0e56a3d4847b0_s0004"
+      ],
+      "supporting_quote": "Management system certification",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_c4c0e56a3d4847b0",
+        "end_offset": 48,
+        "quote": "Why management system certification is important",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c4c0e56a3d4847b0_s0012",
+        "section_sha256": "01133cc8939cc0bcb719d8b25d5ebab57f94537f70541db9f685ab7217a97f71",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_deb781957fe19679",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.252503+00:00",
+      "document_hash": "01133cc8939cc0bcb719d8b25d5ebab57f94537f70541db9f685ab7217a97f71",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Why management system certification is important",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Why management system certification is important"
+      },
+      "snapshot_id": "snap_220c78718a117deb",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c4c0e56a3d4847b0_s0012"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/management-system-certification",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c4c0e56a3d4847b0_s0012"
+      ],
+      "supporting_quote": "Why management system certification is important",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_c981434e60f73d1a",
+        "end_offset": 10,
+        "quote": "Inspection",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c981434e60f73d1a_s0004",
+        "section_sha256": "6e4fa13da486be425334496f4f3814bdbf972d068bbeb713ba7832191b9c29b6",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_57031e28022807b2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:34.524924+00:00",
+      "document_hash": "6e4fa13da486be425334496f4f3814bdbf972d068bbeb713ba7832191b9c29b6",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Inspection",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Inspection"
+      },
+      "snapshot_id": "snap_d23189049e01266e",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c981434e60f73d1a_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/inspection",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c981434e60f73d1a_s0004"
+      ],
+      "supporting_quote": "Inspection",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_c981434e60f73d1a",
+        "end_offset": 184,
+        "quote": "Discover our inspection services",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c981434e60f73d1a_s0002",
+        "section_sha256": "e8817f7a3211bdb0f11490bf5278eab2e8d805a49f1e82a7c1ac0cef9584d030",
+        "start_offset": 152,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_25be28528712ea2d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:34.524924+00:00",
+      "document_hash": "e8817f7a3211bdb0f11490bf5278eab2e8d805a49f1e82a7c1ac0cef9584d030",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "Discover our inspection services",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Discover our inspection services"
+      },
+      "snapshot_id": "snap_7565ce06f86ae9a3",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c981434e60f73d1a_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/inspection",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c981434e60f73d1a_s0002"
+      ],
+      "supporting_quote": "Discover our inspection services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_c981434e60f73d1a",
+        "end_offset": 184,
+        "quote": "inspection services",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c981434e60f73d1a_s0002",
+        "section_sha256": "e8817f7a3211bdb0f11490bf5278eab2e8d805a49f1e82a7c1ac0cef9584d030",
+        "start_offset": 165,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.88,
+      "claim_id": "clm_e64689b8c386b6fa",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:34.524924+00:00",
+      "document_hash": "e8817f7a3211bdb0f11490bf5278eab2e8d805a49f1e82a7c1ac0cef9584d030",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-enterprise-offering-v1",
+      "object_value": "inspection services",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "inspection services"
+      },
+      "snapshot_id": "snap_7565ce06f86ae9a3",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c981434e60f73d1a_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/inspection",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c981434e60f73d1a_s0002"
+      ],
+      "supporting_quote": "inspection services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_e17d9bd06861392d",
+        "end_offset": 17,
+        "quote": "Related resources",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_e17d9bd06861392d_s0018",
+        "section_sha256": "bf1158c509ea774339c0f95e94c13eaf09f73b5343340593aea88dcc44211846",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_200c59aab660b4ab",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.168186+00:00",
+      "document_hash": "bf1158c509ea774339c0f95e94c13eaf09f73b5343340593aea88dcc44211846",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Related resources",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Related resources"
+      },
+      "snapshot_id": "snap_d599bad9077054b9",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_e17d9bd06861392d_s0018"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/auditing",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_e17d9bd06861392d_s0018"
+      ],
+      "supporting_quote": "Related resources",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_e17d9bd06861392d",
+        "end_offset": 182,
+        "quote": "Discover our auditing services",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_e17d9bd06861392d_s0002",
+        "section_sha256": "fe995f789f29e379b490f6d58acf89a7b9b863d8026c268d64521beb2cdebbbd",
+        "start_offset": 152,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_841d6ec866703272",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.168186+00:00",
+      "document_hash": "fe995f789f29e379b490f6d58acf89a7b9b863d8026c268d64521beb2cdebbbd",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "Discover our auditing services",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Discover our auditing services"
+      },
+      "snapshot_id": "snap_98c088a07531cf4c",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_e17d9bd06861392d_s0002"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/auditing",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_e17d9bd06861392d_s0002"
+      ],
+      "supporting_quote": "Discover our auditing services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_e17d9bd06861392d",
+        "end_offset": 202,
+        "quote": "help you get to the root cause of inefficiencies and improve your organisation\u2019s integrity, efficiency, and stability",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_e17d9bd06861392d_s0007",
+        "section_sha256": "9e7b20ea0b3564846c9f1b5cf6ea453455cfdf18289d0f1ab390e8bb70734e10",
+        "start_offset": 85,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.86,
+      "claim_id": "clm_a4c9a220b983c95a",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.168186+00:00",
+      "document_hash": "9e7b20ea0b3564846c9f1b5cf6ea453455cfdf18289d0f1ab390e8bb70734e10",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-value-prop-v1",
+      "object_value": "help you get to the root cause of inefficiencies and improve your organisation\u2019s integrity, efficiency, and stability",
+      "predicate": "value_proposition",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_e6f57a711d420786",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_e17d9bd06861392d_s0007"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/auditing",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_e17d9bd06861392d_s0007"
+      ],
+      "supporting_quote": "help you get to the root cause of inefficiencies and improve your organisation\u2019s integrity, efficiency, and stability",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_e17d9bd06861392d",
+        "end_offset": 8,
+        "quote": "Auditing",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_e17d9bd06861392d_s0004",
+        "section_sha256": "ca3a7a351944964bf9c0ba7f5fbcb1b351a87377090745434ab7444105843722",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.82,
+      "claim_id": "clm_36a01abdd7d71dbb",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.168186+00:00",
+      "document_hash": "ca3a7a351944964bf9c0ba7f5fbcb1b351a87377090745434ab7444105843722",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-catalog-heading-v1",
+      "object_value": "Auditing",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Auditing"
+      },
+      "snapshot_id": "snap_14a18091f861cf16",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_e17d9bd06861392d_s0004"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/auditing",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_e17d9bd06861392d_s0004"
+      ],
+      "supporting_quote": "Auditing",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A06",
+      "anchor": {
+        "document_id": "doc_f2f0755a915573cc",
+        "end_offset": 197,
+        "quote": "Discover our artificial intelligence services",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_f2f0755a915573cc_s0002",
+        "section_sha256": "b443cb6c7f436576de7563a2e137db7c88eb1b1937ab23dbb93b9609cbb6ec03",
+        "start_offset": 152,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.93,
+      "claim_id": "clm_c7996e9830ea37f2",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.660334+00:00",
+      "document_hash": "b443cb6c7f436576de7563a2e137db7c88eb1b1937ab23dbb93b9609cbb6ec03",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a06-jsonld-offering-v1",
+      "object_value": "Discover our artificial intelligence services",
+      "predicate": "product_offering",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "product": "Discover our artificial intelligence services"
+      },
+      "snapshot_id": "snap_f9bf291ce0993e3b",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_f2f0755a915573cc_s0002"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/topics/artificial-intelligence",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_f2f0755a915573cc_s0002"
+      ],
+      "supporting_quote": "Discover our artificial intelligence services",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_8b7ac044df0a24bb",
+        "end_offset": 395,
+        "quote": "developer",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_8b7ac044df0a24bb_s0041",
+        "section_sha256": "8d153a3897ac753e1a1a67279040b7ee5b71092d27c249c5669a4f8d38abf06c",
+        "start_offset": 386,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_64d82ffa9ab4ee83",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:36.103016+00:00",
+      "document_hash": "8d153a3897ac753e1a1a67279040b7ee5b71092d27c249c5669a4f8d38abf06c",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "developers_engineering",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "developers_engineering"
+      },
+      "snapshot_id": "snap_35a70af02c077955",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_8b7ac044df0a24bb_s0041"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/privacy-statement",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_8b7ac044df0a24bb_s0041"
+      ],
+      "supporting_quote": "developer",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A07",
+      "anchor": {
+        "document_id": "doc_982bad2b1d1145e6",
+        "end_offset": 81,
+        "quote": "manufacturers",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_982bad2b1d1145e6_s0024",
+        "section_sha256": "24f6bf7855ef233091966375f422702f4bee4af4cbf4b1cdfd784cea8951875e",
+        "start_offset": 68,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.91,
+      "claim_id": "clm_97db0e98a5ca75b0",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:34.211316+00:00",
+      "document_hash": "24f6bf7855ef233091966375f422702f4bee4af4cbf4b1cdfd784cea8951875e",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a07-segment-v1",
+      "object_value": "industrial_manufacturers",
+      "predicate": "target_customer_segment",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {
+        "segment": "industrial_manufacturers"
+      },
+      "snapshot_id": "snap_6aac1c08b9890977",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_982bad2b1d1145e6_s0024"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_982bad2b1d1145e6_s0024"
+      ],
+      "supporting_quote": "manufacturers",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_c4c0e56a3d4847b0",
+        "end_offset": 159,
+        "quote": "regulatory challenges",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c4c0e56a3d4847b0_s0034",
+        "section_sha256": "1009893b8a59c9c5d4a5bf4de017a4b9f6a048d3d756adde028b28b8123f815d",
+        "start_offset": 138,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_f35d563c78ebb182",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.252503+00:00",
+      "document_hash": "1009893b8a59c9c5d4a5bf4de017a4b9f6a048d3d756adde028b28b8123f815d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "compliance_risk",
+        "summary": "regulatory challenges"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_2515787c7c188684",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c4c0e56a3d4847b0_s0034"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/management-system-certification",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c4c0e56a3d4847b0_s0034"
+      ],
+      "supporting_quote": "regulatory challenges",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A08",
+      "anchor": {
+        "document_id": "doc_c981434e60f73d1a",
+        "end_offset": 75,
+        "quote": "downtimeAddressing equipment failures through predictive maintenance",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c981434e60f73d1a_s0009",
+        "section_sha256": "2c3554e46a2f9803ae1488928b74f855f8708e1f788ba62a44dd2cabc1136be7",
+        "start_offset": 7,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "inferred",
+      "calibrated_confidence": 0.75,
+      "claim_id": "clm_2c68557e7795db53",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:34.524924+00:00",
+      "document_hash": "2c3554e46a2f9803ae1488928b74f855f8708e1f788ba62a44dd2cabc1136be7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a08-pain-category-v1",
+      "object_value": {
+        "category": "latency_scalability",
+        "summary": "downtimeAddressing equipment failures through predictive maintenance"
+      },
+      "predicate": "customer_pain_point",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f276ed5a6dfbf9ee",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c981434e60f73d1a_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/inspection",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c981434e60f73d1a_s0009"
+      ],
+      "supporting_quote": "downtimeAddressing equipment failures through predictive maintenance",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_c981434e60f73d1a",
+        "end_offset": 155,
+        "quote": "predictive maintenance and risk-based inspections can avoid unplanned shutdowns and optimise operation",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c981434e60f73d1a_s0009",
+        "section_sha256": "2c3554e46a2f9803ae1488928b74f855f8708e1f788ba62a44dd2cabc1136be7",
+        "start_offset": 53,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_89edca017ea0ef75",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:34.524924+00:00",
+      "document_hash": "2c3554e46a2f9803ae1488928b74f855f8708e1f788ba62a44dd2cabc1136be7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "predictive maintenance and risk-based inspections can avoid unplanned shutdowns and optimise operation",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_f276ed5a6dfbf9ee",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c981434e60f73d1a_s0009"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/inspection",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c981434e60f73d1a_s0009"
+      ],
+      "supporting_quote": "predictive maintenance and risk-based inspections can avoid unplanned shutdowns and optimise operation",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A09",
+      "anchor": {
+        "document_id": "doc_c981434e60f73d1a",
+        "end_offset": 183,
+        "quote": "digital twins, and the increased demand for non-destructive testing (NDT)",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c981434e60f73d1a_s0011",
+        "section_sha256": "286c00d9fc7c370a0aa7f816b5cae0dd1d741882d516055d3a86a91d7ed33e38",
+        "start_offset": 110,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "advertised",
+      "calibrated_confidence": 0.72,
+      "claim_id": "clm_ce8e0bc19a119379",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:34.524924+00:00",
+      "document_hash": "286c00d9fc7c370a0aa7f816b5cae0dd1d741882d516055d3a86a91d7ed33e38",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a09-technical-ai-v1",
+      "object_value": {
+        "capability": "digital twins, and the increased demand for non-destructive testing (NDT)",
+        "classification": "advertised_with_detail"
+      },
+      "predicate": "ai_capability",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_9d1e12fff2ac4ad4",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c981434e60f73d1a_s0011"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/inspection",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c981434e60f73d1a_s0011"
+      ],
+      "supporting_quote": "digital twins, and the increased demand for non-destructive testing (NDT)",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "inferred"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_16f0dc242c11b96a",
+        "end_offset": 1538,
+        "quote": "GDPR",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_16f0dc242c11b96a_s0005",
+        "section_sha256": "a5ca123e365bfe4d252d1733ff6fb924ad33bf12a913ecb51865410210d13c0d",
+        "start_offset": 1534,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.96,
+      "claim_id": "clm_74b9c46803900ba6",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.672849+00:00",
+      "document_hash": "a5ca123e365bfe4d252d1733ff6fb924ad33bf12a913ecb51865410210d13c0d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-privacy-rule-v1",
+      "object_value": "GDPR",
+      "predicate": "privacy_restriction",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_8a4101730c8e9f84",
+      "source_family": "foundation.tuvsud.com",
+      "source_lineage": [
+        "doc_16f0dc242c11b96a_s0005"
+      ],
+      "source_reliability": "high",
+      "source_type": "text/html",
+      "source_url": "https://foundation.tuvsud.com/privacy-statement",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_16f0dc242c11b96a_s0005"
+      ],
+      "supporting_quote": "GDPR",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_992ba21c21940bd2",
+        "end_offset": 41,
+        "quote": "PDF",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_992ba21c21940bd2_s0006",
+        "section_sha256": "8b67f8b2faca2ef212a0196d2bf43a8e39f0dc6906d6dd65b39f67dd80848d19",
+        "start_offset": 38,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_335c040cd95adc54",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:34.157681+00:00",
+      "document_hash": "8b67f8b2faca2ef212a0196d2bf43a8e39f0dc6906d6dd65b39f67dd80848d19",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-data-format-v1",
+      "object_value": "PDF",
+      "predicate": "public_document_artifact",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_1440b1543066847e",
+      "source_family": "foundation.tuvsud.com",
+      "source_lineage": [
+        "doc_992ba21c21940bd2_s0006"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://foundation.tuvsud.com/news-and-updates/annual-reports",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_992ba21c21940bd2_s0006"
+      ],
+      "supporting_quote": "PDF",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_c4c0e56a3d4847b0",
+        "end_offset": 8,
+        "quote": "ISO 9001",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c4c0e56a3d4847b0_s0026",
+        "section_sha256": "8b22270e0cd51bfa798df3c6dbb96f759363a3dabba65d36074b8563cd78abc7",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_46d1fe41b0d1f74d",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.252503+00:00",
+      "document_hash": "8b22270e0cd51bfa798df3c6dbb96f759363a3dabba65d36074b8563cd78abc7",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 9001",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_31b33593be7f9978",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c4c0e56a3d4847b0_s0026"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/management-system-certification",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c4c0e56a3d4847b0_s0026"
+      ],
+      "supporting_quote": "ISO 9001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_c4c0e56a3d4847b0",
+        "end_offset": 9,
+        "quote": "ISO 14001",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c4c0e56a3d4847b0_s0027",
+        "section_sha256": "46dde4f7e07081b9e3688232453be7f59e9fe36ff9653f210d0637ebdd22bb27",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_527cb6eff0d63c02",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.252503+00:00",
+      "document_hash": "46dde4f7e07081b9e3688232453be7f59e9fe36ff9653f210d0637ebdd22bb27",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 14001",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_793765ce66114e76",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c4c0e56a3d4847b0_s0027"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/management-system-certification",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c4c0e56a3d4847b0_s0027"
+      ],
+      "supporting_quote": "ISO 14001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_c4c0e56a3d4847b0",
+        "end_offset": 9,
+        "quote": "ISO 45001",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c4c0e56a3d4847b0_s0028",
+        "section_sha256": "895e3a6519e6bb16b751d244ee0eddcfadccba8359ff2a6d6dd40b298430568d",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_a114f5eb40a1e4f3",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.252503+00:00",
+      "document_hash": "895e3a6519e6bb16b751d244ee0eddcfadccba8359ff2a6d6dd40b298430568d",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 45001",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_784fa149fd6c5f03",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c4c0e56a3d4847b0_s0028"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/management-system-certification",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c4c0e56a3d4847b0_s0028"
+      ],
+      "supporting_quote": "ISO 45001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    },
+    {
+      "agent_id": "A11",
+      "anchor": {
+        "document_id": "doc_c4c0e56a3d4847b0",
+        "end_offset": 9,
+        "quote": "ISO 50001",
+        "run_id": "u20_03_tuvsud_v2",
+        "section_id": "doc_c4c0e56a3d4847b0_s0029",
+        "section_sha256": "928e0cfe4032cc27646a5feda5ab743136b12ba3a7af17ded43794e52f2d6e0a",
+        "start_offset": 0,
+        "tenant_id": "live_unseen_20_v2"
+      },
+      "assertion_origin": "documented",
+      "calibrated_confidence": 0.95,
+      "claim_id": "clm_cd7069d304dd4104",
+      "currency": null,
+      "discovered_at": "2026-12-07T19:33:35.252503+00:00",
+      "document_hash": "928e0cfe4032cc27646a5feda5ab743136b12ba3a7af17ded43794e52f2d6e0a",
+      "extractor_version": "photon-bue-0.2.0",
+      "functional_verified": false,
+      "inference_rule_id": "a11-regulatory-constraint-v1",
+      "object_value": "ISO 50001",
+      "predicate": "regulatory_constraint",
+      "published_at": null,
+      "refuting_evidence_ids": [],
+      "scope": {},
+      "snapshot_id": "snap_b51beb668933beed",
+      "source_family": "tuvsud.com",
+      "source_lineage": [
+        "doc_c4c0e56a3d4847b0_s0029"
+      ],
+      "source_reliability": "medium",
+      "source_type": "text/html",
+      "source_url": "https://www.tuvsud.com/en/services/management-system-certification",
+      "subject_entity": "TUV SUD",
+      "supporting_evidence_ids": [
+        "doc_c4c0e56a3d4847b0_s0029"
+      ],
+      "supporting_quote": "ISO 50001",
+      "units": null,
+      "validity_period": "2026",
+      "verification_status": "supported"
+    }
+  ],
+  "contradictions": [],
+  "customer_pain_points": [
+    {
+      "assertion_origin": "inferred",
+      "category": "compliance_risk",
+      "status": "inferred",
+      "summary": "regulatory challenges"
+    },
+    {
+      "assertion_origin": "inferred",
+      "category": "latency_scalability",
+      "status": "inferred",
+      "summary": "downtimeAddressing equipment failures through predictive maintenance"
+    }
+  ],
+  "customer_workflows": [],
+  "data_readiness": {
+    "constraints": [],
+    "entity_compliance_posture": [],
+    "formats": [],
+    "privacy_restrictions": [
+      "GDPR"
+    ],
+    "public_document_artifacts": [
+      "PDF"
+    ],
+    "regulatory_constraints": [
+      "ISO 9001",
+      "ISO 14001",
+      "ISO 45001",
+      "ISO 50001"
+    ],
+    "sources": [],
+    "unknown_dimensions": [
+      "data_formats",
+      "data_quality_constraints",
+      "data_sources",
+      "data_volume",
+      "labeling_availability"
+    ]
+  },
+  "documented_customers": [],
+  "evidence_coverage": {
+    "contradicted_coverage": 0.0,
+    "crawl_summary": {
+      "discovered_documents": [
+        "https://foundation.tuvsud.com/-/media/tuvsud-stiftung-relaunch/aktuelles/publikationen/jahresbericht-2021-tuev-sued-stiftung.pdf",
+        "https://foundation.tuvsud.com/-/media/tuvsud-stiftung-relaunch/aktuelles/publikationen/stiftungsbericht-en-2022-b.pdf",
+        "https://foundation.tuvsud.com/-/media/tuvsud-stiftung-relaunch/aktuelles/publikationen/tuev-sued-stiftung-jahresbericht-2020-online.pdf",
+        "https://foundation.tuvsud.com/-/media/tuvsud-stiftung-relaunch/aktuelles/publikationen/tuv-sud-foundation-annual-report-2023-en.pdf",
+        "https://foundation.tuvsud.com/-/media/tuvsud-stiftung-relaunch/aktuelles/publikationen/tuv-sud-foundation-annual-report-2024-2025-en.pdf",
+        "https://foundation.tuvsud.com/-/media/tuvsud-stiftung-relaunch/aktuelles/publikationen/tuv-sud-foundation-annual-report-2025-2026-en.pdf",
+        "https://madc.tuvsud.com/m/4cb1f310f302c9ac/original/TIC_Council_Quality_Paper.pdf",
+        "https://madc.tuvsud.com/m/52d3051d9d0470cb/original/Audit-Services.pdf",
+        "https://www.annualreport.tuvsud.com/2025/assets/pdf/en/TUV_SUD_SR25_Web_EN.pdf"
+      ],
+      "discovered_links_count": 465,
+      "fetched_urls": [
+        "https://www.tuvsud.com/en",
+        "https://foundation.tuvsud.com/news-and-updates/annual-reports",
+        "https://www.tuvsud.com/en/about-us/business",
+        "https://www.tuvsud.com/en/services/auditing",
+        "https://www.tuvsud.com/en/services/inspection",
+        "https://www.tuvsud.com/en/services/management-system-certification",
+        "https://www.tuvsud.com/en/sustainability-commitment",
+        "https://foundation.tuvsud.com/privacy-statement",
+        "https://www.tuvsud.com/en/privacy-statement",
+        "https://www.tuvsud.com/en/topics/artificial-intelligence",
+        "https://foundation.tuvsud.com/",
+        "https://myportal.tuvsud.com/web/guest/home?p_p_id=com_liferay_login_web_portlet_LoginPortlet&p_p_lifecycle=0&_com_liferay_login_web_portlet_LoginPortlet_redirect=%2F",
+        "https://www.annualreport.tuvsud.com/2025/en/sustainability-report/",
+        "https://www.annualreport.tuvsud.com/2025/en/",
+        "https://www.tuvsud.com/en/industries/automotive"
+      ],
+      "followup_passes_executed": 0,
+      "pages_fetched": 15,
+      "robots_loaded": true,
+      "sitemap_urls_discovered": 1,
+      "skipped_or_failed_count": 0,
+      "telemetry": {
+        "bytes_downloaded": 2667593,
+        "deadline_reached": false,
+        "dns_cache_hits": 29,
+        "dns_lookups": 5,
+        "elapsed_seconds": 10.391,
+        "failure_counts": {},
+        "requests_attempted": 15,
+        "requests_succeeded": 15,
+        "robots_policies": {
+          "https://foundation.tuvsud.com": "http_200_parsed",
+          "https://myportal.tuvsud.com": "http_200_parsed",
+          "https://sustainabilityreport.tuvsud.com": "http_200_parsed",
+          "https://www.annualreport.tuvsud.com": "http_200_parsed",
+          "https://www.tuvsud.com": "http_200_parsed"
+        },
+        "sitemaps_parsed": 4,
+        "tripped_origins": []
+      }
+    },
+    "dimension_coverage_ratio": 0.7273,
+    "evidence_backed_coverage": 0.5455,
+    "independent_source_counts": {
+      "ai_capability": 2,
+      "business_activity": 1,
+      "customer_pain_point": 2,
+      "official_domain": 1,
+      "primary_industry": 1,
+      "privacy_restriction": 1,
+      "product_offering": 11,
+      "public_document_artifact": 1,
+      "regulatory_constraint": 4,
+      "subindustry": 1,
+      "target_customer_segment": 2,
+      "value_proposition": 2
+    },
+    "inferred_coverage": 0.1818,
+    "marketing_logo_sections_ignored_as_stats": 0,
+    "provenance_audit": {
+      "independent_source_families": 26,
+      "manifest_sha256": "ca68ebc34932f81f9b4354ddaa344b23fdd429e0c5b75f4597833e77a54da679",
+      "registered_sections": 608,
+      "rejected_unanchored_claims": 0,
+      "validated_claims": 30
+    },
+    "registered_sections": 608
+  },
+  "existing_ai_capabilities": {
+    "ai_research_or_future": [],
+    "capabilities": [
+      {
+        "assertion_origin": "advertised",
+        "capability": "predictive maintenance and risk-based inspections can avoid unplanned shutdowns and optimise operation",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      },
+      {
+        "assertion_origin": "advertised",
+        "capability": "digital twins, and the increased demand for non-destructive testing (NDT)",
+        "classification": "advertised_with_detail",
+        "functional_verified": false,
+        "status": "inferred"
+      }
+    ],
+    "deterministic_automation": [],
+    "marketing_hype_rejected": 0,
+    "stance": [],
+    "third_party_ai_assurance_services": []
+  },
+  "followup_requests": [
+    {
+      "evidence_kind": "official_pricing",
+      "priority": 15,
+      "reason": "missing evidence for required dimension: pricing_structure",
+      "requesting_agent": "A13",
+      "target_agent": "A06",
+      "target_url": null
+    },
+    {
+      "evidence_kind": "official_about",
+      "priority": 40,
+      "reason": "missing evidence for required dimension: business_objectives",
+      "requesting_agent": "A13",
+      "target_agent": "A10",
+      "target_url": null
+    }
+  ],
+  "industry": {
+    "abstained": false,
+    "calibrated_confidence": 0.687729,
+    "model_metadata": {
+      "margin": 0.608557,
+      "matched_terms": [
+        "10",
+        "27001",
+        "500",
+        "9001",
+        "academy",
+        "access",
+        "ad",
+        "ads",
+        "advance",
+        "advisory",
+        "agency",
+        "analytics",
+        "and",
+        "and access",
+        "and certification"
+      ],
+      "model_name": "industry_primary_v1",
+      "probabilities": {
+        "b2b_saas": 0.079173,
+        "consumer_apps": 0.022609,
+        "ecommerce": 0.013859,
+        "education": 0.02449,
+        "fintech": 0.018926,
+        "healthcare": 0.038832,
+        "logistics": 0.025535,
+        "manufacturing": 0.069166,
+        "marketplace": 0.019681,
+        "professional_services": 0.687729
+      }
+    },
+    "primary": {
+      "code": "professional_services",
+      "label": "Professional, Engineering, Consulting & Technical Assurance Services",
+      "naics_code": "541611"
+    },
+    "secondary": [],
+    "subindustry": {
+      "code": "testing_inspection_certification",
+      "label": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+      "parent_industry": "professional_services"
+    }
+  },
+  "knowledge_graph": {
+    "entities": [
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Inspection",
+        "entity_id": "ent_0166298b38cd0f4f",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help organisations improve operations, reduce risks, and maintain a competitive edge amidst industrial and regulatory challenges",
+        "entity_id": "ent_0bba0d9bb62ac3e3",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Auditing",
+        "entity_id": "ent_0e13d4a557af1167",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 50001",
+        "entity_id": "ent_0e1fbd361321308c",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "compliance_risk",
+        "entity_id": "ent_1aa7b77d0566e3f6",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "GDPR",
+        "entity_id": "ent_1fde51b2b0b45f17",
+        "entity_type": "privacy_restriction"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "PDF",
+        "entity_id": "ent_3a8a3c638e6b7623",
+        "entity_type": "document_artifact"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Why management system certification is important",
+        "entity_id": "ent_3d8cdd699677a7fc",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 14001",
+        "entity_id": "ent_436aa73e66e661bc",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [
+          "Adobe Systems Software Ireland Limited",
+          "Auto Service GmbH",
+          "Google Ads is operated by Google LLC",
+          "Google Ireland Limited",
+          "Google LLC",
+          "HubSpot Ireland Limited",
+          "Oracle Corporation",
+          "Quantcast is a service of Quantcast Corporation",
+          "The provider of this service is Google LLC",
+          "Vimeo is a service supplied by Vimeo LLC",
+          "Webconnex LLC",
+          "YouTube is a service provided by Google Ireland Limited"
+        ],
+        "attributes": {},
+        "canonical_name": "TUV SUD",
+        "entity_id": "ent_50c381d54ea3bc2c",
+        "entity_type": "organization"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Discover our management system certification services",
+        "entity_id": "ent_600a6c9f77cff2f0",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Discover our inspection services",
+        "entity_id": "ent_73850d9be8a878c0",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "digital twins, and the increased demand for non-destructive testing (NDT)",
+        "entity_id": "ent_963b8e82b295f663",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "latency_scalability",
+        "entity_id": "ent_9e8ef6892b344551",
+        "entity_type": "pain_point"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Discover our auditing services",
+        "entity_id": "ent_a81c91177256fbf6",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 45001",
+        "entity_id": "ent_b4391be0d779f644",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Management system certification",
+        "entity_id": "ent_b59b6905bb8617a2",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "professional_advisory_and_assurance",
+        "entity_id": "ent_b7d340d4290a6816",
+        "entity_type": "business_activity"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Discover our artificial intelligence services",
+        "entity_id": "ent_bcc301cd7427a01e",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "developers_engineering",
+        "entity_id": "ent_bd12ad64cbea7c77",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "industrial_manufacturers",
+        "entity_id": "ent_c2494dfc2abbdf6b",
+        "entity_type": "customer_segment"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "ISO 9001",
+        "entity_id": "ent_d0a9f371acb17c0b",
+        "entity_type": "regulatory_standard"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Professional, Engineering, Consulting & Technical Assurance Services",
+        "entity_id": "ent_de839ad7fa8b7186",
+        "entity_type": "industry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Testing, Inspection, Certification & Classification (NAICS 541380)",
+        "entity_id": "ent_df95ab0119f07b5c",
+        "entity_type": "subindustry"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "help you get to the root cause of inefficiencies and improve your organisation\u2019s integrity, efficiency, and stability",
+        "entity_id": "ent_dfa99d36eb5abfbb",
+        "entity_type": "value_proposition"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "inspection services",
+        "entity_id": "ent_eb369a22095e5472",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "predictive maintenance and risk-based inspections can avoid unplanned shutdowns and optimise operation",
+        "entity_id": "ent_ebc907255f60663d",
+        "entity_type": "ai_capability"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Related resources",
+        "entity_id": "ent_eca17aed78b679ce",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Common challenges",
+        "entity_id": "ent_f5ebc1c62c89be77",
+        "entity_type": "product"
+      },
+      {
+        "aliases": [],
+        "attributes": {},
+        "canonical_name": "Related services",
+        "entity_id": "ent_f945204159ec4b64",
+        "entity_type": "product"
+      }
+    ],
+    "entity_count": 30,
+    "graph_version": "kg-v1",
+    "integrity_errors": [],
+    "integrity_valid": true,
+    "relationship_count": 29,
+    "relationships": [
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_f35d563c78ebb182"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_2972f3c280fdc4ae",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_1aa7b77d0566e3f6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2c68557e7795db53"
+        ],
+        "relation_type": "ADDRESSES_PAIN_POINT",
+        "relationship_id": "rel_f0a5d37758830a9e",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_9e8ef6892b344551",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_9b45f968a856fc48"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_4898de0085433ced",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_0bba0d9bb62ac3e3",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a4c9a220b983c95a"
+        ],
+        "relation_type": "CLAIMS_VALUE_PROPOSITION",
+        "relationship_id": "rel_5d968515fb74145e",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_dfa99d36eb5abfbb",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_ce8e0bc19a119379"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_cd7f60c75267b915",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_963b8e82b295f663",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_89edca017ea0ef75"
+        ],
+        "relation_type": "HAS_AI_CAPABILITY",
+        "relationship_id": "rel_fbf4c37d9e41e547",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_ebc907255f60663d",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_57031e28022807b2"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_d4cd4ebd491c2aed",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_0166298b38cd0f4f",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_36a01abdd7d71dbb"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_73136109c4da84ee",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_0e13d4a557af1167",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_deb781957fe19679"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_41f39e5cfa4ccfbb",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_3d8cdd699677a7fc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_dcaf4b8b388c1eb7"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_e6d7a597a85dfc14",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_600a6c9f77cff2f0",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_25be28528712ea2d"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_a1f3a47329d5c2a8",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_73850d9be8a878c0",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_841d6ec866703272"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_9ed9d970cad350c0",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_a81c91177256fbf6",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_26cd897aed82900f"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_f7d81c5401c01385",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_b59b6905bb8617a2",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_c7996e9830ea37f2"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_b4c7bdc02355e0f7",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_bcc301cd7427a01e",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e64689b8c386b6fa"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_88de260fda5cf531",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_eb369a22095e5472",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_200c59aab660b4ab"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_47b47de4fc817c4a",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_eca17aed78b679ce",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_7e4487bac2798f30"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_15b3df3a710c93b2",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_f5ebc1c62c89be77",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_e51e497b6d8d46ab"
+        ],
+        "relation_type": "OFFERS_PRODUCT",
+        "relationship_id": "rel_db7db7fe508e69c8",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_f945204159ec4b64",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_2890e863d306ddf3"
+        ],
+        "relation_type": "OPERATES_IN_INDUSTRY",
+        "relationship_id": "rel_7c9c679abdf762fe",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_de839ad7fa8b7186",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_b83710580cb5672c"
+        ],
+        "relation_type": "OPERATES_IN_SUBINDUSTRY",
+        "relationship_id": "rel_9945bb3e4dd81251",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_df95ab0119f07b5c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_5b251c185f4c4d8e"
+        ],
+        "relation_type": "PERFORMS_ACTIVITY",
+        "relationship_id": "rel_4680f9ce2d8c4305",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_b7d340d4290a6816",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_335c040cd95adc54"
+        ],
+        "relation_type": "PUBLISHES_DOCUMENT_FORMAT",
+        "relationship_id": "rel_0f749911dbb0095a",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_3a8a3c638e6b7623",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_74b9c46803900ba6"
+        ],
+        "relation_type": "SUBJECT_TO_PRIVACY_RULE",
+        "relationship_id": "rel_b46d4a10cce21bea",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_1fde51b2b0b45f17",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_cd7069d304dd4104"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_a17d222043648817",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_0e1fbd361321308c",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_527cb6eff0d63c02"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_024b1a8440e2e9c8",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_436aa73e66e661bc",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_a114f5eb40a1e4f3"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_fcd099536c8a505a",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_b4391be0d779f644",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_46d1fe41b0d1f74d"
+        ],
+        "relation_type": "SUBJECT_TO_REGULATION",
+        "relationship_id": "rel_ac0416b5a1420467",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_d0a9f371acb17c0b",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_64d82ffa9ab4ee83"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_967b63f515371cfe",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_bd12ad64cbea7c77",
+        "validity_period": "2026"
+      },
+      {
+        "conflicting": false,
+        "evidence_claim_ids": [
+          "clm_97db0e98a5ca75b0"
+        ],
+        "relation_type": "TARGETS_SEGMENT",
+        "relationship_id": "rel_d6e6411690ca4d6c",
+        "source_entity_id": "ent_50c381d54ea3bc2c",
+        "target_entity_id": "ent_c2494dfc2abbdf6b",
+        "validity_period": "2026"
+      }
+    ]
+  },
+  "manifest_sha256": "ca68ebc34932f81f9b4354ddaa344b23fdd429e0c5b75f4597833e77a54da679",
+  "missing_information": [
+    "revenue_model",
+    "pricing_structure",
+    "business_objectives"
+  ],
+  "pricing_model": "unknown",
+  "pricing_structures": [],
+  "product_features": [],
+  "product_limitations": [],
+  "products_and_services": [
+    "Related services",
+    "Common challenges",
+    "Discover our management system certification services",
+    "Management system certification",
+    "Why management system certification is important",
+    "Inspection",
+    "Discover our inspection services",
+    "inspection services",
+    "Related resources",
+    "Discover our auditing services",
+    "Auditing",
+    "Discover our artificial intelligence services"
+  ],
+  "revenue_models": [
+    "unknown"
+  ],
+  "run_id": "u20_03_tuvsud_v2",
+  "schema_version": "photon.engine01.profile.v1",
+  "strategic_priorities": [],
+  "target_customer_segments": [
+    "developers_engineering",
+    "industrial_manufacturers"
+  ],
+  "tenant_id": "live_unseen_20_v2",
+  "value_propositions": [
+    "help organisations improve operations, reduce risks, and maintain a competitive edge amidst industrial and regulatory challenges",
+    "help you get to the root cause of inefficiencies and improve your organisation\u2019s integrity, efficiency, and stability"
+  ],
+  "verification_status": "not_independently_verified"
+}
